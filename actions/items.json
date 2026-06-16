@@ -31,7 +31,7 @@
     {
       "id": "A0008",
       "title": "Have Tyler Collins review the staging RFC for design system import implications",
-      "status": "in_progress",
+      "status": "todo",
       "owner": "Zachary Yankiver",
       "project": "applied-ai-solutions",
       "priority": "high",

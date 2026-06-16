@@ -37,6 +37,123 @@ function escapeMarkdownCell(value) {
   return String(value || '').replaceAll('|', '\\|').replaceAll('\n', '<br>');
 }
 
+function parseList(value) {
+  return value
+    .split('\n')
+    .map((line) => line.trim())
+    .filter((line) => line.startsWith('- '))
+    .map((line) => line.slice(2).trim());
+}
+
+function parseFrontmatter(markdown) {
+  if (!markdown.startsWith('---\n')) return {};
+  const end = markdown.indexOf('\n---', 4);
+  if (end === -1) return {};
+  const block = markdown.slice(4, end).trim();
+  const metadata = {};
+  let currentKey = '';
+  for (const line of block.split('\n')) {
+    const listItem = line.match(/^\s+-\s+(.*)$/);
+    if (listItem && currentKey) {
+      metadata[currentKey] = [...(metadata[currentKey] || []), listItem[1].trim()];
+      continue;
+    }
+    const match = line.match(/^([a-z_]+):\s*(.*)$/);
+    if (!match) continue;
+    currentKey = match[1];
+    const value = match[2].trim();
+    metadata[currentKey] = value ? value.replace(/^"|"$/g, '') : [];
+  }
+  return metadata;
+}
+
+function sectionContent(markdown, heading) {
+  const lines = markdown.split('\n');
+  const start = lines.findIndex((line) => line.trim() === `## ${heading}`);
+  if (start === -1) return '';
+  const collected = [];
+  for (const line of lines.slice(start + 1)) {
+    if (line.startsWith('## ')) break;
+    collected.push(line);
+  }
+  return collected.join('\n').trim();
+}
+
+function sectionParagraph(markdown, heading) {
+  return sectionContent(markdown, heading)
+    .split('\n')
+    .map((line) => line.trim())
+    .filter(Boolean)
+    .join('\n\n');
+}
+
+function sectionBullets(markdown, heading) {
+  return parseList(sectionContent(markdown, heading));
+}
+
+function keywordsFor(item) {
+  const stopWords = new Set(['the', 'and', 'for', 'with', 'from', 'into', 'about', 'that', 'this', 'work', 'have', 'need', 'needs', 'todo', 'to', 'on', 'of', 'a', 'an', 'or', 'in']);
+  return `${item.title} ${item.category} ${item.notes || ''}`
+    .toLowerCase()
+    .replace(/[^a-z0-9\s]/g, ' ')
+    .split(/\s+/)
+    .filter((word) => word.length > 2 && !stopWords.has(word));
+}
+
+function scoreText(text, keywords) {
+  const haystack = text.toLowerCase();
+  return keywords.reduce((score, keyword) => score + (haystack.includes(keyword) ? 1 : 0), 0);
+}
+
+function bestMatchingBullet(bullets, item) {
+  const keywords = keywordsFor(item);
+  return bullets
+    .map((bullet) => ({ bullet, score: scoreText(bullet, keywords) }))
+    .sort((a, b) => b.score - a.score)[0]?.bullet || '';
+}
+
+function relevantBullets(markdown, item) {
+  const keywords = keywordsFor(item);
+  const candidates = [
+    ...sectionBullets(markdown, 'Key Context'),
+    ...sectionBullets(markdown, 'Requirements'),
+    ...sectionBullets(markdown, 'Decisions'),
+    ...sectionBullets(markdown, 'Open Questions'),
+    ...sectionBullets(markdown, 'Customer Signals'),
+  ];
+  return candidates
+    .map((bullet) => ({ bullet, score: scoreText(bullet, keywords) }))
+    .filter((candidate) => candidate.score > 0)
+    .sort((a, b) => b.score - a.score)
+    .slice(0, 5)
+    .map((candidate) => candidate.bullet);
+}
+
+async function itemContext(item) {
+  const sourcePath = path.resolve(item.source || '');
+  const sourceExists = sourcePath && existsSync(sourcePath);
+  const markdown = sourceExists ? await readFile(sourcePath, 'utf8') : '';
+  const metadata = parseFrontmatter(markdown);
+  const actionItems = sectionBullets(markdown, 'Action Items');
+  const actionOrigin = bestMatchingBullet(actionItems, item);
+  return {
+    item,
+    meeting: {
+      title: metadata.title || path.basename(item.source || ''),
+      date: metadata.date || item.created_at || '',
+      sourceType: metadata.source_type || '',
+      people: Array.isArray(metadata.people) ? metadata.people : [],
+      topics: Array.isArray(metadata.topics) ? metadata.topics : [],
+      source: item.source,
+      sourceLabel: path.basename(item.source || ''),
+    },
+    executiveSummary: sectionParagraph(markdown, 'Executive Summary'),
+    actionOrigin,
+    relevantContext: relevantBullets(markdown, item),
+    sourceAvailable: sourceExists,
+  };
+}
+
 function cardMarkdown(item) {
   const sourceLabel = path.basename(item.source || '');
   const notes = item.notes ? `<br><small>${escapeMarkdownCell(item.notes)}</small>` : '';
@@ -115,6 +232,18 @@ const server = http.createServer(async (req, res) => {
     if (req.method === 'GET' && url.pathname === '/api/items') {
       const data = await loadActions();
       json(res, 200, { statuses, labels, items: data.items });
+      return;
+    }
+    const contextMatch = url.pathname.match(/^\/api\/items\/([^/]+)\/context$/);
+    if (req.method === 'GET' && contextMatch) {
+      const id = decodeURIComponent(contextMatch[1]);
+      const data = await loadActions();
+      const item = data.items.find((candidate) => candidate.id === id);
+      if (!item) {
+        json(res, 404, { error: 'Item not found' });
+        return;
+      }
+      json(res, 200, await itemContext(item));
       return;
     }
     const match = url.pathname.match(/^\/api\/items\/([^/]+)$/);
