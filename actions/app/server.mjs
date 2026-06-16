@@ -40,7 +40,7 @@ function escapeMarkdownCell(value) {
 function cardMarkdown(item) {
   const sourceLabel = path.basename(item.source || '');
   const notes = item.notes ? `<br><small>${escapeMarkdownCell(item.notes)}</small>` : '';
-  return `<strong>${item.id}</strong> ${escapeMarkdownCell(item.title)}<br><small>${escapeMarkdownCell(item.category)}</small><br><small>${item.priority} priority - ${escapeMarkdownCell(item.owner)}</small>${notes}<br><small><a href="${item.source}">${sourceLabel}</a></small>`;
+  return `<strong>${item.id}</strong> ${escapeMarkdownCell(item.title)}<br><small>${escapeMarkdownCell(item.category)}</small><br><small>${item.priority} priority</small>${notes}<br><small><a href="${item.source}">${sourceLabel}</a></small>`;
 }
 
 function renderBoard(data) {
@@ -66,12 +66,12 @@ function renderBoard(data) {
       lines.push('_None._', '');
       continue;
     }
-    lines.push('| ID | Category | Priority | Owner | Project | Title | Source |');
-    lines.push('|---|---|---|---|---|---|---|');
+    lines.push('| ID | Category | Priority | Project | Title | Source |');
+    lines.push('|---|---|---|---|---|---|');
     for (const item of grouped[status]) {
       const sourceLabel = path.basename(item.source || '');
       const notes = item.notes ? ` - ${item.notes}` : '';
-      lines.push(`| ${item.id} | ${item.category} | ${item.priority} | ${item.owner} | ${item.project} | ${item.title}${notes} | [${sourceLabel}](${item.source}) |`);
+      lines.push(`| ${item.id} | ${item.category} | ${item.priority} | ${item.project} | ${item.title}${notes} | [${sourceLabel}](${item.source}) |`);
     }
     lines.push('');
   }

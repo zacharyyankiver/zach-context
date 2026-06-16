@@ -51,9 +51,6 @@ function renderSummary() {
 }
 
 function renderCard(item) {
-  const options = state.statuses
-    .map((status) => `<option value="${status}" ${status === item.status ? 'selected' : ''}>${escapeHtml(state.labels[status])}</option>`)
-    .join('');
   return `
     <article class="card" draggable="true" data-id="${escapeHtml(item.id)}">
       <div class="card-header">
@@ -62,13 +59,9 @@ function renderCard(item) {
       </div>
       <span class="category">${escapeHtml(item.category)}</span>
       <h2 class="title">${escapeHtml(item.title)}</h2>
-      <p class="meta">${escapeHtml(item.owner)}</p>
       <p class="notes">${escapeHtml(item.notes)}</p>
       <div class="card-footer">
         <a class="source" href="${escapeHtml(item.source)}">${escapeHtml(sourceLabel(item.source))}</a>
-        <select aria-label="Status for ${escapeHtml(item.id)}" data-id="${escapeHtml(item.id)}">
-          ${options}
-        </select>
       </div>
     </article>
   `;
@@ -93,12 +86,6 @@ function render() {
   renderSummary();
   board.innerHTML = state.statuses.map(renderColumn).join('');
 }
-
-board.addEventListener('change', async (event) => {
-  const select = event.target.closest('select[data-id]');
-  if (!select) return;
-  await moveItem(select.dataset.id, select.value);
-});
 
 board.addEventListener('dragstart', (event) => {
   const card = event.target.closest('.card');

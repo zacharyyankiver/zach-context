@@ -209,16 +209,10 @@ h1 {
   -webkit-line-clamp: 3;
 }
 
-.meta,
 .notes {
   color: var(--muted);
   font-size: 12px;
   line-height: 1.35;
-}
-
-.meta {
-  flex: 0 0 auto;
-  margin: 0;
 }
 
 .notes {
@@ -234,8 +228,7 @@ h1 {
 .card-footer {
   display: flex;
   align-items: center;
-  justify-content: space-between;
-  gap: 8px;
+  justify-content: flex-start;
   margin-top: auto;
 }
 
@@ -244,21 +237,11 @@ h1 {
   font-size: 12px;
   font-weight: 700;
   line-height: 1.2;
-  max-width: 48%;
+  max-width: 100%;
   overflow-wrap: anywhere;
   text-decoration: none;
 }
 
-select {
-  min-width: 122px;
-  border: 1px solid var(--border);
-  border-radius: 6px;
-  background: var(--panel);
-  color: var(--text);
-  font: inherit;
-  font-size: 12px;
-  padding: 6px 8px;
-}
 
 .empty {
   display: grid;
