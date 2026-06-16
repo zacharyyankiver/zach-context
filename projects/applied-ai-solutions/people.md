@@ -44,3 +44,11 @@
 - Josh Walker - CSM who added Zach to the SimpliSafe Design Partner Program call.
 - Carl - expected to clarify promotion timing or process implications.
 - Matt Middleton - mentioned in relation to Salesforce / Fin acquisition context.
+
+## CSM Intro With Josh Walker - 2026-06-16
+
+- Zachary Yankiver - shared Applied AI Solutions work across Drive import, CSV/OneDrive direction, design system import, custom-app research, and Brand Audit discovery.
+- Josh Walker - CSM with SimpliSafe relationship; identified SimpliSafe as a strong fit for ExO, import workflows, and design partner feedback, and offered to search his book of business for more discovery contacts.
+- Alex Wood - Applied AI Solutions leadership context Zach referenced.
+- Ben Golden - Applied AI Solutions leadership context Zach referenced and participant in upcoming SimpliSafe DPP calls.
+- SimpliSafe team - ExO Design Partner Program customer looking to make Contentful more accessible to non-technical users.

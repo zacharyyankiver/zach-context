@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "next_id": 15,
+  "next_id": 16,
   "items": [
     {
       "id": "A0002",
@@ -96,13 +96,26 @@
     {
       "id": "A0014",
       "title": "Build a fuller senior PM case list of apps shipped and improved",
-      "status": "todo",
+      "status": "in_progress",
       "owner": "Zachary Yankiver",
       "project": "applied-ai-solutions",
       "category": "CDF (Career Development)",
       "priority": "medium",
       "source": "/Users/zachary.yankiver/personal-context/projects/applied-ai-solutions/summaries/meetings/2026-06-15-cdf-career-development.md",
       "notes": "Capture personally shipped apps, app improvements, and later add usage or impact evidence.",
+      "created_at": "2026-06-16",
+      "updated_at": "2026-06-16"
+    },
+    {
+      "id": "A0015",
+      "title": "Support SimpliSafe Phase 2 call with design system import guidance",
+      "status": "todo",
+      "owner": "Zachary Yankiver",
+      "project": "applied-ai-solutions",
+      "category": "Design System Import",
+      "priority": "medium",
+      "source": "/Users/zachary.yankiver/personal-context/projects/applied-ai-solutions/summaries/meetings/2026-06-16-csm-intro-josh.md",
+      "notes": "Be ready to answer design system import questions, share docs, and follow up if SimpliSafe can provide repo access.",
       "created_at": "2026-06-16",
       "updated_at": "2026-06-16"
     }

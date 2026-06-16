@@ -37,3 +37,7 @@
 ## CDF / Senior PM Growth Conversation - 2026-06-15
 
 - [CDF / Senior PM Growth Conversation](summaries/meetings/2026-06-15-cdf-career-development.md) - career development feedback, senior PM promotion case evidence, AI tooling impact, product-detail growth guidance, and GitHub-based context repository validation.
+
+## CSM Intro With Josh Walker - 2026-06-16
+
+- [CSM Intro With Josh Walker](summaries/meetings/2026-06-16-csm-intro-josh.md) - SimpliSafe discovery, Drive/CSV/OneDrive import signals, ExO design partner alignment, design system import testing, custom app research, and Brand Audit customer discovery paths.

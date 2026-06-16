@@ -37,3 +37,12 @@
 - What usage numbers, analytics, or impact evidence should be gathered for each shipped/improved app?
 - How should Zach balance AI-assisted build speed with product validation and technical-detail review?
 - What Applied AI Solutions lessons can be learned from Fin's AI-native product and operating model?
+
+## CSM Intro With Josh Walker - 2026-06-16
+
+- Does SimpliSafe have a public or shareable design system repo that Zach can use to test design system import?
+- Which SimpliSafe content import use cases involve complex documents, multiple content types, images, references, or CSV data?
+- Which customers in Josh's book of business can discuss custom apps and common custom-app use cases?
+- Which customers can discuss brand guidelines, brand-governance workflows, and where brand context currently lives?
+- How often do customers store brand guidelines in Figma versus PDF documents or other internal systems?
+- What level of Google verification/comms caveat should CSMs share before recommending the Drive integration app?
