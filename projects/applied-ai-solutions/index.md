@@ -33,3 +33,7 @@
 ## DPP CTFL Phase 2 Technical Kickoff - 2026-06-16
 
 - [DPP CTFL Phase 2 Technical Kickoff](summaries/meetings/2026-06-16-dpp-ctfl-phase-2.md) - XO design partner Phase 2 onboarding, CTFL technical deep dive, design system import, component/content modeling, preview setup, and use-case alignment.
+
+## CDF / Senior PM Growth Conversation - 2026-06-15
+
+- [CDF / Senior PM Growth Conversation](summaries/meetings/2026-06-15-cdf-career-development.md) - career development feedback, senior PM promotion case evidence, AI tooling impact, product-detail growth guidance, and GitHub-based context repository validation.

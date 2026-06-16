@@ -15,3 +15,5 @@
 - [Action Board](../actions/board.md) - Current action items grouped by status.
 
 - [DPP CTFL Phase 2 Technical Kickoff](../projects/applied-ai-solutions/summaries/meetings/2026-06-16-dpp-ctfl-phase-2.md) - XO Design Partner Program Phase 2 onboarding, CTFL technical kickoff, design system import, preview setup, APIs/SDKs, and use-case alignment.
+
+- [CDF / Senior PM Growth Conversation](../projects/applied-ai-solutions/summaries/meetings/2026-06-15-cdf-career-development.md) - CDF feedback, senior PM promotion evidence, AI tooling impact, and Applied AI Solutions context-repository validation.

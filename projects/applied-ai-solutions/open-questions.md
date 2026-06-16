@@ -29,3 +29,11 @@
 - How much breakpoint-specific editor control should XO support for mobile/desktop layout shifts?
 - What best-practice guidance should Contentful give for teams with existing composite components in code?
 - What design-system hygiene or mapping guidance should teams perform before using design system import?
+
+## CDF / Senior PM Growth Conversation - 2026-06-15
+
+- What final promotion-cycle timing or process changes will Salesforce introduce?
+- Which personally shipped apps and app improvements should Zach include in the senior PM case?
+- What usage numbers, analytics, or impact evidence should be gathered for each shipped/improved app?
+- How should Zach balance AI-assisted build speed with product validation and technical-detail review?
+- What Applied AI Solutions lessons can be learned from Fin's AI-native product and operating model?

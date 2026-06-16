@@ -35,3 +35,12 @@
 - Rodolphe Bouygues - clarified template/editor governance and suggested aligning on pages over Slack.
 - Lucas Bresson - noted CTFL onboarding guide progress and planned design system/data import steps.
 - Dev - asked about design system requirements and Figma/content model mapping implications.
+
+## CDF / Senior PM Growth Conversation - 2026-06-15
+
+- Zachary Yankiver - reflected on AI-assisted building, Applied AI Solutions context workflows, senior PM case evidence, and growth around grounding ideas in details.
+- Ben Golden - provided positive and constructive career feedback, senior PM promotion guidance, and perspective on GitHub-based context capture.
+- Leah Shankland - heard Zach's walkthrough of Applied AI Solutions opportunity-context workflows and may promote similar practices across ProdDev.
+- Josh Walker - CSM who added Zach to the SimpliSafe Design Partner Program call.
+- Carl - expected to clarify promotion timing or process implications.
+- Matt Middleton - mentioned in relation to Salesforce / Fin acquisition context.
