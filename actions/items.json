@@ -1,0 +1,162 @@
+{
+  "version": 1,
+  "next_id": 14,
+  "items": [
+    {
+      "id": "A0001",
+      "title": "Investigate legal and API feasibility for Contentful participating in Vercel Marketplace procurement",
+      "status": "todo",
+      "owner": "Adam Weinstein",
+      "project": "applied-ai-solutions",
+      "priority": "medium",
+      "source": "/Users/zachary.yankiver/personal-context/projects/applied-ai-solutions/summaries/meetings/2026-06-16-vercel-integration.md",
+      "notes": "From Vercel Integration action items.",
+      "created_at": "2026-06-16",
+      "updated_at": "2026-06-16"
+    },
+    {
+      "id": "A0002",
+      "title": "Request or confirm a clean Vercel sandbox for XO preview testing",
+      "status": "todo",
+      "owner": "Zachary Yankiver",
+      "project": "applied-ai-solutions",
+      "priority": "high",
+      "source": "/Users/zachary.yankiver/personal-context/projects/applied-ai-solutions/summaries/meetings/2026-06-16-vercel-integration.md",
+      "notes": "Needed to validate XO preview parity without disrupting existing environments.",
+      "created_at": "2026-06-16",
+      "updated_at": "2026-06-16"
+    },
+    {
+      "id": "A0003",
+      "title": "Coordinate Vercel technical/product support for XO preview validation",
+      "status": "todo",
+      "owner": "Vercel",
+      "project": "applied-ai-solutions",
+      "priority": "medium",
+      "source": "/Users/zachary.yankiver/personal-context/projects/applied-ai-solutions/summaries/meetings/2026-06-16-vercel-integration.md",
+      "notes": "Vercel to involve technical/product counterparts as needed.",
+      "created_at": "2026-06-16",
+      "updated_at": "2026-06-16"
+    },
+    {
+      "id": "A0004",
+      "title": "Revisit Vercel launch-partner messaging and comms approvals closer to late July",
+      "status": "todo",
+      "owner": "Contentful and Vercel",
+      "project": "applied-ai-solutions",
+      "priority": "medium",
+      "source": "/Users/zachary.yankiver/personal-context/projects/applied-ai-solutions/summaries/meetings/2026-06-16-vercel-integration.md",
+      "notes": "Includes logo/use-of-launch-partner approval path.",
+      "created_at": "2026-06-16",
+      "updated_at": "2026-06-16"
+    },
+    {
+      "id": "A0005",
+      "title": "Follow up on Vercel consumption pricing and Flex Commit materials",
+      "status": "todo",
+      "owner": "Andy Phelan and Lauryn Spence",
+      "project": "applied-ai-solutions",
+      "priority": "medium",
+      "source": "/Users/zachary.yankiver/personal-context/projects/applied-ai-solutions/summaries/meetings/2026-06-16-vercel-integration.md",
+      "notes": "Relevant to joint customer billing and reseller mechanics.",
+      "created_at": "2026-06-16",
+      "updated_at": "2026-06-16"
+    },
+    {
+      "id": "A0006",
+      "title": "Dig into XO caching requirements for Vercel cache components, cache tags, and webhook invalidation",
+      "status": "todo",
+      "owner": "Zachary Yankiver",
+      "project": "applied-ai-solutions",
+      "priority": "high",
+      "source": "/Users/zachary.yankiver/personal-context/projects/applied-ai-solutions/summaries/meetings/2026-06-16-vercel-integration.md",
+      "notes": "Clarify metadata needed for Vercel and Next.js integrations.",
+      "created_at": "2026-06-16",
+      "updated_at": "2026-06-16"
+    },
+    {
+      "id": "A0007",
+      "title": "Share the staging RFC draft once Ahmed has an early version",
+      "status": "todo",
+      "owner": "Prashanth Veeranki",
+      "project": "applied-ai-solutions",
+      "priority": "high",
+      "source": "/Users/zachary.yankiver/personal-context/projects/applied-ai-solutions/summaries/meetings/2026-06-16-stage-merge-assets.md",
+      "notes": "Needed to align design system import with the chosen staging primitive.",
+      "created_at": "2026-06-16",
+      "updated_at": "2026-06-16"
+    },
+    {
+      "id": "A0008",
+      "title": "Have Tyler Collins review the staging RFC for design system import implications",
+      "status": "todo",
+      "owner": "Zachary Yankiver",
+      "project": "applied-ai-solutions",
+      "priority": "high",
+      "source": "/Users/zachary.yankiver/personal-context/projects/applied-ai-solutions/summaries/meetings/2026-06-16-stage-merge-assets.md",
+      "notes": "Review before implementation direction hardens.",
+      "created_at": "2026-06-16",
+      "updated_at": "2026-06-16"
+    },
+    {
+      "id": "A0009",
+      "title": "Coordinate with Manuel on staging, publishing, and related XO work",
+      "status": "todo",
+      "owner": "Zachary Yankiver and Prashanth Veeranki",
+      "project": "applied-ai-solutions",
+      "priority": "medium",
+      "source": "/Users/zachary.yankiver/personal-context/projects/applied-ai-solutions/summaries/meetings/2026-06-16-stage-merge-assets.md",
+      "notes": "Manuel is the cross-thread connector.",
+      "created_at": "2026-06-16",
+      "updated_at": "2026-06-16"
+    },
+    {
+      "id": "A0010",
+      "title": "Reach out to Xavi from Content Ops about UI library staging approaches",
+      "status": "todo",
+      "owner": "Zachary Yankiver",
+      "project": "applied-ai-solutions",
+      "priority": "medium",
+      "source": "/Users/zachary.yankiver/personal-context/projects/applied-ai-solutions/summaries/meetings/2026-06-16-stage-merge-assets.md",
+      "notes": "Understand related component-specific staging work.",
+      "created_at": "2026-06-16",
+      "updated_at": "2026-06-16"
+    },
+    {
+      "id": "A0011",
+      "title": "Strengthen the new assets BRD with additional evidence and DAM-related inputs",
+      "status": "todo",
+      "owner": "Prashanth Veeranki",
+      "project": "applied-ai-solutions",
+      "priority": "medium",
+      "source": "/Users/zachary.yankiver/personal-context/projects/applied-ai-solutions/summaries/meetings/2026-06-16-stage-merge-assets.md",
+      "notes": "Include UX pain, external DAM calls, and Salesforce implications.",
+      "created_at": "2026-06-16",
+      "updated_at": "2026-06-16"
+    },
+    {
+      "id": "A0012",
+      "title": "Coordinate with Adam on Bynder and partnership implications for new assets",
+      "status": "todo",
+      "owner": "Zachary Yankiver",
+      "project": "applied-ai-solutions",
+      "priority": "medium",
+      "source": "/Users/zachary.yankiver/personal-context/projects/applied-ai-solutions/summaries/meetings/2026-06-16-stage-merge-assets.md",
+      "notes": "Adam owns partnership context.",
+      "created_at": "2026-06-16",
+      "updated_at": "2026-06-16"
+    },
+    {
+      "id": "A0013",
+      "title": "Consider overlap between new assets, brand audit, and AI context BRD work",
+      "status": "todo",
+      "owner": "Zachary Yankiver",
+      "project": "applied-ai-solutions",
+      "priority": "medium",
+      "source": "/Users/zachary.yankiver/personal-context/projects/applied-ai-solutions/summaries/meetings/2026-06-16-stage-merge-assets.md",
+      "notes": "Assess whether DAM-managed metadata can support brand governance and AI workflows.",
+      "created_at": "2026-06-16",
+      "updated_at": "2026-06-16"
+    }
+  ]
+}
