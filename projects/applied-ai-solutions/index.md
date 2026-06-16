@@ -25,3 +25,7 @@
 - What implementation work is needed for Vercel preview parity in XO?
 - Can Contentful support a Vercel Marketplace sell-through motion under current pricing, legal, and billing constraints?
 - What cacheability metadata should XO expose for Vercel and Next.js integrations?
+
+## Stage/Merge And Assets Context - 2026-06-16
+
+- [Stage/Merge and Assets Strategy](summaries/meetings/2026-06-16-stage-merge-assets.md) - XO staging primitives, design system import change safety, release-based staging, publishing confidence, new assets/DAM strategy, and brand audit / AI context overlap.
