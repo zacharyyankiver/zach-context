@@ -13,7 +13,16 @@
           <p class="eyebrow">Personal context</p>
           <h1>Action Board</h1>
         </div>
-        <div class="summary" id="summary"></div>
+        <div class="topbar-actions">
+          <label class="sort-control">
+            <span>Order by</span>
+            <select id="sort-order" aria-label="Order action cards">
+              <option value="recent">Recent</option>
+              <option value="priority">Priority</option>
+            </select>
+          </label>
+          <div class="summary" id="summary"></div>
+        </div>
       </header>
       <section class="board" id="board" aria-live="polite"></section>
     </main>

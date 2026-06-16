@@ -8,7 +8,7 @@
       "status": "todo",
       "owner": "Zachary Yankiver",
       "project": "applied-ai-solutions",
-      "priority": "high",
+      "priority": "low",
       "source": "/Users/zachary.yankiver/personal-context/projects/applied-ai-solutions/summaries/meetings/2026-06-16-vercel-integration.md",
       "notes": "Needed to validate ExO preview parity without disrupting existing environments.",
       "created_at": "2026-06-16",

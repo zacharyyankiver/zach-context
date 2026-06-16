@@ -1,5 +1,6 @@
 const board = document.querySelector('#board');
 const summary = document.querySelector('#summary');
+const sortOrder = document.querySelector('#sort-order');
 const contextModal = document.querySelector('#context-modal');
 const contextTitle = document.querySelector('#context-title');
 const contextBody = document.querySelector('#context-body');
@@ -14,6 +15,8 @@ let state = {
   priorities: [],
   items: [],
 };
+
+let currentSort = 'recent';
 
 function escapeHtml(value) {
   return String(value ?? '')
@@ -79,7 +82,7 @@ function priorityLabel(priority) {
 }
 
 function activeItemsFor(status) {
-  return state.items.filter((item) => !item.archived_at && item.status === status);
+  return sortItems(state.items.filter((item) => !item.archived_at && item.status === status));
 }
 
 function archivedItems() {
@@ -88,6 +91,33 @@ function archivedItems() {
 
 function activeCount() {
   return state.items.filter((item) => !item.archived_at).length;
+}
+
+function priorityRank(priority) {
+  const order = state.priorities?.length ? state.priorities : ['high', 'medium', 'low'];
+  const rank = order.indexOf(priority);
+  return rank === -1 ? order.length : rank;
+}
+
+function itemTimestamp(item) {
+  return Date.parse(item.updated_at || item.created_at || '') || 0;
+}
+
+function itemNumber(item) {
+  const match = String(item.id || '').match(/\d+/);
+  return match ? Number(match[0]) : 0;
+}
+
+function sortItems(items) {
+  return [...items].sort((a, b) => {
+    if (currentSort === 'priority') {
+      return priorityRank(a.priority) - priorityRank(b.priority)
+        || itemTimestamp(b) - itemTimestamp(a)
+        || itemNumber(b) - itemNumber(a);
+    }
+    return itemTimestamp(b) - itemTimestamp(a)
+      || itemNumber(b) - itemNumber(a);
+  });
 }
 
 function renderArchive() {
@@ -268,6 +298,11 @@ board.addEventListener('change', async (event) => {
   const prioritySelect = event.target.closest('select[data-priority-id]');
   if (!prioritySelect) return;
   await updateItem(prioritySelect.dataset.priorityId, { priority: prioritySelect.value });
+});
+
+sortOrder.addEventListener('change', () => {
+  currentSort = sortOrder.value;
+  render();
 });
 
 contextClose.addEventListener('click', closeContextModal);

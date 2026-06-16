@@ -40,6 +40,14 @@ body {
   margin-bottom: 18px;
 }
 
+.topbar-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 10px;
+}
+
 .eyebrow {
   margin: 0 0 4px;
   color: var(--muted);
@@ -59,6 +67,33 @@ h1 {
   flex-wrap: wrap;
   justify-content: flex-end;
   gap: 8px;
+}
+
+.sort-control {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--muted);
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.sort-control select {
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: var(--panel);
+  color: var(--text);
+  cursor: pointer;
+  font: inherit;
+  font-size: 13px;
+  font-weight: 800;
+  padding: 7px 28px 7px 10px;
+}
+
+.sort-control select:hover,
+.sort-control select:focus-visible {
+  border-color: var(--accent);
+  outline: none;
 }
 
 .pill {
@@ -481,6 +516,10 @@ button.pill:focus-visible {
   }
 
   .summary {
+    justify-content: flex-start;
+  }
+
+  .topbar-actions {
     justify-content: flex-start;
   }
 
