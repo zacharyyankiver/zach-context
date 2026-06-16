@@ -4,20 +4,20 @@
   "items": [
     {
       "id": "A0002",
-      "title": "Request or confirm a clean Vercel sandbox for XO preview testing",
+      "title": "Request or confirm a clean Vercel sandbox for ExO preview testing",
       "status": "todo",
       "owner": "Zachary Yankiver",
       "project": "applied-ai-solutions",
       "priority": "high",
       "source": "/Users/zachary.yankiver/personal-context/projects/applied-ai-solutions/summaries/meetings/2026-06-16-vercel-integration.md",
-      "notes": "Needed to validate XO preview parity without disrupting existing environments.",
+      "notes": "Needed to validate ExO preview parity without disrupting existing environments.",
       "created_at": "2026-06-16",
       "updated_at": "2026-06-16",
-      "category": "XO Preview"
+      "category": "ExO Preview"
     },
     {
       "id": "A0006",
-      "title": "Dig into XO caching requirements for Vercel cache components, cache tags, and webhook invalidation",
+      "title": "Dig into ExO caching requirements for Vercel cache components, cache tags, and webhook invalidation",
       "status": "todo",
       "owner": "Zachary Yankiver",
       "project": "applied-ai-solutions",
@@ -26,7 +26,7 @@
       "notes": "Clarify metadata needed for Vercel and Next.js integrations.",
       "created_at": "2026-06-16",
       "updated_at": "2026-06-16",
-      "category": "XO Caching"
+      "category": "ExO Caching"
     },
     {
       "id": "A0008",
@@ -39,11 +39,11 @@
       "notes": "Review before implementation direction hardens.",
       "created_at": "2026-06-16",
       "updated_at": "2026-06-16",
-      "category": "XO Staging"
+      "category": "ExO Staging"
     },
     {
       "id": "A0009",
-      "title": "Coordinate with Manuel on staging, publishing, and related XO work",
+      "title": "Coordinate with Manuel on staging, publishing, and related ExO work",
       "status": "todo",
       "owner": "Zachary Yankiver and Prashanth Veeranki",
       "project": "applied-ai-solutions",
@@ -52,7 +52,7 @@
       "notes": "Manuel is the cross-thread connector.",
       "created_at": "2026-06-16",
       "updated_at": "2026-06-16",
-      "category": "XO Staging"
+      "category": "ExO Staging"
     },
     {
       "id": "A0010",
