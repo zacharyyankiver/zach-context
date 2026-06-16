@@ -170,7 +170,7 @@ button.pill:focus-visible {
   font-weight: 800;
 }
 
-.priority {
+.priority-select {
   border: 0;
   border-radius: 999px;
   background: var(--accent-soft);
@@ -179,22 +179,23 @@ button.pill:focus-visible {
   font: inherit;
   font-size: 12px;
   font-weight: 800;
-  padding: 4px 8px;
+  max-width: 96px;
+  padding: 4px 22px 4px 8px;
   white-space: nowrap;
 }
 
-.priority.high {
+.priority-select.high {
   background: #ffe7e5;
   color: var(--danger);
 }
 
-.priority.low {
+.priority-select.low {
   background: #edf8ef;
   color: var(--done);
 }
 
-.priority:hover,
-.priority:focus-visible {
+.priority-select:hover,
+.priority-select:focus-visible {
   box-shadow: 0 0 0 2px rgba(47, 111, 237, 0.16);
   outline: none;
 }

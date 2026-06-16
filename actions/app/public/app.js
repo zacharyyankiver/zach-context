@@ -74,12 +74,6 @@ function renderSummary() {
     .join('');
 }
 
-function nextPriority(priority) {
-  const order = state.priorities?.length ? state.priorities : ['high', 'medium', 'low'];
-  const index = order.indexOf(priority);
-  return order[(index + 1) % order.length] || 'medium';
-}
-
 function priorityLabel(priority) {
   return String(priority || 'medium').replace(/^\w/, (letter) => letter.toUpperCase());
 }
@@ -124,11 +118,16 @@ function closeArchiveModal() {
 }
 
 function renderCard(item) {
+  const priorityOptions = (state.priorities?.length ? state.priorities : ['high', 'medium', 'low'])
+    .map((priority) => `<option value="${priority}" ${priority === item.priority ? 'selected' : ''}>${escapeHtml(priorityLabel(priority))}</option>`)
+    .join('');
   return `
     <article class="card" draggable="true" data-id="${escapeHtml(item.id)}">
       <div class="card-header">
         <span class="item-id">${escapeHtml(item.id)}</span>
-        <button class="priority ${escapeHtml(item.priority)}" type="button" data-priority-id="${escapeHtml(item.id)}" title="Change priority">${escapeHtml(item.priority)}</button>
+        <select class="priority-select ${escapeHtml(item.priority)}" data-priority-id="${escapeHtml(item.id)}" aria-label="Priority for ${escapeHtml(item.id)}">
+          ${priorityOptions}
+        </select>
       </div>
       <span class="category">${escapeHtml(item.category)}</span>
       <h2 class="title">${escapeHtml(item.title)}</h2>
@@ -226,7 +225,7 @@ function render() {
 }
 
 board.addEventListener('dragstart', (event) => {
-  if (event.target.closest('button, a')) {
+  if (event.target.closest('button, a, select')) {
     event.preventDefault();
     return;
   }
@@ -237,15 +236,6 @@ board.addEventListener('dragstart', (event) => {
 });
 
 board.addEventListener('click', async (event) => {
-  const priorityButton = event.target.closest('[data-priority-id]');
-  if (priorityButton) {
-    event.preventDefault();
-    event.stopPropagation();
-    const item = state.items.find((candidate) => candidate.id === priorityButton.dataset.priorityId);
-    if (item) await updateItem(item.id, { priority: nextPriority(item.priority) });
-    return;
-  }
-
   const archiveButton = event.target.closest('[data-archive-id]');
   if (archiveButton) {
     event.preventDefault();
@@ -272,6 +262,12 @@ board.addEventListener('click', async (event) => {
     button.textContent = originalText;
     button.disabled = false;
   }
+});
+
+board.addEventListener('change', async (event) => {
+  const prioritySelect = event.target.closest('select[data-priority-id]');
+  if (!prioritySelect) return;
+  await updateItem(prioritySelect.dataset.priorityId, { priority: prioritySelect.value });
 });
 
 contextClose.addEventListener('click', closeContextModal);

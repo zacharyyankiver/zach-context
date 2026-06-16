@@ -44,7 +44,7 @@
     {
       "id": "A0009",
       "title": "Coordinate with Manuel on staging, publishing, and related ExO work",
-      "status": "wont_do",
+      "status": "todo",
       "owner": "Zachary Yankiver and Prashanth Veeranki",
       "project": "applied-ai-solutions",
       "priority": "medium",

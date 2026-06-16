@@ -28,7 +28,7 @@ http://127.0.0.1:4177/
 The board supports:
 
 - Dragging cards between `To Do`, `In Progress`, `On Hold`, `Done`, and `Wont Do`.
-- Changing priority by clicking the priority control in the top-right of a card.
+- Changing priority from the small dropdown in the top-right of a card.
 - Opening `More info` to recover meeting context, source action bullets, related notes, people/topics, and source links.
 - Archiving cards without deleting them.
 - Restoring archived cards from the Archive view.
