@@ -2,7 +2,7 @@
 
 ## Kanban
 
-| Todo | In Progress | On Hold | Done | Wont Do |
+| To Do | In Progress | On Hold | Done | Wont Do |
 |---|---|---|---|---|
 | <strong>A0002</strong> Request or confirm a clean Vercel sandbox for ExO preview testing<br><small>ExO Preview</small><br><small>high priority</small><br><small>Needed to validate ExO preview parity without disrupting existing environments.</small><br><small><a href="/Users/zachary.yankiver/personal-context/projects/applied-ai-solutions/summaries/meetings/2026-06-16-vercel-integration.md">2026-06-16-vercel-integration.md</a></small> |  |  | <strong>A0012</strong> Coordinate with Adam on Bynder and partnership implications for new assets<br><small>New Assets / DAM</small><br><small>medium priority</small><br><small>Adam owns partnership context.</small><br><small><a href="/Users/zachary.yankiver/personal-context/projects/applied-ai-solutions/summaries/meetings/2026-06-16-stage-merge-assets.md">2026-06-16-stage-merge-assets.md</a></small> | <strong>A0009</strong> Coordinate with Manuel on staging, publishing, and related ExO work<br><small>ExO Staging</small><br><small>medium priority</small><br><small>Manuel is the cross-thread connector.</small><br><small><a href="/Users/zachary.yankiver/personal-context/projects/applied-ai-solutions/summaries/meetings/2026-06-16-stage-merge-assets.md">2026-06-16-stage-merge-assets.md</a></small> |
 | <strong>A0006</strong> Dig into ExO caching requirements for Vercel cache components, cache tags, and webhook invalidation<br><small>ExO Caching</small><br><small>high priority</small><br><small>Clarify metadata needed for Vercel and Next.js integrations.</small><br><small><a href="/Users/zachary.yankiver/personal-context/projects/applied-ai-solutions/summaries/meetings/2026-06-16-vercel-integration.md">2026-06-16-vercel-integration.md</a></small> |  |  |  |  |
@@ -14,7 +14,7 @@
 
 ```mermaid
 flowchart LR
-  todo["Todo: 5"]
+  todo["To Do: 5"]
   in_progress["In Progress: 0"]
   on_hold["On Hold: 0"]
   done["Done: 1"]
@@ -26,7 +26,11 @@ flowchart LR
   todo --> wont_do
 ```
 
-## Todo
+## Archive
+
+_None._
+
+## To Do
 
 | ID | Category | Priority | Project | Title | Source |
 |---|---|---|---|---|---|

@@ -15,12 +15,13 @@ const port = Number(process.env.PORT || 4177);
 
 const statuses = ['todo', 'in_progress', 'on_hold', 'done', 'wont_do'];
 const labels = {
-  todo: 'Todo',
+  todo: 'To Do',
   in_progress: 'In Progress',
   on_hold: 'On Hold',
   done: 'Done',
   wont_do: 'Wont Do',
 };
+const priorities = ['high', 'medium', 'low'];
 const contentTypes = {
   '.html': 'text/html; charset=utf-8',
   '.css': 'text/css; charset=utf-8',
@@ -162,10 +163,12 @@ function cardMarkdown(item) {
 
 function renderBoard(data) {
   const grouped = Object.fromEntries(statuses.map((status) => [status, []]));
-  for (const item of data.items) grouped[item.status]?.push(item);
+  const activeItems = data.items.filter((item) => !item.archived_at);
+  const archivedItems = data.items.filter((item) => item.archived_at);
+  for (const item of activeItems) grouped[item.status]?.push(item);
 
   const lines = ['# Action Board', '', '## Kanban', ''];
-  lines.push('| Todo | In Progress | On Hold | Done | Wont Do |');
+  lines.push('| To Do | In Progress | On Hold | Done | Wont Do |');
   lines.push('|---|---|---|---|---|');
   const maxRows = Math.max(1, ...statuses.map((status) => grouped[status].length));
   for (let index = 0; index < maxRows; index += 1) {
@@ -176,6 +179,20 @@ function renderBoard(data) {
   lines.push('', '## Status Flow', '', '```mermaid', 'flowchart LR');
   for (const status of statuses) lines.push(`  ${status}["${labels[status]}: ${grouped[status].length}"]`);
   lines.push('  todo --> in_progress', '  in_progress --> done', '  in_progress --> on_hold', '  on_hold --> in_progress', '  todo --> wont_do', '```', '');
+
+  lines.push('## Archive', '');
+  if (!archivedItems.length) {
+    lines.push('_None._', '');
+  } else {
+    lines.push('| ID | Category | Priority | Status | Archived | Project | Title | Source |');
+    lines.push('|---|---|---|---|---|---|---|---|');
+    for (const item of archivedItems) {
+      const sourceLabel = path.basename(item.source || '');
+      const notes = item.notes ? ` - ${item.notes}` : '';
+      lines.push(`| ${item.id} | ${item.category} | ${item.priority} | ${labels[item.status] || item.status} | ${item.archived_at} | ${item.project} | ${item.title}${notes} | [${sourceLabel}](${item.source}) |`);
+    }
+    lines.push('');
+  }
 
   for (const status of statuses) {
     lines.push(`## ${labels[status]}`, '');
@@ -231,7 +248,7 @@ const server = http.createServer(async (req, res) => {
     const url = new URL(req.url, `http://${req.headers.host}`);
     if (req.method === 'GET' && url.pathname === '/api/items') {
       const data = await loadActions();
-      json(res, 200, { statuses, labels, items: data.items });
+      json(res, 200, { statuses, labels, priorities, items: data.items });
       return;
     }
     const contextMatch = url.pathname.match(/^\/api\/items\/([^/]+)\/context$/);
@@ -250,20 +267,36 @@ const server = http.createServer(async (req, res) => {
     if (req.method === 'PATCH' && match) {
       const id = decodeURIComponent(match[1]);
       const body = await requestBody(req);
-      if (!statuses.includes(body.status)) {
-        json(res, 400, { error: 'Invalid status' });
-        return;
-      }
       const data = await loadActions();
       const item = data.items.find((candidate) => candidate.id === id);
       if (!item) {
         json(res, 404, { error: 'Item not found' });
         return;
       }
-      item.status = body.status;
+      if (body.status !== undefined) {
+        if (!statuses.includes(body.status)) {
+          json(res, 400, { error: 'Invalid status' });
+          return;
+        }
+        item.status = body.status;
+      }
+      if (body.priority !== undefined) {
+        if (!priorities.includes(body.priority)) {
+          json(res, 400, { error: 'Invalid priority' });
+          return;
+        }
+        item.priority = body.priority;
+      }
+      if (body.archived !== undefined) {
+        if (body.archived) {
+          item.archived_at = new Date().toISOString().slice(0, 10);
+        } else {
+          delete item.archived_at;
+        }
+      }
       item.updated_at = new Date().toISOString().slice(0, 10);
       await saveActions(data);
-      json(res, 200, { item, statuses, labels, items: data.items });
+      json(res, 200, { item, statuses, labels, priorities, items: data.items });
       return;
     }
     await serveStatic(req, res);

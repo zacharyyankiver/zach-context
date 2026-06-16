@@ -4,10 +4,14 @@ const contextModal = document.querySelector('#context-modal');
 const contextTitle = document.querySelector('#context-title');
 const contextBody = document.querySelector('#context-body');
 const contextClose = document.querySelector('#context-close');
+const archiveModal = document.querySelector('#archive-modal');
+const archiveBody = document.querySelector('#archive-body');
+const archiveClose = document.querySelector('#archive-close');
 
 let state = {
   statuses: [],
   labels: {},
+  priorities: [],
   items: [],
 };
 
@@ -31,10 +35,14 @@ async function load() {
 }
 
 async function moveItem(id, status) {
+  await updateItem(id, { status });
+}
+
+async function updateItem(id, patch) {
   const response = await fetch(`/api/items/${encodeURIComponent(id)}`, {
     method: 'PATCH',
     headers: { 'content-type': 'application/json' },
-    body: JSON.stringify({ status }),
+    body: JSON.stringify(patch),
   });
   if (!response.ok) {
     const error = await response.json().catch(() => ({ error: 'Unable to update item' }));
@@ -54,13 +62,65 @@ async function loadContext(id) {
 }
 
 function countByStatus(status) {
-  return state.items.filter((item) => item.status === status).length;
+  return state.items.filter((item) => !item.archived_at && item.status === status).length;
 }
 
 function renderSummary() {
-  summary.innerHTML = state.statuses
-    .map((status) => `<span class="pill">${escapeHtml(state.labels[status])}: ${countByStatus(status)}</span>`)
+  const archivedCount = state.items.filter((item) => item.archived_at).length;
+  summary.innerHTML = [
+    ...state.statuses.map((status) => `<span class="pill">${escapeHtml(state.labels[status])}: ${countByStatus(status)}</span>`),
+    `<button class="pill archive-open" id="archive-open" type="button">Archive: ${archivedCount}</button>`,
+  ]
     .join('');
+}
+
+function nextPriority(priority) {
+  const order = state.priorities?.length ? state.priorities : ['high', 'medium', 'low'];
+  const index = order.indexOf(priority);
+  return order[(index + 1) % order.length] || 'medium';
+}
+
+function priorityLabel(priority) {
+  return String(priority || 'medium').replace(/^\w/, (letter) => letter.toUpperCase());
+}
+
+function activeItemsFor(status) {
+  return state.items.filter((item) => !item.archived_at && item.status === status);
+}
+
+function archivedItems() {
+  return state.items.filter((item) => item.archived_at);
+}
+
+function activeCount() {
+  return state.items.filter((item) => !item.archived_at).length;
+}
+
+function renderArchive() {
+  const items = archivedItems();
+  archiveBody.innerHTML = items.length
+    ? items.map((item) => `
+      <article class="archive-item">
+        <div>
+          <strong>${escapeHtml(item.id)}</strong>
+          <p>${escapeHtml(item.title)}</p>
+          <span>${escapeHtml(item.category)} &middot; ${escapeHtml(priorityLabel(item.priority))} &middot; ${escapeHtml(state.labels[item.status] || item.status)}</span>
+        </div>
+        <button class="secondary-button" type="button" data-restore-id="${escapeHtml(item.id)}">Restore</button>
+      </article>
+    `).join('')
+    : '<p class="muted-copy">No archived action items yet.</p>';
+}
+
+function openArchiveModal() {
+  renderArchive();
+  archiveModal.hidden = false;
+  archiveClose.focus();
+}
+
+function closeArchiveModal() {
+  archiveModal.hidden = true;
+  archiveBody.innerHTML = '';
 }
 
 function renderCard(item) {
@@ -68,14 +128,17 @@ function renderCard(item) {
     <article class="card" draggable="true" data-id="${escapeHtml(item.id)}">
       <div class="card-header">
         <span class="item-id">${escapeHtml(item.id)}</span>
-        <span class="priority ${escapeHtml(item.priority)}">${escapeHtml(item.priority)}</span>
+        <button class="priority ${escapeHtml(item.priority)}" type="button" data-priority-id="${escapeHtml(item.id)}" title="Change priority">${escapeHtml(item.priority)}</button>
       </div>
       <span class="category">${escapeHtml(item.category)}</span>
       <h2 class="title">${escapeHtml(item.title)}</h2>
       <p class="notes">${escapeHtml(item.notes)}</p>
       <div class="card-footer">
         <a class="source" href="${escapeHtml(item.source)}">${escapeHtml(sourceLabel(item.source))}</a>
-        <button class="info-button" type="button" data-info-id="${escapeHtml(item.id)}" draggable="false">More info</button>
+        <div class="card-actions">
+          <button class="info-button" type="button" data-info-id="${escapeHtml(item.id)}" draggable="false">More info</button>
+          <button class="archive-button" type="button" data-archive-id="${escapeHtml(item.id)}" draggable="false">Archive</button>
+        </div>
       </div>
     </article>
   `;
@@ -142,7 +205,7 @@ function closeContextModal() {
 }
 
 function renderColumn(status) {
-  const items = state.items.filter((item) => item.status === status);
+  const items = activeItemsFor(status);
   return `
     <section class="column" data-status="${status}">
       <div class="column-header">
@@ -159,6 +222,7 @@ function renderColumn(status) {
 function render() {
   renderSummary();
   board.innerHTML = state.statuses.map(renderColumn).join('');
+  document.title = `Action Board (${activeCount()})`;
 }
 
 board.addEventListener('dragstart', (event) => {
@@ -173,6 +237,23 @@ board.addEventListener('dragstart', (event) => {
 });
 
 board.addEventListener('click', async (event) => {
+  const priorityButton = event.target.closest('[data-priority-id]');
+  if (priorityButton) {
+    event.preventDefault();
+    event.stopPropagation();
+    const item = state.items.find((candidate) => candidate.id === priorityButton.dataset.priorityId);
+    if (item) await updateItem(item.id, { priority: nextPriority(item.priority) });
+    return;
+  }
+
+  const archiveButton = event.target.closest('[data-archive-id]');
+  if (archiveButton) {
+    event.preventDefault();
+    event.stopPropagation();
+    await updateItem(archiveButton.dataset.archiveId, { archived: true });
+    return;
+  }
+
   const button = event.target.closest('[data-info-id]');
   if (!button) return;
   event.preventDefault();
@@ -194,13 +275,30 @@ board.addEventListener('click', async (event) => {
 });
 
 contextClose.addEventListener('click', closeContextModal);
+archiveClose.addEventListener('click', closeArchiveModal);
+
+summary.addEventListener('click', (event) => {
+  if (event.target.closest('.archive-open')) openArchiveModal();
+});
 
 contextModal.addEventListener('click', (event) => {
   if (event.target === contextModal) closeContextModal();
 });
 
+archiveModal.addEventListener('click', async (event) => {
+  if (event.target === archiveModal) {
+    closeArchiveModal();
+    return;
+  }
+  const restoreButton = event.target.closest('[data-restore-id]');
+  if (!restoreButton) return;
+  await updateItem(restoreButton.dataset.restoreId, { archived: false });
+  renderArchive();
+});
+
 document.addEventListener('keydown', (event) => {
   if (event.key === 'Escape' && !contextModal.hidden) closeContextModal();
+  if (event.key === 'Escape' && !archiveModal.hidden) closeArchiveModal();
 });
 
 board.addEventListener('dragover', (event) => {
