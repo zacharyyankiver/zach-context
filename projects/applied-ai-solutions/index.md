@@ -2,11 +2,26 @@
 
 ## Current Context
 
+- Vercel partnership work is a relevant Applied AI Solutions input because it connects Experience Orchestration/XO, Marketplace, preview workflows, v0 marketplace exposure, and partner-led solution packaging.
+
 ## Key Sources
+
+- [Vercel Integration](summaries/meetings/2026-06-16-vercel-integration.md) - XO preview parity, Vercel launch-partner support, Vercel Marketplace procurement, caching, and Flex Commit pricing context.
 
 ## Decisions
 
+- No final product or commercial decisions captured yet.
+- Vercel sandbox support and later launch-partner/comms review appear feasible based on the 2026-06-16 Vercel Integration conversation.
+
 ## Requirements
+
+- Preserve or extend Vercel preview support for Experience Orchestration/XO.
+- Provide an isolated Vercel sandbox for XO preview testing.
+- Evaluate Vercel Marketplace procurement requirements, including public pricing, account linking, and commercial/legal constraints.
+- Explore caching metadata and invalidation patterns for XO payloads on Vercel/Next.js.
 
 ## Open Questions
 
+- What implementation work is needed for Vercel preview parity in XO?
+- Can Contentful support a Vercel Marketplace sell-through motion under current pricing, legal, and billing constraints?
+- What cacheability metadata should XO expose for Vercel and Next.js integrations?
