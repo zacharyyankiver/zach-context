@@ -21,3 +21,17 @@
 - Carl - involved in concerns around publishing/staging and assets BRD direction.
 - Michelle - has calls around Contentful and external DAMs that may inform the assets BRD.
 - Adam - partnership owner for Bynder/go-to-market context.
+
+## DPP CTFL Phase 2 Technical Kickoff - 2026-06-16
+
+- Zachary Yankiver - contributed design system import context and tooling guidance.
+- Leah Shankland - program manager framing DPP Phase 2 onboarding and next steps.
+- Ben Golden - led XO technical deep dive across domain model, design system import, preview, APIs, and SDKs.
+- Denise Stokowski - supported design partner guidance and use-case phasing discussion.
+- Tim Corden - asked about design token ownership, import flow flexibility, and CTFL planning.
+- Will Matos - represented CTFL use-case thinking around Contentful.com/product landing pages.
+- Lara Isak - raised governance, manual value, and responsive layout flexibility questions.
+- Ivan Teso - asked about atomic versus composite component strategy.
+- Rodolphe Bouygues - clarified template/editor governance and suggested aligning on pages over Slack.
+- Lucas Bresson - noted CTFL onboarding guide progress and planned design system/data import steps.
+- Dev - asked about design system requirements and Figma/content model mapping implications.

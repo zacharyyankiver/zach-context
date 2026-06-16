@@ -20,3 +20,12 @@
 - What new evidence should be added to the assets BRD?
 - Should Contentful move from referencing external DAM assets toward owning more asset delivery through Contentful APIs?
 - How should assets and DAM metadata support brand audit and AI context use cases?
+
+## DPP CTFL Phase 2 Technical Kickoff - 2026-06-16
+
+- Which CTFL use case should be the first XO build target: Contentful.com broadly, Campaign Hub, selected product landing pages, or another scoped slice?
+- Which pages should be chosen before the content modeling session?
+- What functionality should CTFL build now versus wait on as XO capabilities land over time?
+- How much breakpoint-specific editor control should XO support for mobile/desktop layout shifts?
+- What best-practice guidance should Contentful give for teams with existing composite components in code?
+- What design-system hygiene or mapping guidance should teams perform before using design system import?

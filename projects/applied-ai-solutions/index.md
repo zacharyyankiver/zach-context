@@ -29,3 +29,7 @@
 ## Stage/Merge And Assets Context - 2026-06-16
 
 - [Stage/Merge and Assets Strategy](summaries/meetings/2026-06-16-stage-merge-assets.md) - XO staging primitives, design system import change safety, release-based staging, publishing confidence, new assets/DAM strategy, and brand audit / AI context overlap.
+
+## DPP CTFL Phase 2 Technical Kickoff - 2026-06-16
+
+- [DPP CTFL Phase 2 Technical Kickoff](summaries/meetings/2026-06-16-dpp-ctfl-phase-2.md) - XO design partner Phase 2 onboarding, CTFL technical deep dive, design system import, component/content modeling, preview setup, and use-case alignment.

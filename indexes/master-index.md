@@ -13,3 +13,5 @@
 ## Action Tracking
 
 - [Action Board](../actions/board.md) - Current action items grouped by status.
+
+- [DPP CTFL Phase 2 Technical Kickoff](../projects/applied-ai-solutions/summaries/meetings/2026-06-16-dpp-ctfl-phase-2.md) - XO Design Partner Program Phase 2 onboarding, CTFL technical kickoff, design system import, preview setup, APIs/SDKs, and use-case alignment.

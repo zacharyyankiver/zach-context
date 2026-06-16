@@ -14,3 +14,11 @@
 - Asset UX remains a durable pain point and should be strengthened with more evidence in the new assets BRD.
 - Salesforce-related conversations reinforce the value of Contentful as a governed layer for ready-to-use content and assets.
 - DAM metadata and asset governance may become useful context for brand audit and AI workflows.
+
+## DPP CTFL Phase 2 Technical Kickoff - 2026-06-16
+
+- Design partners need structured onboarding, not just access and scattered context, to begin building with XO successfully.
+- Teams want reviewable, correctable design system import flows before changes are pushed into Contentful.
+- Real design systems include both atomic and composite components; adoption guidance needs to support transition states.
+- Editors need some layout flexibility, including responsive behavior, but teams are wary of exposing low-level manual styling controls.
+- Preview setup and documentation are critical because teams need confidence before publishing or using private preview functionality.
