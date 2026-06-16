@@ -130,8 +130,13 @@ h1 {
   border: 1px solid var(--border);
   border-radius: 8px;
   box-shadow: var(--shadow);
+  display: flex;
+  flex-direction: column;
+  height: 244px;
+  min-height: 244px;
   padding: 12px;
   cursor: grab;
+  overflow: hidden;
 }
 
 .card:active {
@@ -174,18 +179,27 @@ h1 {
 .category {
   display: inline-block;
   margin: 10px 0 8px;
+  max-width: 100%;
   border-radius: 4px;
   background: #eceff5;
   color: #344153;
   font-size: 12px;
   font-weight: 800;
+  overflow: hidden;
   padding: 4px 6px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
 }
 
 .title {
   margin: 0;
   font-size: 14px;
   line-height: 1.35;
+  min-height: 56px;
+  overflow: hidden;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
 }
 
 .meta,
@@ -196,7 +210,13 @@ h1 {
 }
 
 .notes {
+  flex: 1;
   margin-bottom: 10px;
+  min-height: 34px;
+  overflow: hidden;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
 }
 
 .card-footer {
@@ -204,12 +224,16 @@ h1 {
   align-items: center;
   justify-content: space-between;
   gap: 8px;
+  margin-top: auto;
 }
 
 .source {
   color: var(--accent);
   font-size: 12px;
   font-weight: 700;
+  line-height: 1.2;
+  max-width: 48%;
+  overflow-wrap: anywhere;
   text-decoration: none;
 }
 

@@ -31,7 +31,7 @@
     {
       "id": "A0008",
       "title": "Have Tyler Collins review the staging RFC for design system import implications",
-      "status": "todo",
+      "status": "in_progress",
       "owner": "Zachary Yankiver",
       "project": "applied-ai-solutions",
       "priority": "high",
@@ -44,7 +44,7 @@
     {
       "id": "A0009",
       "title": "Coordinate with Manuel on staging, publishing, and related ExO work",
-      "status": "todo",
+      "status": "wont_do",
       "owner": "Zachary Yankiver and Prashanth Veeranki",
       "project": "applied-ai-solutions",
       "priority": "medium",
