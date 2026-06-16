@@ -12,7 +12,8 @@
       "source": "/Users/zachary.yankiver/personal-context/projects/applied-ai-solutions/summaries/meetings/2026-06-16-vercel-integration.md",
       "notes": "Needed to validate XO preview parity without disrupting existing environments.",
       "created_at": "2026-06-16",
-      "updated_at": "2026-06-16"
+      "updated_at": "2026-06-16",
+      "category": "XO Preview"
     },
     {
       "id": "A0006",
@@ -24,7 +25,8 @@
       "source": "/Users/zachary.yankiver/personal-context/projects/applied-ai-solutions/summaries/meetings/2026-06-16-vercel-integration.md",
       "notes": "Clarify metadata needed for Vercel and Next.js integrations.",
       "created_at": "2026-06-16",
-      "updated_at": "2026-06-16"
+      "updated_at": "2026-06-16",
+      "category": "XO Caching"
     },
     {
       "id": "A0008",
@@ -36,7 +38,8 @@
       "source": "/Users/zachary.yankiver/personal-context/projects/applied-ai-solutions/summaries/meetings/2026-06-16-stage-merge-assets.md",
       "notes": "Review before implementation direction hardens.",
       "created_at": "2026-06-16",
-      "updated_at": "2026-06-16"
+      "updated_at": "2026-06-16",
+      "category": "XO Staging"
     },
     {
       "id": "A0009",
@@ -48,7 +51,8 @@
       "source": "/Users/zachary.yankiver/personal-context/projects/applied-ai-solutions/summaries/meetings/2026-06-16-stage-merge-assets.md",
       "notes": "Manuel is the cross-thread connector.",
       "created_at": "2026-06-16",
-      "updated_at": "2026-06-16"
+      "updated_at": "2026-06-16",
+      "category": "XO Staging"
     },
     {
       "id": "A0010",
@@ -60,7 +64,8 @@
       "source": "/Users/zachary.yankiver/personal-context/projects/applied-ai-solutions/summaries/meetings/2026-06-16-stage-merge-assets.md",
       "notes": "Understand related component-specific staging work.",
       "created_at": "2026-06-16",
-      "updated_at": "2026-06-16"
+      "updated_at": "2026-06-16",
+      "category": "UI Library"
     },
     {
       "id": "A0012",
@@ -72,7 +77,8 @@
       "source": "/Users/zachary.yankiver/personal-context/projects/applied-ai-solutions/summaries/meetings/2026-06-16-stage-merge-assets.md",
       "notes": "Adam owns partnership context.",
       "created_at": "2026-06-16",
-      "updated_at": "2026-06-16"
+      "updated_at": "2026-06-16",
+      "category": "New Assets / DAM"
     },
     {
       "id": "A0013",
@@ -84,7 +90,8 @@
       "source": "/Users/zachary.yankiver/personal-context/projects/applied-ai-solutions/summaries/meetings/2026-06-16-stage-merge-assets.md",
       "notes": "Assess whether DAM-managed metadata can support brand governance and AI workflows.",
       "created_at": "2026-06-16",
-      "updated_at": "2026-06-16"
+      "updated_at": "2026-06-16",
+      "category": "Brand Audit / AI Context"
     }
   ]
 }
