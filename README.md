@@ -91,6 +91,18 @@ Action item priorities:
 - `medium`
 - `low`
 
+Canonical action/topic categories:
+
+- `New Assets Primitives`
+- `DAM Integration`
+- `ExO`
+- `Design System Import`
+- `CDF (Career Development)`
+- `Brand Audit`
+- `Figma Integration`
+
+If the right category is unclear, ask before assigning one. Treat `XO` as `ExO`.
+
 Archived items:
 
 - Archive by setting `archived_at` to an ISO date string.
