@@ -173,7 +173,15 @@ function renderCard(item) {
         </select>
       </div>
       <span class="category">${escapeHtml(item.category)}</span>
-      <h2 class="title">${escapeHtml(item.title)}</h2>
+      <textarea
+        class="title-input"
+        data-title-id="${escapeHtml(item.id)}"
+        data-original-title="${escapeHtml(item.title)}"
+        aria-label="Title for ${escapeHtml(item.id)}"
+        draggable="false"
+        rows="3"
+        maxlength="240"
+      >${escapeHtml(item.title)}</textarea>
       <p class="notes">${escapeHtml(item.notes)}</p>
       <div class="card-footer">
         <a class="source" href="${escapeHtml(item.source)}">${escapeHtml(sourceLabel(item.source))}</a>
@@ -278,7 +286,7 @@ function render() {
 }
 
 board.addEventListener('dragstart', (event) => {
-  if (event.target.closest('button, a, select')) {
+  if (event.target.closest('button, a, select, textarea')) {
     event.preventDefault();
     return;
   }
@@ -321,6 +329,40 @@ board.addEventListener('change', async (event) => {
   const prioritySelect = event.target.closest('select[data-priority-id]');
   if (!prioritySelect) return;
   await updateItem(prioritySelect.dataset.priorityId, { priority: prioritySelect.value });
+});
+
+board.addEventListener('blur', async (event) => {
+  const titleInput = event.target.closest('textarea[data-title-id]');
+  if (!titleInput) return;
+  const nextTitle = titleInput.value.trim();
+  const previousTitle = titleInput.dataset.originalTitle || '';
+  if (!nextTitle) {
+    titleInput.value = previousTitle;
+    return;
+  }
+  if (nextTitle === previousTitle) return;
+  titleInput.disabled = true;
+  try {
+    await updateItem(titleInput.dataset.titleId, { title: nextTitle });
+  } catch (error) {
+    titleInput.value = previousTitle;
+    titleInput.disabled = false;
+    window.alert(error.message);
+  }
+}, true);
+
+board.addEventListener('keydown', (event) => {
+  const titleInput = event.target.closest('textarea[data-title-id]');
+  if (!titleInput) return;
+  if (event.key === 'Enter' && !event.shiftKey) {
+    event.preventDefault();
+    titleInput.blur();
+  }
+  if (event.key === 'Escape') {
+    event.preventDefault();
+    titleInput.value = titleInput.dataset.originalTitle || titleInput.value;
+    titleInput.blur();
+  }
 });
 
 sortOrder.addEventListener('change', () => {

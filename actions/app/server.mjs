@@ -1,7 +1,9 @@
 import http from 'node:http';
+import { execFile } from 'node:child_process';
 import { readFile, writeFile } from 'node:fs/promises';
 import { existsSync } from 'node:fs';
 import path from 'node:path';
+import { promisify } from 'node:util';
 import { fileURLToPath } from 'node:url';
 
 const __filename = fileURLToPath(import.meta.url);
@@ -12,6 +14,7 @@ const publicRoot = path.resolve(__dirname, 'public');
 const itemsPath = path.resolve(actionsRoot, 'items.json');
 const boardPath = path.resolve(actionsRoot, 'board.md');
 const port = Number(process.env.PORT || 4177);
+const execFileAsync = promisify(execFile);
 
 const statuses = ['todo', 'in_progress', 'on_hold', 'done', 'wont_do'];
 const labels = {
@@ -223,6 +226,29 @@ async function saveActions(data) {
   await writeFile(boardPath, renderBoard(data), 'utf8');
 }
 
+async function git(args) {
+  return execFileAsync('git', args, { cwd: repoRoot });
+}
+
+async function syncActionDataToGitHub(item, body) {
+  try {
+    await git(['add', 'actions/items.json', 'actions/board.md']);
+    try {
+      await git(['diff', '--cached', '--quiet']);
+      return { pushed: false, reason: 'No action data changes to sync' };
+    } catch (error) {
+      if (error.code !== 1) throw error;
+    }
+
+    const changeType = body.title !== undefined ? 'title' : 'action board';
+    await git(['commit', '-m', `docs: sync ${item.id} ${changeType} update`]);
+    await git(['push']);
+    return { pushed: true };
+  } catch (error) {
+    return { pushed: false, error: error.message };
+  }
+}
+
 async function requestBody(req) {
   let body = '';
   for await (const chunk of req) body += chunk;
@@ -273,30 +299,67 @@ const server = http.createServer(async (req, res) => {
         json(res, 404, { error: 'Item not found' });
         return;
       }
+      let changed = false;
       if (body.status !== undefined) {
         if (!statuses.includes(body.status)) {
           json(res, 400, { error: 'Invalid status' });
           return;
         }
-        item.status = body.status;
+        if (item.status !== body.status) {
+          item.status = body.status;
+          changed = true;
+        }
+      }
+      if (body.title !== undefined) {
+        const title = String(body.title).trim();
+        if (!title) {
+          json(res, 400, { error: 'Title cannot be empty' });
+          return;
+        }
+        if (title.length > 240) {
+          json(res, 400, { error: 'Title must be 240 characters or fewer' });
+          return;
+        }
+        if (item.title !== title) {
+          item.title = title;
+          changed = true;
+        }
       }
       if (body.priority !== undefined) {
         if (!priorities.includes(body.priority)) {
           json(res, 400, { error: 'Invalid priority' });
           return;
         }
-        item.priority = body.priority;
+        if (item.priority !== body.priority) {
+          item.priority = body.priority;
+          changed = true;
+        }
       }
       if (body.archived !== undefined) {
-        if (body.archived) {
+        const archived = Boolean(item.archived_at);
+        if (body.archived && !archived) {
           item.archived_at = new Date().toISOString().slice(0, 10);
-        } else {
+          changed = true;
+        } else if (!body.archived && archived) {
           delete item.archived_at;
+          changed = true;
         }
+      }
+      if (!changed) {
+        json(res, 200, {
+          item,
+          statuses,
+          labels,
+          priorities,
+          items: data.items,
+          githubSync: { pushed: false, reason: 'No action data changes to sync' },
+        });
+        return;
       }
       item.updated_at = new Date().toISOString().slice(0, 10);
       await saveActions(data);
-      json(res, 200, { item, statuses, labels, priorities, items: data.items });
+      const githubSync = await syncActionDataToGitHub(item, body);
+      json(res, 200, { item, statuses, labels, priorities, items: data.items, githubSync });
       return;
     }
     await serveStatic(req, res);

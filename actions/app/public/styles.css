@@ -294,6 +294,37 @@ button.pill:focus-visible {
   -webkit-line-clamp: 3;
 }
 
+.title-input {
+  flex: 0 0 62px;
+  width: 100%;
+  margin: 0;
+  border: 1px solid transparent;
+  border-radius: 6px;
+  background: transparent;
+  color: var(--text);
+  cursor: text;
+  display: block;
+  font: inherit;
+  font-size: 14px;
+  font-weight: 800;
+  line-height: 1.35;
+  overflow: hidden;
+  padding: 2px 4px;
+  resize: none;
+}
+
+.title-input:hover,
+.title-input:focus-visible {
+  border-color: var(--border);
+  background: var(--panel-muted);
+  outline: none;
+}
+
+.title-input:disabled {
+  color: var(--muted);
+  cursor: wait;
+}
+
 .notes {
   color: var(--muted);
   font-size: 12px;
