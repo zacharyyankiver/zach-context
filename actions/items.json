@@ -51,8 +51,9 @@
       "source": "/Users/zachary.yankiver/personal-context/projects/applied-ai-solutions/summaries/meetings/2026-06-16-stage-merge-assets.md",
       "notes": "Manuel is the cross-thread connector.",
       "created_at": "2026-06-16",
-      "updated_at": "2026-06-16",
-      "category": "ExO"
+      "updated_at": "2026-06-17",
+      "category": "ExO",
+      "archived_at": "2026-06-17"
     },
     {
       "id": "A0010",
@@ -86,12 +87,13 @@
       "status": "todo",
       "owner": "Zachary Yankiver",
       "project": "applied-ai-solutions",
-      "priority": "medium",
+      "priority": "low",
       "source": "/Users/zachary.yankiver/personal-context/projects/applied-ai-solutions/summaries/meetings/2026-06-16-stage-merge-assets.md",
       "notes": "Assess whether DAM-managed metadata can support brand governance and AI workflows.",
       "created_at": "2026-06-16",
-      "updated_at": "2026-06-16",
-      "category": "Brand Audit"
+      "updated_at": "2026-06-17",
+      "category": "Brand Audit",
+      "archived_at": "2026-06-17"
     },
     {
       "id": "A0014",
@@ -113,11 +115,11 @@
       "owner": "Zachary Yankiver",
       "project": "applied-ai-solutions",
       "category": "Design System Import",
-      "priority": "medium",
+      "priority": "high",
       "source": "/Users/zachary.yankiver/personal-context/projects/applied-ai-solutions/summaries/meetings/2026-06-16-csm-intro-josh.md",
       "notes": "Be ready to answer design system import questions, share docs, and follow up if SimpliSafe can provide repo access.",
       "created_at": "2026-06-16",
-      "updated_at": "2026-06-16"
+      "updated_at": "2026-06-17"
     },
     {
       "id": "A0016",
@@ -152,7 +154,7 @@
       "owner": "Zachary Yankiver",
       "project": "applied-ai-solutions",
       "category": "Design System Import",
-      "priority": "high",
+      "priority": "medium",
       "source": "/Users/zachary.yankiver/personal-context/projects/applied-ai-solutions/summaries/meetings/2026-06-17-zach-stephen-1-1.md",
       "notes": "Frame the ask around workflow, requirements, and proposed solution rather than a generic capability gap.",
       "created_at": "2026-06-17",
