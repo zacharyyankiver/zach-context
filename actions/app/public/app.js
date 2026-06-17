@@ -222,6 +222,19 @@ function renderContext(data) {
   `;
 }
 
+function renderStatusBar() {
+  return `
+    <div class="status-bar" aria-label="Kanban statuses">
+      ${state.statuses.map((status) => `
+        <div class="status-tab" data-status-label="${status}">
+          <h2 class="column-title">${escapeHtml(state.labels[status])}</h2>
+          <span class="count">${countByStatus(status)}</span>
+        </div>
+      `).join('')}
+    </div>
+  `;
+}
+
 function openContextModal() {
   contextModal.hidden = false;
   contextClose.focus();
@@ -236,11 +249,7 @@ function closeContextModal() {
 function renderColumn(status) {
   const items = activeItemsFor(status);
   return `
-    <section class="column" data-status="${status}">
-      <div class="column-header">
-        <h2 class="column-title">${escapeHtml(state.labels[status])}</h2>
-        <span class="count">${items.length}</span>
-      </div>
+    <section class="column" data-status="${status}" aria-label="${escapeHtml(state.labels[status])}">
       <div class="cards">
         ${items.length ? items.map(renderCard).join('') : '<div class="empty">None</div>'}
       </div>
@@ -250,7 +259,7 @@ function renderColumn(status) {
 
 function render() {
   renderSummary();
-  board.innerHTML = state.statuses.map(renderColumn).join('');
+  board.innerHTML = renderStatusBar() + state.statuses.map(renderColumn).join('');
   document.title = `Action Board (${activeCount()})`;
 }
 
