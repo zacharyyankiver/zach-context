@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "next_id": 16,
+  "next_id": 20,
   "items": [
     {
       "id": "A0002",
@@ -118,6 +118,58 @@
       "notes": "Be ready to answer design system import questions, share docs, and follow up if SimpliSafe can provide repo access.",
       "created_at": "2026-06-16",
       "updated_at": "2026-06-16"
+    },
+    {
+      "id": "A0016",
+      "title": "Share Canva importer feedback with Stephen in Slack",
+      "status": "todo",
+      "owner": "Zachary Yankiver",
+      "project": "applied-ai-solutions",
+      "category": "Google Docs Importer",
+      "priority": "medium",
+      "source": "/Users/zachary.yankiver/personal-context/projects/applied-ai-solutions/summaries/meetings/2026-06-17-zach-stephen-1-1.md",
+      "notes": "Stephen may have overlapping Google Drive / Google Docs importer findings.",
+      "created_at": "2026-06-17",
+      "updated_at": "2026-06-17"
+    },
+    {
+      "id": "A0017",
+      "title": "Keep Stephen looped into the Design System Import RFC",
+      "status": "todo",
+      "owner": "Zachary Yankiver",
+      "project": "applied-ai-solutions",
+      "category": "Design System Import",
+      "priority": "high",
+      "source": "/Users/zachary.yankiver/personal-context/projects/applied-ai-solutions/summaries/meetings/2026-06-17-zach-stephen-1-1.md",
+      "notes": "Stephen's team should help pressure-test agent architecture and platform assumptions.",
+      "created_at": "2026-06-17",
+      "updated_at": "2026-06-17"
+    },
+    {
+      "id": "A0018",
+      "title": "Bring concrete Design System Import requirements to the agent/platform group",
+      "status": "todo",
+      "owner": "Zachary Yankiver",
+      "project": "applied-ai-solutions",
+      "category": "Design System Import",
+      "priority": "high",
+      "source": "/Users/zachary.yankiver/personal-context/projects/applied-ai-solutions/summaries/meetings/2026-06-17-zach-stephen-1-1.md",
+      "notes": "Frame the ask around workflow, requirements, and proposed solution rather than a generic capability gap.",
+      "created_at": "2026-06-17",
+      "updated_at": "2026-06-17"
+    },
+    {
+      "id": "A0019",
+      "title": "Pressure-test connected-agent use cases and dependency framing with Stephen",
+      "status": "todo",
+      "owner": "Zachary Yankiver and Stephen Gormley",
+      "project": "applied-ai-solutions",
+      "category": "ExO",
+      "priority": "medium",
+      "source": "/Users/zachary.yankiver/personal-context/projects/applied-ai-solutions/summaries/meetings/2026-06-17-zach-stephen-1-1.md",
+      "notes": "Use upcoming BRDs to frame connected-agent work through concrete customer-facing dependencies.",
+      "created_at": "2026-06-17",
+      "updated_at": "2026-06-17"
     }
   ]
 }
