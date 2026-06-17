@@ -18,6 +18,9 @@ let state = {
 
 let currentSort = 'recent';
 
+const cardHeight = 292;
+const cardGap = 10;
+
 function escapeHtml(value) {
   return String(value ?? '')
     .replaceAll('&', '&amp;')
@@ -91,6 +94,16 @@ function archivedItems() {
 
 function activeCount() {
   return state.items.filter((item) => !item.archived_at).length;
+}
+
+function maxActiveColumnSize() {
+  return Math.max(1, ...state.statuses.map((status) => activeItemsFor(status).length));
+}
+
+function syncDropAreaHeight() {
+  const maxCards = maxActiveColumnSize();
+  const dropAreaHeight = (maxCards * cardHeight) + ((maxCards - 1) * cardGap);
+  board.style.setProperty('--drop-area-min-height', `${dropAreaHeight}px`);
 }
 
 function priorityRank(priority) {
@@ -259,6 +272,7 @@ function renderColumn(status) {
 
 function render() {
   renderSummary();
+  syncDropAreaHeight();
   board.innerHTML = renderStatusBar() + state.statuses.map(renderColumn).join('');
   document.title = `Action Board (${activeCount()})`;
 }

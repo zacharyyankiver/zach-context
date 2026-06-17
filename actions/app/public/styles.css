@@ -196,7 +196,8 @@ button.pill:focus-visible {
 .cards {
   display: grid;
   gap: 10px;
-  min-height: 60vh;
+  align-content: start;
+  min-height: max(60vh, var(--drop-area-min-height, 60vh));
 }
 
 .card {
