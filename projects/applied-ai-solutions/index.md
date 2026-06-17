@@ -41,3 +41,11 @@
 ## CSM Intro With Josh Walker - 2026-06-16
 
 - [CSM Intro With Josh Walker](summaries/meetings/2026-06-16-csm-intro-josh.md) - SimpliSafe discovery, Drive/CSV/OneDrive import signals, ExO design partner alignment, design system import testing, custom app research, and Brand Audit customer discovery paths.
+
+## Canva Google Docs Importer Testing - 2026-06-17
+
+- [Canva Google Docs Importer Testing](summaries/customers/2026-06-17-canva-google-docs-importer-testing.md) - Canva Help Centre authoring workflow, Google Docs importer performance failures, Drive reconnect errors, template validation, parsed testing deck findings, and customer request to classify findings as bugs, known limitations, or template-changeable issues.
+
+## Zach / Stephen 1:1 - 2026-06-17
+
+- [Zach / Stephen 1:1](summaries/meetings/2026-06-17-zach-stephen-1-1.md) - Design System Import agent architecture, Agents API observability/evals, Figma composite inference, Google Docs importer feedback, and connected-agent dependency framing.
