@@ -61,16 +61,26 @@ This repository is intentionally plain files plus a small Node.js local app, so 
 4. In Claude Code, use this repository as the working context and tell Claude:
 
    ```text
-   Use ~/personal-context as my personal context repository. Action items live in actions/items.json, the generated board is actions/board.md, and the interactive board runs with node actions/app/server.mjs.
+   Use ~/personal-context as my personal context repository. Read Skills/README.md first for available personal-context skills. The canonical skill files live in .codex/skills/.
+
+   For context capture, follow .codex/skills/context-capture/SKILL.md.
+   For answering questions or drafting updates from stored context, follow .codex/skills/personal-context-recall/SKILL.md.
+
+   Action items live in actions/items.json, the generated board is actions/board.md, and the interactive board runs with node actions/app/server.mjs.
    ```
 
-5. For context capture, ask Claude to create or update files under:
+5. Available personal-context skills:
+
+   - [context-capture](.codex/skills/context-capture/SKILL.md) - capture transcripts, notes, docs, Slack excerpts, research, and project artifacts into this repository.
+   - [personal-context-recall](.codex/skills/personal-context-recall/SKILL.md) - retrieve and synthesize stored context for manager updates, meeting recall, status updates, action review, and current-work questions.
+
+6. For context capture, ask Claude to create or update files under:
 
    ```text
    projects/applied-ai-solutions/
    ```
 
-6. For action tracking, ask Claude to update `actions/items.json` and regenerate `actions/board.md` using the same status and priority conventions described above.
+7. For action tracking, ask Claude to update `actions/items.json` and regenerate `actions/board.md` using the same status and priority conventions described above.
 
 ## Data Conventions
 
