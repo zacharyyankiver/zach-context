@@ -9,6 +9,8 @@ Local-first private context repository for work notes, transcripts, action items
 - `actions/board.md` is the persisted Markdown/Kanban view generated from `items.json`.
 - `actions/app/` contains the local interactive action board.
 - `indexes/master-index.md` is the top-level context index.
+- `Skills/` indexes personal-context skills for GitHub browsing.
+- `.codex/skills/` stores the canonical skill files used by Codex.
 - `templates/` stores reusable capture templates.
 
 ## Local Action Board
