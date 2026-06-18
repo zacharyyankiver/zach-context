@@ -1,0 +1,4 @@
+interface:
+  display_name: "Context Capture"
+  short_description: "Capture private work context"
+  default_prompt: "Use $context-capture to capture this into my personal context repository."
