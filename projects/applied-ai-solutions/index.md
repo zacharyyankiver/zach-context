@@ -49,3 +49,7 @@
 ## Zach / Stephen 1:1 - 2026-06-17
 
 - [Zach / Stephen 1:1](summaries/meetings/2026-06-17-zach-stephen-1-1.md) - Design System Import agent architecture, Agents API observability/evals, Figma composite inference, Google Docs importer feedback, and connected-agent dependency framing.
+
+## Contentful as Front-End ERP: External Content & Reference Strategy - 2026-06-18
+
+- [Contentful as Front-End ERP: External Content & Reference Strategy](summaries/meetings/2026-06-18-contentful-front-end-erp-external-content-reference-strategy.md) - external references as a platform capability, Contentful as system of reference rather than mandatory system of record, DAM/PIM/knowledge-base representation, usage tracking, brand/governance context, claims, and AI orchestration requirements.

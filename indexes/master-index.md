@@ -23,3 +23,5 @@
 - [Canva Google Docs Importer Testing](../projects/applied-ai-solutions/summaries/customers/2026-06-17-canva-google-docs-importer-testing.md) - Canva Help Centre authoring workflow, Google Docs importer performance failures, Drive reconnect errors, template validation, linked Canva testing deck, and parsed PDF findings.
 
 - [Zach / Stephen 1:1](../projects/applied-ai-solutions/summaries/meetings/2026-06-17-zach-stephen-1-1.md) - Design System Import agent architecture, Agents API scale assumptions, Figma composite inference, Google Docs importer feedback, and connected-agent dependency framing.
+
+- [Contentful as Front-End ERP: External Content & Reference Strategy](../projects/applied-ai-solutions/summaries/meetings/2026-06-18-contentful-front-end-erp-external-content-reference-strategy.md) - external content/reference strategy for Contentful as a system of reference: DAM/PIM/knowledge-base representation, usage tracking, reference parity, brand/governance context, claims, and AI orchestration.

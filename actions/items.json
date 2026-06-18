@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "next_id": 20,
+  "next_id": 21,
   "items": [
     {
       "id": "A0002",
@@ -172,6 +172,19 @@
       "notes": "Use upcoming BRDs to frame connected-agent work through concrete customer-facing dependencies.",
       "created_at": "2026-06-17",
       "updated_at": "2026-06-17"
+    },
+    {
+      "id": "A0020",
+      "title": "Work on the Brand Audit BRD context model for AI and DAM/PIM inputs",
+      "status": "todo",
+      "owner": "Zachary Yankiver",
+      "project": "applied-ai-solutions",
+      "category": "Brand Audit",
+      "priority": "medium",
+      "source": "/Users/zachary.yankiver/personal-context/projects/applied-ai-solutions/summaries/meetings/2026-06-18-contentful-front-end-erp-external-content-reference-strategy.md",
+      "notes": "Capture how brand context should be structured for AI, and how Brand Audit should interoperate with DAM/PIM-sourced external content context.",
+      "created_at": "2026-06-18",
+      "updated_at": "2026-06-18"
     }
   ]
 }
