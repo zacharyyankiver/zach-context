@@ -53,3 +53,6 @@
 ## Contentful as Front-End ERP: External Content & Reference Strategy - 2026-06-18
 
 - [Contentful as Front-End ERP: External Content & Reference Strategy](summaries/meetings/2026-06-18-contentful-front-end-erp-external-content-reference-strategy.md) - external references as a platform capability, Contentful as system of reference rather than mandatory system of record, DAM/PIM/knowledge-base representation, usage tracking, brand/governance context, claims, and AI orchestration requirements.
+## Every Customer Corrects Our AI - 2026-06-18
+
+- [Every Customer Corrects Our AI. The Product Learns Nothing.](summaries/2026-06-18-every-customer-corrects-our-ai.md) - DSI customer correction signal, Agents API continuous learning pipeline, eval asset generation, failure analysis, and prompt optimization release gates.
