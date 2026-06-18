@@ -1,0 +1,4 @@
+interface:
+  display_name: "Personal Context Recall"
+  short_description: "Find and synthesize Zach's work context"
+  default_prompt: "Use $personal-context-recall to answer what I know about a current work topic."
