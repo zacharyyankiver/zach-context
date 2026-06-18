@@ -11,12 +11,13 @@
 | <strong>A0017</strong> Keep Stephen looped into the Design System Import RFC<br><small>Design System Import</small><br><small>high priority</small><br><small>Stephen's team should help pressure-test agent architecture and platform assumptions.</small><br><small><a href="/Users/zachary.yankiver/personal-context/projects/applied-ai-solutions/summaries/meetings/2026-06-17-zach-stephen-1-1.md">2026-06-17-zach-stephen-1-1.md</a></small> |  |  |  |  |
 | <strong>A0018</strong> Bring concrete Design System Import requirements to the agent/platform group<br><small>Design System Import</small><br><small>medium priority</small><br><small>Frame the ask around workflow, requirements, and proposed solution rather than a generic capability gap.</small><br><small><a href="/Users/zachary.yankiver/personal-context/projects/applied-ai-solutions/summaries/meetings/2026-06-17-zach-stephen-1-1.md">2026-06-17-zach-stephen-1-1.md</a></small> |  |  |  |  |
 | <strong>A0019</strong> Pressure-test connected-agent use cases and dependency framing with Stephen<br><small>ExO</small><br><small>medium priority</small><br><small>Use upcoming BRDs to frame connected-agent work through concrete customer-facing dependencies.</small><br><small><a href="/Users/zachary.yankiver/personal-context/projects/applied-ai-solutions/summaries/meetings/2026-06-17-zach-stephen-1-1.md">2026-06-17-zach-stephen-1-1.md</a></small> |  |  |  |  |
+| <strong>A0020</strong> Work on the Brand Audit BRD context model for AI and DAM/PIM inputs<br><small>Brand Audit</small><br><small>medium priority</small><br><small>Capture how brand context should be structured for AI, and how Brand Audit should interoperate with DAM/PIM-sourced external content context.</small><br><small><a href="/Users/zachary.yankiver/personal-context/projects/applied-ai-solutions/summaries/meetings/2026-06-18-contentful-front-end-erp-external-content-reference-strategy.md">2026-06-18-contentful-front-end-erp-external-content-reference-strategy.md</a></small> |  |  |  |  |
 
 ## Status Flow
 
 ```mermaid
 flowchart LR
-  todo["To Do: 7"]
+  todo["To Do: 8"]
   in_progress["In Progress: 1"]
   on_hold["On Hold: 0"]
   done["Done: 2"]
@@ -46,6 +47,7 @@ flowchart LR
 | A0017 | Design System Import | high | applied-ai-solutions | Keep Stephen looped into the Design System Import RFC - Stephen's team should help pressure-test agent architecture and platform assumptions. | [2026-06-17-zach-stephen-1-1.md](/Users/zachary.yankiver/personal-context/projects/applied-ai-solutions/summaries/meetings/2026-06-17-zach-stephen-1-1.md) |
 | A0018 | Design System Import | medium | applied-ai-solutions | Bring concrete Design System Import requirements to the agent/platform group - Frame the ask around workflow, requirements, and proposed solution rather than a generic capability gap. | [2026-06-17-zach-stephen-1-1.md](/Users/zachary.yankiver/personal-context/projects/applied-ai-solutions/summaries/meetings/2026-06-17-zach-stephen-1-1.md) |
 | A0019 | ExO | medium | applied-ai-solutions | Pressure-test connected-agent use cases and dependency framing with Stephen - Use upcoming BRDs to frame connected-agent work through concrete customer-facing dependencies. | [2026-06-17-zach-stephen-1-1.md](/Users/zachary.yankiver/personal-context/projects/applied-ai-solutions/summaries/meetings/2026-06-17-zach-stephen-1-1.md) |
+| A0020 | Brand Audit | medium | applied-ai-solutions | Work on the Brand Audit BRD context model for AI and DAM/PIM inputs - Capture how brand context should be structured for AI, and how Brand Audit should interoperate with DAM/PIM-sourced external content context. | [2026-06-18-contentful-front-end-erp-external-content-reference-strategy.md](/Users/zachary.yankiver/personal-context/projects/applied-ai-solutions/summaries/meetings/2026-06-18-contentful-front-end-erp-external-content-reference-strategy.md) |
 
 ## In Progress
 
@@ -69,4 +71,3 @@ _None._
 | ID | Category | Priority | Project | Title | Source |
 |---|---|---|---|---|---|
 | A0006 | ExO | high | applied-ai-solutions | Dig into ExO caching requirements for Vercel cache components, cache tags, and webhook invalidation - Clarify metadata needed for Vercel and Next.js integrations. | [2026-06-16-vercel-integration.md](/Users/zachary.yankiver/personal-context/projects/applied-ai-solutions/summaries/meetings/2026-06-16-vercel-integration.md) |
-
