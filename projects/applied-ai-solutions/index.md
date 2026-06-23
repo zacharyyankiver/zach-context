@@ -60,3 +60,7 @@
 ## Figma Integration Sync with Denise Stokowski - 2026-06-23
 
 - [Figma Integration Sync with Denise Stokowski](summaries/meetings/2026-06-23-figma-integration-denise.md) - BRD phasing strategy, component mapping POC (designer vs. developer translation gap), Scott's widget as internal testbed, design tokens (primitive vs. semantic) open question, brand audit / connected agents integration, Salesforce/Adobe competitive angle, and Contentstack/Storyblock competitor landscape.
+
+## Ben 1:1 - 2026-06-23
+
+- [Ben 1:1 — June 23 2026](summaries/meetings/2026-06-23-ben-1-1.md) - Canva Drive importer bad report card (getting their content model to diagnose), Figma Integration ownership confirmed (Denise leads BRD/prioritization, Zach owns RFC + execution), two independent pipeline proposals needed (Drive Phase 2 quality + CSV Import), connected agents deprioritized vs. evals and memory, Agent Platform team capacity crunch (5 engineers split across platform + experience gen, contribution model path), EXO design properties documentation new ask (Sarah Francisco + Hannah), Brand Audit BRD rewrite with Prashant, and Suki onboarding as experience gen PM.

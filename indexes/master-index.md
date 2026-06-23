@@ -32,3 +32,5 @@
 - [Every Customer Corrects Our AI. The Product Learns Nothing.](../projects/applied-ai-solutions/summaries/2026-06-18-every-customer-corrects-our-ai.md) - DSI customer correction signal, Agents API continuous learning pipeline, eval asset generation, failure analysis, and prompt optimization release gates.
 
 - [Figma Integration Sync with Denise Stokowski](../projects/applied-ai-solutions/summaries/meetings/2026-06-23-figma-integration-denise.md) - BRD phasing, component mapping POC, Scott's widget as internal testbed, design tokens open question, brand audit / connected agents, and Salesforce/Adobe competitive angle.
+
+- [Ben 1:1 — June 23 2026](../projects/applied-ai-solutions/summaries/meetings/2026-06-23-ben-1-1.md) - Canva Drive importer bad report card, Figma Integration ownership (Denise leads BRD/Zach owns RFC+execution), Drive Phase 2 + CSV Import as two independent proposals, connected agents deprioritized vs. evals and memory, Agent Platform capacity crunch and contribution model path, EXO design properties doc ask, Brand Audit BRD rewrite with Prashant.

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "next_id": 25,
+  "next_id": 33,
   "items": [
     {
       "id": "A0002",
@@ -182,9 +182,9 @@
       "category": "Brand Audit",
       "priority": "medium",
       "source": "/Users/zachary.yankiver/personal-context/projects/applied-ai-solutions/summaries/meetings/2026-06-18-contentful-front-end-erp-external-content-reference-strategy.md",
-      "notes": "Capture how brand context should be structured for AI, and how Brand Audit should interoperate with DAM/PIM-sourced external content context.",
+      "notes": "Capture how brand context should be structured for AI, and how Brand Audit should interoperate with DAM/PIM-sourced external content context. 2026-06-23 update: Carl meeting evolved the framing to broader context capture for what agents need on Contentful. Working with Prashant; ILLI pulled in for research. BRD needs to be rewritten/resubmitted with the new framing.",
       "created_at": "2026-06-18",
-      "updated_at": "2026-06-18"
+      "updated_at": "2026-06-23"
     },
     {
       "id": "A0021",
@@ -237,6 +237,110 @@
       "created_at": "2026-06-23",
       "updated_at": "2026-06-23",
       "category": "Figma Integration"
+    },
+    {
+      "id": "A0025",
+      "title": "Get Canva's content model and docs to recreate their scenario and diagnose Drive importer consistency issues",
+      "status": "todo",
+      "owner": "Zachary Yankiver",
+      "project": "applied-ai-solutions",
+      "priority": "high",
+      "source": "/Users/zachary.yankiver/personal-context/projects/applied-ai-solutions/summaries/meetings/2026-06-23-ben-1-1.md",
+      "notes": "Canva gave a bad report card. Before deciding on fixes, recreate their content model + mapping scenario. Ben agrees fix likely requires Agent Platform team for mapping consistency.",
+      "created_at": "2026-06-23",
+      "updated_at": "2026-06-23",
+      "category": "Google Docs Importer"
+    },
+    {
+      "id": "A0026",
+      "title": "Nudge Gormley to send over his drive integration analysis",
+      "status": "todo",
+      "owner": "Zachary Yankiver",
+      "project": "applied-ai-solutions",
+      "priority": "medium",
+      "source": "/Users/zachary.yankiver/personal-context/projects/applied-ai-solutions/summaries/meetings/2026-06-23-ben-1-1.md",
+      "notes": "He said he would send it after their every-other-week 1:1 last week but got sidetracked by Tyler Washington's ML proposal.",
+      "created_at": "2026-06-23",
+      "updated_at": "2026-06-23",
+      "category": "Google Docs Importer"
+    },
+    {
+      "id": "A0027",
+      "title": "Talk to Steven about Datadog AI monitoring and evals capabilities",
+      "status": "todo",
+      "owner": "Zachary Yankiver",
+      "project": "applied-ai-solutions",
+      "priority": "medium",
+      "source": "/Users/zachary.yankiver/personal-context/projects/applied-ai-solutions/summaries/meetings/2026-06-23-ben-1-1.md",
+      "notes": "Datadog AI features went GA; were in beta when they first evaluated vs. Langfuse. Extra Datadog credits may exist. Steven discovered this; final decision pending acquisition procurement resolution.",
+      "created_at": "2026-06-23",
+      "updated_at": "2026-06-23",
+      "category": "AI Evals"
+    },
+    {
+      "id": "A0028",
+      "title": "Be a sounding board for Denise as she converts the PRD to a BRD and gets Figma Integration through prioritization",
+      "status": "todo",
+      "owner": "Zachary Yankiver",
+      "project": "applied-ai-solutions",
+      "priority": "medium",
+      "source": "/Users/zachary.yankiver/personal-context/projects/applied-ai-solutions/summaries/meetings/2026-06-23-ben-1-1.md",
+      "notes": "Ben confirmed: Denise leads BRD/prioritization, Zach provides technical feedback from design system import and Google Docs import experience. Zach owns RFC and execution once prioritized.",
+      "created_at": "2026-06-23",
+      "updated_at": "2026-06-23",
+      "category": "Figma Integration"
+    },
+    {
+      "id": "A0029",
+      "title": "Create Drive Integration Phase 2 proposal in the pipeline manager",
+      "status": "todo",
+      "owner": "Zachary Yankiver",
+      "project": "applied-ai-solutions",
+      "priority": "high",
+      "source": "/Users/zachary.yankiver/personal-context/projects/applied-ai-solutions/summaries/meetings/2026-06-23-ben-1-1.md",
+      "notes": "Ben called out this is missing. Proposal = getting Google Drive importer to the quality bar we expect. Independent from CSV Import proposal.",
+      "created_at": "2026-06-23",
+      "updated_at": "2026-06-23",
+      "category": "Google Docs Importer"
+    },
+    {
+      "id": "A0030",
+      "title": "Create CSV Import proposal in the pipeline manager",
+      "status": "todo",
+      "owner": "Zachary Yankiver",
+      "project": "applied-ai-solutions",
+      "priority": "high",
+      "source": "/Users/zachary.yankiver/personal-context/projects/applied-ai-solutions/summaries/meetings/2026-06-23-ben-1-1.md",
+      "notes": "Users increasingly worried about Google Drive org access. CSV likely more accurate (table structure = partial field mapping already). Independent from Drive Phase 2 proposal. Get sample docs first to understand the format.",
+      "created_at": "2026-06-23",
+      "updated_at": "2026-06-23",
+      "category": "Google Docs Importer"
+    },
+    {
+      "id": "A0031",
+      "title": "Own EXO design properties documentation page — coordinate with Sarah Francisco and Hannah",
+      "status": "todo",
+      "owner": "Zachary Yankiver",
+      "project": "applied-ai-solutions",
+      "priority": "high",
+      "source": "/Users/zachary.yankiver/personal-context/projects/applied-ai-solutions/summaries/meetings/2026-06-23-ben-1-1.md",
+      "notes": "Hannah (tech writer) requested. Page should cover: design tokens (reference DTCG, list types) + manual values. Sarah Francisco owns EXO side context. ASAP but not hard-blocking DPP; becomes critical before scaled preview release when white-glove support is removed. May need development support — get on board. Ping Hannah to kick off.",
+      "created_at": "2026-06-23",
+      "updated_at": "2026-06-23",
+      "category": "EXO"
+    },
+    {
+      "id": "A0032",
+      "title": "Meet Suki (new experience gen PM) and understand her priorities and how Agent Platform capacity will be allocated",
+      "status": "todo",
+      "owner": "Zachary Yankiver",
+      "project": "applied-ai-solutions",
+      "priority": "medium",
+      "source": "/Users/zachary.yankiver/personal-context/projects/applied-ai-solutions/summaries/meetings/2026-06-23-ben-1-1.md",
+      "notes": "1:1 with Suki Thursday morning. She is taking over experience generation agent from Steven. Steven focuses on platform; both pull from same 5-engineer pool. Important for understanding Design System Import M2 Agent Platform dependencies.",
+      "created_at": "2026-06-23",
+      "updated_at": "2026-06-23",
+      "category": "Design System Import"
     }
   ]
 }
