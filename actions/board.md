@@ -18,13 +18,12 @@
 | <strong>A0027</strong> Talk to Steven about Datadog AI monitoring and evals capabilities<br><small>AI Evals</small><br><small>medium priority</small><br><small>Datadog AI features went GA; were in beta when they first evaluated vs. Langfuse. Extra Datadog credits may exist. Steven discovered this; final decision pending acquisition procurement resolution.</small><br><small><a href="/Users/zachary.yankiver/personal-context/projects/applied-ai-solutions/summaries/meetings/2026-06-23-ben-1-1.md">2026-06-23-ben-1-1.md</a></small> |  |  |  |  |
 | <strong>A0028</strong> Be a sounding board for Denise as she converts the PRD to a BRD and gets Figma Integration through prioritization<br><small>Figma Integration</small><br><small>medium priority</small><br><small>Ben confirmed: Denise leads BRD/prioritization, Zach provides technical feedback from design system import and Google Docs import experience. Zach owns RFC and execution once prioritized.</small><br><small><a href="/Users/zachary.yankiver/personal-context/projects/applied-ai-solutions/summaries/meetings/2026-06-23-ben-1-1.md">2026-06-23-ben-1-1.md</a></small> |  |  |  |  |
 | <strong>A0029</strong> Create Drive Integration Phase 2 proposal in the pipeline manager<br><small>Google Docs Importer</small><br><small>high priority</small><br><small>Ben called out this is missing. Proposal = getting Google Drive importer to the quality bar we expect. Independent from CSV Import proposal.</small><br><small><a href="/Users/zachary.yankiver/personal-context/projects/applied-ai-solutions/summaries/meetings/2026-06-23-ben-1-1.md">2026-06-23-ben-1-1.md</a></small> |  |  |  |  |
-| <strong>A0030</strong> Create CSV Import proposal in the pipeline manager<br><small>Google Docs Importer</small><br><small>high priority</small><br><small>Users increasingly worried about Google Drive org access. CSV likely more accurate (table structure = partial field mapping already). Independent from Drive Phase 2 proposal. Get sample docs first to understand the format.</small><br><small><a href="/Users/zachary.yankiver/personal-context/projects/applied-ai-solutions/summaries/meetings/2026-06-23-ben-1-1.md">2026-06-23-ben-1-1.md</a></small> |  |  |  |  |
 
 ## Status Flow
 
 ```mermaid
 flowchart LR
-  todo["To Do: 15"]
+  todo["To Do: 14"]
   in_progress["In Progress: 4"]
   on_hold["On Hold: 0"]
   done["Done: 4"]
@@ -42,6 +41,7 @@ flowchart LR
 |---|---|---|---|---|---|---|---|
 | A0009 | ExO | medium | To Do | 2026-06-17 | applied-ai-solutions | Coordinate with Manuel on staging, publishing, and related ExO work - Manuel is the cross-thread connector. | [2026-06-16-stage-merge-assets.md](/Users/zachary.yankiver/personal-context/projects/applied-ai-solutions/summaries/meetings/2026-06-16-stage-merge-assets.md) |
 | A0013 | Brand Audit | low | To Do | 2026-06-17 | applied-ai-solutions | Consider overlap between new assets, brand audit, and AI context BRD work - Assess whether DAM-managed metadata can support brand governance and AI workflows. | [2026-06-16-stage-merge-assets.md](/Users/zachary.yankiver/personal-context/projects/applied-ai-solutions/summaries/meetings/2026-06-16-stage-merge-assets.md) |
+| A0030 | Google Docs Importer | high | To Do | 2026-06-23 | applied-ai-solutions | Create CSV Import proposal in the pipeline manager - Users increasingly worried about Google Drive org access. CSV likely more accurate (table structure = partial field mapping already). Independent from Drive Phase 2 proposal. Get sample docs first to understand the format. | [2026-06-23-ben-1-1.md](/Users/zachary.yankiver/personal-context/projects/applied-ai-solutions/summaries/meetings/2026-06-23-ben-1-1.md) |
 
 ## To Do
 
@@ -61,7 +61,6 @@ flowchart LR
 | A0027 | AI Evals | medium | applied-ai-solutions | Talk to Steven about Datadog AI monitoring and evals capabilities - Datadog AI features went GA; were in beta when they first evaluated vs. Langfuse. Extra Datadog credits may exist. Steven discovered this; final decision pending acquisition procurement resolution. | [2026-06-23-ben-1-1.md](/Users/zachary.yankiver/personal-context/projects/applied-ai-solutions/summaries/meetings/2026-06-23-ben-1-1.md) |
 | A0028 | Figma Integration | medium | applied-ai-solutions | Be a sounding board for Denise as she converts the PRD to a BRD and gets Figma Integration through prioritization - Ben confirmed: Denise leads BRD/prioritization, Zach provides technical feedback from design system import and Google Docs import experience. Zach owns RFC and execution once prioritized. | [2026-06-23-ben-1-1.md](/Users/zachary.yankiver/personal-context/projects/applied-ai-solutions/summaries/meetings/2026-06-23-ben-1-1.md) |
 | A0029 | Google Docs Importer | high | applied-ai-solutions | Create Drive Integration Phase 2 proposal in the pipeline manager - Ben called out this is missing. Proposal = getting Google Drive importer to the quality bar we expect. Independent from CSV Import proposal. | [2026-06-23-ben-1-1.md](/Users/zachary.yankiver/personal-context/projects/applied-ai-solutions/summaries/meetings/2026-06-23-ben-1-1.md) |
-| A0030 | Google Docs Importer | high | applied-ai-solutions | Create CSV Import proposal in the pipeline manager - Users increasingly worried about Google Drive org access. CSV likely more accurate (table structure = partial field mapping already). Independent from Drive Phase 2 proposal. Get sample docs first to understand the format. | [2026-06-23-ben-1-1.md](/Users/zachary.yankiver/personal-context/projects/applied-ai-solutions/summaries/meetings/2026-06-23-ben-1-1.md) |
 
 ## In Progress
 

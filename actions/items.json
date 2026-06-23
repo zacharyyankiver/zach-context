@@ -314,7 +314,8 @@
       "notes": "Users increasingly worried about Google Drive org access. CSV likely more accurate (table structure = partial field mapping already). Independent from Drive Phase 2 proposal. Get sample docs first to understand the format.",
       "created_at": "2026-06-23",
       "updated_at": "2026-06-23",
-      "category": "Google Docs Importer"
+      "category": "Google Docs Importer",
+      "archived_at": "2026-06-23"
     },
     {
       "id": "A0031",
