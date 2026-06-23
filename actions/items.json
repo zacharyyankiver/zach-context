@@ -241,7 +241,7 @@
     {
       "id": "A0025",
       "title": "Get Canva's content model and docs to recreate their scenario and diagnose Drive importer consistency issues",
-      "status": "todo",
+      "status": "in_progress",
       "owner": "Zachary Yankiver",
       "project": "applied-ai-solutions",
       "priority": "high",
