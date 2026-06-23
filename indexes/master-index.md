@@ -30,3 +30,5 @@
 
 - [Contentful as Front-End ERP: External Content & Reference Strategy](../projects/applied-ai-solutions/summaries/meetings/2026-06-18-contentful-front-end-erp-external-content-reference-strategy.md) - external content/reference strategy for Contentful as a system of reference: DAM/PIM/knowledge-base representation, usage tracking, reference parity, brand/governance context, claims, and AI orchestration.
 - [Every Customer Corrects Our AI. The Product Learns Nothing.](../projects/applied-ai-solutions/summaries/2026-06-18-every-customer-corrects-our-ai.md) - DSI customer correction signal, Agents API continuous learning pipeline, eval asset generation, failure analysis, and prompt optimization release gates.
+
+- [Figma Integration Sync with Denise Stokowski](../projects/applied-ai-solutions/summaries/meetings/2026-06-23-figma-integration-denise.md) - BRD phasing, component mapping POC, Scott's widget as internal testbed, design tokens open question, brand audit / connected agents, and Salesforce/Adobe competitive angle.

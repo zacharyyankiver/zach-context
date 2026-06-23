@@ -56,3 +56,7 @@
 ## Every Customer Corrects Our AI - 2026-06-18
 
 - [Every Customer Corrects Our AI. The Product Learns Nothing.](summaries/2026-06-18-every-customer-corrects-our-ai.md) - DSI customer correction signal, Agents API continuous learning pipeline, eval asset generation, failure analysis, and prompt optimization release gates.
+
+## Figma Integration Sync with Denise Stokowski - 2026-06-23
+
+- [Figma Integration Sync with Denise Stokowski](summaries/meetings/2026-06-23-figma-integration-denise.md) - BRD phasing strategy, component mapping POC (designer vs. developer translation gap), Scott's widget as internal testbed, design tokens (primitive vs. semantic) open question, brand audit / connected agents integration, Salesforce/Adobe competitive angle, and Contentstack/Storyblock competitor landscape.

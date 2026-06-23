@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "next_id": 21,
+  "next_id": 25,
   "items": [
     {
       "id": "A0002",
@@ -185,6 +185,58 @@
       "notes": "Capture how brand context should be structured for AI, and how Brand Audit should interoperate with DAM/PIM-sourced external content context.",
       "created_at": "2026-06-18",
       "updated_at": "2026-06-18"
+    },
+    {
+      "id": "A0021",
+      "title": "Add Denise Stokowski as collaborator to ecosystem-os GitHub repo (Contentful Labs)",
+      "status": "todo",
+      "owner": "Zachary Yankiver",
+      "project": "applied-ai-solutions",
+      "priority": "high",
+      "source": "/Users/zachary.yankiver/personal-context/projects/applied-ai-solutions/summaries/meetings/2026-06-23-figma-integration-denise.md",
+      "notes": "Confirmed she is in Contentful Labs org. Share repo link on Slack after adding.",
+      "created_at": "2026-06-23",
+      "updated_at": "2026-06-23",
+      "category": "Figma Integration"
+    },
+    {
+      "id": "A0022",
+      "title": "Ingest Denise Stokowski Figma research deck into ecosystem-os Figma Integration opportunity context",
+      "status": "todo",
+      "owner": "Zachary Yankiver",
+      "project": "applied-ai-solutions",
+      "priority": "high",
+      "source": "/Users/zachary.yankiver/personal-context/projects/applied-ai-solutions/summaries/meetings/2026-06-23-figma-integration-denise.md",
+      "notes": "Denise shared deck via Slack. Feed into context-capture skill for Figma Integration opportunity.",
+      "created_at": "2026-06-23",
+      "updated_at": "2026-06-23",
+      "category": "Figma Integration"
+    },
+    {
+      "id": "A0023",
+      "title": "Follow up on primitive vs. semantic design token handling in XO during Figma import",
+      "status": "todo",
+      "owner": "Zachary Yankiver",
+      "project": "applied-ai-solutions",
+      "priority": "medium",
+      "source": "/Users/zachary.yankiver/personal-context/projects/applied-ai-solutions/summaries/meetings/2026-06-23-figma-integration-denise.md",
+      "notes": "Denise asked about this; loop in XO team. Key question: how XO handles primitive vs. semantic tokens when importing from Figma.",
+      "created_at": "2026-06-23",
+      "updated_at": "2026-06-23",
+      "category": "Figma Integration"
+    },
+    {
+      "id": "A0024",
+      "title": "Review Figma Integration one-pager once Denise updates with Adams Salesforce/Marketing Cloud input",
+      "status": "todo",
+      "owner": "Zachary Yankiver",
+      "project": "applied-ai-solutions",
+      "priority": "medium",
+      "source": "/Users/zachary.yankiver/personal-context/projects/applied-ai-solutions/summaries/meetings/2026-06-23-figma-integration-denise.md",
+      "notes": "Denise meeting with Adam tomorrow (2026-06-24). After that, one-pager goes to Carl.",
+      "created_at": "2026-06-23",
+      "updated_at": "2026-06-23",
+      "category": "Figma Integration"
     }
   ]
 }
