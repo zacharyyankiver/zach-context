@@ -346,7 +346,7 @@
     {
       "id": "A0034",
       "title": "Compile and summarize existing Cloudinary-related support tickets to share with Ran Rubinstein",
-      "status": "todo",
+      "status": "done",
       "owner": "Zachary Yankiver",
       "project": "marketplace-integrations",
       "priority": "medium",
