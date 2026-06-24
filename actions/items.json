@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "next_id": 38,
+  "next_id": 41,
   "items": [
     {
       "id": "A0002",
@@ -407,6 +407,45 @@
       "created_at": "2026-06-23",
       "updated_at": "2026-06-23",
       "category": "Design System Import"
+    },
+    {
+      "id": "A0038",
+      "title": "Create and prioritize an Adobe DAM Marketplace connector proposal",
+      "status": "todo",
+      "owner": "Zachary Yankiver",
+      "project": "marketplace-integrations",
+      "category": "DAM Integration",
+      "priority": "high",
+      "source": "/Users/zachary.yankiver/personal-context/projects/marketplace-integrations/summaries/meetings/2026-06-24-adobe-dam-ralph-lauren.md",
+      "notes": "Ralph Lauren/Merkle request is tied to a contractual connector obligation. Include exact requirements from Nika once available and route through upcoming app proposal/prioritization flow.",
+      "created_at": "2026-06-24",
+      "updated_at": "2026-06-24"
+    },
+    {
+      "id": "A0039",
+      "title": "Check public Marketplace implications for an Adobe DAM connector",
+      "status": "todo",
+      "owner": "Zachary Yankiver",
+      "project": "marketplace-integrations",
+      "category": "DAM Integration",
+      "priority": "medium",
+      "source": "/Users/zachary.yankiver/personal-context/projects/marketplace-integrations/summaries/meetings/2026-06-24-adobe-dam-ralph-lauren.md",
+      "notes": "Confirm whether partner, legal, product, or acquisition-related constraints affect publishing an Adobe Asset Manager connector publicly versus keeping it private/customer-specific.",
+      "created_at": "2026-06-24",
+      "updated_at": "2026-06-24"
+    },
+    {
+      "id": "A0040",
+      "title": "Validate Adobe Asset Manager API access and asset flow into Contentful",
+      "status": "todo",
+      "owner": "Zachary Yankiver",
+      "project": "marketplace-integrations",
+      "category": "DAM Integration",
+      "priority": "high",
+      "source": "/Users/zachary.yankiver/personal-context/projects/marketplace-integrations/summaries/meetings/2026-06-24-adobe-dam-ralph-lauren.md",
+      "notes": "Once Nika/Merkle provide credentials and API details, confirm Contentful can retrieve Adobe assets and represent them in the expected connector workflow.",
+      "created_at": "2026-06-24",
+      "updated_at": "2026-06-24"
     }
   ]
 }
