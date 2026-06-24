@@ -293,14 +293,14 @@
     {
       "id": "A0029",
       "title": "Create Drive Integration Phase 2 proposal in the pipeline manager",
-      "status": "todo",
+      "status": "done",
       "owner": "Zachary Yankiver",
       "project": "applied-ai-solutions",
       "priority": "high",
       "source": "/Users/zachary.yankiver/personal-context/projects/applied-ai-solutions/summaries/meetings/2026-06-23-ben-1-1.md",
       "notes": "Ben called out this is missing. Proposal = getting Google Drive importer to the quality bar we expect. Independent from CSV Import proposal.",
       "created_at": "2026-06-23",
-      "updated_at": "2026-06-23",
+      "updated_at": "2026-06-24",
       "category": "Google Docs Importer"
     },
     {
