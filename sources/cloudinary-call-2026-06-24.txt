@@ -1,0 +1,701 @@
+09:36:28 --> 09:36:32
+Zachary Yankiver: Uh, just totally lost track of time there.
+
+09:36:31 --> 09:36:34
+Ran Rubinstein: Happens happens to the best.
+
+09:36:33 --> 09:36:39
+Zachary Yankiver: Well, I'm glad you all hung around and waited for me. I appreciate it.
+
+09:36:38 --> 09:36:53
+Ran Rubinstein: Yeah, we had a team meeting. I mean, I invited a bunch of people as optional because I wasn't sure where this conversation would go. So let's do a quick round of intros. I actually have a hard stop at 7:00 PM, which is 25 minutes from now.
+
+09:36:53 --> 09:36:57
+Ran Rubinstein: It's, uh… I don't know if it's closed, but, uh…
+
+09:36:57 --> 09:36:59
+Ran Rubinstein: It was Jonathan.
+
+09:36:59 --> 09:37:10
+Jonathan Wilhite: Uh, yeah, great to meet you, Zachary. My name's Jonathan. I work with our tech partners here in North America, APAC, etc, and I own the Contentful relationship from that perspective.
+
+09:37:11 --> 09:37:12
+Ran Rubinstein: Daniel.
+
+09:37:13 --> 09:37:18
+Daniel Cohen: Architect and Ron's team do the Contentful integration also.
+
+09:37:19 --> 09:37:23
+Ran Rubinstein: So perimeter on the contents for the app, Udi.
+
+09:37:25 --> 09:37:27
+Ran Rubinstein: Little…
+
+09:37:25 --> 09:37:28
+Zachary Yankiver: You're on mute, Udi.
+
+09:37:29 --> 09:37:30
+Ran Rubinstein: Classic.
+
+09:37:31 --> 09:37:32
+Ran Rubinstein: Let me see my screens.
+
+09:37:32 --> 09:37:33
+Udi Li-Hod: Yep.
+
+09:37:33 --> 09:37:39
+Udi Li-Hod: Yeah, so I'm Woody. Nice to meet you. I'm the new product manager of the Ecotech team.
+
+09:37:41 --> 09:37:47
+Ran Rubinstein: My mom, I run the ecosystem. Sorry. Hey, I'm doing well. I'm great.
+
+09:37:47 --> 09:37:51
+Ran Rubinstein: Well, I added a bunch of people as optional, and it's all good.
+
+09:37:47 --> 09:37:49
+Jim Bennette: Hi guys, sorry.
+
+09:37:50 --> 09:37:53
+Jim Bennette: I just, I just saw this meeting.
+
+09:37:53 --> 09:38:00
+Ran Rubinstein: That's fine. Again, since Jonathan's here, I'm not sure you want to waste your time, but if you want to hang around, that's fine.
+
+09:38:00 --> 09:38:06
+Ran Rubinstein: I just added a bunch of people as optional because it was a last minute.
+
+09:38:06 --> 09:38:07
+Ran Rubinstein: Um…
+
+09:38:07 --> 09:38:19
+Zachary Yankiver: Should I do a quick intro for myself as well? Yeah, I'm Zach Yankovur, I am a product manager at Contentful, um, the owner and subject matter expert for our marketplace, and have.
+
+09:38:07 --> 09:38:10
+Ran Rubinstein: Zachary, do you want to? Yeah.
+
+09:38:10 --> 09:38:11
+Ran Rubinstein: Okay.
+
+09:38:19 --> 09:38:29
+Zachary Yankiver: Worked with a lot of partners on building out integrations, as well as, you know, building apps ourselves for our marketplace.
+
+09:38:22 --> 09:38:24
+Ran Rubinstein: Amazing.
+
+09:38:30 --> 09:38:31
+Ran Rubinstein: Yes, sir.
+
+09:38:31 --> 09:38:39
+Ran Rubinstein: Yeah, I mean, intentional salary, it's such a long relationship, right? I think it's over 10 years.
+
+09:38:39 --> 09:38:43
+Ran Rubinstein: This is how we're working together.
+
+09:38:43 --> 09:38:51
+Ran Rubinstein: is actually one of our enterprise customers as well. We have a double relationship. You're aware of that?
+
+09:38:54 --> 09:38:56
+Zachary Yankiver: I'm sorry?
+
+09:38:55 --> 09:39:10
+Ran Rubinstein: are you familiar with the… like, we have a double relationship, uh, Contentful with Cloudinary Customer, we… the Contentful Image API is powered by Cloudinary, without, like, uh, William, and… and also we have the Marketplace arrangement, where…
+
+09:38:58 --> 09:39:00
+Zachary Yankiver: Yes, yes.
+
+09:39:10 --> 09:39:16
+Ran Rubinstein: Hundreds of customers, right? Use Founders.
+
+09:39:16 --> 09:39:27
+Ran Rubinstein: as kind of an upgraded DAM beyond what, or external DAM beyond what Infanto provides. So really excited to talk about.
+
+09:39:27 --> 09:39:31
+Ran Rubinstein: Future plans, what do you have around?
+
+09:39:31 --> 09:39:36
+Ran Rubinstein: planned around Marketplace. We have this new group, which I run in the company.
+
+09:39:36 --> 09:39:47
+Ran Rubinstein: that is focusing on agentic and deep interoperability into other systems with the strategy of doing.
+
+09:39:47 --> 09:39:54
+Ran Rubinstein: You know, immigration's having, being like the power multiplier, right? And we know that from your areas.
+
+09:39:54 --> 09:39:59
+Ran Rubinstein: system, right? If you're one system, let's say you're.
+
+09:39:59 --> 09:40:16
+Ran Rubinstein: personal advisors and integrates with Shopify, that's a 1x value. But if they integrate with Shopify and Contentful, it's not 2x value, it's maybe x squared value because it brings the system together.
+
+09:40:10 --> 09:40:12
+Zachary Yankiver: Mm-hmm.
+
+09:40:16 --> 09:40:25
+Ran Rubinstein: collaboration and so and that is the strategy that we're trying to apply and we want to invest more into all of our.
+
+09:40:25 --> 09:40:33
+Ran Rubinstein: integrations we're launching with Chrome extension that will help do that for systems that are not as extensible as Intentful.
+
+09:40:33 --> 09:40:38
+Ran Rubinstein: Uh, to your phone extension and to your desktop app.
+
+09:40:38 --> 09:40:42
+Ran Rubinstein: But in places like Contentful, where you can actually rescan.
+
+09:40:42 --> 09:40:49
+Ran Rubinstein: The entire system with apps, you want to do only where it's important, right? Where customers actually need it.
+
+09:40:49 --> 09:40:51
+Ran Rubinstein: We want to do much better.
+
+09:40:51 --> 09:40:54
+Ran Rubinstein: And and so whatever.
+
+09:40:54 --> 09:40:59
+Ran Rubinstein: So that's why I'm here. And I think we had a few Slack conversations about that all.
+
+09:41:00 --> 09:41:13
+Zachary Yankiver: Yeah, absolutely. So I think we were going to talk about more near term some of the potential enhancements you can make to the app and what you were suggesting.
+
+09:41:13 --> 09:41:14
+Zachary Yankiver: Um…
+
+09:41:14 --> 09:41:20
+Zachary Yankiver: So yeah, I'm happy to learn a little bit more about that and what direction you're trying to go in.
+
+09:41:21 --> 09:41:26
+Ran Rubinstein: Daniel, do you want to cover, like, the short-term things that we have?
+
+09:41:30 --> 09:41:32
+Daniel Cohen: I'm a bit out of the…
+
+09:41:30 --> 09:41:32
+Ran Rubinstein: Maybe you've entered already.
+
+09:41:32 --> 09:41:35
+Daniel Cohen: I'm not prepared for that, sorry.
+
+09:41:33 --> 09:41:38
+Ran Rubinstein: So, okay, so enhancement to the, so I'll do it.
+
+09:41:38 --> 09:41:45
+Ran Rubinstein: So currently the enhancement, the round of enhancements we did end of 25 last year.
+
+09:41:45 --> 09:41:51
+Ran Rubinstein: was adding editing capabilities to the field. So currently.
+
+09:41:51 --> 09:42:05
+Ran Rubinstein: Uh, and before you could attach an image from family, or a video from family, or multiple images from family, multiple videos into a field, a JSON field that is blessed by the Contentful app.
+
+09:42:05 --> 09:42:15
+Ran Rubinstein: Uh, the enhancements we made, uh, end of last year, you know, customer requests, and, and, uh, getting up to speed with other integrations, is the ability to edit.
+
+09:42:15 --> 09:42:22
+Ran Rubinstein: Images prop them in place without getting outside. The ability to film videos.
+
+09:42:23 --> 09:42:32
+Ran Rubinstein: And I also believe was the ability to add the transformations, like set transformations to the main transformation or it's moving data.
+
+09:42:33 --> 09:42:36
+Daniel Cohen: Sorry, I'm a bit cut. Adding what?
+
+09:42:36 --> 09:42:46
+Ran Rubinstein: Let's turn off some videos. Did we also add transforming images to the Compenza app?
+
+09:42:46 --> 09:42:48
+Ran Rubinstein: of applying a transformation.
+
+09:42:48 --> 09:42:54
+Daniel Cohen: The crop and video trimming all applies transformations.
+
+09:42:53 --> 09:42:59
+Ran Rubinstein: Right, right, right. Like the name, custom transformation from the app. I don't think.
+
+09:42:54 --> 09:42:55
+Daniel Cohen: This one.
+
+09:43:00 --> 09:43:03
+Daniel Cohen: No, but we added a…
+
+09:43:01 --> 09:43:02
+Ran Rubinstein: No.
+
+09:43:03 --> 09:43:10
+Daniel Cohen: capabilities like work streamlining, how can you bind information.
+
+09:43:10 --> 09:43:12
+Daniel Cohen: from the content folder.
+
+09:43:12 --> 09:43:14
+Daniel Cohen: an object.
+
+09:43:14 --> 09:43:22
+Daniel Cohen: into the Cloudinary widget in a way that allows the user to streamline the workflow.
+
+09:43:16 --> 09:43:18
+Ran Rubinstein: Anyone?
+
+09:43:22 --> 09:43:29
+Daniel Cohen: I think I want to open my media library in a specific context which is related to the Contentful page.
+
+09:43:30 --> 09:43:32
+Daniel Cohen: I think of that matter.
+
+09:43:30 --> 09:43:39
+Ran Rubinstein: Yeah, so that's not an experience that you have in the Contentful app. What we added is.
+
+09:43:39 --> 09:43:45
+Ran Rubinstein: You have, I mean, you sign in with an OAuth connection to the app.
+
+09:43:45 --> 09:43:53
+Ran Rubinstein: In addition to what we have today, which is API key and secret, and then any primary assets you insert into your content items.
+
+09:43:53 --> 09:43:56
+Ran Rubinstein: On, uh, on some tempo.
+
+09:43:56 --> 09:43:57
+Ran Rubinstein: Good.
+
+09:43:57 --> 09:44:00
+Ran Rubinstein: What's the back reference?
+
+09:44:00 --> 09:44:08
+Ran Rubinstein: on Plannery to that item in Contentful, so that you can open your assets in Plannery and see, hey, these are the.
+
+09:44:08 --> 09:44:14
+Ran Rubinstein: blog post that this image appears in, in, in some kind of films.
+
+09:44:14 --> 09:44:23
+Ran Rubinstein: Uh, right now it's just data, but we are working on a Klaviyo app that will be… ah, sorry, Klaviyo. Contentful…
+
+09:44:23 --> 09:44:37
+Ran Rubinstein: Contentful app that you'll install in Plannery. So, right now, you can install a Plannery app in Contentful, but you can't install a Contentful app in Plannery. We want to create a Contentful app in Plannery that will visualize.
+
+09:44:37 --> 09:44:44
+Ran Rubinstein: that data, currently it just stays as metadata fields on the asset. You'll have a tab, you'll have a service that says, okay.
+
+09:44:45 --> 09:44:49
+Ran Rubinstein: Double-click an asset, and we'll have, like, another tab that says…
+
+09:44:49 --> 09:44:53
+Ran Rubinstein: Here's the list of, and then a blog post.
+
+09:44:53 --> 09:45:06
+Ran Rubinstein: or other items, this image that we reviewed then and click to open them. We'd like to be able to provide more data there as well. But that is another place where we're going over all the integrations.
+
+09:45:06 --> 09:45:13
+Ran Rubinstein: And adding that data backfield. Well, now that we have a better app, we can place it on our own routing app.
+
+09:45:13 --> 09:45:16
+Ran Rubinstein: to cover that intubation.
+
+09:45:16 --> 09:45:22
+Ran Rubinstein: Uh, in terms… so that is the current situation and what we've done recently.
+
+09:45:25 --> 09:45:31
+Ran Rubinstein: The short term enhancements that I had in mind.
+
+09:45:31 --> 09:45:43
+Ran Rubinstein: with enhancing further the routes that you have to go. So currently, when you select an image to insert or select, insert a common image driver, common image.
+
+09:45:43 --> 09:45:53
+Ran Rubinstein: Uh, it pops up a media library, a fully fledged media library. It's like the entire foundry app in a window. For most users, that's overkill.
+
+09:45:53 --> 09:46:04
+Ran Rubinstein: You have now a lightweight asset picker that just pops up really quickly, just under a second hopefully. And also you'll be able to connect to OWASP.
+
+09:46:04 --> 09:46:11
+Ran Rubinstein: Multiple accounts, not just one account. A lot of our customers use multiple, like, sub-accounts. They have a…
+
+09:46:11 --> 09:46:23
+Ran Rubinstein: An e-commerce brand, they have a separate cloud, separate cloud account, like spaces in Compensate, right? They have a marketing space and an e-commerce space. You want to connect both, right? Because if I choose just one.
+
+09:46:17 --> 09:46:19
+Zachary Yankiver: Okay.
+
+09:46:23 --> 09:46:37
+Ran Rubinstein: So a little to switch between those. We want to make the video camera a little bit more friendly because currently it pops up on the screen, makes it inline. There's a bunch of things.
+
+09:46:37 --> 09:46:40
+Ran Rubinstein: Uh, that we want to do, and uh…
+
+09:46:40 --> 09:46:56
+Ran Rubinstein: Just to get kind of like a baseline for all integrations to be at the same level of quality. It's currently pretty good, but it can be better if we're launching more integrations that are going to look better. We want to standardize that everything looks great.
+
+09:46:56 --> 09:47:01
+Ran Rubinstein: And it's passed and it's a pleasure to use.
+
+09:47:01 --> 09:47:07
+Ran Rubinstein: And what I was asking you on our DM is how do we.
+
+09:47:07 --> 09:47:22
+Ran Rubinstein: how do you go around making these changes, and how do we get feedback from customers? Because currently, like, uh, I think an engineer in your team told me there were 47 support tickets when, uh, since the beginning of the year, mentioning primary.
+
+09:47:22 --> 09:47:32
+Ran Rubinstein: And, uh, we just hear about that, right? It's like, maybe we can create a better, a better channel of communication where customer requests to me that get to you.
+
+09:47:25 --> 09:47:27
+Zachary Yankiver: Mm-hmm.
+
+09:47:32 --> 09:47:39
+Ran Rubinstein: Uh, also, kind of, maybe automatically get into our shared Slack channel, or there's some kind of better communication there, so that we can…
+
+09:47:39 --> 09:47:43
+Ran Rubinstein: beyond just the baseline quality of integrations.
+
+09:47:43 --> 09:47:54
+Ran Rubinstein: also enhance towards what customers actually need. And of course, just hopefully we'll be able to see more post-sale and open a lot of money together.
+
+09:47:54 --> 09:48:03
+Ran Rubinstein: Uh, more long-term, I wanted to ask you about other surfaces of integration that we can apply, because I've seen customers using Flanner.
+
+09:48:03 --> 09:48:16
+Ran Rubinstein: In Contentful, I've watched them. We've done our reviews. It is very confusing to customers, but they have both the Contentful Media Library and the Cloud Media Library. They mix it up all the time.
+
+09:48:16 --> 09:48:17
+Zachary Yankiver: Mm-hmm.
+
+09:48:16 --> 09:48:29
+Ran Rubinstein: Images are, where are they? Are they in Contentful? Are they in Plenary? I have an image field. So somebody, the AI agent created a blog post. It uses image field and I need to remove.
+
+09:48:29 --> 09:48:34
+Ran Rubinstein: the image field and now the contents of the geometry field instead. I feel that if we…
+
+09:48:34 --> 09:48:36
+Ran Rubinstein: Anything…
+
+09:48:36 --> 09:48:45
+Ran Rubinstein: you're planning other roadmaps in this place, we'd be delighted to be part of that and we design partners to make the integration.
+
+09:48:45 --> 09:48:47
+Ran Rubinstein: Bubbles.
+
+09:48:47 --> 09:48:54
+Ran Rubinstein: and grow because it it's really it's it's what it's it's what the customers need. Right? And.
+
+09:48:54 --> 09:49:11
+Ran Rubinstein: And anything that we can do, for example, having Foundry as another tab next to the media library, or maybe even having the media library itself have a surface where it can read images and videos from Foundry and list them together with the condensed images and videos.
+
+09:49:12 --> 09:49:26
+Ran Rubinstein: Or, you know, there's a bunch of ideas we can do. We can have Connery's app be able to bless an image or a video field, and not just a JSON field. And then you can take an existing space with millions of content items.
+
+09:49:26 --> 09:49:27
+Ran Rubinstein: Install the app.
+
+09:49:27 --> 09:49:38
+Ran Rubinstein: and maybe say, okay, migrate, and it uploads your entire media library to Primary and replaces them, the existing images, with Primary images, you get all the benefits.
+
+09:49:38 --> 09:49:39
+Zachary Yankiver: Mm-hmm.
+
+09:49:38 --> 09:49:48
+Ran Rubinstein: And it's like one quick calibration process. There's so much we can do together. And, you know, it's the time is now, right?
+
+09:49:46 --> 09:49:52
+Zachary Yankiver: Yeah, yeah, no, this is really insightful and helpful, I think.
+
+09:49:52 --> 09:49:58
+Zachary Yankiver: I think some of those, like, early enhancement, like, low-hanging fruit enhancements, like…
+
+09:49:58 --> 09:50:13
+Zachary Yankiver: why not? Let's go, let's go, let's make moves, let's make the experience better. Um, any way my team can support, I'm happy to. If it, you know, when something's built, just let us know, and we'll do the review, and we'll get those enhancements out. Um…
+
+09:50:13 --> 09:50:29
+Zachary Yankiver: The other thing is, I'm noticing on, like, our cloud… on our marketplace, the Cloudinary app listing, the Get Support link, um, actually goes to, like, our Contentful support. Maybe there's an opportunity there to just, like.
+
+09:50:29 --> 09:50:42
+Zachary Yankiver: get that straight, like, change that links directly to Cloudinary, and then you guys can get direct signals for any of those, um, support issues that come up with the app?
+
+09:50:42 --> 09:50:55
+Ran Rubinstein: Yeah, I think the app was originally built by Contentful. So we were not involved with the app. So there was a guy named Michael Durr. He built the app. And we just found about it. We were not even involved.
+
+09:50:42 --> 09:50:43
+Zachary Yankiver: Okay.
+
+09:50:45 --> 09:50:47
+Zachary Yankiver: Oh, okay.
+
+09:50:55 --> 09:50:57
+Zachary Yankiver: Oh, okay.
+
+09:50:55 --> 09:50:57
+Ran Rubinstein: So, uh…
+
+09:50:57 --> 09:51:04
+Ran Rubinstein: That was like ten years ago, I remember, because I was still a farmer.
+
+09:50:58 --> 09:51:00
+Zachary Yankiver: Mm-hmm.
+
+09:51:04 --> 09:51:14
+Ran Rubinstein: Long time. So that is probably why sort of the support team, the supports won't pursue. We're happy to get the support tickets.
+
+09:51:14 --> 09:51:22
+Ran Rubinstein: and get that info. If you have anything, like, historical that's been summarized with AI, and give us, like, a story of, uh…
+
+09:51:22 --> 09:51:37
+Ran Rubinstein: of what are the major trends among customer needs. Uh, we, we get tickets from you guys all the time, right? But it's, uh, it's, it's pure and far routine. Usually we just solve it. The last issue I think that was.
+
+09:51:37 --> 09:51:52
+Ran Rubinstein: I think we both, both teams were racing to fix the bug with the video display and the photos was happening at the same time. So better synchronization would be great as well. I mean, we should be synchronizing our Snapchat.
+
+09:51:47 --> 09:51:48
+Zachary Yankiver: Mmhm.
+
+09:51:52 --> 09:52:02
+Ran Rubinstein: That shouldn't happen. Maybe we can even have every support ticket that… we can set up a special address that goes to our support, but also send, uh…
+
+09:52:02 --> 09:52:17
+Ran Rubinstein: I'm paying to the support channel. I mean, since I have hundreds of tickets a month, I think that kind of, it shows visibility. Also, is it possible to get a webhook when the app is installed with the information that the app is installed by a customer?
+
+09:52:17 --> 09:52:19
+Zachary Yankiver: Um…
+
+09:52:19 --> 09:52:24
+Zachary Yankiver: What information? Just, like, the number of installs, or… or which…
+
+09:52:22 --> 09:52:29
+Ran Rubinstein: No, the fact that somebody installs app, right? Let's say our Shopify app. When somebody installs our Shopify app.
+
+09:52:26 --> 09:52:27
+Zachary Yankiver: Mm-hmm.
+
+09:52:29 --> 09:52:42
+Ran Rubinstein: Uh, we get a… we get a webhook that says, this customer, here's their email, here's their account ID on Shopify, here's their store ID on Shopify, have installed the Plannerly app.
+
+09:52:42 --> 09:52:56
+Ran Rubinstein: Uh, and then we can approach them and say, hey, do you need help onboarding? Do you need help, uh, working with this app? And we know we can connect them to our CRM, and those report tickets don't go through the general population queue. We know that they are.
+
+09:52:46 --> 09:52:47
+Zachary Yankiver: Mmm.
+
+09:52:56 --> 09:53:03
+Ran Rubinstein: And that type of analytics also helps us gauge how much we can invest in the integration.
+
+09:53:03 --> 09:53:04
+Zachary Yankiver: Yeah.
+
+09:53:03 --> 09:53:20
+Ran Rubinstein: Do you have something like that? I mean, this is your app, right? So it's not a primary app. It's not, I think if we were writing the app originally, we'd build it. You probably have a backend access and you can see all the, all the custom backend for the app. But since we're just taking it over.
+
+09:53:18 --> 09:53:19
+Zachary Yankiver: Mm-hmm.
+
+09:53:20 --> 09:53:24
+Ran Rubinstein: We don't have that data, right? So is there a way to get that data?
+
+09:53:22 --> 09:53:23
+Zachary Yankiver: Yeah. Okay.
+
+09:53:24 --> 09:53:32
+Zachary Yankiver: Yeah, we can definitely look into that. I don't… I don't know if, um, we have something that mature quite yet, but I think…
+
+09:53:32 --> 09:53:41
+Zachary Yankiver: Um, I'm kicking myself for not including my colleague Adam on this call, because I think those are, you know, things that I'd want him to…
+
+09:53:41 --> 09:53:42
+Zachary Yankiver: kind of.
+
+09:53:41 --> 09:53:46
+Ran Rubinstein: I can send you the recording, and we can have another meeting.
+
+09:53:42 --> 09:53:43
+Zachary Yankiver: Okay.
+
+09:53:45 --> 09:53:56
+Zachary Yankiver: Yeah, no, it's fine. I… and I'll… and I'll loop him in, and, you know, he… I think he's, like, Jonathan's counterpart in… at Contentful. I think you've spoke with Adam as well.
+
+09:53:55 --> 09:54:12
+Jonathan Wilhite: We… we have spoken with Adam, yes, and only… only once, and we actually have a follow-up coming up here in the next couple… we had a little bit of extended time. He was… obviously, there's been a lot of things happening at Contentful, so he's been working on a lot of things, and so, um, we can… I'll definitely…
+
+09:54:07 --> 09:54:08
+Zachary Yankiver: Yeah.
+
+09:54:12 --> 09:54:16
+Jonathan Wilhite: Add all the notes from this call, uh, during our next one.
+
+09:54:13 --> 09:54:19
+Zachary Yankiver: Yeah, I just… I just want to make sure that, you know, we're…
+
+09:54:19 --> 09:54:38
+Zachary Yankiver: we're stay… we're… we're following the right processes from a partnership perspective, if we're gonna hand over support, or if we're gonna hand over any of these kind of… this kind of data… data, or, like, webhook information, which I see the… yeah, and I… which I see the value, and I think it's very important, but I want to make sure we're having that conversation, and.
+
+09:54:30 --> 09:54:33
+Ran Rubinstein: Of course, the legal framework has to be in place, right?
+
+09:54:38 --> 09:54:49
+Zachary Yankiver: And, uh, before we go in and invest any resources on our side to, like, make sure that's available to you, I want to make sure that John and Adam can kind of.
+
+09:54:49 --> 09:54:54
+Zachary Yankiver: figure out what that looks like from a partnership perspective, but I think, like, in the meantime.
+
+09:54:54 --> 09:55:10
+Zachary Yankiver: Um, I could definitely try and pull together for you any, like, existing support items that are, like, big ticket and summarize that for you. Um, and then I can also… I, like, I'd love to give you the green light and say, like, this, like, these next.
+
+09:55:03 --> 09:55:04
+Ran Rubinstein: of that.
+
+09:55:10 --> 09:55:22
+Zachary Yankiver: level enhancements, like, go ahead and build on top of the existing app, and we'll go… we'll review and release those. I don't think there's any…
+
+09:55:20 --> 09:55:25
+Ran Rubinstein: So the way to do it is just sending a pull request to the repo, is that okay?
+
+09:55:23 --> 09:55:29
+Zachary Yankiver: Yep, yep, just send a pull request and whatever updates you want to.
+
+09:55:27 --> 09:55:29
+Ran Rubinstein: The Slack message of this.
+
+09:55:29 --> 09:55:46
+Zachary Yankiver: Yeah, yeah. And then whatever updates you'd want to the listing itself. If you wanna like, if there's additional features or additional requirements or new screenshots. If you wanna update the listing, just send that over as well, and and we'll make sure to make those edits. Also, there's like a change log.
+
+09:55:46 --> 09:55:56
+Zachary Yankiver: uh, like, a version history at the bottom of the listing, if you want to, like, add anything… any details related to the changes there. Um…
+
+09:55:56 --> 09:56:11
+Zachary Yankiver: And then, when we talk about, like, big vision, uh, next steps, and, like, what we're trying to do when it comes to, like, assets within Contentful, and how do we make the experience of assets, no matter if you're using.
+
+09:56:11 --> 09:56:27
+Zachary Yankiver: Cloudinary as a DAM integration or not. It should be, like, very intuitive, very easy and pleasant to use. You should know where your assets are. You should be able to have them, um, regulated and governed by your admins and knowing, you know.
+
+09:56:28 --> 09:56:43
+Zachary Yankiver: everything about those assets, and whether or not they need to be made available, or is it outdated, and we don't want to take this… this asset out of Cloudinary, because it's… it's not up-to-date, or it's no longer compliant, or whatever that might be.
+
+09:56:43 --> 09:57:02
+Zachary Yankiver: So I think there's this larger vision um that you seem to hit on a few, those few of those points that we're thinking about as well. Um But uh given all the big contentful news, it's just a matter of like we gotta just let the dust settle there before we can figure out what direction we want, we, we, we can go in.
+
+09:57:02 --> 09:57:17
+Zachary Yankiver: Um, but I think we're thinking the same thing, and we want to offer that right experience for our shared customers, so I think we gotta, like, stay on that path and keep thinking in that, uh, direction. It's just a matter of, like, when we can execute and how we execute.
+
+09:57:18 --> 09:57:22
+Ran Rubinstein: I mean, so…
+
+09:57:22 --> 09:57:30
+Ran Rubinstein: We'll work on our app. Any roadmap that you have that you can share on surfaces, the.
+
+09:57:30 --> 09:57:34
+Ran Rubinstein: We're happy to hear. We'll be happy to hear on, you know, on, on.
+
+09:57:34 --> 09:57:36
+Ran Rubinstein: Help you even test it.
+
+09:57:36 --> 09:57:47
+Ran Rubinstein: Uh, like, for development, because you need those new surfaces, you want to be wherever you want to be, and, you know, let's open this maybe to a monthly call, or a bi-monthly, or…
+
+09:57:47 --> 09:57:56
+Ran Rubinstein: Bi-monthly? Bi-monthly or semi-monthly? Bi-monthly, every three months, which we can send in from these things, I'll be really happy.
+
+09:57:55 --> 09:58:08
+Zachary Yankiver: Yeah, yeah, I think, uh, well, like I said, let me get my counterpart, Adam, involved. I think, like, between him and I, we can cover, um, and really make sure we're aligned with.
+
+09:58:08 --> 09:58:12
+Zachary Yankiver: Cloudinary, and we, you know, we can share…
+
+09:58:12 --> 09:58:16
+Zachary Yankiver: what direction we want to go in. I think that's all still, like I said.
+
+09:58:16 --> 09:58:26
+Zachary Yankiver: Being figured out given the the latest news, but I think in the short term we're on the we're on the same page here. I think making sure that.
+
+09:58:24 --> 09:58:32
+Ran Rubinstein: It's all about giving a better service and better experience to customers. That's our goal here. Yeah.
+
+09:58:28 --> 09:58:29
+Zachary Yankiver: Exactly.
+
+09:58:29 --> 09:58:31
+Zachary Yankiver: Exactly.
+
+09:58:32 --> 09:58:48
+Zachary Yankiver: Awesome. All right. Well, I know you have a hard stop, uh, but I think this is a good step forward. I'll, like I said, I'll take away, um, the support stuff, uh, for you and try and compile that. And then in our next follow up, let's, let's get Adam involved.
+
+09:58:33 --> 09:58:34
+Ran Rubinstein: Awesome.
+
+09:58:48 --> 09:58:58
+Zachary Yankiver: Um, and then we can kind of start thinking about next steps beyond just, like, these next enhancements to the existing app.
+
+09:58:56 --> 09:59:01
+Ran Rubinstein: Where are you based, Rex? Where are you based on?
+
+09:58:59 --> 09:59:01
+Zachary Yankiver: Denver.
+
+09:59:02 --> 09:59:06
+Ran Rubinstein: Denver. Oh, a bunch of people. Denver.
+
+09:59:02 --> 09:59:04
+Zachary Yankiver: Yet.
+
+09:59:04 --> 09:59:05
+Zachary Yankiver: Are you…
+
+09:59:06 --> 09:59:09
+Zachary Yankiver: Are you in Israel, in…
+
+09:59:08 --> 09:59:16
+Ran Rubinstein: I'm in Tel Aviv. I'm in Tel Aviv. Yeah. Jonathan, you're in Tel Aviv, right? Oh, Texas.
+
+09:59:10 --> 09:59:12
+Zachary Yankiver: In Tel Aviv? Nice.
+
+09:59:13 --> 09:59:16
+Jonathan Wilhite: I'm in Dallas. Yeah, I'm in Dallas.
+
+09:59:14 --> 09:59:15
+Zachary Yankiver: Okay.
+
+09:59:16 --> 09:59:17
+Jonathan Wilhite: So.
+
+09:59:17 --> 09:59:31
+Zachary Yankiver: Okay, so we're spread out, but I mean, we have our headquarters in Berlin, so I make sure to overlap with that time zone as much as possible, so I'm up quite early.
+
+09:59:29 --> 09:59:35
+Ran Rubinstein: I love Berlin. I'll be happy to meet you there.
+
+09:59:35 --> 09:59:39
+Ran Rubinstein: And so in terms of the marketplace theme.
+
+09:59:39 --> 09:59:48
+Ran Rubinstein: So you're in charge of maintaining all the apps or the infrastructure of the marketplace or both?
+
+09:59:48 --> 10:00:07
+Zachary Yankiver: Both. Yeah, I think it's a… the infrastructure is more, uh, shared, uh, amongst our Denver… our Denver resources, um, that, like, we maintain extensibility in the app framework and what we would need from, like, a web… if, like, there's net new webhook capabilities that we're… we would need to be able to offer.
+
+10:00:06 --> 10:00:07
+Ran Rubinstein: Yeah.
+
+10:00:07 --> 10:00:18
+Zachary Yankiver: Uh, but that would all live within the Denver office, so as those requirements come up, um, I could be your go-to, and then I can figure out how do we get those things resourced and…
+
+10:00:17 --> 10:00:32
+Ran Rubinstein: Amazing. Analytics are important to us. Again, without analytics, it's really hard for us to know what to invest in and how much. So that would be my first priority that is not customer facing. That's the one.
+
+10:00:26 --> 10:00:28
+Zachary Yankiver: Of course.
+
+10:00:32 --> 10:00:42
+Ran Rubinstein: Cool. So, we'll send a summary, try to meet, uh, in, like, a month. I'll, I'll set up time. I'll actually be in Toronto in a month, uh, at Shopify's event, but, uh, yeah.
+
+10:00:42 --> 10:00:48
+Ran Rubinstein: Uh, you guys, uh, going to Shopify.dev, or again, you have a Shopify app, right?
+
+10:00:42 --> 10:00:44
+Zachary Yankiver: Sounds good.
+
+10:00:48 --> 10:00:57
+Zachary Yankiver: We do, but I don't know. Maybe Adam will head out for that, but I'm not heading out for that event, no.
+
+10:00:48 --> 10:00:50
+Ran Rubinstein: Oh.
+
+10:00:56 --> 10:01:01
+Ran Rubinstein: Got it. It will be there. Okay. Thanks a lot. Bye bye.
+
+10:00:59 --> 10:01:00
+Zachary Yankiver: Alright.
+
+10:01:00 --> 10:01:03
+Zachary Yankiver: All right. Thank you so much. Have a good one.
