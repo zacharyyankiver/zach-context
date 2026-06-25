@@ -319,13 +319,13 @@
     },
     {
       "id": "A0031",
-      "title": "Own EXO design properties documentation page \u2014 coordinate with Sarah & Francisco",
+      "title": "Own EXO design properties documentation page — coordinate with Sarah & Francisco",
       "status": "in_progress",
       "owner": "Zachary Yankiver",
       "project": "applied-ai-solutions",
       "priority": "high",
       "source": "/Users/zachary.yankiver/personal-context/projects/applied-ai-solutions/summaries/meetings/2026-06-23-ben-1-1.md",
-      "notes": "Hannah (tech writer) requested. Page should cover: design tokens (reference DTCG, list types) + manual values. Sarah Francisco owns EXO side context. ASAP but not hard-blocking DPP; becomes critical before scaled preview release when white-glove support is removed. May need development support \u2014 get on board. Ping Hannah to kick off.",
+      "notes": "Hannah (tech writer) requested. Page should cover: design tokens (reference DTCG, list types) + manual values. Sarah Francisco owns EXO side context. ASAP but not hard-blocking DPP; becomes critical before scaled preview release when white-glove support is removed. May need development support — get on board. Ping Hannah to kick off.",
       "created_at": "2026-06-23",
       "updated_at": "2026-06-23",
       "category": "EXO"
@@ -398,14 +398,14 @@
     {
       "id": "A0032",
       "title": "Meet Suki (new experience gen PM) and understand her priorities and how Agent Platform capacity will be allocated",
-      "status": "in_progress",
+      "status": "done",
       "owner": "Zachary Yankiver",
       "project": "applied-ai-solutions",
       "priority": "medium",
       "source": "/Users/zachary.yankiver/personal-context/projects/applied-ai-solutions/summaries/meetings/2026-06-23-ben-1-1.md",
       "notes": "1:1 with Suki Thursday morning. She is taking over experience generation agent from Steven. Steven focuses on platform; both pull from same 5-engineer pool. Important for understanding Design System Import M2 Agent Platform dependencies.",
       "created_at": "2026-06-23",
-      "updated_at": "2026-06-23",
+      "updated_at": "2026-06-25",
       "category": "Design System Import"
     },
     {
