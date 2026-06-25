@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "next_id": 41,
+  "next_id": 42,
   "items": [
     {
       "id": "A0002",
@@ -319,13 +319,13 @@
     },
     {
       "id": "A0031",
-      "title": "Own EXO design properties documentation page — coordinate with Sarah & Francisco",
+      "title": "Own EXO design properties documentation page \u2014 coordinate with Sarah & Francisco",
       "status": "in_progress",
       "owner": "Zachary Yankiver",
       "project": "applied-ai-solutions",
       "priority": "high",
       "source": "/Users/zachary.yankiver/personal-context/projects/applied-ai-solutions/summaries/meetings/2026-06-23-ben-1-1.md",
-      "notes": "Hannah (tech writer) requested. Page should cover: design tokens (reference DTCG, list types) + manual values. Sarah Francisco owns EXO side context. ASAP but not hard-blocking DPP; becomes critical before scaled preview release when white-glove support is removed. May need development support — get on board. Ping Hannah to kick off.",
+      "notes": "Hannah (tech writer) requested. Page should cover: design tokens (reference DTCG, list types) + manual values. Sarah Francisco owns EXO side context. ASAP but not hard-blocking DPP; becomes critical before scaled preview release when white-glove support is removed. May need development support \u2014 get on board. Ping Hannah to kick off.",
       "created_at": "2026-06-23",
       "updated_at": "2026-06-23",
       "category": "EXO"
@@ -446,6 +446,19 @@
       "notes": "Once Nika/Merkle provide credentials and API details, confirm Contentful can retrieve Adobe assets and represent them in the expected connector workflow.",
       "created_at": "2026-06-24",
       "updated_at": "2026-06-24"
+    },
+    {
+      "id": "A0041",
+      "title": "Review IKEA App Governance Manager",
+      "status": "todo",
+      "owner": "Zachary Yankiver",
+      "project": "marketplace-integrations",
+      "category": "Partner Apps",
+      "priority": "medium",
+      "source": "/Users/zachary.yankiver/Documents/AI Enablement/ecosystem-os/projects/marketplace-integrations/summaries/meetings/2026-05-19-ikea-app-governance-manager.md",
+      "notes": "",
+      "created_at": "2026-06-25",
+      "updated_at": "2026-06-25"
     }
   ]
 }

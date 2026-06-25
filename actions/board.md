@@ -22,12 +22,13 @@
 | <strong>A0038</strong> Create and prioritize an Adobe DAM Marketplace connector proposal<br><small>DAM Integration</small><br><small>high priority</small><br><small>Ralph Lauren/Merkle request is tied to a contractual connector obligation. Include exact requirements from Nika once available and route through upcoming app proposal/prioritization flow.</small><br><small><a href="/Users/zachary.yankiver/personal-context/projects/marketplace-integrations/summaries/meetings/2026-06-24-adobe-dam-ralph-lauren.md">2026-06-24-adobe-dam-ralph-lauren.md</a></small> |  |  |  |  |
 | <strong>A0039</strong> Check public Marketplace implications for an Adobe DAM connector<br><small>DAM Integration</small><br><small>medium priority</small><br><small>Confirm whether partner, legal, product, or acquisition-related constraints affect publishing an Adobe Asset Manager connector publicly versus keeping it private/customer-specific.</small><br><small><a href="/Users/zachary.yankiver/personal-context/projects/marketplace-integrations/summaries/meetings/2026-06-24-adobe-dam-ralph-lauren.md">2026-06-24-adobe-dam-ralph-lauren.md</a></small> |  |  |  |  |
 | <strong>A0040</strong> Validate Adobe Asset Manager API access and asset flow into Contentful<br><small>DAM Integration</small><br><small>high priority</small><br><small>Once Nika/Merkle provide credentials and API details, confirm Contentful can retrieve Adobe assets and represent them in the expected connector workflow.</small><br><small><a href="/Users/zachary.yankiver/personal-context/projects/marketplace-integrations/summaries/meetings/2026-06-24-adobe-dam-ralph-lauren.md">2026-06-24-adobe-dam-ralph-lauren.md</a></small> |  |  |  |  |
+| <strong>A0041</strong> Review IKEA App Governance Manager<br><small>Partner Apps</small><br><small>medium priority</small><br><small><a href="/Users/zachary.yankiver/Documents/AI Enablement/ecosystem-os/projects/marketplace-integrations/summaries/meetings/2026-05-19-ikea-app-governance-manager.md">2026-05-19-ikea-app-governance-manager.md</a></small> |  |  |  |  |
 
 ## Status Flow
 
 ```mermaid
 flowchart LR
-  todo["To Do: 18"]
+  todo["To Do: 19"]
   in_progress["In Progress: 4"]
   on_hold["On Hold: 0"]
   done["Done: 8"]
@@ -69,6 +70,7 @@ flowchart LR
 | A0038 | DAM Integration | high | marketplace-integrations | Create and prioritize an Adobe DAM Marketplace connector proposal - Ralph Lauren/Merkle request is tied to a contractual connector obligation. Include exact requirements from Nika once available and route through upcoming app proposal/prioritization flow. | [2026-06-24-adobe-dam-ralph-lauren.md](/Users/zachary.yankiver/personal-context/projects/marketplace-integrations/summaries/meetings/2026-06-24-adobe-dam-ralph-lauren.md) |
 | A0039 | DAM Integration | medium | marketplace-integrations | Check public Marketplace implications for an Adobe DAM connector - Confirm whether partner, legal, product, or acquisition-related constraints affect publishing an Adobe Asset Manager connector publicly versus keeping it private/customer-specific. | [2026-06-24-adobe-dam-ralph-lauren.md](/Users/zachary.yankiver/personal-context/projects/marketplace-integrations/summaries/meetings/2026-06-24-adobe-dam-ralph-lauren.md) |
 | A0040 | DAM Integration | high | marketplace-integrations | Validate Adobe Asset Manager API access and asset flow into Contentful - Once Nika/Merkle provide credentials and API details, confirm Contentful can retrieve Adobe assets and represent them in the expected connector workflow. | [2026-06-24-adobe-dam-ralph-lauren.md](/Users/zachary.yankiver/personal-context/projects/marketplace-integrations/summaries/meetings/2026-06-24-adobe-dam-ralph-lauren.md) |
+| A0041 | Partner Apps | medium | marketplace-integrations | Review IKEA App Governance Manager | [2026-05-19-ikea-app-governance-manager.md](/Users/zachary.yankiver/Documents/AI Enablement/ecosystem-os/projects/marketplace-integrations/summaries/meetings/2026-05-19-ikea-app-governance-manager.md) |
 
 ## In Progress
 

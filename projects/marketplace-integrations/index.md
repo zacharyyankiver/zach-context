@@ -6,6 +6,7 @@ Tracking partner-facing work for Contentful Marketplace integrations — partner
 
 ## Key Sources
 
+- [IKEA App Governance Manager — Inbound Request](summaries/meetings/2026-05-19-ikea-app-governance-manager.md) — IKEA built a custom App Governance Manager and wants to collaborate with Contentful to enhance and Marketplace-list it. App DMed to Zach 2026-05-29; pending review.
 - [Cloudinary Partner Call — June 24 2026](summaries/meetings/2026-06-24-cloudinary-partner-call.md) — Short-term app enhancements, support routing, install analytics, and longer-term DAM integration vision.
 - [Adobe DAM / Ralph Lauren Connector Request](summaries/meetings/2026-06-24-adobe-dam-ralph-lauren.md) — Contractual Ralph Lauren / Merkle request for an Adobe Asset Manager Marketplace connector, similar to Cloudinary/Bynder, with Product asked to help build or prioritize.
 
@@ -38,3 +39,4 @@ Tracking partner-facing work for Contentful Marketplace integrations — partner
 |---------|---------|--------|
 | Cloudinary | Ran Rubinstein (Ecosystem), Jonathan Wilhite (Tech Partnerships), Daniel Cohen (Architect) | Active — follow-up scheduled ~July 2026 |
 | Adobe / Merkle | Nika Karliuchenko coordinating; Merkle expected to provide Adobe Asset Manager access | Active request — Ralph Lauren contractual connector obligation |
+| IKEA | Farschid Eshaghmohammadi (CSM) surfaced; app DMed to Zach | Pending — Zach needs to review app and respond |
