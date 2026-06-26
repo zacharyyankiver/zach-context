@@ -411,7 +411,7 @@
     {
       "id": "A0038",
       "title": "Create and prioritize an Adobe DAM Marketplace connector proposal",
-      "status": "todo",
+      "status": "in_progress",
       "owner": "Zachary Yankiver",
       "project": "marketplace-integrations",
       "category": "DAM Integration",
@@ -419,7 +419,7 @@
       "source": "/Users/zachary.yankiver/personal-context/projects/marketplace-integrations/summaries/meetings/2026-06-24-adobe-dam-ralph-lauren.md",
       "notes": "Ralph Lauren/Merkle request is tied to a contractual connector obligation. Include exact requirements from Nika once available and route through upcoming app proposal/prioritization flow.",
       "created_at": "2026-06-24",
-      "updated_at": "2026-06-24"
+      "updated_at": "2026-06-26"
     },
     {
       "id": "A0039",
