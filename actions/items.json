@@ -235,8 +235,9 @@
       "source": "/Users/zachary.yankiver/personal-context/projects/applied-ai-solutions/summaries/meetings/2026-06-23-figma-integration-denise.md",
       "notes": "Denise meeting with Adam tomorrow (2026-06-24). After that, one-pager goes to Carl.",
       "created_at": "2026-06-23",
-      "updated_at": "2026-06-23",
-      "category": "Figma Integration"
+      "updated_at": "2026-06-26",
+      "category": "Figma Integration",
+      "archived_at": "2026-06-26"
     },
     {
       "id": "A0025",
