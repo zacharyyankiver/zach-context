@@ -385,14 +385,14 @@
     {
       "id": "A0037",
       "title": "Review and release short-term enhancement PRs from Cloudinary as they arrive",
-      "status": "todo",
+      "status": "wont_do",
       "owner": "Zachary Yankiver",
       "project": "marketplace-integrations",
       "priority": "low",
       "source": "/Users/zachary.yankiver/personal-context/projects/marketplace-integrations/summaries/meetings/2026-06-24-cloudinary-partner-call.md",
       "notes": "Cloudinary will submit PRs for: lightweight asset picker, multi-account support, video camera UX improvements. Zach to review + release. Also accept listing copy/screenshot/changelog updates.",
       "created_at": "2026-06-24",
-      "updated_at": "2026-06-24",
+      "updated_at": "2026-06-26",
       "category": "Cloudinary"
     },
     {
