@@ -3,6 +3,7 @@
 ## Projects
 
 - [Applied AI Solutions](../projects/applied-ai-solutions/index.md)
+- [Assets](../projects/assets/index.md)
 - [Marketplace Integrations](../projects/marketplace-integrations/index.md)
 
 ## Key Sources
@@ -39,3 +40,4 @@
 - [IKEA App Governance Manager](../projects/marketplace-integrations/summaries/meetings/2026-05-19-ikea-app-governance-manager.md) - IKEA custom-built App Governance Manager, inbound collaboration request to enhance and list on Marketplace. App DMed to Zach 2026-05-29; pending review.
 - [Cloudinary Partner Call — June 24 2026](../projects/marketplace-integrations/summaries/meetings/2026-06-24-cloudinary-partner-call.md) - Short-term app enhancements (lightweight picker, multi-account, video UX), support routing, install analytics/webhook request, and longer-term DAM integration vision (back-references, field type expansion, bulk migration).
 - [Adobe DAM / Ralph Lauren Connector Request](../projects/marketplace-integrations/summaries/meetings/2026-06-24-adobe-dam-ralph-lauren.md) - Contractual Ralph Lauren / Merkle request for an Adobe Asset Manager Marketplace connector similar to Cloudinary/Bynder, with open questions around timeline, Adobe API access, and public Marketplace implications.
+- [Assets BRD Alignment — June 26 2026](../projects/assets/summaries/meetings/2026-06-26-assets-brd-alignment.md) - Assets BRD status, DAM strategic positioning (build/white-label/third-party), Bynder integration path, video punt decision, federated search aspiration, References BRD and Mobile BRD cross-dependencies.
