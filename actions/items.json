@@ -359,7 +359,7 @@
     {
       "id": "A0035",
       "title": "Fix Get Support link on Cloudinary Marketplace listing to point to Cloudinary support",
-      "status": "done",
+      "status": "todo",
       "owner": "Zachary Yankiver",
       "project": "marketplace-integrations",
       "priority": "medium",
