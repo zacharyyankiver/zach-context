@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "next_id": 43,
+  "next_id": 46,
   "items": [
     {
       "id": "A0002",
@@ -530,6 +530,45 @@
       "priority": "high",
       "due": null,
       "notes": "Current expectation is to proceed on proposed path; verify once PRAQ is submitted"
+    },
+    {
+      "id": "A0043",
+      "title": "Add composite/template component work to opportunity pipeline for resource assignment",
+      "status": "todo",
+      "owner": "Zachary Yankiver",
+      "project": "applied-ai-solutions",
+      "priority": "high",
+      "source": "/Users/zachary.yankiver/personal-context/projects/applied-ai-solutions/summaries/meetings/2026-06-29-exo-upgrade-dsi-dependency.md",
+      "notes": "ExO upgrade/migration use case requires template-level coded components, not just atomic DSI components. Christian and Konstantin confirmed near-blocking severity for migration.",
+      "created_at": "2026-06-29",
+      "updated_at": "2026-06-29",
+      "category": "DSI"
+    },
+    {
+      "id": "A0044",
+      "title": "Schedule follow-up call with Mitch + Tyler Collins + Christian Bieneck + Konstantin Shtondenko on DSI composite component gap",
+      "status": "todo",
+      "owner": "Zachary Yankiver",
+      "project": "applied-ai-solutions",
+      "priority": "high",
+      "source": "/Users/zachary.yankiver/personal-context/projects/applied-ai-solutions/summaries/meetings/2026-06-29-exo-upgrade-dsi-dependency.md",
+      "notes": "Mitch was on PTO for initial call. Both he and Tyler Collins need to hear the urgency and start thinking through solution architecture for dual-repo composite inference.",
+      "created_at": "2026-06-29",
+      "updated_at": "2026-06-29",
+      "category": "DSI"
+    },
+    {
+      "id": "A0045",
+      "title": "Loop Tyler Collins in on DSI composite/template component architecture problem",
+      "status": "todo",
+      "owner": "Zachary Yankiver",
+      "project": "applied-ai-solutions",
+      "priority": "high",
+      "source": "/Users/zachary.yankiver/personal-context/projects/applied-ai-solutions/summaries/meetings/2026-06-29-exo-upgrade-dsi-dependency.md",
+      "notes": "Staff engineer needs to begin thinking through how to extend the DSI pipeline to accept both design system repo path and front-end repo path for top-down composite inference.",
+      "created_at": "2026-06-29",
+      "updated_at": "2026-06-29",
+      "category": "DSI"
     }
   ]
 }

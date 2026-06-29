@@ -68,3 +68,7 @@
 ## DSI Legal Review for M2 Scope - 2026-06-29
 
 - [DSI Legal Review for M2 Scope](summaries/meetings/2026-06-29-dsi-legal-review-m2.md) - Legal review of five DSI M2 data-handling scopes with Colin Hinds and Matthew Fischer: LLM usage of customer source code (✅ service provision), 1-hr TTL short-term storage (✅), hashed long-term storage (⚠️ pseudonymization risk — needs algorithm review), agent output retention (✅ if customer-visible), CLI telemetry (✅ service data), per-customer prompt refinement (✅ AI ToS carve-out), PRAQ required for M2.
+
+## ExO Upgrade DSI Dependency - 2026-06-29
+
+- [ExO Upgrade DSI Dependency](summaries/meetings/2026-06-29-exo-upgrade-dsi-dependency.md) - Critical gap: DSI produces atomic design system components, but ExO upgrade/migration needs template-level coded components (hero banners, page templates, JS-driven layouts). Atomic-only approach is near-blocking for migration use cases. Proposed fix: extend DSI pipeline to accept both design system repo path + front-end repo path for top-down composite inference. Even local CLI-only version would unblock. Zach to add to opportunity pipeline, loop in Tyler Collins and Mitch.
