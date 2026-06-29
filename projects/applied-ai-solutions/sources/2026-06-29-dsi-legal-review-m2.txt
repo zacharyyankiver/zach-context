@@ -1,0 +1,851 @@
+09:31:02 --> 09:31:03
+Michael Pineiro: Hmm.
+
+09:31:03 --> 09:31:07
+Zachary Yankiver: I feel like everyone I speak to that had the same thing is gonna just be…
+
+09:31:07 --> 09:31:12
+Zachary Yankiver: I said they've dealt with it for like a month after the fact, so.
+
+09:31:10 --> 09:31:12
+Michael Pineiro: Yeah. Okay.
+
+09:31:14 --> 09:31:20
+Zachary Yankiver: I spoke to Tyler and Lisa. They're both, or sorry, right, Tyler?
+
+09:31:20 --> 09:31:28
+Zachary Yankiver: Or Colin. That's funny. There's Colin. Lisa might join. Tyler is going to join other Tyler, too.
+
+09:31:28 --> 09:31:32
+Zachary Yankiver: He just got off a call with me, so… um…
+
+09:31:33 --> 09:31:39
+Zachary Yankiver: We'll give everyone another minute, and then we can jump right in.
+
+09:31:39 --> 09:31:42
+Zachary Yankiver: Colin, Matthew, thank you for joining.
+
+09:31:42 --> 09:31:44
+Matthew Fischer: Right, Chris?
+
+09:31:44 --> 09:31:45
+Colin Hinds: Uh-huh.
+
+09:31:47 --> 09:31:48
+Zachary Yankiver: All right.
+
+09:31:50 --> 09:31:54
+Zachary Yankiver: You know what? We only have 30 minutes, and we've got…
+
+09:31:54 --> 09:32:09
+Zachary Yankiver: the… the key folks on the call, so I'm gonna hand this over to Michael Pinero. He's our… our tech opportunity lead for the design system import. Colin, I know you've been heavily involved with, like.
+
+09:32:09 --> 09:32:26
+Zachary Yankiver: legal as it pertains to, uh, EXO as well as AI capabilities, so the team wanted to get you all on this call to talk about what we plan to do for our next phase of our design system import. A little bit of background on this, um.
+
+09:32:26 --> 09:32:41
+Zachary Yankiver: the design system import allows EXO users to be able to take their design system where it lives in GitHub, and then take all those components and bring them into.
+
+09:32:41 --> 09:32:56
+Zachary Yankiver: XO in a format that we can then bring them to the presentation layer for them, so they don't have to go and manually create all these components themselves. So, in its current state, with, like, the M1 delivery.
+
+09:32:56 --> 09:33:13
+Zachary Yankiver: we're able to access that via, um, you know, getting that, uh, their components locally, um, and deterministically, we could convert them into JSON that can be read by EXO, and then we use some AI to be able to.
+
+09:33:13 --> 09:33:15
+Zachary Yankiver: Um…
+
+09:33:15 --> 09:33:30
+Zachary Yankiver: decide what content types belong with each component. Um, our future state, however, is we want to be able to leverage a GitHub app, one, to be able to access that, but also, we want to be able to map.
+
+09:33:30 --> 09:33:46
+Zachary Yankiver: a component with design tokens, right now that also has to be done manually, and I might be getting too far in the weeds here, um, but in order to do that, we really need to understand what the front-end code looks like. Um, so I'll let Michael kind of jump in.
+
+09:33:46 --> 09:34:02
+Zachary Yankiver: And give you a little bit more detail on what we need to access from our customers in order to do that, and then we can kind of open up the discussion from there to what the legal concerns might be, um, and a few of the, um.
+
+09:34:02 --> 09:34:06
+Zachary Yankiver: Items that the team has brought up via, um…
+
+09:34:06 --> 09:34:10
+Zachary Yankiver: legal support tickets.
+
+09:34:10 --> 09:34:11
+Michael Pineiro: Yep.
+
+09:34:11 --> 09:34:27
+Michael Pineiro: Yeah, thank you, Zach. As he kind of highlighted, the thing that we are currently designing is a way to take the customer source code, and right now, through a CLI tool, we run it through their own.
+
+09:34:27 --> 09:34:43
+Michael Pineiro: um, LLM steps in order to do some, uh, mapping and transformations. Um, and the long-term goal for this is to move this onto the platform, where we have, uh, Agentic Steps working in Contentful to do this automatically.
+
+09:34:40 --> 09:34:42
+Colin Hinds: Okay.
+
+09:34:43 --> 09:34:48
+Michael Pineiro: So, I actually have a rapid document here, um…
+
+09:34:48 --> 09:34:58
+Michael Pineiro: Which let me, copy and paste that link into the chat. And, I'll also share my screen here so we can kind of go through it together a little bit.
+
+09:34:58 --> 09:35:00
+Michael Pineiro: Um…
+
+09:35:00 --> 09:35:03
+Michael Pineiro: This document is…
+
+09:35:03 --> 09:35:18
+Michael Pineiro: heavily influenced by another document that I think, um, a couple of you were, uh, giving input on, um, regarding the AI agent evaluation platform. So this is, um.
+
+09:35:19 --> 09:35:23
+Michael Pineiro: basically proposing, um…
+
+09:35:23 --> 09:35:30
+Michael Pineiro: five different levels of scope of what access we are, uh…
+
+09:35:30 --> 09:35:38
+Michael Pineiro: We have to the data in each LLM step, and I wanted to kind of go through each of these to.
+
+09:35:39 --> 09:35:43
+Michael Pineiro: To clarify what we…
+
+09:35:44 --> 09:35:50
+Michael Pineiro: are and are not supposed to be or allowed to be doing. So can everyone see my screen?
+
+09:35:51 --> 09:35:52
+Colin Hinds: Yeah. Okay.
+
+09:35:51 --> 09:35:53
+Zachary Yankiver: Yep.
+
+09:35:52 --> 09:35:54
+Michael Pineiro: Okay.
+
+09:35:54 --> 09:35:57
+Michael Pineiro: Cool. So, um…
+
+09:35:57 --> 09:36:09
+Michael Pineiro: yeah, this is… right here, this is very similar to the other one, uh, the other document, which is linked here. Um, or sorry, this is… yeah, this is the other document that was linked, so, um…
+
+09:36:09 --> 09:36:11
+Michael Pineiro: Um…
+
+09:36:11 --> 09:36:12
+Michael Pineiro: We…
+
+09:36:13 --> 09:36:26
+Michael Pineiro: keep here the difference between what we can do in terms of product improvements and service provisions, and we aim to do only having service provisioning.
+
+09:36:26 --> 09:36:27
+Michael Pineiro: The.
+
+09:36:27 --> 09:36:33
+Michael Pineiro: relevant scopes in this. And so, our first, uh…
+
+09:36:33 --> 09:36:41
+Michael Pineiro: Implementation or scope would be, um, ensuring that we're able to pass this customer-provided information.
+
+09:36:41 --> 09:36:49
+Michael Pineiro: to an LLM at all, um, not storing any of it or, um, um.
+
+09:36:50 --> 09:37:05
+Michael Pineiro: Doing any sort of, uh, evaluation on, uh, how the, the prompt is doing or anything, but literally just the ability to send this to OpenAI via Agents API. Um, and this kept, uh, this top line is really kind of the main one, which is.
+
+09:37:05 --> 09:37:07
+Michael Pineiro: Um…
+
+09:37:07 --> 09:37:15
+Michael Pineiro: integrating with our AI platform on Contentful using the customer code. I assume that based on, um…
+
+09:37:15 --> 09:37:22
+Michael Pineiro: the way that other agents are working on Contentful, that this is…
+
+09:37:22 --> 09:37:32
+Michael Pineiro: pretty, uh… that this is acceptable, but I just wanted to add this base case as kind of the initial scope of, like, what we would need to operationally.
+
+09:37:32 --> 09:37:39
+Michael Pineiro: Um, continue. And then this also had some of the stuff from the, uh, eval RFC.
+
+09:37:39 --> 09:37:41
+Michael Pineiro: Um, which…
+
+09:37:41 --> 09:37:44
+Michael Pineiro: Um, I was talking about earlier, which, uh…
+
+09:37:44 --> 09:37:51
+Michael Pineiro: would basically just be operational monitoring of the LLM itself.
+
+09:37:51 --> 09:37:58
+Michael Pineiro: Um, without, uh, actually storing any customer content, building evaluation sets.
+
+09:37:58 --> 09:37:59
+Michael Pineiro: Um…
+
+09:37:59 --> 09:38:06
+Michael Pineiro: creating any sort of product improvements, or cross-customer analysis, or anything like that. So this is the very base case.
+
+09:38:06 --> 09:38:11
+Michael Pineiro: And then, uh, I'll quickly go over, kind of, the scopes for, um…
+
+09:38:11 --> 09:38:19
+Michael Pineiro: uh, expanding the case. Um, so in our design, we noticed that we…
+
+09:38:19 --> 09:38:24
+Michael Pineiro: We'll likely need to, uh, store…
+
+09:38:24 --> 09:38:35
+Michael Pineiro: the input from the customer for a very short time during the running of the operation through multiple LLM steps, um, simply as an operational, um.
+
+09:38:36 --> 09:38:45
+Michael Pineiro: a operational step to, um, be able to keep the context, uh, for a long period of time. Um, and so…
+
+09:38:45 --> 09:39:02
+Michael Pineiro: Uh, one of the things that, um, we are looking at for this is, um, having a short time to live on that data, and then doing immediate cleanup after the operation is over. I have a little risk assessment table at the bottom for each of these scopes that we can kind of.
+
+09:39:02 --> 09:39:10
+Michael Pineiro: Go over. Um, third one, um, would be long-term storage of customer-provided source code, but it's hashed.
+
+09:39:10 --> 09:39:13
+Michael Pineiro: Um, meaning that it would be…
+
+09:39:13 --> 09:39:26
+Michael Pineiro: mathematically and physically impossible for us to reverse the information that we have in order to figure out what the original input is. It's basically gibberish, but it would… we'd be able to take.
+
+09:39:26 --> 09:39:37
+Michael Pineiro: what a customer gives us on one run, and compare it to what a customer gives us on a second run, and tell us if they're identical. And that's all it can tell us, is if they're identical. It can't tell us what is within those.
+
+09:39:37 --> 09:39:48
+Michael Pineiro: Um, and that would, uh, basically allow us to… that would be a nice operational step, um, in order to optimize some of the, uh…
+
+09:39:48 --> 09:40:01
+Michael Pineiro: some of the runs here. So again, this isn't actually collecting the content itself, um, building any datasets, or doing any product improvements, but it is long-term storage of technically customer-provided source code.
+
+09:40:01 --> 09:40:05
+Michael Pineiro: But in a completely unreadable form.
+
+09:40:04 --> 09:40:11
+Colin Hinds: So by long term in that context, you just mean longer than we need to provide the service to the customer, right?
+
+09:40:11 --> 09:40:14
+Colin Hinds: Or does it have some specific? Okay.
+
+09:40:11 --> 09:40:13
+Michael Pineiro: Yes.
+
+09:40:13 --> 09:40:27
+Michael Pineiro: Yeah, exactly. And this can be, this can still have a time to live. It's not essential that this lives forever. It can be like a week or 30 days or something. Um, but this would be longer than, yeah, the time it takes for the operation to run.
+
+09:40:27 --> 09:40:28
+Colin Hinds: Right, okay.
+
+09:40:27 --> 09:40:30
+Matthew Fischer: And this is just source code?
+
+09:40:31 --> 09:40:45
+Michael Pineiro: Um, this would be, yeah, so the customer provided source code, this would be the hashed version of that. So it would be, um, basically mathematically, uh, scrambled and compressed in a way that you can't recover the original information. Okay.
+
+09:40:52 --> 09:40:54
+Michael Pineiro: Okay. Um…
+
+09:40:55 --> 09:41:09
+Michael Pineiro: Uh, yeah, the next phase that I wanted to go over would be, uh, storage of agent output. So this… the agent is going to have information on the customer input. And, um…
+
+09:41:09 --> 09:41:19
+Michael Pineiro: We may want to store the agent output at least longer than the operation, maybe, again, for, like, a week or 30 days.
+
+09:41:19 --> 09:41:24
+Michael Pineiro: Um, in order to allow the customer to, uh…
+
+09:41:24 --> 09:41:34
+Michael Pineiro: basically ask us for what the LLM did on the inside, and us to be able to provide what the LLM said. Otherwise, if we, um…
+
+09:41:34 --> 09:41:45
+Michael Pineiro: didn't persist this information, um, then the agent output would, uh, would be lost, and we wouldn't be able to tell them what the agent did during any given step.
+
+09:41:45 --> 09:41:48
+Michael Pineiro: So, this is, um…
+
+09:41:48 --> 09:41:54
+Michael Pineiro: Yeah, this is, again, not really for building datasets, not for…
+
+09:41:54 --> 09:41:59
+Michael Pineiro: cross-customer analysis or product improvement. This is just, uh, um…
+
+09:41:59 --> 09:42:05
+Michael Pineiro: Storing the data for a little bit longer than the run of the operation.
+
+09:42:05 --> 09:42:21
+Michael Pineiro: And this last phase here is not really AI related, but does relate to our tooling. And so right now we have CLI tooling that I mentioned earlier that doesn't run on Contentful at all. It all runs locally on the customer's computer.
+
+09:42:21 --> 09:42:30
+Michael Pineiro: And then later, they upload it to Contentful. But in that is agent steps that they use their own model and LLM for.
+
+09:42:30 --> 09:42:46
+Michael Pineiro: Um, and this is not asking for the LLM output or any LLM information, but rather to gather data on how the user is using the CLI tooling, um, such as at what step, whether they accept or reject output.
+
+09:42:46 --> 09:42:53
+Michael Pineiro: Um, and just other operational choices in the tooling as to how they're using it.
+
+09:42:53 --> 09:42:55
+Michael Pineiro: Um, this…
+
+09:42:56 --> 09:43:07
+Michael Pineiro: To me, uh, can either be opt-in or opt-out, seeking legal guidance on, um, what is acceptable here, um, for being able to do this.
+
+09:43:08 --> 09:43:13
+Colin Hinds: I mean, that sounds like the least controversial part of this, probably, and um…
+
+09:43:13 --> 09:43:18
+Colin Hinds: I don't know exactly what data is involved, but it seems like just the type of data that we would normally.
+
+09:43:18 --> 09:43:22
+Colin Hinds: You know, be able to use for.
+
+09:43:22 --> 09:43:27
+Colin Hinds: for product improvement purposes and for our other own purposes and so on.
+
+09:43:27 --> 09:43:29
+Colin Hinds: We call that service data.
+
+09:43:30 --> 09:43:38
+Colin Hinds: So yeah, normally that wouldn't have, like, an opt-in or opt-out, unless there's something specific about this product that I'm missing. That's the kind of data that we.
+
+09:43:38 --> 09:43:40
+Colin Hinds: you know, consider ourselves…
+
+09:43:40 --> 09:43:44
+Colin Hinds: to be able to use for our own purposes.
+
+09:43:42 --> 09:43:44
+Michael Pineiro: Mm-hmm.
+
+09:43:43 --> 09:43:54
+Matthew Fischer: Can I ask a quick, maybe stupid question? When you talk about telemetry data, so that's you view agent output as telemetry data?
+
+09:43:55 --> 09:44:07
+Michael Pineiro: No, this would not… this wouldn't be agent output, but it would be, um, like, an agent output something, and a user gets to accept or reject it, and then we would be able to say, hey, based on this prompt.
+
+09:44:00 --> 09:44:02
+Matthew Fischer: Just…
+
+09:44:07 --> 09:44:15
+Michael Pineiro: that we provided for the LLM, that a customer rejected it, and that would give us signals on whether the prompt was good or bad.
+
+09:44:14 --> 09:44:18
+Matthew Fischer: Okay, just whether or not they rejected it. Okay.
+
+09:44:16 --> 09:44:18
+Michael Pineiro: Mm-hmm, yeah.
+
+09:44:19 --> 09:44:23
+Michael Pineiro: Um, would this change the scope if we did have, um…
+
+09:44:24 --> 09:44:27
+Michael Pineiro: If we did include, um…
+
+09:44:27 --> 09:44:37
+Michael Pineiro: information on specifically what was rejected or accepted within a prompt that would provide a little bit, like, more context on the agent output? Would that be, um…
+
+09:44:37 --> 09:44:39
+Michael Pineiro: More controversial.
+
+09:44:41 --> 09:44:44
+Matthew Fischer: But then we're moving beyond service data at that point.
+
+09:44:44 --> 09:44:45
+Michael Pineiro: Okay.
+
+09:44:45 --> 09:44:48
+Matthew Fischer: So but I mean, we'll.
+
+09:44:48 --> 09:44:51
+Matthew Fischer: I think we'd have to dig in a bit. I mean, it's still…
+
+09:44:52 --> 09:44:58
+Matthew Fischer: could be providing the service depending on, you know, how it's being presented to them and for what purpose.
+
+09:44:59 --> 09:45:06
+Michael Pineiro: Yeah, yeah, and one of the things that we wanted to kind of discuss with you guys, but I didn't actually document here, was, um…
+
+09:45:07 --> 09:45:12
+Michael Pineiro: A way that we can get insights as to…
+
+09:45:12 --> 09:45:15
+Michael Pineiro: how our LLM is performing.
+
+09:45:15 --> 09:45:18
+Michael Pineiro: So we can, um…
+
+09:45:19 --> 09:45:29
+Michael Pineiro: make adjustments to our prompt based on what is happening without breaching any violation of agent output itself.
+
+09:45:29 --> 09:45:34
+Michael Pineiro: So, one of the things we were talking about is, um…
+
+09:45:35 --> 09:45:42
+Michael Pineiro: say the LLM does something bad and a user rejects it, um, then…
+
+09:45:42 --> 09:45:47
+Michael Pineiro: Maybe anonymizing that so we can generalize it into a, uh…
+
+09:45:47 --> 09:45:56
+Michael Pineiro: Not exactly the data that was, uh, specifically rejected, but maybe we have some sort of logic that can rationalize, um…
+
+09:45:57 --> 09:45:58
+Michael Pineiro: that…
+
+09:45:59 --> 09:46:06
+Michael Pineiro: this may have been rejected for X, Y, or Z reason, which would technically be more information than the fact that it is.
+
+09:46:06 --> 09:46:14
+Michael Pineiro: is or isn't rejected, but also isn't necessarily the agent output. It'd be more like an analysis of the agent output.
+
+09:46:14 --> 09:46:17
+Michael Pineiro: What, uh…
+
+09:46:17 --> 09:46:26
+Michael Pineiro: Do you have any insights as to where that would fall in terms of, like, service provisioning and, like, feature improvement?
+
+09:46:26 --> 09:46:28
+Michael Pineiro: Work.
+
+09:46:28 --> 09:46:31
+Colin Hinds: Not off the top of my head.
+
+09:46:31 --> 09:46:36
+Matthew Fischer: I mean, it sounds more like feature improvement than service provision.
+
+09:46:39 --> 09:46:41
+Michael Pineiro: Okay, yeah, um…
+
+09:46:44 --> 09:46:54
+Michael Pineiro: Yeah, because that's a good point. Let me document this in a little bit better and articulate it a little bit better.
+
+09:46:54 --> 09:46:59
+Michael Pineiro: We can come back to you guys with that specific question in the future.
+
+09:46:59 --> 09:47:01
+Michael Pineiro: And these are, uh…
+
+09:47:00 --> 09:47:05
+Matthew Fischer: This is… I'm sorry, this is something we've talked about, like, with other folks, like…
+
+09:47:05 --> 09:47:12
+Matthew Fischer: Um, Ben and Alex, like, one thing to keep in mind as you're working on this is…
+
+09:47:12 --> 09:47:19
+Matthew Fischer: It's always better if whatever we're doing and the functionality being developed.
+
+09:47:19 --> 09:47:35
+Matthew Fischer: can be part of what is being provisioned to the customer, so that we can say it's provision of the service, right? And if we're able to tie that in some way to what the customer sees and gets, it's a lot easier than to…
+
+09:47:35 --> 09:47:40
+Matthew Fischer: to be able to justify our rights to process it.
+
+09:47:40 --> 09:47:44
+Michael Pineiro: So, okay, that's actually an interesting point. So, um…
+
+09:47:45 --> 09:47:50
+Michael Pineiro: Given that example I gave earlier of using that, um…
+
+09:47:50 --> 09:48:05
+Michael Pineiro: using that analysis to refine… say, refine the LLM prompt, to make the LLM prompt better, if we only used each customer's information to refine the prompt for that customer specifically, would that be more of a…
+
+09:48:05 --> 09:48:18
+Michael Pineiro: Would that fall more into our ability to provide and provision the service for them than our ability than actual feature development? Because it's not going to help and benefit any other.
+
+09:48:18 --> 09:48:22
+Michael Pineiro: Uh, of our customers than them.
+
+09:48:23 --> 09:48:25
+Colin Hinds: Yes.
+
+09:48:25 --> 09:48:27
+Colin Hinds: And our latest…
+
+09:48:27 --> 09:48:34
+Colin Hinds: AI terms of service account for that… that exact scenario, so we kind of carve that out, so we say that we can…
+
+09:48:34 --> 09:48:41
+Colin Hinds: improve the product if it just, you know, or use the person's data if it just benefits that one customer.
+
+09:48:41 --> 09:48:43
+Michael Pineiro: Okay.
+
+09:48:41 --> 09:48:45
+Colin Hinds: So in other words, not on a cross customer basis.
+
+09:48:45 --> 09:49:00
+Colin Hinds: But these are really, we're getting into really specific questions here. And I think your first question was, can we use an LLM at all? And I think probably the way there's nothing I don't think there's anything special about source code. You know, we we we import it from GitHub.
+
+09:48:53 --> 09:48:55
+Michael Pineiro: Yeah, yeah, yeah.
+
+09:49:00 --> 09:49:15
+Colin Hinds: presumably the customer authorizes that, and it's… it must be treated as customer data, so the customer owns that source code. We can only use it to provide the service to the customer. Um, the… the carve-outs relate to inputs and outputs, but it sounds like you're saying.
+
+09:49:03 --> 09:49:04
+Michael Pineiro: Mm-hmm.
+
+09:49:10 --> 09:49:11
+Michael Pineiro: Yep.
+
+09:49:15 --> 09:49:27
+Colin Hinds: you know, we might want to use the inputs and outputs, but also look at the actual underlying customer data in ways that would go beyond providing the service. So that one thing just goes through this whole thread, so, you know.
+
+09:49:27 --> 09:49:31
+Colin Hinds: Yes, we can. There's nothing intrinsic.
+
+09:49:31 --> 09:49:47
+Colin Hinds: about an LLM that means we can't provide data to that LLM, which is customer data, but it needs to be for the purpose of providing the service. If we provide it to an LLM, just as we… if we use it for, you know, ourselves, for our own purposes, it's not… it's not prohibited. So that… that thread kind of goes through all of these.
+
+09:49:47 --> 09:49:50
+Colin Hinds: Different issues, basically.
+
+09:49:50 --> 09:49:53
+Colin Hinds: Um, and a lot of them are, like.
+
+09:49:51 --> 09:49:52
+Michael Pineiro: Okay.
+
+09:49:53 --> 09:50:03
+Colin Hinds: It's not exactly black and white, and the customer might disagree with our interpretation, so it's… the fact that you're asking means it's probably not an obvious, oh, this is providing the service to the customer, we don't even need to.
+
+09:50:03 --> 09:50:07
+Colin Hinds: opine on it. So, yeah, that's just kind of…
+
+09:50:05 --> 09:50:06
+Michael Pineiro: Mm-hmm.
+
+09:50:07 --> 09:50:12
+Colin Hinds: And none of the… not… by the way, none of this applies to M1, right? All of that, um…
+
+09:50:12 --> 09:50:16
+Colin Hinds: There is no GitHub integration, all of the…
+
+09:50:16 --> 09:50:18
+Colin Hinds: Processing is on the customers.
+
+09:50:18 --> 09:50:21
+Michael Pineiro: Yeah, exactly. This is all future work right now.
+
+09:50:18 --> 09:50:20
+Colin Hinds: On the bottom side, right?
+
+09:50:20 --> 09:50:22
+Colin Hinds: Yeah, okay.
+
+09:50:23 --> 09:50:24
+Colin Hinds: All right.
+
+09:50:24 --> 09:50:30
+Colin Hinds: And what is the LLM provider that we would be using? Is that a current one or is that a different?
+
+09:50:29 --> 09:50:37
+Michael Pineiro: Yeah, it would be what the platform already supports. So I believe it's OpenAI, but it's whatever agent's API is already utilizing.
+
+09:50:30 --> 09:50:31
+Colin Hinds: Current provider.
+
+09:50:40 --> 09:50:44
+Michael Pineiro: Okay. Um, does, uh…
+
+09:50:44 --> 09:50:49
+Michael Pineiro: Does… so, in that case, the same would apply to the short-term storage of.
+
+09:50:49 --> 09:50:52
+Michael Pineiro: customer input for…
+
+09:50:52 --> 09:51:04
+Michael Pineiro: being able to, for the life cycle of the operation for the ability to serve the the operation. I assume that we would also be able to do this part then as well.
+
+09:51:04 --> 09:51:12
+Colin Hinds: Yeah, if that's true, you know, it says we must save customer-provided data for… to provide the service. I guess the question is, how long do we need to save it?
+
+09:51:12 --> 09:51:14
+Colin Hinds: um…
+
+09:51:13 --> 09:51:23
+Michael Pineiro: Yeah, this one, this specific phase, I was thinking, um… I think I put it down here somewhere on, um… Yeah, so the mitigation…
+
+09:51:23 --> 09:51:27
+Michael Pineiro: Uh, for… this would be…
+
+09:51:27 --> 09:51:42
+Michael Pineiro: the retention of one hour maximum, and then automatically cleaning it up after use. But, like, say there's an error, and we don't clean it up for some reason, it would still just automatically get cleaned in an hour, um, if something happened, so…
+
+09:51:29 --> 09:51:31
+Colin Hinds: Oh, okay.
+
+09:51:44 --> 09:51:45
+Colin Hinds: Yep.
+
+09:51:46 --> 09:51:49
+Michael Pineiro: Okay.
+
+09:51:49 --> 09:51:59
+Michael Pineiro: That is great to know. So… and then the other one, also, this is operational, would be, um, storing the customer input in a…
+
+09:51:59 --> 09:52:07
+Michael Pineiro: Basically encrypted, encrypted way, except encryptions can be undone, and this can't be undone. So.
+
+09:52:07 --> 09:52:10
+Michael Pineiro: storing the customer data long term.
+
+09:52:10 --> 09:52:23
+Michael Pineiro: Uh, in… in terms of, like, 7 days, or 30 days, or, uh, some longer period of time. Um, that also sounds like it would be acceptable for delivering the service.
+
+09:52:27 --> 09:52:33
+Colin Hinds: I'm not sure about that. I'm just reading the service provision rationale by comparing the code.
+
+09:52:36 --> 09:52:39
+Colin Hinds: An operational nice to have.
+
+09:52:39 --> 09:52:43
+Colin Hinds: To reduce cost, system burden, and decrease customer latency.
+
+09:52:43 --> 09:52:44
+Colin Hinds: Yes.
+
+09:52:44 --> 09:52:47
+Colin Hinds: Yeah, maybe we can get comfortable with that.
+
+09:52:46 --> 09:52:53
+Matthew Fischer: And this is when you say hashed, this is you're saying it's literally.
+
+09:52:47 --> 09:52:48
+Michael Pineiro: Okay.
+
+09:52:53 --> 09:52:59
+Matthew Fischer: anonymized and cannot be reused to re-identify.
+
+09:52:59 --> 09:53:12
+Michael Pineiro: Yeah, exactly. Um, hashing is, uh, it's basically a, uh, a function that is, it takes the input and it scrambles it up completely. Um, it's unique in that.
+
+09:53:12 --> 09:53:14
+Michael Pineiro: Any input?
+
+09:53:14 --> 09:53:22
+Michael Pineiro: will always produce the same output, but a very slight change in the input will create a completely different output.
+
+09:53:22 --> 09:53:33
+Michael Pineiro: That being said, it means that, um, we would… it's impossible to reverse, so it would be completely de-anonymized, or it would be completely anonymized, uh…
+
+09:53:33 --> 09:53:35
+Michael Pineiro: Um, and…
+
+09:53:34 --> 09:53:36
+Matthew Fischer: So cut, sorry, go ahead.
+
+09:53:36 --> 09:53:39
+Michael Pineiro: Oh, no, you can go. You can go.
+
+09:53:38 --> 09:53:51
+Matthew Fischer: Just, so just on, this is getting a little geeky, on the legal side of things, they often interpret hashing to be considered like pseudonymization, and where you can, in fact.
+
+09:53:41 --> 09:53:43
+Michael Pineiro: Okay.
+
+09:53:51 --> 09:53:57
+Matthew Fischer: It's not true anonymization, um, just on the side of privacy regulators, so it might…
+
+09:53:57 --> 09:54:03
+Matthew Fischer: Con, that might be an area you'll want to dig in a little bit more, and we might want to, you know, just to have some.
+
+09:54:03 --> 09:54:10
+Matthew Fischer: kind of overview of sort of what that hashing technique involves.
+
+09:54:11 --> 09:54:19
+Michael Pineiro: Okay. Yeah. I can give you more details on the exact algorithm that we would use for this.
+
+09:54:19 --> 09:54:26
+Michael Pineiro: Additionally, yeah, I think you said pseudo anonymization.
+
+09:54:27 --> 09:54:40
+Michael Pineiro: I believe that's because you'd be able to, given an input, say this came from the same person. That's the exact reason that we would use this. We'd get an input from a customer, and um…
+
+09:54:40 --> 09:54:49
+Michael Pineiro: Say that this input matched what they gave before, basically being able to skip the LLM steps because we knew that we have the same input, so we don't need to reproduce the output.
+
+09:54:51 --> 09:54:52
+Michael Pineiro: Umm.
+
+09:54:54 --> 09:54:59
+Michael Pineiro: Okay. Yeah, this one I'm curious about.
+
+09:54:59 --> 09:55:08
+Michael Pineiro: how other agents are doing it, because I know there's been some work with agent observability throughout the org, and customers being able to request.
+
+09:55:08 --> 09:55:14
+Michael Pineiro: what their LLM is doing internally and storing that information for some period of time.
+
+09:55:14 --> 09:55:16
+Michael Pineiro: So I was curious.
+
+09:55:17 --> 09:55:20
+Michael Pineiro: Storing the agent output for…
+
+09:55:20 --> 09:55:25
+Michael Pineiro: some time, some finite amount of time.
+
+09:55:25 --> 09:55:28
+Michael Pineiro: What the current policy is on that.
+
+09:55:33 --> 09:55:34
+Matthew Fischer: Uh, I mean…
+
+09:55:34 --> 09:55:42
+Matthew Fischer: I don't think there's a specific policy. It's dependent on how long it's actually needed to provide the service.
+
+09:55:43 --> 09:55:46
+Michael Pineiro: Yeah, yeah, and the, um…
+
+09:55:46 --> 09:55:54
+Colin Hinds: So is there a fee, is there a feature that allows the customer to go in and look under the hood and, and obtain this data or?
+
+09:55:46 --> 09:55:48
+Michael Pineiro: The service would be approved.
+
+09:55:54 --> 09:56:06
+Michael Pineiro: I believe so, yeah. Um, and if it wasn't, we would want to provide it for this, uh, this service for customers to see what, what the LLM is doing at each step.
+
+09:56:08 --> 09:56:14
+Colin Hinds: Yeah, I mean, I think if it's transparent to the customer and that it's, you know, makes it more arguable that it's.
+
+09:56:15 --> 09:56:17
+Colin Hinds: Part of the service.
+
+09:56:16 --> 09:56:19
+Michael Pineiro: Mm-hmm. Yeah.
+
+09:56:19 --> 09:56:21
+Michael Pineiro: Okay, and then this, um…
+
+09:56:21 --> 09:56:31
+Michael Pineiro: this one we already talked about in depth, so… Um, okay, I think, for the most part, that answered all the questions that I had, um…
+
+09:56:31 --> 09:56:38
+Michael Pineiro: I know that was kind of a lot that I just threw at you, um, and a lot of questions I was asking all at once, so, um…
+
+09:56:37 --> 09:56:45
+Colin Hinds: And just on the initial import from GitHub, or is it just GitHub or is it other third parties?
+
+09:56:38 --> 09:56:39
+Michael Pineiro: I…
+
+09:56:45 --> 09:56:54
+Michael Pineiro: Right now, it's just GitHub. In the future, we expect other, um, other integrations, and then also user upload directly from the web app.
+
+09:56:53 --> 09:56:58
+Colin Hinds: Okay, so there's a Contentful app within GitHub that…
+
+09:56:58 --> 09:57:06
+Colin Hinds: GitHub and Contentful customers can download, and then they just… that's what the consent thing is, it's like an authorization or something.
+
+09:57:06 --> 09:57:08
+Michael Pineiro: Yeah, exactly.
+
+09:57:06 --> 09:57:13
+Colin Hinds: Would you be able to send… would you be able to send in the ticket a screenshot of what that looks like, what the customer sees when it says, you know, you authorized…
+
+09:57:14 --> 09:57:19
+Colin Hinds: Contentful to obtain this, or GitHub to share this or something. Just be interesting to see what that looks like.
+
+09:57:17 --> 09:57:18
+Michael Pineiro: Mmhm.
+
+09:57:19 --> 09:57:29
+Michael Pineiro: Yeah, we're in the middle of configuring the app right now in the testing stages, so we'll send that to you as soon as we get it to figure out what it looks like on the user side.
+
+09:57:22 --> 09:57:23
+Colin Hinds: Oh, okay.
+
+09:57:29 --> 09:57:32
+Colin Hinds: Okay. Cool.
+
+09:57:37 --> 09:57:40
+Michael Pineiro: Well, with that being said, um…
+
+09:57:40 --> 09:57:47
+Michael Pineiro: Tyler or Zach, did you have any additional questions or any highlights you wanted to bring up?
+
+09:57:49 --> 09:58:01
+Zachary Yankiver: I guess the only thing would be, um, I'm assuming legal needs some time to review the rapid doc that Michael shared, uh, but in the meantime, just general feel, can we…
+
+09:58:01 --> 09:58:09
+Zachary Yankiver: progress on the path we have proposed in the phased approach, and then, um, if we hear anything differently.
+
+09:58:09 --> 09:58:18
+Zachary Yankiver: from you, we can pivot, but I'm just curious if, like, we need to completely hold, or if we can continue down our proposed path.
+
+09:58:19 --> 09:58:21
+Michael Pineiro: I think, oops, sorry.
+
+09:58:19 --> 09:58:20
+Matthew Fischer: So.
+
+09:58:20 --> 09:58:29
+Matthew Fischer: Let me… so we're, like, receiving, sort of, from… on the… with respect to the timing and the phasing, we're getting, um…
+
+09:58:30 --> 09:58:47
+Matthew Fischer: feedback from Stephanie and Jesse, as far as what the timing is around that, and when a product risk assessment is necessary. Like, doing something like this early on, and giving us the insights.
+
+09:58:47 --> 09:59:02
+Matthew Fischer: is huge. Like, this is what we're… we've been working towards around product counseling, you know, as a more structured program overall. Um, so that's… this is super helpful. I don't know… I don't think I've seen an, uh, M2 for the design import. Have you, Colin or Lisa?
+
+09:59:01 --> 09:59:06
+Colin Hinds: No, I was going to ask if that exists.
+
+09:59:06 --> 09:59:08
+Zachary Yankiver: Uh, but…
+
+09:59:06 --> 09:59:11
+Colin Hinds: I think the M1, the M1 PRD had some.
+
+09:59:11 --> 09:59:16
+Colin Hinds: Uh, language about this was sort of the future state, but obviously didn't go into a lot of detail, and um…
+
+09:59:16 --> 09:59:20
+Colin Hinds: Yeah, I don't know if there's a separate one for this functionality.
+
+09:59:20 --> 09:59:26
+Zachary Yankiver: No, we, uh, we… the PRD itself was built with, like.
+
+09:59:26 --> 09:59:42
+Zachary Yankiver: the future state for M2 in mind. Do you need any type of formal documentation around it, or is what we put together with what we plan and have in scope good enough? If there's any gaps, we can try and fill that for you.
+
+09:59:29 --> 09:59:30
+Colin Hinds: Good.
+
+09:59:45 --> 09:59:47
+Matthew Fischer: Yeah, so…
+
+09:59:45 --> 09:59:51
+Colin Hinds: Yeah, we probably have enough, I guess, to fill out RM. We generally have a questionnaire, and then…
+
+09:59:51 --> 10:00:03
+Colin Hinds: that's completed by product, but in this… in these cases, we're just going to do that ourselves and, um, to speed things up a little bit, so I probably have enough to complete that, um, for the most part, but then we might need some verification.
+
+09:59:52 --> 09:59:53
+Matthew Fischer: Okay.
+
+10:00:01 --> 10:00:16
+Matthew Fischer: Yeah, so Con, you should coordinate with Stephanie and Jess and just let them know that they've affirmatively brought M2 to us and just get an understanding of where that sits on the overall roadmap.
+
+10:00:16 --> 10:00:29
+Matthew Fischer: And then, to your point, like, sounds like you could probably do a lot with filling out the PRAQ on that, since you've already done M1, but then, to the extent there's gaps, especially around anything like…
+
+10:00:30 --> 10:00:34
+Matthew Fischer: Demos, or just, um…
+
+10:00:35 --> 10:00:44
+Matthew Fischer: architecture diagrams or anything like that that may exist, data flows that, um, that may exist that can be shared, that would probably be helpful for Colin as well.
+
+10:00:45 --> 10:00:56
+Michael Pineiro: Yeah, and we just got done designing all of those diagrams recently, so we'll go ahead and share those with you here shortly. We'll put together a small doc, so you have that for reference.
+
+10:00:56 --> 10:01:04
+Matthew Fischer: Yeah, he'll share the PRAQ with you when he fills it out. And you'll see a space there which basically asks for links to any of those.
+
+10:01:05 --> 10:01:06
+Michael Pineiro: Perfect.

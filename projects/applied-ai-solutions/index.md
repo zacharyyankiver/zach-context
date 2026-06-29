@@ -64,3 +64,7 @@
 ## Ben 1:1 - 2026-06-23
 
 - [Ben 1:1 — June 23 2026](summaries/meetings/2026-06-23-ben-1-1.md) - Canva Drive importer bad report card (getting their content model to diagnose), Figma Integration ownership confirmed (Denise leads BRD/prioritization, Zach owns RFC + execution), two independent pipeline proposals needed (Drive Phase 2 quality + CSV Import), connected agents deprioritized vs. evals and memory, Agent Platform team capacity crunch (5 engineers split across platform + experience gen, contribution model path), EXO design properties documentation new ask (Sarah Francisco + Hannah), Brand Audit BRD rewrite with Prashant, and Suki onboarding as experience gen PM.
+
+## DSI Legal Review for M2 Scope - 2026-06-29
+
+- [DSI Legal Review for M2 Scope](summaries/meetings/2026-06-29-dsi-legal-review-m2.md) - Legal review of five DSI M2 data-handling scopes with Colin Hinds and Matthew Fischer: LLM usage of customer source code (✅ service provision), 1-hr TTL short-term storage (✅), hashed long-term storage (⚠️ pseudonymization risk — needs algorithm review), agent output retention (✅ if customer-visible), CLI telemetry (✅ service data), per-customer prompt refinement (✅ AI ToS carve-out), PRAQ required for M2.
