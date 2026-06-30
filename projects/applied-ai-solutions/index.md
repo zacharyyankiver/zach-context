@@ -72,3 +72,7 @@
 ## ExO Upgrade DSI Dependency - 2026-06-29
 
 - [ExO Upgrade DSI Dependency](summaries/meetings/2026-06-29-exo-upgrade-dsi-dependency.md) - Critical gap: DSI produces atomic design system components, but ExO upgrade/migration needs template-level coded components (hero banners, page templates, JS-driven layouts). Atomic-only approach is near-blocking for migration use cases. Proposed fix: extend DSI pipeline to accept both design system repo path + front-end repo path for top-down composite inference. Even local CLI-only version would unblock. Zach to add to opportunity pipeline, loop in Tyler Collins and Mitch.
+
+## Alex / Zach 1:1 - 2026-06-30
+
+- [Alex / Zach 1:1 — June 30 2026](summaries/meetings/2026-06-30-alex-1-1.md) - DSI beta readiness confirmed (current state shippable; M2 = Agents API migration + GitHub App + token binding); legal gave green light on M2 data-handling scope; Carl meeting on July 1 for Figma integration + brand audit scope prioritization; Denise's PRD was narrower (bidirectionality-focused); Zach's one-pager broader (full integration value + brand context capture); Alex surfaced two EXO false premises (component granularity is customer's call; assembly often starts in Figma, not Contentful).
