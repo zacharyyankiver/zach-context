@@ -599,7 +599,7 @@
     {
       "id": "A0048",
       "title": "Get Adobe Asset Manager credentials to validate Ralph Lauren DAM connector",
-      "status": "todo",
+      "status": "in_progress",
       "owner": "Zachary Yankiver",
       "project": "marketplace-integrations",
       "priority": "high",
