@@ -81,6 +81,10 @@
 
 - [Alex Wood / Zach — Brand BRD Prep](summaries/meetings/2026-06-30-alex-wood-brand-brd-prep.md) - Pre-Carl meeting brand BRD alignment: brand compliance = publishing review layer (not change propagation); right-to-win via production workflow position + existing content + integrations; "review by exception" with continuous learning as long-term value prop; Ditto competitor; Figma MCP prototyping guidance; Salesforce integration on hold pending regulatory approval.
 
+## Sukanija DM — Brand Audit Style Guide Expertise - 2026-06-29
+
+- [Sukanija DM — Brand Audit Style Guides](summaries/meetings/2026-06-29-sukanija-brand-audit-style-guides.md) - Sukanija Thillainadarasan offered style guide expertise from Phrase; "proposed improvements" UX (not just flagging) was highest-value user ask; style guides are highly varied in format (GDoc, Notion, PDF, Word, CSV); style guide doc = context layer candidate; Zach to loop her in once Karl greenlights the BRD.
+
 ## Alex / Zach — Brand Audit & Context Platform BRD - 2026-06-30
 
 - [Alex / Zach — Brand Audit & Context Platform BRD](summaries/meetings/2026-06-30-alex-brand-audit-context-platform.md) - Context Platform BRD mapping: DSI context is already covered by Contentful entities (no duplicate store needed); Figma integration is the right hook for brand guideline + campaign-specific brand context; Google Docs campaign briefs contain high-value untapped context (KPIs, messaging, keywords, customer journey); touchpoint idea to prompt brand-rule capture at template-import time (XO agent layer).

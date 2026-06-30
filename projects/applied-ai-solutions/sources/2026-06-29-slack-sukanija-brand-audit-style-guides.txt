@@ -1,0 +1,30 @@
+Slack DM — Sukanija Thillainadarasan & Zachary Yankiver
+Channel: D0BB26MC17F
+Date: 2026-06-29 (Zach reply: 2026-06-30)
+URL: https://contentful.slack.com/archives/D0BB26MC17F/p1782746765324799
+
+---
+
+Sukanija [15:12]: Hi Zach, I heard you are doing some research soon on brand guidelines and leveraging these. I worked on style guides integration in my last company. If similar in your eyes I can share my knowledge. We used it for localisation though.
+
+Zach [15:16]: Ill definitely leverage your expertise as I start building out documentation. Right now Im waiting on the green light from Karl to write the BRD.
+
+Sukanija [15:16]: Ok, sounds good!
+
+Zach [15:17]: Here is the one-pager https://docs.google.com/document/d/1-05Sy4HKOZocKe4jXewWmfayDEAv3E2Sx-Y2ScQm8Uk/edit?tab=t.0
+
+Sukanija [15:26]:
+About style guides:
+• Companies usually have a general/global one that talks about the audiences, brand, channel, tone, terms and so on. Then if more mature they might have one for each locale/language they support. If they do not have a specific one they use the global one.
+• The guides vary in structure and extensiveness between companies.
+• File format: Super varied -> Google doc, Notion doc, Presentation, Word doc, PDF, rare cases have CSV
+• Updates on them: Happen once a quarter or so or more often. Depends on the state of the company and its maturity.
+• Solution: You can do something like a "check against style guide". We handled it as QA feature where you can flag issues. Users loved the idea. They loved though more the option to see proposed improvements which they can choose and apply (I could not implement that in my time as I left once I went GA with style guides)
+• Value:
+  ◦ Not only to use it to audit for brand but also see terms that are allowed or forbidden, markets or audience extraction
+  ◦ This doc can or should become part of future context layer I believe.
+
+Some small first thoughts
+PS: My feature release -> https://support.phrase.com/hc/en-us/articles/25124298060060-Style-Guides, https://phrase.com/platform/ai-solutions/
+
+Zach [2026-06-30 20:45]: Thank you! This is super helpful!
