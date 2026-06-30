@@ -77,6 +77,10 @@
 
 - [Alex / Zach 1:1 — June 30 2026](summaries/meetings/2026-06-30-alex-1-1.md) - DSI beta readiness confirmed (current state shippable; M2 = Agents API migration + GitHub App + token binding); legal gave green light on M2 data-handling scope; Carl meeting on July 1 for Figma integration + brand audit scope prioritization; Denise's PRD was narrower (bidirectionality-focused); Zach's one-pager broader (full integration value + brand context capture); Alex surfaced two EXO false premises (component granularity is customer's call; assembly often starts in Figma, not Contentful).
 
+## Alex Wood / Zach — Brand BRD Prep - 2026-06-30
+
+- [Alex Wood / Zach — Brand BRD Prep](summaries/meetings/2026-06-30-alex-wood-brand-brd-prep.md) - Pre-Carl meeting brand BRD alignment: brand compliance = publishing review layer (not change propagation); right-to-win via production workflow position + existing content + integrations; "review by exception" with continuous learning as long-term value prop; Ditto competitor; Figma MCP prototyping guidance; Salesforce integration on hold pending regulatory approval.
+
 ## Alex / Zach — Brand Audit & Context Platform BRD - 2026-06-30
 
 - [Alex / Zach — Brand Audit & Context Platform BRD](summaries/meetings/2026-06-30-alex-brand-audit-context-platform.md) - Context Platform BRD mapping: DSI context is already covered by Contentful entities (no duplicate store needed); Figma integration is the right hook for brand guideline + campaign-specific brand context; Google Docs campaign briefs contain high-value untapped context (KPIs, messaging, keywords, customer journey); touchpoint idea to prompt brand-rule capture at template-import time (XO agent layer).

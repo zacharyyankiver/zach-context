@@ -1,0 +1,1061 @@
+09:33:15 --> 09:33:27
+Zachary Yankiver: I couldn't get on that meeting that… er, the webinar. I didn't sign up because I had the link, because I was supposed to present, but I wasn't a presenter anymore, so they must have removed me from it.
+
+09:33:27 --> 09:33:30
+Alex Wood: Oh, okay.
+
+09:33:30 --> 09:33:31
+Alex Wood: It's annoying.
+
+09:33:30 --> 09:33:31
+Zachary Yankiver: Thank you.
+
+09:33:31 --> 09:33:34
+Zachary Yankiver: Seemed like it went well.
+
+09:33:33 --> 09:33:34
+Alex Wood: Good.
+
+09:33:36 --> 09:33:39
+Alex Wood: Yeah, the roadmap webinar.
+
+09:33:36 --> 09:33:37
+Zachary Yankiver: Alright.
+
+09:33:39 --> 09:33:41
+Zachary Yankiver: Yeah.
+
+09:33:41 --> 09:33:43
+Zachary Yankiver: Did it, did it go well?
+
+09:33:43 --> 09:33:45
+Alex Wood: I didn't watch it. I was —.
+
+09:33:44 --> 09:33:48
+Zachary Yankiver: Oh, you weren't on that. I thought that's what you went to do.
+
+09:33:47 --> 09:33:52
+Alex Wood: And I've got other things I've been trying to do. I've been trying to wrangle.
+
+09:33:52 --> 09:34:01
+Alex Wood: too many topics. I've been trying to deal with the beta thing. Exo just consumes all spare oxygen, and also all non-spare oxygen.
+
+09:34:01 --> 09:34:04
+Alex Wood: Right. Yeah, um…
+
+09:34:04 --> 09:34:05
+Alex Wood: So.
+
+09:34:05 --> 09:34:20
+Alex Wood: Yeah, just documenting our conversation about design system import, which I don't think is going to be a problem. It sounds like we may have been asked to split deliverables down into a beta scope and an M. 2 scope, or something like that, just for tracking purposes. But.
+
+09:34:20 --> 09:34:23
+Alex Wood: I will make that when we know.
+
+09:34:23 --> 09:34:33
+Zachary Yankiver: Yeah, that's fair. Um, yeah, keep me posted, and I'm on a lot of those updates too, so I'll, I'll keep my eyes open as well.
+
+09:34:32 --> 09:34:38
+Alex Wood: Yeah, that sounds good. Um, cool. Okay, look, I mean, I think the Figma thing… thank you for your slack. I think the one…
+
+09:34:38 --> 09:34:47
+Alex Wood: My only one general comment is which of those is important versus not. There's a lot of ideas that it could do, but like, do I really?
+
+09:34:45 --> 09:34:51
+Zachary Yankiver: Yeah, I think it's just, you know, BRD level capturing…
+
+09:34:51 --> 09:35:02
+Zachary Yankiver: you know, the value of those, but compared to what is in Denise's core PRD, like, those things are probably not as valuable.
+
+09:35:01 --> 09:35:14
+Alex Wood: Yeah. And I think the thing from the BRD standpoint is like. How would we classify value, right? That's really the kind of question we're asking, not like, what would we do? But I think all of those are good examples of like, okay.
+
+09:35:15 --> 09:35:22
+Alex Wood: Which things do you think based on what we know, do we think we hypothesize as high value?
+
+09:35:22 --> 09:35:29
+Alex Wood: What do we do to get validation? I mean, Figma as source for the experience generation agent feels pretty important.
+
+09:35:29 --> 09:35:31
+Zachary Yankiver: Yeah.
+
+09:35:32 --> 09:35:40
+Alex Wood: Maybe the brand compliance thing does, although maybe let's cover brand compliance next and come back.
+
+09:35:38 --> 09:35:41
+Zachary Yankiver: Yeah, I think that's, like, if…
+
+09:35:41 --> 09:35:51
+Zachary Yankiver: if we hopefully get the green light from Carl to move forward with brand compliance, then those pair nicely together.
+
+09:35:50 --> 09:36:01
+Alex Wood: So what I did. I was involved in a lot of the research and earlier thinking and brand. Where? Where are you at in thinking about this opportunity like, what do you think is the.
+
+09:36:01 --> 09:36:09
+Alex Wood: most important thing, like, how would you frame the opportunity for us? Like, who's going to use it, all this type of stuff?
+
+09:36:04 --> 09:36:05
+Zachary Yankiver: Well…
+
+09:36:06 --> 09:36:08
+Zachary Yankiver: Yep.
+
+09:36:09 --> 09:36:24
+Zachary Yankiver: Yeah, so I believe, you know, it still hits on our, like, ICP, and, like, specifically the marketers and content creators, and, um, being able… like, what's different from what Alex Wake.
+
+09:36:24 --> 09:36:29
+Zachary Yankiver: proposed a year ago to now, is…
+
+09:36:29 --> 09:36:37
+Zachary Yankiver: the need is now foundational for anything that we build that's AI-related, right? Like…
+
+09:36:36 --> 09:36:38
+Alex Wood: Hmm. Okay.
+
+09:36:37 --> 09:36:47
+Zachary Yankiver: any AI tooling we are offering needs to now have that context layer in order to go out and, like, either.
+
+09:36:48 --> 09:36:49
+Zachary Yankiver: um…
+
+09:36:49 --> 09:37:06
+Zachary Yankiver: make sure that what exists is compliant, or whatever is being created via AI can now be… only stay within the guardrails and confines of what the organization's brand outlines. And I think, um…
+
+09:37:07 --> 09:37:24
+Zachary Yankiver: Interestingly enough, at the Figma conference, this company called Ditto did a presentation. Denise, it's D-I-T-T-O, Denise shared their, like, a link to a YouTube video of their presentation.
+
+09:37:24 --> 09:37:39
+Zachary Yankiver: And basically, like, they've built a very lightweight, I would call it, content management system, um, that lives and works well with Figma, um, but, like, their main story there was, again.
+
+09:37:39 --> 09:37:48
+Zachary Yankiver: uh, having brand context and making sure your content stays within context as you scale with AI. Um…
+
+09:37:48 --> 09:38:09
+Zachary Yankiver: so that's a good, you know, industry market call-out, um, for, like, this is the direction a lot of, like, the big players are going in and want to, like, set that foundation. Um, but I think… and then, on top of all that, I've got all the customer signals already, uh, baked in.
+
+09:38:09 --> 09:38:27
+Zachary Yankiver: from what Alex Wake gathered for his, like, brand audit original BRD, and all, you know, there's a lot there. I'm meeting with him later today to kind of get a little bit more of his, like, from his brain, his insights, besides just the documentation.
+
+09:38:18 --> 09:38:19
+Alex Wood: Yep.
+
+09:38:22 --> 09:38:23
+Alex Wood: Yep.
+
+09:38:26 --> 09:38:31
+Alex Wood: And I and I and I did a lot of it, drove a lot of it with Domi after Alex kind of.
+
+09:38:31 --> 09:38:36
+Alex Wood: Drop some of it. So certainly in the auditing. The key questions are.
+
+09:38:37 --> 09:38:41
+Alex Wood: What do you mean by brand? Because brand is broad.
+
+09:38:41 --> 09:38:43
+Zachary Yankiver: Mm-hmm.
+
+09:38:41 --> 09:38:43
+Alex Wood: Is it?
+
+09:38:43 --> 09:38:48
+Alex Wood: Visual stuff? Is it tone of voice? What's the need?
+
+09:38:48 --> 09:39:02
+Alex Wood: Um… because people get very woolly, and it's like, oh, yeah, it knows my products. I'm like, is that brand? I mean, maybe, or is that just business intelligence? I don't know. So that's one thing, like, what's the boundary of brand? We spent a bunch of time with some research looking into it on MirrorB.
+
+09:39:03 --> 09:39:05
+Alex Wood: The second question is.
+
+09:39:06 --> 09:39:09
+Alex Wood: To what end are we trying to?
+
+09:39:09 --> 09:39:15
+Alex Wood: Provide it. You mentioned something earlier like, yes, we're doing more with AI.
+
+09:39:15 --> 09:39:18
+Alex Wood: Are we? Is that it? Like, or is it…
+
+09:39:18 --> 09:39:20
+Alex Wood: As an agent in a system.
+
+09:39:21 --> 09:39:26
+Alex Wood: The other external agents are interacting with, or is it as an input.
+
+09:39:26 --> 09:39:31
+Alex Wood: Store for any agent to work with like. What's the.
+
+09:39:30 --> 09:39:32
+Zachary Yankiver: Yeah.
+
+09:39:31 --> 09:39:32
+Alex Wood: Like.
+
+09:39:32 --> 09:39:34
+Alex Wood: What are we doing with it?
+
+09:39:34 --> 09:39:43
+Zachary Yankiver: Yeah, that's all fair. And is the expectation to have those answers or to go and tackle those answers?
+
+09:39:41 --> 09:39:51
+Alex Wood: I… Well, I think like it could be a bit of both, right? But I think having an opinion on where we want, what the space is and where we want to go and explore the answers.
+
+09:39:45 --> 09:39:46
+Zachary Yankiver: Yeah.
+
+09:39:51 --> 09:39:52
+Zachary Yankiver: Yeah.
+
+09:39:51 --> 09:39:54
+Alex Wood: Cause we only got like 4 weeks left.
+
+09:39:53 --> 09:39:56
+Zachary Yankiver: Yeah, that's fair.
+
+09:39:54 --> 09:40:03
+Alex Wood: One of the other questions is competition. So you mentioned something interesting. I can't find Ditto. There's like Ditto, the eight dating app.
+
+09:40:02 --> 09:40:07
+Zachary Yankiver: Here, I could share it with you.
+
+09:40:06 --> 09:40:11
+Alex Wood: the anything app for e-commerce. But yeah, if you can share it, that'd be great, because.
+
+09:40:11 --> 09:40:19
+Alex Wood: What right? What? What is Contentful's opportunity to win or to play in that market and like.
+
+09:40:20 --> 09:40:25
+Alex Wood: are we trying to compete with that thing? Is there an inherent advantage we have or don't have?
+
+09:40:26 --> 09:40:36
+Zachary Yankiver: There is, yes, for sure. I mean, we already have the content, right? We've already got the content and the data stored, um, around…
+
+09:40:34 --> 09:40:39
+Alex Wood: Some of the content, but yes. Some of the content, but yes.
+
+09:40:36 --> 09:40:37
+Zachary Yankiver: What?
+
+09:40:38 --> 09:40:50
+Zachary Yankiver: Um, more than, like, anything from scratch, right? Like, especially for enterprise-level customers, like, we already have.
+
+09:40:44 --> 09:40:45
+Alex Wood: Yes.
+
+09:40:50 --> 09:41:05
+Zachary Yankiver: the content that we can use to understand the context, right? So maybe there's a way of, you know, building on what we already have within Contentful to establish what that context looks like. Um, whereas what…
+
+09:41:05 --> 09:41:07
+Zachary Yankiver: what I've seen…
+
+09:41:07 --> 09:41:14
+Zachary Yankiver: for the most part, um, with the… with Ditto, um, is, like, that's…
+
+09:41:14 --> 09:41:25
+Zachary Yankiver: from scratch. It's like scraping your front-end webpage to, like, look at what your brand is, and what those, you know, what tone of voice you have, and then.
+
+09:41:18 --> 09:41:19
+Alex Wood: Okay.
+
+09:41:25 --> 09:41:33
+Zachary Yankiver: Making those assumptions as opposed to just like going to the core of and foundation of that content and like.
+
+09:41:32 --> 09:41:35
+Alex Wood: Yeah, we…
+
+09:41:33 --> 09:41:40
+Zachary Yankiver: The content model gives us a little bit more opportunity to understand that.
+
+09:41:40 --> 09:41:56
+Alex Wood: Possibly. Equally, either way, I'm going to have to scrape either our system or another system. So I guess it's like, how do we leverage that inherent advantage to our actual advantage? And maybe the answer is that some of the inputs are indeed like.
+
+09:41:53 --> 09:41:54
+Zachary Yankiver: Mm-hmm.
+
+09:41:57 --> 09:42:01
+Alex Wood: vectorized and other things, I don't know.
+
+09:42:01 --> 09:42:03
+Alex Wood: Um, so yeah, that…
+
+09:42:01 --> 09:42:16
+Zachary Yankiver: Also, like auditability at scale is something we can probably offer, and that is an advantage because if all your content lives within Contentful and then gets surfaced on your, all of your front end, then.
+
+09:42:17 --> 09:42:22
+Zachary Yankiver: There's a good starting point there, as opposed to, like, from scratch.
+
+09:42:21 --> 09:42:27
+Alex Wood: Yeah. And then kind of related to how do we compete? Like what?
+
+09:42:27 --> 09:42:34
+Alex Wood: we have is, like, how are we planning on using it? Like, what is the thing? Is it that we're intending on using it for…
+
+09:42:34 --> 09:42:42
+Alex Wood: intending on selling it to use with our AI, or is it that we're intending on selling it to use with any AI? It's kind of one question.
+
+09:42:42 --> 09:42:43
+Zachary Yankiver: Mm-hmm.
+
+09:42:42 --> 09:42:54
+Alex Wood: Um, how… what do we think was our right to play or win or be different, right? Okay, I like the thinking that, you know, we have inherently quite a lot of brand context that is often living in people's heads or…
+
+09:42:54 --> 09:42:57
+Alex Wood: Need some sort of scraping.
+
+09:42:57 --> 09:43:02
+Alex Wood: And we also have a, like, we're building towards the workflow soon.
+
+09:43:02 --> 09:43:08
+Alex Wood: Um, and that becomes a, like, build a partner, right? Because that's where I'm like.
+
+09:43:07 --> 09:43:08
+Zachary Yankiver: Mm-hmm.
+
+09:43:08 --> 09:43:12
+Alex Wood: Why are Figma doing this with ditto? Not themselves.
+
+09:43:12 --> 09:43:14
+Zachary Yankiver: Mm-hmm.
+
+09:43:13 --> 09:43:16
+Alex Wood: It's a question we would ask ourselves and go.
+
+09:43:16 --> 09:43:17
+Zachary Yankiver: Okay.
+
+09:43:17 --> 09:43:29
+Alex Wood: what would it take for us to build it ourselves versus partner? And what's the right thing for the customer? Because one of the challenges we had was like, well, brand lives across other silos in your business. Um…
+
+09:43:29 --> 09:43:31
+Alex Wood: And so.
+
+09:43:31 --> 09:43:35
+Alex Wood: Are marketers going to come to Contentful as the place to codify their brand?
+
+09:43:36 --> 09:43:37
+Alex Wood: Don't know.
+
+09:43:37 --> 09:43:39
+Zachary Yankiver: Yeah.
+
+09:43:38 --> 09:43:40
+Alex Wood: And.
+
+09:43:39 --> 09:43:42
+Zachary Yankiver: Yeah, and I think also…
+
+09:43:42 --> 09:43:57
+Zachary Yankiver: what gives us a right to win here, and again, it could be via a partnership versus a build, or, you know, it could be a buy versus a build, but, like, we've got the integration points with DAM, with.
+
+09:43:57 --> 09:44:11
+Zachary Yankiver: future Figma with other integration partners that give the context of brand in some shape or form. So being able to leverage those integrations is huge.
+
+09:43:59 --> 09:44:00
+Alex Wood: No.
+
+09:44:09 --> 09:44:10
+Alex Wood: Yeah.
+
+09:44:11 --> 09:44:16
+Alex Wood: I mean, I kind of like that train of thinking. So you're kind of thinking, OK, well, actually.
+
+09:44:16 --> 09:44:26
+Alex Wood: where brand services is the experiences that are created, and the pieces that go into those experiences, and we sit across that whole piece.
+
+09:44:25 --> 09:44:27
+Zachary Yankiver: Mm-hmm.
+
+09:44:26 --> 09:44:29
+Alex Wood: It has this kind of experience platform.
+
+09:44:29 --> 09:44:32
+Alex Wood: What about workflows? Is this a…
+
+09:44:34 --> 09:44:37
+Alex Wood: Content creation task.
+
+09:44:37 --> 09:44:39
+Alex Wood: Which lives outside Contentful.
+
+09:44:39 --> 09:44:41
+Alex Wood: Is this a…
+
+09:44:42 --> 09:44:52
+Alex Wood: Uh, review, like, you know, part of the process of reviewing things that have either been created outside and pulled in, or…
+
+09:44:52 --> 09:44:54
+Alex Wood: have been created by our AI.
+
+09:44:54 --> 09:45:01
+Alex Wood: Or is this about like auditing when things change? And how do we see those different categories?
+
+09:45:02 --> 09:45:09
+Zachary Yankiver: Yeah, good questions. Don't have the answers to those yet, but happy to dig in.
+
+09:45:08 --> 09:45:14
+Alex Wood: Yeah, because, like, essentially where I got to with Domino's, like, and I pushed them quite a bit, like, okay.
+
+09:45:14 --> 09:45:21
+Alex Wood: Yes, nice aspiration to be the place that all brand is codified but.
+
+09:45:21 --> 09:45:22
+Alex Wood: We need to get there.
+
+09:45:22 --> 09:45:24
+Alex Wood: to…
+
+09:45:24 --> 09:45:29
+Alex Wood: The interesting thing with the two workflows we thought about, one was…
+
+09:45:29 --> 09:45:45
+Alex Wood: One was the reviewer in the production pipeline type thing, like assembling things, especially as you start to reconstitute things and need to create variants and create all these other things. How do you do that?
+
+09:45:36 --> 09:45:37
+Zachary Yankiver: Mm-hmm.
+
+09:45:45 --> 09:46:03
+Alex Wood: And three was potentially this audit piece. And then the other thing, which again, I don't know if, you know, if something changes, how do I go and change that? That gets very fuzzy between, is it really that my brand voice has changed or is it that my product names have changed? And is that brand?
+
+09:46:03 --> 09:46:06
+Alex Wood: Like, what's the perimeter of what's in brand for the auditing stuff?
+
+09:46:06 --> 09:46:07
+Zachary Yankiver: Mm-hmm.
+
+09:46:06 --> 09:46:18
+Alex Wood: And then, finally, the the piece was like, we had some sort of semi unique perspective about the context in which brand.
+
+09:46:18 --> 09:46:19
+Alex Wood: varies.
+
+09:46:20 --> 09:46:21
+Alex Wood: Umm.
+
+09:46:21 --> 09:46:36
+Alex Wood: region, channel, maybe even content type, like domain, like we've got with translations, the rules, the nuances change depending on the context you're operating within, like your social media team have a different tone of voice to your corporate website type thing.
+
+09:46:36 --> 09:46:43
+Alex Wood: And is that an opportunity if we build the system to power all of those that that like helps.
+
+09:46:43 --> 09:46:45
+Zachary Yankiver: Hmm, yeah.
+
+09:46:45 --> 09:46:47
+Zachary Yankiver: Yeah, and I feel like…
+
+09:46:48 --> 09:46:52
+Zachary Yankiver: The broadness and uniqueness to each.
+
+09:46:53 --> 09:46:57
+Zachary Yankiver: Piece or channel that's surfacing the brand.
+
+09:46:57 --> 09:47:12
+Zachary Yankiver: creates complexity there. Yeah, these are good questions that I have not dug into yet. I guess my interpretation of the one-pager was, let's go see what Carl thinks, is this worth pursuing, and then I go find it out.
+
+09:47:04 --> 09:47:05
+Alex Wood: Yeah.
+
+09:47:09 --> 09:47:24
+Alex Wood: Well, I mean, I think it is. I just think — I think it is. I think the core — how to see what Carl thinks is to have a thesis on what's the business value. So what am I selling? Who am I competition? Can I make money from it? OK, worth exploring.
+
+09:47:18 --> 09:47:20
+Zachary Yankiver: Yeah.
+
+09:47:24 --> 09:47:29
+Alex Wood: So it seems like a big part of it is.
+
+09:47:30 --> 09:47:32
+Alex Wood: If we're trying to…
+
+09:47:32 --> 09:47:41
+Alex Wood: own at least the experience and content infrastructure where assembly happens on like providing these review agents.
+
+09:47:41 --> 09:47:51
+Alex Wood: Uh, that can operate in the context of the thing being asked, right? Something comes to us and says, make me an email, make me this, in this region. You can have this matrix of, like.
+
+09:47:51 --> 09:47:57
+Alex Wood: what different rules apply, and it can help enforce them and be part of a review process field.
+
+09:47:52 --> 09:47:53
+Zachary Yankiver: Yeah.
+
+09:47:56 --> 09:47:57
+Zachary Yankiver: Yep.
+
+09:47:57 --> 09:47:59
+Alex Wood: Feels simple.
+
+09:47:57 --> 09:48:03
+Zachary Yankiver: What I do call out in the one-pager, though, is, like, for the right to win, is just…
+
+09:48:03 --> 09:48:16
+Zachary Yankiver: Since we are within the workflow, we are, you know, a touchpoint for, like, how content gets distributed to the channels, like, that is the…
+
+09:48:13 --> 09:48:15
+Alex Wood: Yes.
+
+09:48:16 --> 09:48:23
+Zachary Yankiver: the place where these things can be applied and should be applied, right? And so…
+
+09:48:21 --> 09:48:23
+Alex Wood: Yeah. Okay.
+
+09:48:23 --> 09:48:25
+Alex Wood: Yes.
+
+09:48:23 --> 09:48:27
+Zachary Yankiver: Where, if not in Contentful, then where, right?
+
+09:48:27 --> 09:48:33
+Alex Wood: Yeah, exactly. And especially if you're having these things.
+
+09:48:33 --> 09:48:36
+Alex Wood: Yeah, and so, okay, and so then, like…
+
+09:48:36 --> 09:48:39
+Alex Wood: squinty eyed view.
+
+09:48:39 --> 09:48:41
+Alex Wood: What would we scope?
+
+09:48:41 --> 09:48:46
+Alex Wood: Like, it sounds like you would need to scope out.
+
+09:48:46 --> 09:48:55
+Alex Wood: A way of codifying brand across different dimensions and a way of configuring the rules in which which brand context applies where.
+
+09:48:49 --> 09:48:50
+Zachary Yankiver: Yeah.
+
+09:48:55 --> 09:48:57
+Alex Wood: You'd need to have some sort of.
+
+09:48:58 --> 09:49:13
+Alex Wood: support in populating that codification, right? Like, things live in PDFs, things live in whatever. Okay, provide some help for actually implementing that. And then on the usage, you provide an agent that could review a thing, given a context.
+
+09:49:05 --> 09:49:06
+Zachary Yankiver: Mm-hmm.
+
+09:49:13 --> 09:49:16
+Alex Wood: And provide to the changes.
+
+09:49:16 --> 09:49:24
+Zachary Yankiver: I just dropped you what's in the one pager. This is those, like, pretty much what you called out is what I have for the scope implications.
+
+09:49:23 --> 09:49:25
+Alex Wood: Yeah, yeah, yeah.
+
+09:49:25 --> 09:49:29
+Alex Wood: Yeah, and the structured rules, et cetera. Yeah.
+
+09:49:30 --> 09:49:33
+Alex Wood: Yeah, I think that makes sense.
+
+09:49:34 --> 09:49:37
+Alex Wood: Okay, um…
+
+09:49:37 --> 09:49:40
+Alex Wood: Cool. So we have this discussion with Carl tomorrow.
+
+09:49:40 --> 09:49:42
+Alex Wood: And get some feedback.
+
+09:49:41 --> 09:49:42
+Zachary Yankiver: Mm-hmm.
+
+09:49:43 --> 09:49:58
+Alex Wood: Let's say, let's kind of game it like, I think the figma thing is like, okay, great. But go and quickly refine scope and get to something we can Prd immediately. And in particular, the question would be, what's what needs to be thought of differently for Denise's? Because I don't.
+
+09:49:56 --> 09:50:04
+Zachary Yankiver: Yeah, we could also prototype quite quickly, too. I know Stephen Gormley has worked on some.
+
+09:50:04 --> 09:50:16
+Zachary Yankiver: some sort of agent that's, like, scraping a UI to, like, break it down into XO entities, um, and so if we could just, like.
+
+09:50:13 --> 09:50:15
+Alex Wood: Yeah.
+
+09:50:16 --> 09:50:21
+Zachary Yankiver: Do that over Figma, potentially prototype it.
+
+09:50:18 --> 09:50:19
+Alex Wood: I mean…
+
+09:50:19 --> 09:50:27
+Alex Wood: I would. I would encourage you to look at Apis and Mcps to do that rather than looking at Figma.
+
+09:50:26 --> 09:50:28
+Zachary Yankiver: Scraping. Yeah.
+
+09:50:27 --> 09:50:38
+Alex Wood: Yeah, because they've been building their MCP deliberately to help the developer workflow, right? Of like, hey, now make this real in code.
+
+09:50:37 --> 09:50:46
+Zachary Yankiver: Yeah. If I have trouble getting connected to these MCPs, what do I — what's the path forward? Just like —.
+
+09:50:46 --> 09:50:48
+Alex Wood: Why would you have trouble?
+
+09:50:46 --> 09:50:48
+Zachary Yankiver: Escalate.
+
+09:50:48 --> 09:50:55
+Zachary Yankiver: I mean, Figma MCP connection with clock code, I don't know if that is allowed.
+
+09:50:53 --> 09:51:03
+Alex Wood: Yeah, we can just… we can just quickly escalate that to IT. Let's raise an IT ticket, make it urgent, work blocked, and tag me, um, and…
+
+09:51:01 --> 09:51:04
+Zachary Yankiver: Okay, yeah, I'm gonna look at, like…
+
+09:51:04 --> 09:51:15
+Zachary Yankiver: I'll definitely look at the Figma… the Figma MCP connection, and I'll give the justification for the integration we're building out, um, and I'll escalate that to you if that doesn't move.
+
+09:51:15 --> 09:51:19
+Alex Wood: Yeah, I think that sounds good.
+
+09:51:20 --> 09:51:25
+Alex Wood: Yeah, I'm just having a look now to see if I've got access. I don't think I do.
+
+09:51:24 --> 09:51:26
+Zachary Yankiver: They're like.
+
+09:51:27 --> 09:51:31
+Zachary Yankiver: I don't think there was an…
+
+09:51:31 --> 09:51:40
+Zachary Yankiver: In Claude Code, for sure, I don't think I got that, but in Codex, I may have, but, like, Codex just shuts me down now.
+
+09:51:39 --> 09:51:46
+Alex Wood: Yeah. One little observation is that.
+
+09:51:46 --> 09:51:50
+Alex Wood: Salesforce for an anthropic shop.
+
+09:51:50 --> 09:51:51
+Alex Wood: And so.
+
+09:51:51 --> 09:51:52
+Zachary Yankiver: Perfect.
+
+09:51:51 --> 09:51:56
+Alex Wood: It might be helpful. It might be helpful for us to start thinking about transitioning towards.
+
+09:51:56 --> 09:51:58
+Zachary Yankiver: I've already…
+
+09:51:58 --> 09:52:04
+Zachary Yankiver: I've already gone that far. Um, I've moved everything onto my Claw desktop.
+
+09:52:02 --> 09:52:07
+Alex Wood: Cool. I think I've just connected, uh, Claude Desktop to Figma.
+
+09:52:07 --> 09:52:09
+Zachary Yankiver: You just did it?
+
+09:52:08 --> 09:52:11
+Alex Wood: I think while we've been speaking, I have, yes.
+
+09:52:11 --> 09:52:15
+Zachary Yankiver: Okay, let me give it a, I'll give it a shot when, when we get off.
+
+09:52:13 --> 09:52:27
+Alex Wood: So give it a shot, and maybe you can start experimenting. Because I agree, that sort of thinking of, OK, what can I actually get? I've got this MCP. I've got the APIs. What can we build that helps you do this?
+
+09:52:28 --> 09:52:30
+Alex Wood: Yeah. Okay.
+
+09:52:30 --> 09:52:46
+Alex Wood: I mean, I think that one… the main thing is gonna be, okay, how should we prioritize the additional scoped questions and the things? What are the core workflows? And then let's run a prototyping and exploring. I think the core workflows pieces that bring Denise along. On the brand thing.
+
+09:52:47 --> 09:52:48
+Alex Wood: how…
+
+09:52:49 --> 09:52:55
+Alex Wood: What do you think we need to do to progress if Cargo's like, yes, keep exploring.
+
+09:52:58 --> 09:53:02
+Zachary Yankiver: Is that the end of your question? Sorry.
+
+09:52:59 --> 09:53:04
+Alex Wood: Yeah, what do we do? What do we do at that? What do we do at that point if he says keep it?
+
+09:53:03 --> 09:53:05
+Zachary Yankiver: Um, I think, like…
+
+09:53:05 --> 09:53:08
+Zachary Yankiver: From there, it's the…
+
+09:53:08 --> 09:53:18
+Zachary Yankiver: diving deeper into the customer signals on what are, like, the big requirement asks. Um, you know, trying to categorize and group, like.
+
+09:53:18 --> 09:53:36
+Zachary Yankiver: where that right-to-win is, and, like, what are the… what is the value? Um, the… and then also, like, do we explore build-by-partner, um, options, and is it worth seeing, besides Ditto, what else is out there, and working with, um…
+
+09:53:22 --> 09:53:23
+Alex Wood: Yes.
+
+09:53:35 --> 09:53:37
+Alex Wood: Yeah, I mean, I…
+
+09:53:36 --> 09:53:40
+Zachary Yankiver: Adam, to see if we can explore that.
+
+09:53:37 --> 09:53:38
+Alex Wood: I did.
+
+09:53:38 --> 09:53:46
+Alex Wood: I did a bit. I mean, in terms of actually partner, like, we can see, I guess. To me, the main question was sort of, Valerie, is, like.
+
+09:53:46 --> 09:54:01
+Alex Wood: do we? Do we think we have a different differentiated viewpoint to win? I actually think the answer might be. Yes, I think, as you say. We have the content. We're also in that production layer already. And if we're trying to build the agents to support that production layer, then.
+
+09:53:53 --> 09:53:55
+Zachary Yankiver: I think the two just…
+
+09:54:01 --> 09:54:17
+Alex Wood: Great, and especially if we understand, because we understand the context of that production, this has been produced for this experience, which is in this channel, in this space, in this market, or whatever. Um, you can suddenly actually get to the brand matrix and start enforcing it.
+
+09:54:17 --> 09:54:23
+Alex Wood: So I do think there is a hypothesis of it. Did you read the PRD that we ended up writing?
+
+09:54:23 --> 09:54:33
+Zachary Yankiver: Um, a while ago, and probably not thoroughly, I have to get back into it, and I didn't… I read the BERD, I don't think I saw the BERD.
+
+09:54:31 --> 09:54:35
+Alex Wood: Yeah, the initial BERD was a bit off.
+
+09:54:34 --> 09:54:36
+Zachary Yankiver: Okay.
+
+09:54:35 --> 09:54:41
+Alex Wood: So the removable BLEs are like, well, we should build platform things.
+
+09:54:41 --> 09:54:56
+Alex Wood: Without any idea of like how it goes. I think the PRD got as much crisper and okay, we've actually done some research. We've spoken to, there's a bunch of brand research in Miro of like, what is brand and what does it mean to enforce it? Um, and there was some, um, we did some thinking of like, okay.
+
+09:54:56 --> 09:55:14
+Alex Wood: What does it kind of really, what do we think our scope is? So I would take sort of a bit of that as inspiration to beat up rather than starting from scratch, if it makes sense. Like you've got some thinking there that you can completely disagree with and challenge, but at least has done the next level of like, what do we actually think scope is?
+
+09:55:14 --> 09:55:22
+Alex Wood: Because that was like, okay, great. Well, we need a review agent, and it needs to be able to, if it's going to be the place where it lives, it needs to also be able to support.
+
+09:55:23 --> 09:55:27
+Zachary Yankiver: Is it this one that I just posted in our chat?
+
+09:55:23 --> 09:55:25
+Alex Wood: Goodbye.
+
+09:55:25 --> 09:55:28
+Alex Wood: Yeah, let me have a little look and see.
+
+09:55:30 --> 09:55:34
+Alex Wood: Probably. Yeah, I think this was it.
+
+09:55:33 --> 09:55:35
+Zachary Yankiver: Okay.
+
+09:55:34 --> 09:55:44
+Alex Wood: And, you know, I think that Tony went down the big thing of like a lot of designs on configuring brand across all the different contexts and stuff.
+
+09:55:44 --> 09:55:46
+Zachary Yankiver: Mm-hmm.
+
+09:55:44 --> 09:55:50
+Alex Wood: But anyway, it's got… it had some pretty good, like, digging in, I guess. Um…
+
+09:55:49 --> 09:56:03
+Zachary Yankiver: Okay, and then I also opened up the door for more discovery opportunity, um, with customers based on this roadmap presentation today. I… I threw brand…
+
+09:56:03 --> 09:56:12
+Zachary Yankiver: audit, um, in there as an option for customers to volunteer to be part of the discovery, so I can always, you know.
+
+09:56:09 --> 09:56:10
+Alex Wood: Yes.
+
+09:56:10 --> 09:56:16
+Alex Wood: How many? Yeah. Do you know how many people who responded to that? I mean, that would be an interesting signal. But yes.
+
+09:56:16 --> 09:56:22
+Zachary Yankiver: I mean, it was just before we got on the call, so we'll see.
+
+09:56:16 --> 09:56:17
+Alex Wood: um…
+
+09:56:18 --> 09:56:20
+Alex Wood: Yeah.
+
+09:56:21 --> 09:56:27
+Alex Wood: No, not yet. Okay, yeah, no, exactly. And I think that would be, yeah. Okay.
+
+09:56:25 --> 09:56:35
+Zachary Yankiver: I mean, based on, like, everything you and Alex Wick have already done, I'm sure there's already a lot of context we can, like.
+
+09:56:33 --> 09:56:34
+Alex Wood: Yeah.
+
+09:56:35 --> 09:56:43
+Zachary Yankiver: assume and gather, um, that, like, I wouldn't have to go out and do net new discovery, but I think once we narrow down.
+
+09:56:43 --> 09:56:58
+Zachary Yankiver: the value that we really want to offer, and what, like, what is, like, what are the questions we need to answer around, like, what does that brand context look like for you, I think then it's worth having that second round of discovery calls.
+
+09:56:48 --> 09:56:49
+Alex Wood: Yes.
+
+09:56:49 --> 09:56:51
+Alex Wood: the…
+
+09:56:52 --> 09:56:54
+Alex Wood: Yeah. Hmm.
+
+09:56:56 --> 09:57:01
+Alex Wood: That's the key thing. What is the value that we're proposing to offer? Like, is it about…
+
+09:57:01 --> 09:57:13
+Alex Wood: changes, which I would posit as slow moving and reviews You know, there was a lot of focus on, well, when brand changes, we're going to go and update. How often does the fucking brand change? Like, really?
+
+09:57:05 --> 09:57:06
+Zachary Yankiver: Yeah.
+
+09:57:11 --> 09:57:13
+Zachary Yankiver: Yeah…
+
+09:57:13 --> 09:57:31
+Zachary Yankiver: Yeah, I think, I think it's more so as content changes or as, as you are de deciding what you want to, you know, publish out to your audience via whatever channel, does it stay within the confines of what you're and guardrails of what you're tracking?
+
+09:57:13 --> 09:57:14
+Alex Wood: Oh.
+
+09:57:17 --> 09:57:19
+Alex Wood: Yeah.
+
+09:57:29 --> 09:57:36
+Alex Wood: Yeah, I think that's it. I think it's like this publishing review process thing. Yes.
+
+09:57:34 --> 09:57:42
+Zachary Yankiver: And with that scaling with agent and AI capability.
+
+09:57:40 --> 09:57:48
+Alex Wood: And the agents and the agents with humans in the loop, because I we had this conversation. One of the analysts had an interesting point where he was like.
+
+09:57:48 --> 09:58:02
+Alex Wood: I seem to be the only person seeing this, but, like, I… you know, there is no way that human in the loop has to remain… can remain human in the loop forever, because otherwise, if I'm 100x-ing the output, I'm 100x-ing the reviewers, which doesn't…
+
+09:58:00 --> 09:58:06
+Zachary Yankiver: Yeah, it's just going to turn into what you do in Cloud Code, which is just allow, allow, allow.
+
+09:58:03 --> 09:58:04
+Alex Wood: Yeah.
+
+09:58:05 --> 09:58:21
+Alex Wood: Which is just do that. Now, what that — that, I think, is a very interesting point. I turned around and violently agreed and was like, you're not — I don't think you're insane. That's exactly — that's a raw economics thing that people are missing. Right now, people are like, I want to govern, and I need human in the loop and control. Of course you need that.
+
+09:58:21 --> 09:58:26
+Alex Wood: But you need to start opening the aperture to having review by exception.
+
+09:58:26 --> 09:58:27
+Zachary Yankiver: Mm-hmm.
+
+09:58:26 --> 09:58:47
+Alex Wood: I think this is one such review by exception, exception, bottleneck, where you should be able to set scores for different things and set thresholds, and it should learn right as reviews happen in different contexts. So I think, like that actually is the interesting thing to explore. Because if if this publishing layer has this brand agent that is.
+
+09:58:47 --> 09:59:00
+Alex Wood: yes, enforcing and reviewing and directing to human review or not, but it's also learning to get better so it can reduce… increase confidence and reduce the aperture of stuff that a human has to review. All of a sudden, that's a pretty…
+
+09:59:00 --> 09:59:02
+Alex Wood: powerful value proposition.
+
+09:59:02 --> 09:59:05
+Zachary Yankiver: Absolutely, yeah, and that's, I mean…
+
+09:59:05 --> 09:59:14
+Zachary Yankiver: that's something we're exploring across everything we're doing is this, like, continuous learning pipeline. Um, and I think, like.
+
+09:59:14 --> 09:59:15
+Alex Wood: Mmhm.
+
+09:59:14 --> 09:59:18
+Zachary Yankiver: This is just one more to pile on to that need.
+
+09:59:17 --> 09:59:23
+Alex Wood: Yeah, well, the continuous learning pipeline, are you talking about the proposal that Tyler has or interest in general?
+
+09:59:23 --> 09:59:26
+Zachary Yankiver: That, but in general, too.
+
+09:59:25 --> 09:59:36
+Alex Wood: In general, because, like, in general, what does it mean to learn about brand reviews is probably very different from, I optimize the prompt in my brand review agent, right?
+
+09:59:35 --> 09:59:38
+Zachary Yankiver: Mm-hmm, yeah, yeah.
+
+09:59:37 --> 09:59:48
+Alex Wood: Is in some way optimizing context or memory or something that is more unique to each piece of context. And that's where it starts to get fuzzy.
+
+09:59:47 --> 09:59:51
+Zachary Yankiver: Or… but, like, where there is overlap is the…
+
+09:59:51 --> 09:59:59
+Zachary Yankiver: Brand review, human in the loop piece says, hey, we're flagging this, you go and you make your…
+
+09:59:59 --> 10:00:16
+Zachary Yankiver: your edits, it captures those edits, and then you don't have to make the same things, same edits over and over again. That is a use case that's repeatable across the board. It's done a thing wrong, I make the corrections, it understands the corrections, and then doesn't make me do the same corrections.
+
+10:00:08 --> 10:00:09
+Alex Wood: Yep.
+
+10:00:14 --> 10:00:21
+Alex Wood: Correct. And then it can learn the next time. Yes, exactly. But then it needs to know if it's learning about me.
+
+10:00:21 --> 10:00:36
+Alex Wood: If it's learning about the brand context in France, if it's learning about some global brand guidelines, which is why the structure and governance of the actual stuff matters. Um, but I think it is, I think there's a huge domain to go and think through.
+
+10:00:32 --> 10:00:34
+Zachary Yankiver: Yes.
+
+10:00:36 --> 10:00:43
+Alex Wood: Um, that I think still makes sense in the context of Salesforce. They have some brand stuff, but, like.
+
+10:00:43 --> 10:00:51
+Alex Wood: the nuance of all of the different pieces, and especially web, which they don't do today, I think there's opportunity. Okay.
+
+10:00:51 --> 10:01:06
+Zachary Yankiver: I do have… I know we're out of time, but quickly, I did… I know, like, end of last week, Carl reached out about, like, building some integrations that, like, he's thinking about from Salesforce perspective. I had, like, a PRD a long time ago.
+
+10:00:51 --> 10:00:52
+Alex Wood: Cool.
+
+10:01:06 --> 10:01:17
+Zachary Yankiver: with marketing automations for Salesforce Marketing Cloud, but we had to pay to play, we couldn't get in there. Um, I know we're… I'm looking to pick yours and Carl's brains on, like.
+
+10:01:17 --> 10:01:18
+Alex Wood: Perfect.
+
+10:01:17 --> 10:01:29
+Zachary Yankiver: what are some of those integrations we want to go pursue? Like, I'd rather get on building those now, as opposed to waiting, and, like, unless we can't get a sandbox until everything's…
+
+10:01:25 --> 10:01:26
+Alex Wood: Yeah.
+
+10:01:27 --> 10:01:33
+Alex Wood: Oh, we we can't. We're very unlikely to be able to get a.
+
+10:01:33 --> 10:01:36
+Alex Wood: Sandbox, if they were to…
+
+10:01:36 --> 10:01:51
+Alex Wood: The problem here is gonna be that they will have to treat us as an external partner until regulatory approval, so freebie sandboxes start to cross the boundary of, like, they told us to fuck off and it's pay-to-play before. That said.
+
+10:01:51 --> 10:01:54
+Alex Wood: Um, I…
+
+10:01:54 --> 10:01:55
+Alex Wood: I'm…
+
+10:01:56 --> 10:02:05
+Alex Wood: we'll have a ton of work on this. And honestly, like, you know, I don't know… when Salesforce come in, we may be… we may be back to… for…
+
+10:02:05 --> 10:02:12
+Alex Wood: period of months just cranking the fuck out of a bunch of integrations, but thinking about the integration work needed, like… and I was like…
+
+10:02:12 --> 10:02:18
+Alex Wood: Guys will be cool with that. Who cares? We've got a shitload of cool stuff that we can do, and if that's…
+
+10:02:17 --> 10:02:19
+Zachary Yankiver: Yeah.
+
+10:02:18 --> 10:02:23
+Alex Wood: The integration and hammering that out, or building some AI stuff, like…
+
+10:02:22 --> 10:02:32
+Zachary Yankiver: I mean, I think this, like, matrix pipeline manager resourcing shit, I think, works perfectly, yeah. Like, whoever's ready to do something valuable…
+
+10:02:26 --> 10:02:27
+Alex Wood: Perfect for it.
+
+10:02:28 --> 10:02:43
+Alex Wood: Yeah, yeah, because exactly, it's like, here's a bit here, here's a bit here, some project here, exactly, a team orientation, like, oh no, you've got to have a… yeah, so I think it's a good… I think… I keep telling this to Mike, he's like, but will they need us? And I'm like, fucking d.
+
+10:02:33 --> 10:02:34
+Zachary Yankiver: Yeah.
+
+10:02:42 --> 10:02:44
+Zachary Yankiver: Yeah.
+
+10:02:43 --> 10:03:02
+Alex Wood: Like a team of people that can staff small projects fast and some big projects and knows how to integrate shit and move fast with ai. Are you fucking joking? Are they gonna like what, what exactly the roadmap's gonna be in six months? I can't tell you. So let's just keep smashing out both sides of it. Like.
+
+10:02:53 --> 10:02:57
+Zachary Yankiver: Yeah, exactly. Exactly.
+
+10:03:02 --> 10:03:07
+Alex Wood: Integration, we do the mercenary thing of what's the biggest business priority. It's gold dust.
+
+10:03:02 --> 10:03:03
+Zachary Yankiver: Yeah.
+
+10:03:07 --> 10:03:09
+Zachary Yankiver: Yeah, 100%.
+
+10:03:07 --> 10:03:12
+Alex Wood: So yeah. Back to your question.
+
+10:03:12 --> 10:03:20
+Alex Wood: I'm trying to… I'm working with Deborah this week on some, um…
+
+10:03:21 --> 10:03:28
+Alex Wood: When it's a bit of a catch-22 situation, I've already said, what I'm trying to pitch so that we can get some insight and understanding is…
+
+10:03:28 --> 10:03:36
+Alex Wood: Um, that kind of, like, Deborah and Illy and I, not actual PMs who are going to go and do a piece of roadmap work.
+
+10:03:36 --> 10:03:40
+Alex Wood: Can go and start exploring and learning how things work.
+
+10:03:42 --> 10:03:46
+Alex Wood: One such thing is channels.
+
+10:03:48 --> 10:03:56
+Alex Wood: Now, that's not a side of DeskU knocking something out with Codex, because we need to think about what does.
+
+10:03:57 --> 10:04:14
+Alex Wood: Integrating experience orchestration here with some of their last mile channel stuff here mean, because you bet probably we want data to be coming back in some way linked or sent somewhere, and so there's a bit of… there's actually work on what is the pattern for one of those things before we can go and hammer some out.
+
+10:04:14 --> 10:04:21
+Alex Wood: That said, there may be a case of go and hammer a few things out.
+
+10:04:15 --> 10:04:17
+Zachary Yankiver: Perfect.
+
+10:04:21 --> 10:04:26
+Alex Wood: I don't know. Did Carl message you of like, can you go build some? Or what was his?
+
+10:04:25 --> 10:04:31
+Zachary Yankiver: No, he was just like, hey… working with some people to, like, figure out…
+
+10:04:31 --> 10:04:44
+Zachary Yankiver: some integrations with existing Salesforce products, like, and just, like, linked the app framework docs, and was like, do we use these? And I was like, sure, but you can also use my skills, here you go.
+
+10:04:44 --> 10:04:48
+Zachary Yankiver: Uh, but let me know if you need help, but, like, it was very ambiguous.
+
+10:04:47 --> 10:05:03
+Alex Wood: Cool. It's because we can't be very crystal clear just yet, but we can share with them. But I like your energy on it. And let's keep in the loop as we chat over the next coming weeks, because we'll also reach a point at some point where regulatory approval goes.
+
+10:04:50 --> 10:04:52
+Zachary Yankiver: Yeah, that's fair.
+
+10:05:03 --> 10:05:10
+Alex Wood: Through. Then we can start doing more of this shit. Like Salesforce would be chomping at the bit to do everything like this.
+
+10:05:04 --> 10:05:06
+Zachary Yankiver: Mm-hmm.
+
+10:05:10 --> 10:05:12
+Alex Wood: Um…
+
+10:05:12 --> 10:05:22
+Zachary Yankiver: All right, sounds good. I gotta jump to the next one, um, but appreciate it. And then I have a call later with Denise to talk more through Figma integration before we get with Carl, too, so we'll get a line going.
+
+10:05:21 --> 10:05:27
+Alex Wood: Yeah, nice. That sounds good. Just make sure you're kind of aligned and like, okay, cool. You have a bit of a plan on what you think you'd do.

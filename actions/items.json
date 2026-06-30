@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "next_id": 52,
+  "next_id": 55,
   "items": [
     {
       "id": "A0002",
@@ -647,6 +647,48 @@
       "created_at": "2026-06-30",
       "updated_at": "2026-06-30",
       "category": "Brand Audit"
+    },
+    {
+      "id": "A0052",
+      "title": "Share Ditto YouTube video link with Alex Wood (Figma conference brand context CMS competitor)",
+      "status": "todo",
+      "owner": "Zachary Yankiver",
+      "project": "applied-ai-solutions",
+      "priority": "medium",
+      "source": "/Users/zachary.yankiver/personal-context/projects/applied-ai-solutions/summaries/meetings/2026-06-30-alex-wood-brand-brd-prep.md",
+      "notes": "Denise shared the link. Alex Wood couldn't find it \u2014 only found the dating app. Needed for competitive analysis in Brand BRD.",
+      "created_at": "2026-06-30",
+      "updated_at": "2026-06-30",
+      "category": "Brand Audit",
+      "due": "2026-07-01"
+    },
+    {
+      "id": "A0053",
+      "title": "Try Figma MCP connection in Claude Desktop; raise IT ticket if blocked and tag Alex Wood",
+      "status": "todo",
+      "owner": "Zachary Yankiver",
+      "project": "applied-ai-solutions",
+      "priority": "high",
+      "source": "/Users/zachary.yankiver/personal-context/projects/applied-ai-solutions/summaries/meetings/2026-06-30-alex-wood-brand-brd-prep.md",
+      "notes": "Alex Wood connected Claude Desktop to Figma MCP live during the call. Use for Figma integration prototyping \u2014 APIs/MCP preferred over scraping.",
+      "created_at": "2026-06-30",
+      "updated_at": "2026-06-30",
+      "category": "Figma Integration",
+      "due": "2026-06-30"
+    },
+    {
+      "id": "A0054",
+      "title": "Read existing Brand Audit PRD (shared by Alex Wood via Slack) before Carl meeting",
+      "status": "todo",
+      "owner": "Zachary Yankiver",
+      "project": "applied-ai-solutions",
+      "priority": "high",
+      "source": "/Users/zachary.yankiver/personal-context/projects/applied-ai-solutions/summaries/meetings/2026-06-30-alex-wood-brand-brd-prep.md",
+      "notes": "The PRD built on prior Domi/Alex Wood research in Miro. More scoped than the original BRD. Use as foundation \u2014 don't start from scratch.",
+      "created_at": "2026-06-30",
+      "updated_at": "2026-06-30",
+      "category": "Brand Audit",
+      "due": "2026-07-01"
     }
   ]
 }
