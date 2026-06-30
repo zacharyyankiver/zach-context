@@ -651,7 +651,7 @@
     {
       "id": "A0052",
       "title": "Share Ditto YouTube video link with Alex Wood (Figma conference brand context CMS competitor)",
-      "status": "todo",
+      "status": "done",
       "owner": "Zachary Yankiver",
       "project": "applied-ai-solutions",
       "priority": "medium",
@@ -665,7 +665,7 @@
     {
       "id": "A0053",
       "title": "Try Figma MCP connection in Claude Desktop; raise IT ticket if blocked and tag Alex Wood",
-      "status": "todo",
+      "status": "done",
       "owner": "Zachary Yankiver",
       "project": "applied-ai-solutions",
       "priority": "high",
