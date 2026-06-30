@@ -547,14 +547,14 @@
     {
       "id": "A0044",
       "title": "Schedule follow-up call with Mitch + Tyler Collins + Christian Bieneck + Konstantin Shtondenko on DSI composite component gap",
-      "status": "todo",
+      "status": "done",
       "owner": "Zachary Yankiver",
       "project": "applied-ai-solutions",
       "priority": "high",
       "source": "/Users/zachary.yankiver/personal-context/projects/applied-ai-solutions/summaries/meetings/2026-06-29-exo-upgrade-dsi-dependency.md",
       "notes": "Mitch was on PTO for initial call. Both he and Tyler Collins need to hear the urgency and start thinking through solution architecture for dual-repo composite inference.",
       "created_at": "2026-06-29",
-      "updated_at": "2026-06-29",
+      "updated_at": "2026-06-30",
       "category": "DSI"
     },
     {
