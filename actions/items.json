@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "next_id": 57,
+  "next_id": 59,
   "items": [
     {
       "id": "A0002",
@@ -708,6 +708,32 @@
     {
       "id": "A0056",
       "title": "Confirm via due diligence whether a tone-of-voice-only scope (excluding visual/logo/design-system brand) is a viable standalone product for the Brand Voice BRD; expand scope if not.",
+      "status": "todo",
+      "owner": "Zachary Yankiver",
+      "project": "applied-ai-solutions",
+      "category": "Brand",
+      "priority": "high",
+      "source": "/Users/zachary.yankiver/personal-context/projects/applied-ai-solutions/summaries/meetings/2026-07-01-karl-brd-1-pager-reviews.md",
+      "notes": "",
+      "created_at": "2026-07-01",
+      "updated_at": "2026-07-01"
+    },
+    {
+      "id": "A0057",
+      "title": "Build the Figma Integration BRD (Denise leads/co-owned with Zach; P0 confirmed by Karl \u2014 templates-first sequencing, include Figma\u2194Code\u2194Contentful mapping model)",
+      "status": "todo",
+      "owner": "Denise Stokowski and Zachary Yankiver",
+      "project": "applied-ai-solutions",
+      "category": "Figma",
+      "priority": "high",
+      "source": "/Users/zachary.yankiver/personal-context/projects/applied-ai-solutions/summaries/meetings/2026-07-01-karl-brd-1-pager-reviews.md",
+      "notes": "",
+      "created_at": "2026-07-01",
+      "updated_at": "2026-07-01"
+    },
+    {
+      "id": "A0058",
+      "title": "Build the Brand Voice BRD (scope narrowed to tone-of-voice only per Karl's greenlight, pending viability confirmation via A0056)",
       "status": "todo",
       "owner": "Zachary Yankiver",
       "project": "applied-ai-solutions",
