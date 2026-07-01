@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "next_id": 56,
+  "next_id": 57,
   "items": [
     {
       "id": "A0002",
@@ -704,6 +704,19 @@
       "notes": "",
       "created_at": "2026-06-30",
       "updated_at": "2026-06-30"
+    },
+    {
+      "id": "A0056",
+      "title": "Confirm via due diligence whether a tone-of-voice-only scope (excluding visual/logo/design-system brand) is a viable standalone product for the Brand Voice BRD; expand scope if not.",
+      "status": "todo",
+      "owner": "Zachary Yankiver",
+      "project": "applied-ai-solutions",
+      "category": "Brand",
+      "priority": "high",
+      "source": "/Users/zachary.yankiver/personal-context/projects/applied-ai-solutions/summaries/meetings/2026-07-01-karl-brd-1-pager-reviews.md",
+      "notes": "",
+      "created_at": "2026-07-01",
+      "updated_at": "2026-07-01"
     }
   ]
 }

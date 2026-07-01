@@ -88,3 +88,7 @@
 ## Alex / Zach — Brand Audit & Context Platform BRD - 2026-06-30
 
 - [Alex / Zach — Brand Audit & Context Platform BRD](summaries/meetings/2026-06-30-alex-brand-audit-context-platform.md) - Context Platform BRD mapping: DSI context is already covered by Contentful entities (no duplicate store needed); Figma integration is the right hook for brand guideline + campaign-specific brand context; Google Docs campaign briefs contain high-value untapped context (KPIs, messaging, keywords, customer journey); touchpoint idea to prompt brand-rule capture at template-import time (XO agent layer).
+
+## Karl BRD 1-Pager Reviews - 2026-07-01
+
+- [Karl BRD 1-Pager Reviews](summaries/meetings/2026-07-01-karl-brd-1-pager-reviews.md) - Karl greenlit narrowing the Brand Voice BRD to tone-of-voice-only (pending viability confirmation) and confirmed Figma integration as P0/must-have ("our triad" with Drive + GitHub). Also: Karl's reusable brand context model (artifact + content relationship + compliance assessment) shared with the regulatory/compliance BRD; Figma↔Code↔Contentful mapping "triangle"; templates-first sequencing for Figma workflows; documentation-first ask before further Figma build/spec work.
