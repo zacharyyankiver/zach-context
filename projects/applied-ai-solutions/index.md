@@ -92,3 +92,7 @@
 ## Karl BRD 1-Pager Reviews - 2026-07-01
 
 - [Karl BRD 1-Pager Reviews](summaries/meetings/2026-07-01-karl-brd-1-pager-reviews.md) - Karl greenlit narrowing the Brand Voice BRD to tone-of-voice-only (pending viability confirmation) and confirmed Figma integration as P0/must-have ("our triad" with Drive + GitHub). Also: Karl's reusable brand context model (artifact + content relationship + compliance assessment) shared with the regulatory/compliance BRD; Figma↔Code↔Contentful mapping "triangle"; templates-first sequencing for Figma workflows; documentation-first ask before further Figma build/spec work.
+
+## Figma Widget Sync with Scott Rouse - 2026-07-01
+
+- [Figma Widget Sync with Scott Rouse](summaries/meetings/2026-07-01-figma-widget-scott-rouse.md) - Scott is close to feature-complete on the Figma widget (internal testbed from the 2026-06-23 Denise sync) but hit a hard blocker: can't store content-type binding info anywhere per third-party data policy (space ID pending, user ID no-go, entry IDs likely fine). Fallback plan: store as a JSON asset in the customer's space with a "Do Not Delete" convention. Also discussed: replacing Scott's personal OAuth app with the extensibility team's OAuth capability (Klaviyo/Google Drive pattern), iframe allow-list limitation, and Marketplace listing plan (link-out to companion webpage now, install button later). Zach to set up a follow-up call with Mitch and Jared.

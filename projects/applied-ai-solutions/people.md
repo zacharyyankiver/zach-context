@@ -52,3 +52,12 @@
 - Alex Wood - Applied AI Solutions leadership context Zach referenced.
 - Ben Golden - Applied AI Solutions leadership context Zach referenced and participant in upcoming SimpliSafe DPP calls.
 - SimpliSafe team - ExO Design Partner Program customer looking to make Contentful more accessible to non-technical users.
+
+## Figma Widget Sync with Scott Rouse - 2026-07-01
+
+- Zachary Yankiver - discussed OAuth/extensibility options, the data-storage policy blocker, and Marketplace listing plan for Scott's Figma widget; committed to setting up a follow-up call with Mitch and Jared.
+- Scott Rouse - building the Figma-to-Contentful widget (internal testbed referenced in the 2026-06-23 Denise sync); blocked on data-storage policy for content-type bindings; raised OAuth, iframe allow-list, and launch/marketing questions.
+- Jeff - investigating the exact third-party data storage policy with Denise Stokowski and Alex Wood.
+- Mitch - to be looped in on the storage/extensibility question next week (on PTO this week).
+- Jared - to be looped in alongside Mitch on the storage/extensibility question.
+- Stephanie - involved in prior conversations about linking the Marketplace listing to the companion webpage.

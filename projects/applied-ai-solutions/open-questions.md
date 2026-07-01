@@ -46,3 +46,11 @@
 - Which customers can discuss brand guidelines, brand-governance workflows, and where brand context currently lives?
 - How often do customers store brand guidelines in Figma versus PDF documents or other internal systems?
 - What level of Google verification/comms caveat should CSMs share before recommending the Drive integration app?
+
+## Figma Widget Sync with Scott Rouse - 2026-07-01
+
+- Can Contentful store per-content-type binding metadata for the Figma widget anywhere without violating the third-party data policy? What exactly does the policy allow (space ID vs. user ID vs. entry ID vs. content type)?
+- Is the extensibility team's OAuth capability (Klaviyo/Google Drive pattern) actually applicable to the Figma widget's login flow?
+- Would Contentful owning/hosting the OAuth flow give more control over the iframe allow-list problem (Contentful endpoint currently can't open in an iframe inside Figma)?
+- Is the storage limitation a hard platform stop for Scott, or is there a path Mitch/Jared can identify (similar to how Shopify or other external-platform integrations solved it)?
+- How should the eventual Marketplace listing handle an app that requires no traditional Contentful-side install?

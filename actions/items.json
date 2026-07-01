@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "next_id": 59,
+  "next_id": 62,
   "items": [
     {
       "id": "A0002",
@@ -741,6 +741,45 @@
       "priority": "high",
       "source": "/Users/zachary.yankiver/personal-context/projects/applied-ai-solutions/summaries/meetings/2026-07-01-karl-brd-1-pager-reviews.md",
       "notes": "",
+      "created_at": "2026-07-01",
+      "updated_at": "2026-07-01"
+    },
+    {
+      "id": "A0059",
+      "title": "Set up follow-up call with Mitch and Jared on Figma widget content-type/binding storage problem",
+      "status": "todo",
+      "owner": "Zachary Yankiver",
+      "project": "applied-ai-solutions",
+      "category": "Figma Integration",
+      "priority": "high",
+      "source": "/Users/zachary.yankiver/personal-context/projects/applied-ai-solutions/summaries/meetings/2026-07-01-figma-widget-scott-rouse.md",
+      "notes": "Mitch back from PTO next week; need to resolve whether content-type binding data can be stored anywhere under third-party data policy.",
+      "created_at": "2026-07-01",
+      "updated_at": "2026-07-01"
+    },
+    {
+      "id": "A0060",
+      "title": "Confirm whether extensibility team's OAuth capability (Klaviyo/Google Drive pattern) can replace Scott's personal OAuth app for the Figma widget",
+      "status": "todo",
+      "owner": "Zachary Yankiver",
+      "project": "applied-ai-solutions",
+      "category": "Figma Integration",
+      "priority": "medium",
+      "source": "/Users/zachary.yankiver/personal-context/projects/applied-ai-solutions/summaries/meetings/2026-07-01-figma-widget-scott-rouse.md",
+      "notes": "Scott currently uses a personal-scoped OAuth app and wants it decoupled from his account.",
+      "created_at": "2026-07-01",
+      "updated_at": "2026-07-01"
+    },
+    {
+      "id": "A0061",
+      "title": "Coordinate with Stephanie on linking the Marketplace listing to Scott's Figma widget companion webpage (swap to install button later)",
+      "status": "todo",
+      "owner": "Zachary Yankiver",
+      "project": "applied-ai-solutions",
+      "category": "Figma Integration",
+      "priority": "low",
+      "source": "/Users/zachary.yankiver/personal-context/projects/applied-ai-solutions/summaries/meetings/2026-07-01-figma-widget-scott-rouse.md",
+      "notes": "Plan: link out from listing to companion webpage now, swap for install button once officially listed.",
       "created_at": "2026-07-01",
       "updated_at": "2026-07-01"
     }
