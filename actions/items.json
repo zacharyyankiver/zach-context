@@ -748,7 +748,7 @@
     {
       "id": "A0059",
       "title": "Set up follow-up call with Mitch and Jared on Figma widget content-type/binding storage problem",
-      "status": "todo",
+      "status": "in_progress",
       "owner": "Zachary Yankiver",
       "project": "applied-ai-solutions",
       "category": "Figma Integration",
@@ -756,7 +756,7 @@
       "source": "/Users/zachary.yankiver/personal-context/projects/applied-ai-solutions/summaries/meetings/2026-07-01-figma-widget-scott-rouse.md",
       "notes": "Mitch back from PTO next week; need to resolve whether content-type binding data can be stored anywhere under third-party data policy.",
       "created_at": "2026-07-01",
-      "updated_at": "2026-07-01"
+      "updated_at": "2026-07-02"
     },
     {
       "id": "A0060",
