@@ -26,6 +26,10 @@
 - Can Contentful support a Vercel Marketplace sell-through motion under current pricing, legal, and billing constraints?
 - What cacheability metadata should XO expose for Vercel and Next.js integrations?
 
+## Caroline Lambie Intro 1:1 - 2026-06-02
+
+- [Caroline Lambie Intro 1:1](summaries/meetings/2026-06-02-caroline-lambie-intro.md) - Enterprise CS Senior Manager intro; opportunity-intake skill walkthrough, Figma Integration and Brand Audit discovery, ExO GA (Nov 1) status check, and Salesforce acquisition uncertainty/CSM sentiment. Caroline offered to help widen CSM discovery access, especially in EMEA.
+
 ## Stage/Merge And Assets Context - 2026-06-16
 
 - [Stage/Merge and Assets Strategy](summaries/meetings/2026-06-16-stage-merge-assets.md) - XO staging primitives, design system import change safety, release-based staging, publishing confidence, new assets/DAM strategy, and brand audit / AI context overlap.
