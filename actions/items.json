@@ -681,14 +681,14 @@
     {
       "id": "A0054",
       "title": "Read existing Brand Audit PRD (shared by Alex Wood via Slack) before Karl meeting",
-      "status": "in_progress",
+      "status": "done",
       "owner": "Zachary Yankiver",
       "project": "applied-ai-solutions",
       "priority": "high",
       "source": "/Users/zachary.yankiver/personal-context/projects/applied-ai-solutions/summaries/meetings/2026-06-30-alex-wood-brand-brd-prep.md",
       "notes": "The PRD built on prior Domi/Alex Wood research in Miro. More scoped than the original BRD. Use as foundation — don't start from scratch.",
       "created_at": "2026-06-30",
-      "updated_at": "2026-06-30",
+      "updated_at": "2026-07-02",
       "category": "Brand Audit",
       "due": "2026-07-01"
     },
