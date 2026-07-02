@@ -1,0 +1,1079 @@
+13:03:27 --> 13:03:30
+Jonathan Stoye: Mate, you're too early. Good morning.
+
+13:03:29 --> 13:03:40
+Zachary Yankiver: Yeah, I just realized it was at, you know, at… in 2 more minutes, I was, like, looking at the… Why are you throwing me off with these random meeting times?
+
+13:03:41 --> 13:03:46
+Jonathan Stoye: People that have meetings with me one-on-one for the first time always ask me why I do that.
+
+13:03:41 --> 13:03:42
+Zachary Yankiver: Yep.
+
+13:03:46 --> 13:03:59
+Jonathan Stoye: And I do that, honestly, since 2020, always. Like, all my meetings are 5 minutes past the hour, because I realized that nobody ends a meeting early, but everybody likes to start late on a meeting. So I'm like…
+
+13:03:59 --> 13:04:14
+Jonathan Stoye: if I need to have a break between meetings, what do I do? And then Google introduced those short meetings, speedy meetings, what they call them, which is, like, 25 minutes and 50 minutes instead of a half an hour, an hour. But they go from the full hour to, like, 25.
+
+13:04:14 --> 13:04:30
+Jonathan Stoye: And I'm like, nobody ends the meeting prior to half. It's like… so I was like, I'm gonna start my meetings 5 minutes late, so I at least have a break between meetings, and can context switch, stand up from my desk for a second, and, like, get something to drink, or whatever. And that…
+
+13:04:18 --> 13:04:19
+Zachary Yankiver: Mm-hmm.
+
+13:04:19 --> 13:04:21
+Zachary Yankiver: Yeah.
+
+13:04:29 --> 13:04:46
+Zachary Yankiver: I think it works at the individual level, but I've worked at a company where we tried to, like, make that the policy across the board, and everybody knew that, so, like, everyone just, like, just went into the, like, the extra 5 minutes at the end. Like, it was always, like…
+
+13:04:31 --> 13:04:32
+Jonathan Stoye: Yep.
+
+13:04:46 --> 13:04:50
+Zachary Yankiver: Ended at the 25, or ended at the 55, and just…
+
+13:04:50 --> 13:04:56
+Zachary Yankiver: Everyone just knew that there was extra time, so they just kept going anyways.
+
+13:04:55 --> 13:04:59
+Jonathan Stoye: That's why I start my meeting late, you know, because I'm…
+
+13:04:57 --> 13:04:59
+Zachary Yankiver: Yeah.
+
+13:04:59 --> 13:05:01
+Jonathan Stoye: Five minutes late.
+
+13:05:01 --> 13:05:16
+Jonathan Stoye: I come 5 minutes late, right? Like, and then we will stop at the half an hour. I agree with you, like, those 5 minutes early, everybody keeps going, like, nobody cares about that. Anyway, super nice to have you here today, and I know you just came off your lunch break, so you probably have lunch coma right now.
+
+13:05:05 --> 13:05:06
+Zachary Yankiver: Yeah.
+
+13:05:10 --> 13:05:11
+Zachary Yankiver: Yeah.
+
+13:05:16 --> 13:05:21
+Zachary Yankiver: I'm quite tired now, yeah.
+
+13:05:16 --> 13:05:17
+Jonathan Stoye: I'm cooking.
+
+13:05:20 --> 13:05:24
+Jonathan Stoye: Too much brisket.
+
+13:05:26 --> 13:05:37
+Jonathan Stoye: There's no such thing as too much brisk. I have the following question for you, and I would just like to hear what your thoughts are on that.
+
+13:05:28 --> 13:05:30
+Zachary Yankiver: No, no, no.
+
+13:05:37 --> 13:05:46
+Jonathan Stoye: I realized, including myself, frankly, that people don't really use our product enough. And…
+
+13:05:45 --> 13:05:51
+Zachary Yankiver: That's a problem.
+
+13:05:47 --> 13:05:50
+Jonathan Stoye: Who should, Sherlock?
+
+13:05:50 --> 13:06:06
+Jonathan Stoye: And, you know, I get it. Why would I use the product privately? Like, I have actually built a blog on content for former wife and shit like that. That's not the same thing, honestly. It's just, like, the same thing, right? We need to use our product in the same way our customers would use it as well, right?
+
+13:06:00 --> 13:06:02
+Zachary Yankiver: Mm-hmm.
+
+13:06:07 --> 13:06:15
+Jonathan Stoye: And for Axel, that is double difficult, because people are building right now, like in my teams, I see people building a product.
+
+13:06:15 --> 13:06:29
+Jonathan Stoye: they don't really understand, because they never use it, right? And then people like Aubrey come in, people that use it every day, and they're like, this doesn't make any sense right now, or this is ugly, or this is shit, that's complicated. And my engineers are like.
+
+13:06:17 --> 13:06:19
+Zachary Yankiver: Mm-hmm.
+
+13:06:29 --> 13:06:41
+Jonathan Stoye: I guess, okay, if you say so, and I'm like, you should have an opinion on this as well, mate. I was like… and, um, I'm trying to push myself, obviously, to use it as much as I can, but I realized…
+
+13:06:34 --> 13:06:35
+Zachary Yankiver: Mm, okay.
+
+13:06:41 --> 13:06:58
+Jonathan Stoye: if I don't really force, like, put a forcing function in, it's not going to happen across the board, right? So I want to do introduce a forcing function. I want to, um, block 20 minutes every Friday for everybody in my squads, at least. You know, I'm happy to make this company-wide and people.
+
+13:06:46 --> 13:06:47
+Zachary Yankiver: Thank you.
+
+13:06:58 --> 13:07:01
+Jonathan Stoye: Can opt into it, right, as they want.
+
+13:07:01 --> 13:07:21
+Jonathan Stoye: And for those people who have accepted the invite, they, on their own pace, on their own time, you know, like in those 20 minutes block, ideally, my idea is that every week we send out like a quest, you know, a task, whatever you want to call that. And people then follow the instructions, the steps, whatever it is.
+
+13:07:15 --> 13:07:16
+Zachary Yankiver: Mm-hmm.
+
+13:07:21 --> 13:07:39
+Jonathan Stoye: and try to achieve whatever the quest sent them to do on that Friday. And that leads them through the product, right? And my idea with Axel was, we want to start with, basically, I got access to Contentful with Axel, and there's nothing, all the way up to, I have published an experience.
+
+13:07:39 --> 13:07:46
+Jonathan Stoye: maybe even the future with personalization, whatever, right? So I want to lead them over the weeks through.
+
+13:07:42 --> 13:07:44
+Zachary Yankiver: Got it.
+
+13:07:46 --> 13:08:02
+Jonathan Stoye: I've experienced the entire process, an opinionated process, obviously, like we're not going to be able to reflect all customers or all their use cases and all their setups, but an opinionated way on how we think using AXA would make.
+
+13:08:02 --> 13:08:11
+Jonathan Stoye: sense for a certain customer, right? And it's not about just one persona, it's about us experiencing all the different personas, all the different things.
+
+13:08:11 --> 13:08:12
+Jonathan Stoye: And.
+
+13:08:12 --> 13:08:24
+Jonathan Stoye: why I'm talking to you here today is, obviously, I need to get buy-in from the people surrounding me, I need support, frankly, as well. And what I would love to do was, like…
+
+13:08:24 --> 13:08:39
+Jonathan Stoye: In each of the areas of this journey, there are different PMs that know more about it than others. And I would love for the PMs to say like, you know what? I think about it for like half an hour sometime. Write down a short quest for people to do.
+
+13:08:30 --> 13:08:32
+Zachary Yankiver: Mm-hmm.
+
+13:08:39 --> 13:08:52
+Jonathan Stoye: um, give them the tools that have maybe linked the documentation, like, our actual documentation. It's like, go and use that, like, experience it as a customer would experience that, and then maybe say, like, hey, um, imports.
+
+13:08:52 --> 13:08:58
+Jonathan Stoye: mid-tier UI as a design system, I don't know, like, some open source stuff anybody could do.
+
+13:08:58 --> 13:09:13
+Jonathan Stoye: And then, you know, next… the week afterwards would then be, um, Sarah, probably, from… from… from Sparks, who's then like, okay, now you have your… like, build your first composer component with that. And then the next week would be, like, now we have a composer component.
+
+13:09:13 --> 13:09:29
+Jonathan Stoye: and you have a bunch of coder components, now go and create your first template out of it, right? And then build a fragment, and then build an experience, and then build a variant of an experience, and then launch it, and lease it to a production. That's kind of like the idea over, like, I don't know.
+
+13:09:26 --> 13:09:27
+Zachary Yankiver: Mm-hmm.
+
+13:09:29 --> 13:09:36
+Jonathan Stoye: 6, 7, 8 weeks, I don't know how much time it will take in eventually. And obviously, I'm talking to you right now because of…
+
+13:09:33 --> 13:09:35
+Zachary Yankiver: Mm.
+
+13:09:36 --> 13:09:40
+Zachary Yankiver: Design system import, yeah.
+
+13:09:36 --> 13:09:39
+Jonathan Stoye: Design system.
+
+13:09:39 --> 13:09:44
+Jonathan Stoye: This is where it starts, you know? It starts with the Zach, you know?
+
+13:09:43 --> 13:09:48
+Zachary Yankiver: That's where everything starts.
+
+13:09:45 --> 13:09:49
+Jonathan Stoye: I hope it never ends there.
+
+13:09:48 --> 13:09:57
+Zachary Yankiver: No. Yeah, I hope so. It gets tiring. It gets tiring if it doesn't end.
+
+13:09:55 --> 13:09:57
+Jonathan Stoye: Right.
+
+13:09:58 --> 13:10:02
+Zachary Yankiver: Uh, yeah, I think… I think this is a good…
+
+13:09:59 --> 13:10:00
+Jonathan Stoye: Ms. Bob?
+
+13:10:00 --> 13:10:02
+Jonathan Stoye: Thoughts on this? Yeah?
+
+13:10:02 --> 13:10:05
+Zachary Yankiver: I think this is awesome, and a great, like…
+
+13:10:05 --> 13:10:19
+Zachary Yankiver: like, way to get more… I think everybody in prod dev should be doing this, and I want to try and participate too, so please include me. But, um, yeah, I'm happy to support in any way, I just…
+
+13:10:19 --> 13:10:23
+Zachary Yankiver: Just like things that quickly came to mind, I feel like.
+
+13:10:22 --> 13:10:23
+Jonathan Stoye: Yes.
+
+13:10:24 --> 13:10:30
+Zachary Yankiver: It would be interesting or more impactful if like.
+
+13:10:31 --> 13:10:37
+Zachary Yankiver: There was one, like, a starter kit, where it's like…
+
+13:10:36 --> 13:10:38
+Jonathan Stoye: Yeah.
+
+13:10:37 --> 13:10:43
+Zachary Yankiver: Where it starts with, like, maybe you can group out by… group different people by, like.
+
+13:10:43 --> 13:10:56
+Zachary Yankiver: what industry, what type of, like, customer you are, maybe give them, um, like, some out-of-the-box design systems and, like, websites and things like that that, like, they can, like, recreate. And, like.
+
+13:10:56 --> 13:11:06
+Zachary Yankiver: give them the persona mentality of, like, somebody that would work at… for one of these customers, because I feel like if you just, like, greenfield it and you say, go do the thing.
+
+13:11:05 --> 13:11:06
+Jonathan Stoye: Right.
+
+13:11:06 --> 13:11:08
+Zachary Yankiver: People are gonna, like…
+
+13:11:08 --> 13:11:14
+Zachary Yankiver: Pull in different pieces from different places and not, like, see the full picture.
+
+13:11:13 --> 13:11:23
+Jonathan Stoye: Right. It needs to be very guided. I agree, right? We need to give them the story. It almost is like Dungeon Dragons kind of thing, you know?
+
+13:11:21 --> 13:11:23
+Zachary Yankiver: Yeah, exactly.
+
+13:11:23 --> 13:11:37
+Jonathan Stoye: you are a person X, you know, this is what you're doing, this is what your business is doing, could be super short. I can… honestly, I can AI slop to some degree, like, the frame of it. Um, I… yeah, but please go on, please go on. I'm gonna take…
+
+13:11:36 --> 13:11:44
+Zachary Yankiver: No, no, I think, like, that's… because what I've noticed in the past is, like, especially, like, working…
+
+13:11:44 --> 13:11:49
+Zachary Yankiver: In, like, ecosystem extensibility world, it's like…
+
+13:11:49 --> 13:12:04
+Zachary Yankiver: The, when we're building apps to do a thing, like it's also specific to what either the, like the additional feature or functionality we're trying to apply or to the integration we're trying to build. And it's like.
+
+13:12:04 --> 13:12:12
+Zachary Yankiver: we get so… we get blinders on into that, where we don't, like, see the big picture and how it, like, gets used beyond that.
+
+13:12:11 --> 13:12:22
+Jonathan Stoye: And for us, I have no, honestly, I have no fucking clue how importing works right now. Because I dedicated that to you folks, I was like, super heads deep in my stuff, and I was like, that cannot be, I need to get a better overview.
+
+13:12:22 --> 13:12:40
+Zachary Yankiver: Yeah, yeah, and like… and even, like you said, like, even us that are, like, heads down and focused on, like, our area, we don't understand, like, the full picture of what the pain points might be, and, like, until you speak to people like Scott Rouse or Aubrey, who, like, know the end-to-end.
+
+13:12:40 --> 13:12:47
+Zachary Yankiver: Um, it's really hard to understand, like, are we delivering the right thing? But I think my… all that being, like.
+
+13:12:47 --> 13:13:03
+Zachary Yankiver: Like, if either everybody gets, like, the same kind of, like, you know, starter kit intro sheet, where it's, like, if we want to go with, like, the colorful collective, you know, the coin, if we want to, like, take that approach and say we're, like.
+
+13:12:59 --> 13:13:01
+Jonathan Stoye: Right, exactly.
+
+13:13:03 --> 13:13:18
+Zachary Yankiver: this, like, financial institution company, and we're trying to, like, accomplish XYZ, here's our design system, here, you know, here's, like, what type of experience we're looking to.
+
+13:13:18 --> 13:13:34
+Zachary Yankiver: build, and then here's where we're going to, like, publish it and distribute it on the front end. And, like, now, what are all the steps that need to be done to get there? That's, like, again, like, I'm just spitballing here, and maybe you thought of all these things, but…
+
+13:13:31 --> 13:13:33
+Jonathan Stoye: Yep.
+
+13:13:34 --> 13:13:43
+Zachary Yankiver: But I feel like that would be really helpful to keep people, um, focused in on each step, but also, like, understand what the end goal is.
+
+13:13:42 --> 13:13:51
+Jonathan Stoye: Yeah, 100%. I think that's actually a great idea, instead of just, like, randomly leading them through that for the week, like we should in the first week.
+
+13:13:51 --> 13:14:05
+Jonathan Stoye: or with the invite, basically, with rolling that out, um, all of this should be kind of, like, explained and ready. I think it's a good idea. I think I'm probably gonna write, like, a one-pager or something like this with some of that stuff down.
+
+13:14:05 --> 13:14:14
+Jonathan Stoye: once we roll it out, um… ideally, I would love to do that next Friday already, you know, that's kind of like… if, like, for beta.
+
+13:14:14 --> 13:14:17
+Jonathan Stoye: We are only like eight weeks out.
+
+13:14:16 --> 13:14:17
+Zachary Yankiver: Mm-hmm.
+
+13:14:17 --> 13:14:20
+Jonathan Stoye: Or maybe, I mean, maybe 10 if we're lucky.
+
+13:14:20 --> 13:14:28
+Jonathan Stoye: So there's only like nine to 10 of those Fridays left. So the storyline ideally goes into those nine to 10.
+
+13:14:28 --> 13:14:44
+Jonathan Stoye: Things that like, honestly, my, my, my, my dream, my wish is that every time we publish something larger ish, right? Um, a PM as they do all of this go to market stuff, yada, yada. Once all of this is done, right? They also say like, and here's a 20 minute.
+
+13:14:28 --> 13:14:30
+Zachary Yankiver: Mm-hmm.
+
+13:14:44 --> 13:14:59
+Jonathan Stoye: exercise for anybody who's interested, to say, like, hey, in your Colorful Coin app that you've built yourself, you all have your own space, you all have your own org where you can play around with this. Go and experience this piece, you know? Because I always read those…
+
+13:14:54 --> 13:14:56
+Zachary Yankiver: Mm-hmm.
+
+13:14:59 --> 13:15:14
+Jonathan Stoye: announcements, and I read them, and I'm lucky enough that I've worked across, like, 8 different teams in the company in different domains, so, like, I have sometimes some sense of what it… what this means, but sometimes the announcement, I'm like.
+
+13:15:14 --> 13:15:18
+Jonathan Stoye: Sounds good to me, you know, it's like, whatever.
+
+13:15:15 --> 13:15:19
+Zachary Yankiver: Yeah. Cool.
+
+13:15:18 --> 13:15:21
+Jonathan Stoye: Exactly. Nice.
+
+13:15:20 --> 13:15:22
+Zachary Yankiver: Thank you.
+
+13:15:21 --> 13:15:27
+Jonathan Stoye: Um, but this is a far vision for the time being, I just want to stick to Axon, see how it works in that contained space.
+
+13:15:26 --> 13:15:28
+Zachary Yankiver: Yeah, I'm…
+
+13:15:27 --> 13:15:29
+Jonathan Stoye: Yep.
+
+13:15:28 --> 13:15:43
+Zachary Yankiver: Yeah, it makes sense, and, like, EXO's gonna be new to everyone, and it's core to what our product is gonna be doing, so I think it totally makes sense. So, yeah, um, so I'm assuming, like, one of the first.
+
+13:15:33 --> 13:15:34
+Jonathan Stoye: Right.
+
+13:15:43 --> 13:15:45
+Zachary Yankiver: Uh…
+
+13:15:45 --> 13:15:57
+Zachary Yankiver: you know, tasks or adventures you want to send everybody on is the design system import piece. I would assume, like, prior to that, it's, like, get XO up and running in a space.
+
+13:15:57 --> 13:16:00
+Zachary Yankiver: Um, and like…
+
+13:16:00 --> 13:16:10
+Zachary Yankiver: Or maybe it's, like, the way to scale this is to just, like, have one space, and every individual has their own environment in that space, and that way, like…
+
+13:16:10 --> 13:16:15
+Jonathan Stoye: Oh, that's also not the worst idea, because I was thinking on how I could automate.
+
+13:16:15 --> 13:16:19
+Jonathan Stoye: rolling out spaces to, like.
+
+13:16:19 --> 13:16:22
+Jonathan Stoye: 250 people. It's like.
+
+13:16:20 --> 13:16:35
+Zachary Yankiver: Yeah, yeah, it could be just everybody just gets an individual environment. It might come, become a little bit nuanced once we get to like the UI library that's like at the org level and then that might cause a problem.
+
+13:16:35 --> 13:16:44
+Zachary Yankiver: Um, which is not a problem, it's a good thing for our customers, but for this exercise, maybe not. Or is it just, like…
+
+13:16:44 --> 13:17:01
+Zachary Yankiver: create a version of it, and then do and like, just give some sort of we can write. I'm happy to help any way I can, but like maybe write a skill where you take the content model in a Json, and you say, go create me this space like any.
+
+13:17:01 --> 13:17:06
+Zachary Yankiver: Claude Code or Codex can do that with the MCP.
+
+13:17:05 --> 13:17:11
+Jonathan Stoye: Kind of cool, sick idea to say, like, you know what, you get to experience the MCP server from the start as well.
+
+13:17:10 --> 13:17:12
+Zachary Yankiver: Yeah.
+
+13:17:12 --> 13:17:14
+Jonathan Stoye: Which is kind of sweet.
+
+13:17:13 --> 13:17:35
+Zachary Yankiver: Yeah. And if we could like write up a prompt and say like, this is the business, here's, here's the content model and like, here's all the like content we want you to go and write in this space based on like what we're trying to accomplish. And that way now you've already got all the content that you're gonna wanna bind into your XO experience all like laid out. And so you've got the foundation of the.
+
+13:17:35 --> 13:17:40
+Zachary Yankiver: of what you need to get started with setting up Exo.
+
+13:17:40 --> 13:17:41
+Jonathan Stoye: Right.
+
+13:17:42 --> 13:17:44
+Jonathan Stoye: That's also a neat idea.
+
+13:17:45 --> 13:17:49
+Jonathan Stoye: I mean, that's the problem with the determinism, of course.
+
+13:17:50 --> 13:17:53
+Jonathan Stoye: If I have, like, 200 people…
+
+13:17:53 --> 13:17:56
+Jonathan Stoye: Even if they're running exactly the same prompt.
+
+13:17:56 --> 13:18:00
+Jonathan Stoye: We might get different results and I have people potentially being.
+
+13:17:58 --> 13:18:08
+Zachary Yankiver: As long as, like, as long as the content model structure is correct, which, like, you can create, like.
+
+13:18:08 --> 13:18:25
+Zachary Yankiver: a version of that exported into JSON, and, like, that, like, I've seen that recreate many, like, when we have customers that, for, like, the Drive integration app, we wanted to recreate their content model to, like, be able to do all the content mapping. It did it one-to-one, easy, like.
+
+13:18:25 --> 13:18:26
+Jonathan Stoye: Amazing.
+
+13:18:25 --> 13:18:27
+Zachary Yankiver: It was able to set it up.
+
+13:18:26 --> 13:18:29
+Jonathan Stoye: So it was deterministic enough.
+
+13:18:28 --> 13:18:37
+Zachary Yankiver: Yeah, yeah, I think, like, if you get… if we can… if you could do… use the export tool and get the JSON version of the…
+
+13:18:37 --> 13:18:47
+Zachary Yankiver: of the content model, that's… that… then… and, like, we can work together on that. It's fairly simple, I'm sure you know. Um, but then from there, like, whatever, like…
+
+13:18:48 --> 13:18:54
+Zachary Yankiver: Content it writes in the entries, like, doesn't have to be the same for everybody.
+
+13:18:57 --> 13:18:59
+Jonathan Stoye: I like that.
+
+13:19:01 --> 13:19:05
+Jonathan Stoye: That's even a step before the design system import, frankly.
+
+13:19:04 --> 13:19:10
+Zachary Yankiver: Yeah, because you want them, like, you want to have an environment or a space that they have.
+
+13:19:10 --> 13:19:25
+Zachary Yankiver: normal Contentful capabilities already set up. Um, and then from there, now let's bring in the design system, let's bring in the components, let's then start building on top of that.
+
+13:19:26 --> 13:19:28
+Jonathan Stoye: Like that.
+
+13:19:28 --> 13:19:31
+Jonathan Stoye: So, what you would need…
+
+13:19:31 --> 13:19:34
+Jonathan Stoye: It's an environment that you have access to.
+
+13:19:35 --> 13:19:41
+Jonathan Stoye: And you need to be, I guess, at least a developer so you can get a CMA token for the MCP server, right?
+
+13:19:40 --> 13:19:42
+Zachary Yankiver: Yeah.
+
+13:19:42 --> 13:19:44
+Jonathan Stoye: And then…
+
+13:19:44 --> 13:19:46
+Jonathan Stoye: That's all.
+
+13:19:45 --> 13:20:00
+Zachary Yankiver: That's all, and then they can, like, name… like, we can give a little instruction on, like, what to name the invi… like, the… the space, and then, like, you know, that could all be handled through the prompt, and then we could say, like.
+
+13:20:00 --> 13:20:13
+Zachary Yankiver: go and create, like, maybe through the prompt, it's like, we can explain what the exercise is, and have, like, Claude go and build a bunch of entries in those content types to, like, help get to the end goal.
+
+13:20:14 --> 13:20:16
+Jonathan Stoye: That's super cool.
+
+13:20:15 --> 13:20:16
+Zachary Yankiver: Cool.
+
+13:20:16 --> 13:20:20
+Jonathan Stoye: And then the next session would be, let's go design system import.
+
+13:20:19 --> 13:20:33
+Zachary Yankiver: Yeah, and then we can, for that, we can pick some, like, public, uh, repo that, like, that, like, has a bunch of components out of the box, and we can say, go and do this import.
+
+13:20:32 --> 13:20:37
+Jonathan Stoye: Yeah, exactly. Design systems out there in the wild.
+
+13:20:33 --> 13:20:34
+Zachary Yankiver: Um, so…
+
+13:20:37 --> 13:20:50
+Zachary Yankiver: Yeah, yeah, I mean, if, like, depending on what type of business, like, maybe we could find something that lines up with that and put it to the test, and I could run through it myself first to make sure.
+
+13:20:50 --> 13:20:53
+Zachary Yankiver: It'll do what we need it to do. I hope it will.
+
+13:20:53 --> 13:20:56
+Zachary Yankiver: I'm fairly confident it will, but we'll see.
+
+13:20:56 --> 13:20:58
+Zachary Yankiver: And then, yeah?
+
+13:20:58 --> 13:21:01
+Zachary Yankiver: I think that would work.
+
+13:21:03 --> 13:21:07
+Jonathan Stoye: Zach, that means you doubled your potential…
+
+13:21:07 --> 13:21:09
+Jonathan Stoye: Fridays right now.
+
+13:21:09 --> 13:21:11
+Jonathan Stoye: From one to two.
+
+13:21:11 --> 13:21:13
+Jonathan Stoye: Uh…
+
+13:21:12 --> 13:21:17
+Zachary Yankiver: Good thing I'm taking off this Friday and next Friday.
+
+13:21:16 --> 13:21:20
+Jonathan Stoye: And every Friday, therefore.
+
+13:21:18 --> 13:21:34
+Zachary Yankiver: I literally… I'm off this Friday for July 4th, then next Friday is my anniversary, so I'm taking off, and then I have the following Friday I'm working, and then after that, I'm taking vacation before prod devs.
+
+13:21:33 --> 13:21:38
+Jonathan Stoye: Right, because the August thing is gonna take for forever, right?
+
+13:21:37 --> 13:21:47
+Zachary Yankiver: Yeah, so I'm taking a week, bringing my family with me, and we're gonna go to Lisbon for a week before, and then we'll all be in Berlin together.
+
+13:21:46 --> 13:21:48
+Jonathan Stoye: Where'd you go?
+
+13:21:48 --> 13:21:49
+Zachary Yankiver: Yeah, so…
+
+13:21:48 --> 13:21:49
+Jonathan Stoye: web portal.
+
+13:21:49 --> 13:21:51
+Zachary Yankiver: Um, my wife's…
+
+13:21:51 --> 13:21:58
+Zachary Yankiver: Mom's side of the family is from there, and I've never been, and we've got family and family friends there, so…
+
+13:21:57 --> 13:22:01
+Jonathan Stoye: That that's overdue. Yeah. Nice.
+
+13:21:59 --> 13:22:00
+Zachary Yankiver: Yeah.
+
+13:22:00 --> 13:22:02
+Zachary Yankiver: Yes.
+
+13:22:01 --> 13:22:08
+Jonathan Stoye: I mean, people are like, yeah, it's right across the border, and like, it is not that far. It's like, I think, three and a half hours from Berl.
+
+13:22:07 --> 13:22:14
+Zachary Yankiver: Everything in Europe is close in comparison. Like, once you're in Europe, getting everywhere is easy.
+
+13:22:13 --> 13:22:19
+Jonathan Stoye: Unless you want to get to the Canaries, that's 5 hours, because that's technically Africa.
+
+13:22:16 --> 13:22:18
+Zachary Yankiver: Hello.
+
+13:22:18 --> 13:22:21
+Zachary Yankiver: Yeah, yeah, yeah.
+
+13:22:20 --> 13:22:26
+Jonathan Stoye: Um, that's super cool, okay, nice. I mean, to be fair, you don't have to be there on a Friday, as long as you could.
+
+13:22:26 --> 13:22:31
+Jonathan Stoye: Provide me with, like, your one-pager of instructions.
+
+13:22:29 --> 13:22:40
+Zachary Yankiver: Yeah, yeah, I think… yeah, let's… let's figure out, you know, what the order of operations and what week that will be, and I can try and prep for that.
+
+13:22:42 --> 13:22:51
+Jonathan Stoye: Man, I know I'm asking now a little bit, like, this escalated a little bit now, but on the other hand, this seems to be, like, the right way forward, because once people have…
+
+13:22:47 --> 13:22:48
+Zachary Yankiver: Okay.
+
+13:22:51 --> 13:22:54
+Jonathan Stoye: the MCP server set up locally as well.
+
+13:22:55 --> 13:23:06
+Jonathan Stoye: That means they can play around with stuff a lot more, actually, and they we've probably removed a hurdle for them to say, like, let me experiment a little bit. Let me play around. Let me figure things out.
+
+13:23:06 --> 13:23:24
+Jonathan Stoye: which makes the whole thing a lot more accessible, which right now, Exo's not, like, that's the second part of it, it's like, I can't even blame the people, it's not that accessible. It's like, how do you create a structure in Exoland that allows you to play around with all of those things? And the answer is, it's not that simple, actually, if you don't understand the full picture and know how to do.
+
+13:23:23 --> 13:23:34
+Zachary Yankiver: Yeah. And then go… yeah, and then after this whole exercise is complete, they've got a playground, like a sandbox, that they can go and, like, fuck around in.
+
+13:23:24 --> 13:23:26
+Jonathan Stoye: Which is terrible. Like…
+
+13:23:31 --> 13:23:33
+Jonathan Stoye: Excellent.
+
+13:23:33 --> 13:23:47
+Jonathan Stoye: And man, you make that fucking onboarding material for new people and say, like, hey, do the same thing in your first 90 days, you have, what, 30 days? You have, like, every Friday something to do, and then you build up your own stuff as you need it. Oh, that's super sick.
+
+13:23:38 --> 13:23:39
+Zachary Yankiver: Yes.
+
+13:23:47 --> 13:23:52
+Jonathan Stoye: I mean, probably get out to date very fast, but it doesn't matter.
+
+13:23:52 --> 13:23:55
+Jonathan Stoye: So, I have already…
+
+13:23:55 --> 13:24:03
+Jonathan Stoye: Rodolf lined up, and I have Sarah lined up, and I've spoken to Emily briefly about it, I think, like, the other week.
+
+13:24:03 --> 13:24:10
+Jonathan Stoye: for some of the following things. You were kind of like, no, no, that you you.
+
+13:24:06 --> 13:24:07
+Zachary Yankiver: Mm-hmm.
+
+13:24:10 --> 13:24:13
+Jonathan Stoye: brought the MCP7. I think the first two.
+
+13:24:14 --> 13:24:15
+Zachary Yankiver: Mm-hmm.
+
+13:24:14 --> 13:24:18
+Jonathan Stoye: Uh, like, does it make sense to have the first?
+
+13:24:17 --> 13:24:29
+Zachary Yankiver: Yeah, I would say, like, one is, like, one is your space setup and all that, which is via the MCP server, and then probably two is your design system import, yeah.
+
+13:24:28 --> 13:24:38
+Jonathan Stoye: But… And I could even see us combine design system import with, like, creating your quality components, like, registering them. Well, I guess that design system import does it for you, but…
+
+13:24:37 --> 13:24:47
+Zachary Yankiver: It does it for you, or is it… do we do… create your coded components first, and let people play around, and then do design system imports, so they can at least…
+
+13:24:47 --> 13:24:56
+Zachary Yankiver: Because I feel like what might happen is if we do the design system import first, people are just going to rely on that and not go through the experience of building a coded component.
+
+13:24:56 --> 13:24:59
+Jonathan Stoye: But what if we say import your design?
+
+13:24:59 --> 13:25:05
+Jonathan Stoye: system, and then as part of the Story Center, and then tweak one of those components.
+
+13:25:05 --> 13:25:18
+Jonathan Stoye: just slightly tweak it so you have to go through the step of, like, what if there's a change? And then that's the story for another Friday, where we don't just experience the initial setup, but we also experience, like, one tiny iteration. Does that make sense?
+
+13:25:17 --> 13:25:21
+Zachary Yankiver: Yeah, but in practice.
+
+13:25:21 --> 13:25:32
+Zachary Yankiver: I wouldn't see a customer making a change to a coded component in XO unless they're, like, building a composite component and, like, layering on the atomic pieces.
+
+13:25:31 --> 13:25:36
+Jonathan Stoye: Right, no, I would say, like, they change it in the design system, right, and then they have to…
+
+13:25:34 --> 13:25:38
+Zachary Yankiver: Exactly, and then they would import it again.
+
+13:25:36 --> 13:25:37
+Jonathan Stoye: Definitely.
+
+13:25:38 --> 13:25:50
+Jonathan Stoye: That, that does make, that's what, oh, they would input everything and then override it again. So yeah, true, true, true, true. There's no diffing right now. It's also not needed right now. So that works.
+
+13:25:43 --> 13:25:44
+Zachary Yankiver: Yeah.
+
+13:25:49 --> 13:26:03
+Zachary Yankiver: I mean, we've got diffing in the CLI, in the tooling, um, to just, like, flag, um, but it's, like, an override. It's, like, do you want… are you okay with overriding what's in, like, so…
+
+13:26:04 --> 13:26:06
+Jonathan Stoye: Yeah, that's super cool.
+
+13:26:06 --> 13:26:08
+Jonathan Stoye: General.
+
+13:26:08 --> 13:26:11
+Jonathan Stoye: Space set up.
+
+13:26:11 --> 13:26:14
+Jonathan Stoye: work slash space setup, I should say.
+
+13:26:15 --> 13:26:16
+Zachary Yankiver: Mm-hmm.
+
+13:26:16 --> 13:26:18
+Jonathan Stoye: And then that's the first session.
+
+13:26:18 --> 13:26:21
+Jonathan Stoye: And then the second session would be…
+
+13:26:21 --> 13:26:24
+Jonathan Stoye: Design system import.
+
+13:26:24 --> 13:26:32
+Jonathan Stoye: And I will call it design system in parentheses re-import, because I do like the idea that you just said, like, it's like, hey.
+
+13:26:32 --> 13:26:37
+Jonathan Stoye: You import all of the token, the coded components.
+
+13:26:37 --> 13:26:48
+Jonathan Stoye: And then you tweak it maybe a little bit, and then you re-import them, just so that you see what customers have to go through whenever they make changes. If it's not too much, maybe it's too much, you tell me.
+
+13:26:47 --> 13:26:56
+Zachary Yankiver: Yeah. Also, are we going to include important design tokens, too? I think that might get a little bit more complicated.
+
+13:26:56 --> 13:27:01
+Zachary Yankiver: But we could. And then that brings up the question of, like.
+
+13:27:02 --> 13:27:17
+Zachary Yankiver: I know it's valuable to do this as soon as possible, but, like, the next stage of what we plan to do is, like, find those, like, component types with the design tokens via import, um, using the agent API.
+
+13:27:18 --> 13:27:26
+Zachary Yankiver: But we're a ways from that, but that, that's like, that's really what the experience will look like.
+
+13:27:26 --> 13:27:31
+Zachary Yankiver: Once once we get to GA, so it's going to be a little different.
+
+13:27:31 --> 13:27:36
+Jonathan Stoye: I mean, the reality is we're doing this while we're building it.
+
+13:27:35 --> 13:27:36
+Zachary Yankiver: Yeah.
+
+13:27:36 --> 13:27:45
+Jonathan Stoye: I mean, as well, there's no way that you can do dynamic experience right now that can only work in, like, 5 weeks from now.
+
+13:27:37 --> 13:27:38
+Zachary Yankiver: Yeah.
+
+13:27:43 --> 13:27:45
+Zachary Yankiver: Yeah.
+
+13:27:45 --> 13:27:47
+Jonathan Stoye: Um…
+
+13:27:46 --> 13:27:59
+Zachary Yankiver: Yeah, I, I like the only like caveat to this all is like, because we're doing this while we're building, people are gonna experience something that like might be antiquated by the time we go to GA.
+
+13:28:00 --> 13:28:14
+Zachary Yankiver: And the feedback that you might, like, say I go through it, like, building a template, um, and then I give feedback, it could… a lot of it, I'm sure, is gonna be like, yeah, we know, we just haven't done the thing yet.
+
+13:28:13 --> 13:28:21
+Jonathan Stoye: Yeah, I think my angle here is not so much like getting feedback from everybody in engineering, it's more like, hey, you experienced that yourself.
+
+13:28:21 --> 13:28:38
+Jonathan Stoye: And then some of the changes that are coming become obvious to you as well. And some of the things that I ask from you become a lot more obvious because you, you have empathy now for like how it sucks not having design tokens, for example, stuff like that. You know what? Maybe we just skip the design tokens for this initial run. I absolutely see what you're saying.
+
+13:28:29 --> 13:28:31
+Zachary Yankiver: Yeah. No.
+
+13:28:38 --> 13:28:48
+Jonathan Stoye: we probably need to post-GA to refresh this again, and just, like, everybody goes through this again. Um, slightly different setup, maybe. We're, yeah, tweaking it. I don't…
+
+13:28:47 --> 13:28:50
+Zachary Yankiver: And then also, maybe…
+
+13:28:50 --> 13:29:00
+Zachary Yankiver: like, then, by then the upgrade is gonna be ready and like, maybe it's like a whole like, go through the the upgrade process which is gonna work.
+
+13:28:57 --> 13:29:02
+Jonathan Stoye: Word. Right. Your words and gods. Yeah, but, like.
+
+13:29:01 --> 13:29:03
+Zachary Yankiver: Thank you.
+
+13:29:02 --> 13:29:07
+Jonathan Stoye: The whole upgrading thing, I'm a little bit scared to go up, but yeah, let's see how it goes.
+
+13:29:05 --> 13:29:08
+Zachary Yankiver: I mean, but, like…
+
+13:29:08 --> 13:29:16
+Zachary Yankiver: it's okay to be skeptical, but at the same time, like, if that doesn't work, we're fucked, no? So…
+
+13:29:15 --> 13:29:22
+Jonathan Stoye: That's why I need to get, um, a retention offer from Salesforce ASAP.
+
+13:29:16 --> 13:29:18
+Zachary Yankiver: Oh.
+
+13:29:23 --> 13:29:25
+Jonathan Stoye: No, uh…
+
+13:29:24 --> 13:29:34
+Zachary Yankiver: That's why… that's why I pushed Ben to make me… make sure I won this award, so that I can, you know… if they try to let me go, I'll be like, you see? You see?
+
+13:29:32 --> 13:29:35
+Jonathan Stoye: But I got this nice award.
+
+13:29:34 --> 13:29:39
+Zachary Yankiver: Yeah, you see who's the bold person in this company?
+
+13:29:37 --> 13:29:41
+Jonathan Stoye: Right. And it's not the hair, as you can see.
+
+13:29:42 --> 13:29:45
+Jonathan Stoye: Good for you, at least.
+
+13:29:45 --> 13:29:48
+Jonathan Stoye: Oh, okay, cool. Um…
+
+13:29:48 --> 13:29:50
+Jonathan Stoye: Do you think…
+
+13:29:50 --> 13:29:54
+Jonathan Stoye: It is realistic to have the first.
+
+13:29:54 --> 13:29:58
+Jonathan Stoye: Just a general space MCP setup thing ready.
+
+13:30:00 --> 13:30:02
+Jonathan Stoye: For next week, Friday.
+
+13:30:03 --> 13:30:04
+Jonathan Stoye: Is that too early?
+
+13:30:04 --> 13:30:06
+Zachary Yankiver: Um…
+
+13:30:06 --> 13:30:16
+Zachary Yankiver: I mean, that would mean by Monday or Tuesday communicating to all the people who are involved, no?
+
+13:30:16 --> 13:30:23
+Jonathan Stoye: No, like, your part of the story, quote unquote, would only need to be ready, like, Thursday.
+
+13:30:24 --> 13:30:26
+Jonathan Stoye: Uh, next week. Right.
+
+13:30:25 --> 13:30:33
+Zachary Yankiver: Wait, but you're… I thought the first session by next Friday would be just the MCP setup. Is that my part, too?
+
+13:30:30 --> 13:30:34
+Jonathan Stoye: Yes. Exactly. So, but…
+
+13:30:33 --> 13:30:35
+Zachary Yankiver: You want me to help with that, too? Okay.
+
+13:30:35 --> 13:30:36
+Jonathan Stoye: Yeah, if that's possible.
+
+13:30:35 --> 13:30:39
+Zachary Yankiver: I thought I was just doing design system import, I didn't know the other stuff.
+
+13:30:37 --> 13:30:43
+Jonathan Stoye: Yeah, well, that was until you brought me this great idea of the MVP server.
+
+13:30:42 --> 13:30:48
+Zachary Yankiver: Let's get Nico involved. He's the MCB guy.
+
+13:30:45 --> 13:30:51
+Jonathan Stoye: That's a fair point. Honestly, that's a fair point. Maybe I should get Nico involved, actually, for the first Friday, then.
+
+13:30:51 --> 13:30:52
+Zachary Yankiver: Mmhm.
+
+13:30:51 --> 13:30:57
+Jonathan Stoye: Oh, yeah, that's a good point. Actually, that's Nico's problem. It's not your problem. Fair point, fair point.
+
+13:30:56 --> 13:31:01
+Zachary Yankiver: Nico, Nico just, what was that, Nico?
+
+13:30:59 --> 13:31:02
+Jonathan Stoye: Nico, come in here!
+
+13:31:01 --> 13:31:06
+Zachary Yankiver: Mr. MCP, what's up?
+
+13:31:06 --> 13:31:11
+Jonathan Stoye: TLDR, um, super quick, Zach, do you have to jump already?
+
+13:31:10 --> 13:31:12
+Zachary Yankiver: Uh…
+
+13:31:12 --> 13:31:15
+Zachary Yankiver: Kind of, but don't worry.
+
+13:31:14 --> 13:31:24
+Jonathan Stoye: Okay, cool. So, thank you. Nico, we just realized we need your, um, assistance as well. What I, like, Telegram style.
+
+13:31:20 --> 13:31:22
+Zachary Yankiver: Awesome.
+
+13:31:24 --> 13:31:42
+Jonathan Stoye: Nobody's using our product enough, and doesn't have enough empathy on Exoland. Exo itself also is not accessible enough, because people just don't know how to set all the things up, and, you know, this is… people have a lot of silos, effectively, therefore, and they're lacking, kind of, like, the empathy for the customer, and what they have to go through, and yadda yadda. I want to change that.
+
+13:31:42 --> 13:31:58
+Jonathan Stoye: by creating a every week on Friday. There's a 20 min quest for you prepared to go through to build up eventually that knowledge, because every Friday for 20 min you're gonna experience a part of this entire user journey from.
+
+13:31:58 --> 13:31:59
+Zachary Yankiver: Hmm. Okay.
+
+13:31:58 --> 13:32:04
+Jonathan Stoye: I have nothing in my organization to… I have an experience published, right? All those ways. It's gonna be…
+
+13:32:02 --> 13:32:03
+Zachary Yankiver: Yeah.
+
+13:32:04 --> 13:32:15
+Jonathan Stoye: broken down and simplified, obviously, but it should feel a little bit more real, right? So the idea was now talking to Zach as well, and to Sarah prior, and to Rodolf.
+
+13:32:15 --> 13:32:31
+Jonathan Stoye: There's going to be a storyline that should be prepared about who are you, what is your role, what's the company doing, what's the business, yada, yada. And then there should be a starter kit a little bit as well. Maybe we'll use ColorfulCoin, whatever. The value is going to be very clear. I'm going to do all the framing.
+
+13:32:31 --> 13:32:48
+Jonathan Stoye: But then the idea was, like, I would love to have a PM prepare one of those quests slash sessions, right? It's not going to be a sync session. Everybody does it at their own leisure, basically, but the idea is that there's a 20-minute invite every Friday for people to block their time in their calendars and to use it, right?
+
+13:32:48 --> 13:33:05
+Jonathan Stoye: Um, and now the idea was, I wanted to start with the design system import, um, with Zach, but he was like, let's actually do the MCP server first, and you start with nothing using an MCP server and maybe a given prompt that spins up the entire stuff for you in the organization.
+
+13:33:05 --> 13:33:12
+Jonathan Stoye: When it comes to, like, content model, maybe some content as well in there, or the content types, yada yada yada.
+
+13:33:11 --> 13:33:15
+Zachary Yankiver: I think that makes sense.
+
+13:33:12 --> 13:33:15
+Jonathan Stoye: And then the second question. Cool.
+
+13:33:15 --> 13:33:16
+Jonathan Stoye: It's all good.
+
+13:33:16 --> 13:33:23
+Zachary Yankiver: That makes sense. And we are pretty close to having all of the methods for, XO in the MCP server.
+
+13:33:23 --> 13:33:33
+Jonathan Stoye: Amazing. Right, and the thing is, we would start with an MCP server setup of the organization. Next thing then would be, so that would not be…
+
+13:33:33 --> 13:33:39
+Jonathan Stoye: the first session, the second session would then be Design System Import, third session would be Composer Components.
+
+13:33:39 --> 13:33:57
+Jonathan Stoye: maybe combined with templates, maybe not, because then maybe the 4 sessions templates, then you get fragments as well, and then you get experiences, and if we're lucky, we get some personalization as well, and that would be, like, 7 sessions. We are about 8 to 10 weeks away from the beta, so, um, that would be pretty, pretty sweet. And then maybe…
+
+13:33:57 --> 13:34:14
+Jonathan Stoye: if we have enough time, we could do some, you know, dynamic experience stuff as well, if that's ready by then, and then maybe some design tokens later, as Zach said, that would come towards Jay. So, like, the idea is that we can just build on top of this, and everybody has their own test org, then, that is really allowing them.
+
+13:34:14 --> 13:34:28
+Jonathan Stoye: In a more accessible, more easy, like, way to break out of their silo a little bit, and get a little bit of a bigger picture for the things, and understand where this piece of the puzzle fits into the value that we create for our customers on a…
+
+13:34:28 --> 13:34:29
+Jonathan Stoye: Bigger scale.
+
+13:34:30 --> 13:34:31
+Zachary Yankiver: Yep.
+
+13:34:30 --> 13:34:36
+Jonathan Stoye: What I would need, and I just talked to Zach about that, um…
+
+13:34:36 --> 13:34:39
+Jonathan Stoye: I would need a one-pager, basically.
+
+13:34:39 --> 13:34:41
+Jonathan Stoye: In this case, and from you.
+
+13:34:42 --> 13:34:57
+Jonathan Stoye: Saying like, hey folks, this is what you need to do. Here's like the prompt or whatever. And here's generally what you need to do in terms of setup. Get yourself your CMA token, right? This is how you set up your MCP server locally. This is the tool you can use.
+
+13:34:57 --> 13:35:01
+Jonathan Stoye: Um, that is kind of like she's going to bed now.
+
+13:35:00 --> 13:35:04
+Zachary Yankiver: Good night.
+
+13:35:01 --> 13:35:05
+Jonathan Stoye: It's the youngest one. She's getting inside now. That's crazy.
+
+13:35:05 --> 13:35:14
+Jonathan Stoye: She had her last week in kindergarten now. That's crazy, I don't even have a kid in kindergarten anymore, can you realize that? I still remember one anyway, uh, let me know.
+
+13:35:15 --> 13:35:20
+Jonathan Stoye: It's a very existential crisis this week for me.
+
+13:35:18 --> 13:35:23
+Zachary Yankiver: You remember it like it was just last week.
+
+13:35:23 --> 13:35:25
+Jonathan Stoye: Um, so…
+
+13:35:25 --> 13:35:37
+Jonathan Stoye: what I wanted to say is, like, a one-pager that anybody in Protef, right, that's the… that's the kind of, like, the condition. Anybody in Protef should be able to follow to get a…
+
+13:35:31 --> 13:35:33
+Zachary Yankiver: Mmhm.
+
+13:35:38 --> 13:35:42
+Jonathan Stoye: rough organization set up that they then could build on top of.
+
+13:35:42 --> 13:35:51
+Jonathan Stoye: And, uh, I'm happy to create the framing up front. You know, we could reuse Colorful Coin, as I said, as a brand as well, but maybe not.
+
+13:35:42 --> 13:35:44
+Zachary Yankiver: Mm-hmm.
+
+13:35:51 --> 13:36:03
+Jonathan Stoye: we could also start with something entirely different. The thing is, I would love conceptually to get that communicated like beginning or mid of next week. The 1st.
+
+13:36:03 --> 13:36:17
+Jonathan Stoye: Quest, then, would be ready ideally, like, Thursday evening, so we could send it out automatically on Friday, so people could do it throughout the Friday, and then I… Zach would hopefully be in a position to provide.
+
+13:36:17 --> 13:36:28
+Jonathan Stoye: the week after the quest for the Friday afterwards, and then I have Sarah to provide the quest after that one, so this is kind of, like, the idea behind that. Super short notice, very rough.
+
+13:36:25 --> 13:36:27
+Zachary Yankiver: Yeah.
+
+13:36:27 --> 13:36:29
+Zachary Yankiver: Hmm.
+
+13:36:28 --> 13:36:30
+Jonathan Stoye: Not super filter.
+
+13:36:29 --> 13:36:30
+Zachary Yankiver: I think…
+
+13:36:30 --> 13:36:38
+Zachary Yankiver: I think if you could come up with the concept, if it is going to be colorful poem.
+
+13:36:38 --> 13:36:40
+Zachary Yankiver: And then, uh…
+
+13:36:40 --> 13:36:47
+Zachary Yankiver: like, if we can get, like, a JSON version of the content model, and then, like…
+
+13:36:47 --> 13:36:55
+Zachary Yankiver: so that whatever the MC needs to do, MCP needs to do, has the context of, like, setting up the content model and all the content.
+
+13:36:55 --> 13:36:56
+Jonathan Stoye: Right.
+
+13:36:55 --> 13:37:00
+Zachary Yankiver: I think that that's probably what Nico would need before.
+
+13:37:00 --> 13:37:01
+Jonathan Stoye: Right.
+
+13:37:00 --> 13:37:10
+Zachary Yankiver: Um, so that… Yeah, there are two things that I would need to do this. Number one is I need to actually see if we will have the…
+
+13:37:02 --> 13:37:03
+Jonathan Stoye: Yeah.
+
+13:37:10 --> 13:37:15
+Zachary Yankiver: Um, EXO updates for MCP ready next week.
+
+13:37:15 --> 13:37:31
+Zachary Yankiver: I think that they are. This would just be the content piece of it. You don't need. Oh, just the content piece of it. Yeah. Oh, yeah. Then we're fine. Like, if you give me the prompt on what this should look like, I can put together like some instructions on how you get connected into the remote MCP and just start going.
+
+13:37:20 --> 13:37:23
+Jonathan Stoye: Yeah, that's a tough one. Yeah.
+
+13:37:31 --> 13:37:38
+Jonathan Stoye: Right. I mean, honestly, I have no fucking clue how this should look like. Um, I think I was…
+
+13:37:35 --> 13:37:46
+Zachary Yankiver: I also need to put together a demo on Exo by the end of next week, too, so this is timely for my work.
+
+13:37:45 --> 13:37:49
+Jonathan Stoye: Some overlap then, I guess. Synergy.
+
+13:37:46 --> 13:37:59
+Zachary Yankiver: Yeah, it all worked out. Alright, gentlemen, I am 7 minutes late for my next meeting, uh, but yeah, uh, excited to help you with this, and uh…
+
+13:37:59 --> 13:38:06
+Zachary Yankiver: Yeah, we'll… we'll support… I'll… Nico… I'll help Nico out to wherever he needs help to get ready for next week.
+
+13:38:08 --> 13:38:11
+Zachary Yankiver: Sounds good. Have a good one.

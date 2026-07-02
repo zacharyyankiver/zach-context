@@ -100,3 +100,7 @@
 ## Figma Widget Sync with Scott Rouse - 2026-07-01
 
 - [Figma Widget Sync with Scott Rouse](summaries/meetings/2026-07-01-figma-widget-scott-rouse.md) - Scott is close to feature-complete on the Figma widget (internal testbed from the 2026-06-23 Denise sync) but hit a hard blocker: can't store content-type binding info anywhere per third-party data policy (space ID pending, user ID no-go, entry IDs likely fine). Fallback plan: store as a JSON asset in the customer's space with a "Do Not Delete" convention. Also discussed: replacing Scott's personal OAuth app with the extensibility team's OAuth capability (Klaviyo/Google Drive pattern), iframe allow-list limitation, and Marketplace listing plan (link-out to companion webpage now, install button later). Zach to set up a follow-up call with Mitch and Jared.
+
+## ExO Internal Onboarding Program - 2026-07-02
+
+- [ExO Internal Onboarding Program](summaries/meetings/2026-07-02-exo-internal-onboarding-program.md) - Jonathan Stoye's plan for a weekly, opt-in, 20-minute Friday "quest" program to dogfood ExO/XO internally, guided by persona/storyline framing; sequencing locked in (MCP-driven space setup → design system re-import → composer components → templates → fragments → experiences → personalization); design tokens deferred for v1; Nico owns Session 1 (MCP setup), Zach owns Session 2 (design system re-import) plus content-model/prompt work for Session 1.

@@ -35,6 +35,8 @@
 
 - [Figma Integration Sync with Denise Stokowski](../projects/applied-ai-solutions/summaries/meetings/2026-06-23-figma-integration-denise.md) - BRD phasing, component mapping POC, Scott's widget as internal testbed, design tokens open question, brand audit / connected agents, and Salesforce/Adobe competitive angle.
 
+- [ExO Internal Onboarding Program](../projects/applied-ai-solutions/summaries/meetings/2026-07-02-exo-internal-onboarding-program.md) - Weekly opt-in Friday "quest" program to dogfood ExO/XO internally: persona/storyline framing, MCP-driven space setup → design system re-import → composer components → templates → fragments → experiences → personalization sequencing, design tokens deferred for v1.
+
 - [Ben 1:1 — June 23 2026](../projects/applied-ai-solutions/summaries/meetings/2026-06-23-ben-1-1.md) - Canva Drive importer bad report card, Figma Integration ownership (Denise leads BRD/Zach owns RFC+execution), Drive Phase 2 + CSV Import as two independent proposals, connected agents deprioritized vs. evals and memory, Agent Platform capacity crunch and contribution model path, EXO design properties doc ask, Brand Audit BRD rewrite with Prashant.
 
 - [IKEA App Governance Manager](../projects/marketplace-integrations/summaries/meetings/2026-05-19-ikea-app-governance-manager.md) - IKEA custom-built App Governance Manager, inbound collaboration request to enhance and list on Marketplace. App DMed to Zach 2026-05-29; pending review.
