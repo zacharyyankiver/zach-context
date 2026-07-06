@@ -104,3 +104,7 @@
 ## ExO Internal Onboarding Program - 2026-07-02
 
 - [ExO Internal Onboarding Program](summaries/meetings/2026-07-02-exo-internal-onboarding-program.md) - Jonathan Stoye's plan for a weekly, opt-in, 20-minute Friday "quest" program to dogfood ExO/XO internally, guided by persona/storyline framing; sequencing locked in (MCP-driven space setup → design system re-import → composer components → templates → fragments → experiences → personalization); design tokens deferred for v1; Nico owns Session 1 (MCP setup), Zach owns Session 2 (design system re-import) plus content-model/prompt work for Session 1.
+
+## Figma Widget Sync with Scott Rouse - 2026-07-06
+
+- [Figma Widget Sync with Scott Rouse — July 6 2026](summaries/meetings/2026-07-06-figma-widget-scott-rouse.md) - Scott resolved the 2026-07-01 storage blocker by storing binding metadata in Figma's native "variables" feature (covered under Contentful's third-party policy, travels with published libraries) instead of a database. New ask: OAuth/security review of the iframe login workaround, with Jared proposing Bob. TJ Maxx signed after seeing the widget; Amazon and CVS have also asked, raising scale questions sooner than expected. Zach to find OAuth review support and bubble up resourcing with Jared.

@@ -49,8 +49,15 @@
 
 ## Figma Widget Sync with Scott Rouse - 2026-07-01
 
-- Can Contentful store per-content-type binding metadata for the Figma widget anywhere without violating the third-party data policy? What exactly does the policy allow (space ID vs. user ID vs. entry ID vs. content type)?
+- ~~Can Contentful store per-content-type binding metadata for the Figma widget anywhere without violating the third-party data policy? What exactly does the policy allow (space ID vs. user ID vs. entry ID vs. content type)?~~ **Resolved (interim) 2026-07-06**: Scott stores binding metadata in Figma's native "variables" feature, treated as covered under Contentful's existing third-party arrangement with Figma.
+- ~~Is the storage limitation a hard platform stop for Scott, or is there a path Mitch/Jared can identify (similar to how Shopify or other external-platform integrations solved it)?~~ **Resolved (interim) 2026-07-06**: see above; Scott found his own path without needing Mitch/Jared's input.
 - Is the extensibility team's OAuth capability (Klaviyo/Google Drive pattern) actually applicable to the Figma widget's login flow?
 - Would Contentful owning/hosting the OAuth flow give more control over the iframe allow-list problem (Contentful endpoint currently can't open in an iframe inside Figma)?
-- Is the storage limitation a hard platform stop for Scott, or is there a path Mitch/Jared can identify (similar to how Shopify or other external-platform integrations solved it)?
 - How should the eventual Marketplace listing handle an app that requires no traditional Contentful-side install?
+
+## Figma Widget Sync with Scott Rouse - 2026-07-06
+
+- Does the Figma-variables storage approach hold up at true enterprise scale (hundreds of components × multiple spaces × content types), or will it need to be replaced by real storage (customer-space asset or bring-your-own-database)?
+- Is Bob available/willing to take on the OAuth review, and does his prior integration work surface any shortcuts for Scott?
+- What does Contentful's data-transparency documentation for the public Figma Store submission need to say, and who signs off?
+- How should storage strategy evolve once XO integration begins sharing more binding/data with this widget?

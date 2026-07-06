@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "next_id": 65,
+  "next_id": 67,
   "items": [
     {
       "id": "A0002",
@@ -823,6 +823,32 @@
       "notes": "Due end of next week (~2026-07-11); overlaps/synergizes with Session 1/2 quest prep work.",
       "created_at": "2026-07-02",
       "updated_at": "2026-07-02"
+    },
+    {
+      "id": "A0065",
+      "title": "Find OAuth/security review support (likely Bob) for Scott's Figma widget login workaround",
+      "status": "todo",
+      "owner": "Zachary Yankiver",
+      "project": "applied-ai-solutions",
+      "category": "Figma Integration",
+      "priority": "medium",
+      "source": "/Users/zachary.yankiver/personal-context/projects/applied-ai-solutions/summaries/meetings/2026-07-06-figma-widget-scott-rouse.md",
+      "notes": "Jared proposed pulling Bob's capacity. Nudge Scott if timing gets critical.",
+      "created_at": "2026-07-06",
+      "updated_at": "2026-07-06"
+    },
+    {
+      "id": "A0066",
+      "title": "Bubble up OAuth review resourcing/urgency with Jared for Scott's Figma widget",
+      "status": "todo",
+      "owner": "Zachary Yankiver",
+      "project": "applied-ai-solutions",
+      "category": "Figma Integration",
+      "priority": "medium",
+      "source": "/Users/zachary.yankiver/personal-context/projects/applied-ai-solutions/summaries/meetings/2026-07-06-figma-widget-scott-rouse.md",
+      "notes": "Tracked in opportunity pipeline; discuss in standing weekly sync with Jared.",
+      "created_at": "2026-07-06",
+      "updated_at": "2026-07-06"
     }
   ]
 }

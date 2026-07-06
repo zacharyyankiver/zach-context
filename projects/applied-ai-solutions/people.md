@@ -61,3 +61,11 @@
 - Mitch - to be looped in on the storage/extensibility question next week (on PTO this week).
 - Jared - to be looped in alongside Mitch on the storage/extensibility question.
 - Stephanie - involved in prior conversations about linking the Marketplace listing to the companion webpage.
+
+## Figma Widget Sync with Scott Rouse - 2026-07-06
+
+- Zachary Yankiver - received the widget walkthrough alongside Jared, tracked the OAuth review ask, and committed to finding OAuth review support (likely Bob) plus bubbling up resourcing/urgency in his standing weekly sync with Jared.
+- Scott Rouse - resolved the prior storage blocker via Figma variables; gave Jared a full widget walkthrough; raised the OAuth/security review ask; reported TJ Maxx signing and Amazon/CVS interest.
+- Jared Jolton (previously "Jared") - saw the widget demo for the first time; proposed pulling in Bob for an OAuth/security review; will help bubble up resourcing with Zach.
+- Jeff Eaton (previously "Jeff") - framed the widget's strategic relationship to XO (design-first ideation tool, not a competitor); recapped the OAuth review ask and long-term data-storage/legal considerations.
+- Bob - Contentful's OAuth/security expert; proposed by Jared for a review of Scott's login-flow workaround (not yet confirmed).
