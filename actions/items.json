@@ -561,14 +561,14 @@
     {
       "id": "A0045",
       "title": "Loop Tyler Collins in on DSI composite/template component architecture problem",
-      "status": "todo",
+      "status": "in_progress",
       "owner": "Zachary Yankiver",
       "project": "applied-ai-solutions",
       "priority": "high",
       "source": "/Users/zachary.yankiver/personal-context/projects/applied-ai-solutions/summaries/meetings/2026-06-29-exo-upgrade-dsi-dependency.md",
       "notes": "Staff engineer needs to begin thinking through how to extend the DSI pipeline to accept both design system repo path and front-end repo path for top-down composite inference.",
       "created_at": "2026-06-29",
-      "updated_at": "2026-06-29",
+      "updated_at": "2026-07-07",
       "category": "DSI"
     },
     {
