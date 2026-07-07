@@ -1,0 +1,758 @@
+07:31:48 --> 07:31:53
+Zachary Yankiver: Mitch and I are just in the room trying to figure out how to get…
+
+07:31:53 --> 07:31:59
+Zachary Yankiver: Just put up on the room… oh, and now there's two Tyler Zooms having a day today.
+
+07:31:58 --> 07:32:00
+Mar Jaramillo: Hahaha.
+
+07:32:01 --> 07:32:02
+Zachary Yankiver: Mmhm.
+
+07:32:02 --> 07:32:07
+Tyler Collins: It's just one of me. I just joined on my phone, though, since I'm communicating through the office.
+
+07:32:08 --> 07:32:12
+Zachary Yankiver: I don't know. I see two of you. I don't trust it.
+
+07:32:12 --> 07:32:13
+James Andres: Yes.
+
+07:32:13 --> 07:32:15
+Tyler Collins: I have a ghost.
+
+07:32:14 --> 07:32:16
+Zachary Yankiver: Thank you.
+
+07:32:17 --> 07:32:18
+James Andres: Hey, hello, folks.
+
+07:32:17 --> 07:32:20
+Zachary Yankiver: The Tyler agent is running in the background.
+
+07:32:20 --> 07:32:21
+Tyler Collins: Yeah.
+
+07:32:22 --> 07:32:25
+Zachary Yankiver: Alright, just bear with us, we'll be set up soon.
+
+07:32:29 --> 07:32:30
+James Andres: Yeah, all good.
+
+07:33:02 --> 07:33:08
+Zachary Yankiver: All right. We're just going to join from our individual computers and use my speaker.
+
+07:33:08 --> 07:33:09
+Zachary Yankiver: Okay.
+
+07:33:15 --> 07:33:18
+James Andres: I think on our side, we're just waiting on Constantine as well.
+
+07:33:18 --> 07:33:20
+Konstantin Shtondenko: Right.
+
+07:33:19 --> 07:33:24
+Zachary Yankiver: There he is. You ask and you shall receive.
+
+07:33:20 --> 07:33:22
+James Andres: Oh, hey.
+
+07:33:20 --> 07:33:21
+Konstantin Shtondenko: I'm Karen.
+
+07:33:25 --> 07:33:34
+Konstantin Shtondenko: Uh, yeah, I just hear James, uh, like, thoughts in my head, uh, like that he's meeting me, like a bad signal in the sky.
+
+07:33:36 --> 07:33:56
+Konstantin Shtondenko: All right, folks, I mean, you know the topic, right? I'll give a quick summary of previous season. So we tried to integrate design system import into our.
+
+07:33:56 --> 07:34:12
+Konstantin Shtondenko: tools for upgrade. And our tools for upgrade is like a small set of command line tools that help you basically make a snapshot of your environment with all of your entries.
+
+07:34:12 --> 07:34:29
+Konstantin Shtondenko: to give it to a local agent to interact with it, like asking basic questions like what do I, how my content model looks and works to, to more advanced ones. And then of course we, we added your tool, we added.
+
+07:34:29 --> 07:34:39
+Konstantin Shtondenko: We have a bunch of prompts baked in and then there's a visual review tool.
+
+07:34:39 --> 07:34:52
+Konstantin Shtondenko: which we call Model New Workspace, where you look at the mapping proposed by an agent, and you could fix it, or manually change it, or even do it from scratch, like, or do it with… maybe most recently, you can wipe.
+
+07:34:52 --> 07:35:02
+Konstantin Shtondenko: wipe… edit the mapping with, uh, with the agent, and see it updated in the interface. And then the remaining part of the thing is, uh…
+
+07:35:02 --> 07:35:11
+Konstantin Shtondenko: execution layer, where we actually take the mapping, take your existing entries, and create Excel things in the environment.
+
+07:35:11 --> 07:35:15
+Konstantin Shtondenko: So this is the whole thing, what we…
+
+07:35:15 --> 07:35:28
+Konstantin Shtondenko: thought would work out, and, like, why we packaged this together, is because we wanted to run validations, which we call pilot upgrades. So we gave this set of tools into the hands of.
+
+07:35:28 --> 07:35:41
+Konstantin Shtondenko: operators. Uh, Aubrey from demo team, a couple folks from PS, and we gave them also small environment to work with. Aubrey took demo 2.0, because that's the one she worked on.
+
+07:35:41 --> 07:35:58
+Konstantin Shtondenko: which, if it's a small one or a big one, is a interesting question. And then professional services folks used starter templates because they have front end content model like everything.
+
+07:35:58 --> 07:36:08
+Konstantin Shtondenko: we need. And for us, from our point of view, the front-end piece was always kind of, like, not a focus for us. We, uh…
+
+07:36:08 --> 07:36:24
+Konstantin Shtondenko: We kind of assumed that it would get resolved somehow, which is why those pilot upgrades were really interesting, because for the first time, someone took a real project, not a synthetic one, because we did synthetic upgrades, but that's different.
+
+07:36:24 --> 07:36:34
+Konstantin Shtondenko: Kind of thing. And what we saw is, uh, folks were confused. Like, they didn't understand how they can review 400 components. That was Obri's problem.
+
+07:36:34 --> 07:36:47
+Konstantin Shtondenko: Uh, like, uh, I, like, I know Demo 2.0, but I don't know all of it. And, like, am I doing the right things? And then, because our agent was using coded components as a ground truth.
+
+07:36:47 --> 07:36:52
+Konstantin Shtondenko: And only, like, using that and not creating any new coded components.
+
+07:36:52 --> 07:36:59
+Konstantin Shtondenko: The mapping that we create as a result is also, like, not…
+
+07:36:59 --> 07:37:09
+Konstantin Shtondenko: Not completely correct, a bit confusing to look at, and, like, not, uh, not guesses to getting to upgrade an environment.
+
+07:37:09 --> 07:37:17
+Konstantin Shtondenko: And we also noticed that it's really hard to do those things at the scale of your whole environment for folks.
+
+07:37:17 --> 07:37:27
+Konstantin Shtondenko: So, this brought us to the understanding that while DSI, in theory, was, like, in the right place in the codebase.
+
+07:37:27 --> 07:37:44
+Konstantin Shtondenko: it was probably, like, not looking at the right code base by default, like, like, you know, we, uh, when the project started, your whole idea was, uh, get access to the repository with the design system, and repository with the design system could be a different repository.
+
+07:37:44 --> 07:37:59
+Konstantin Shtondenko: where the front end is implemented. And it also kind of was a bit more about atomic components. I think most of the tests were on like, can we find a button? Can we find something else? But when Aubrey did this or others did it.
+
+07:37:59 --> 07:38:16
+Konstantin Shtondenko: what we realize, it's like, it's super hard to reconstruct composites out of atomic components, because you need to deal with hoisting of properties, you need to know whether there's interactivity between things, like, you could assemble things that would visually maybe.
+
+07:38:16 --> 07:38:25
+Konstantin Shtondenko: Makes sense, but, like, in your front-end code, there was, like, JavaScript interactivity, and you completely lose it by creating Composite. So…
+
+07:38:25 --> 07:38:47
+Konstantin Shtondenko: All in all, we concluded that actually for upgrade, it's better to not use the atomic components. You could still have them. You could still import them in order to experiment with the composite components feature of Excel. But in the upgrade, it helps if you approach it with first principles.
+
+07:38:47 --> 07:39:04
+Konstantin Shtondenko: approach, and you, like, remove all of the advanced features of Excel, all of the abstraction layers of Excel, and you stick to the basics, and the basics are coded components and coded template, which, by the way, DSI also didn't know about, and.
+
+07:39:04 --> 07:39:06
+Konstantin Shtondenko: Didn't help import.
+
+07:39:06 --> 07:39:16
+Konstantin Shtondenko: So only using coded things, making the composite world not a thing for upgrade. So this first thing helps.
+
+07:39:16 --> 07:39:26
+Konstantin Shtondenko: Uh, and uh… and then this means that, like, the coded components that I bring in are likely, like, larger blocks that are currently implemented in my codebase.
+
+07:39:26 --> 07:39:32
+Konstantin Shtondenko: So that I don't need to rewrite my code base. I can mostly use what I have.
+
+07:39:32 --> 07:39:37
+Konstantin Shtondenko: And what we also figured in this process is.
+
+07:39:37 --> 07:39:53
+Konstantin Shtondenko: it's some of the context about what's happening in the front end with content entries is in the front end code like routing, passing on properties. Which properties are we reading with with Cda from the entries?
+
+07:39:53 --> 07:39:56
+Konstantin Shtondenko: All of this thing is in the code.
+
+07:39:56 --> 07:40:11
+Konstantin Shtondenko: not in the content model. And like you can only infer some things from the content model, but not things like that. And for example, good example would be you have a related pages block.
+
+07:40:11 --> 07:40:24
+Konstantin Shtondenko: And in content model, it would be a reference field that references a page, and then, like, if you follow reference tree, you just, like, ultimately can select the whole space, because you don't know when to stop, because it's like…
+
+07:40:24 --> 07:40:39
+Konstantin Shtondenko: Versus in the code base, we would see that, oh, it's like we're not embedding the whole page and all of its references. We're actually showing a name and the link and the image from that page entry. So this is just one example of.
+
+07:40:40 --> 07:40:46
+Konstantin Shtondenko: how understanding code helps. And this is why we bring this up to you.
+
+07:40:46 --> 07:40:53
+Konstantin Shtondenko: to discuss with you. We realize that's not the initial scope you were thinking when you started this project.
+
+07:40:53 --> 07:41:06
+Konstantin Shtondenko: But we think it's an important problem to solve, to make it possible for existing customers to adopt experience orchestration, which is one of the big priorities for the company.
+
+07:41:06 --> 07:41:18
+Konstantin Shtondenko: It's not just to enable customers to build net new pages from scratch. Like it's really important to have a strategy for approaching our existing customer base.
+
+07:41:18 --> 07:41:28
+Konstantin Shtondenko: Yeah, I'll stop here to see if that landed, if you resonate with this problem. And yeah, what are your initial thoughts?
+
+07:41:30 --> 07:41:32
+Zachary Yankiver: Yeah, um…
+
+07:41:32 --> 07:41:39
+Zachary Yankiver: So, this is a conversation we've, you know, at least some of the topic around, like, the…
+
+07:41:39 --> 07:41:50
+Zachary Yankiver: composite components and coded templates, being able to pull those in. I addressed that with Tyler, we've had some back and forth.
+
+07:41:50 --> 07:41:54
+Zachary Yankiver: And from what I understand, Tyler's saying like.
+
+07:41:55 --> 07:42:12
+Zachary Yankiver: Technically, DSI is built in a way that it should be able to handle larger components other than just the atomic components. But I'll let Tyler speak to that theory better than I could.
+
+07:42:12 --> 07:42:22
+Zachary Yankiver: But I think I've shared your requirements with the team, and we're gonna, um, you know, start putting it to the test, but I don't know if you had had a chance to, like, actually.
+
+07:42:22 --> 07:42:26
+Zachary Yankiver: Try and run through that as well.
+
+07:42:23 --> 07:42:42
+Konstantin Shtondenko: Yeah, I did try it, and, like, one thing I immediately was dealing with is I added Contentful.com monorepo as a source, and it says, hey, I found 400 components, so that was my first struggle, it was like.
+
+07:42:29 --> 07:42:30
+Zachary Yankiver: Oh, okay.
+
+07:42:42 --> 07:43:07
+Konstantin Shtondenko: What, like, is this correct? Is this not? Like, how do I, like, even get to understand this thing? And, uh, I, what I was able to do as a workaround is, like, we know that, that in the upgrade, it's really important to let people work on a part of the solution, not, like, require them to work on the whole environment at the same time.
+
+07:43:07 --> 07:43:23
+Konstantin Shtondenko: So I said, okay, I'm going to work on my campaign pages. And I just used Codex and I said, I'm working on my campaign pages. Find me a template that is driving this page and look at this template and what component it's using and how the data is flowing.
+
+07:43:23 --> 07:43:31
+Konstantin Shtondenko: And give me a list of components that I need, just if we focus on just that set of pages.
+
+07:43:31 --> 07:43:49
+Konstantin Shtondenko: And it did, like, decent job. I would say it, like, it did give me, oh, you would, uh, this page resource, that's how campaign pages, uh, called in code base, is likely your coded template. Then this, like, it's using those, like, sections, it's using those, um.
+
+07:43:49 --> 07:44:09
+Konstantin Shtondenko: uh, like, it listed all of the things, it actually grouped them also, so I could understand, like, the… the conceptually how things, uh, grouped. And then I tried to find them by name. It was also another painful process, like, now I have the list of components, but now DSI.
+
+07:44:09 --> 07:44:27
+Konstantin Shtondenko: they name differently, and again, like, all I'm seeing is just a list of it. It's not really giving me confidence that this is the components you need, this is the right level of components for what you're trying to do, and you're gonna be able to assemble a page out of it. It doesn't give me any preview.
+
+07:44:27 --> 07:44:30
+Konstantin Shtondenko: Like I just basically blindly trust.
+
+07:44:30 --> 07:44:46
+Konstantin Shtondenko: AI and script here, and that's what we also saw in pilot upgrades, that people didn't review it, just, uh, like, wing it, and just get it imported, and then don't understand why they had our time.
+
+07:44:46 --> 07:44:48
+Konstantin Shtondenko: Than working with this.
+
+07:44:48 --> 07:44:55
+Konstantin Shtondenko: So yeah, I'll say that, yes, it can find higher level things.
+
+07:44:55 --> 07:45:07
+Konstantin Shtondenko: But that doesn't help me with the partial upgrade, first of all, because it doesn't actually try to do what I try to do in Codex, by saying, I'm working on this page, what do I need?
+
+07:45:08 --> 07:45:20
+Konstantin Shtondenko: And even if I did this in Codex, it was really hard to connect the two things and, like, select the right components, and also, like, the picture didn't match, because I've seen.
+
+07:45:20 --> 07:45:38
+Konstantin Shtondenko: like, what Codex told me I need, and what I've seen in DSI, like, I see a lot more things with wrapper added at the end, so I'd see, like, oh, uh, I assumed I need, uh, like, um, hero component, but I would see in DSI hero component, hero component wrapper.
+
+07:45:38 --> 07:45:50
+Konstantin Shtondenko: hero component section, or, like, hero section, and then, like, what do I select? All three? Two of them? Uh, are they correct? Like, that… that was a struggle.
+
+07:45:50 --> 07:46:03
+Zachary Yankiver: Yeah, no, that's fair. I wonder if, like having the developer persona that's familiar with the code base. Would that like close some of that gap number one and number 2 is.
+
+07:46:03 --> 07:46:05
+Zachary Yankiver: Um…
+
+07:46:05 --> 07:46:07
+Zachary Yankiver: More of a question.
+
+07:46:05 --> 07:46:12
+Konstantin Shtondenko: I think not. Sorry, just addressing first point. Aubrey worked on demo 2.0.
+
+07:46:08 --> 07:46:09
+Zachary Yankiver: Yep.
+
+07:46:12 --> 07:46:25
+Konstantin Shtondenko: But she told us, hey, I cannot figure how to review those 400 components it produced, because I didn't work on all of them. So I think even if the developer was working in the code base.
+
+07:46:25 --> 07:46:31
+Konstantin Shtondenko: They didn't work on the entirety of it. That will only be true for really small code bases.
+
+07:46:31 --> 07:46:36
+Konstantin Shtondenko: And yeah, I think we need to also set things straight.
+
+07:46:36 --> 07:46:43
+Konstantin Shtondenko: It is working for small code bases. We were able to succeed with the upgrade of a small synthetic environment.
+
+07:46:43 --> 07:46:55
+Konstantin Shtondenko: It worked. So it's just that the need to focus on a partial thing becomes really apparent in a bigger than a really minuscule code base.
+
+07:46:57 --> 07:46:58
+Konstantin Shtondenko: Tyler.
+
+07:46:59 --> 07:47:03
+Tyler Collins: There are, like, two…
+
+07:47:03 --> 07:47:12
+Tyler Collins: Two flavors of a solution that come to mind for me. One is kind of in the vein of what Zach was just saying.
+
+07:47:12 --> 07:47:29
+Tyler Collins: If you know what you're looking for, more or less, and you just need the AI to help you get it into some pencil and make sure that the properties are mapped in the right way, you can just direct the CLI at a sub portion of the code base.
+
+07:47:29 --> 07:47:37
+Tyler Collins: Meaning, like, you don't have to run it on the entire codebase. You can run it on one folder, and it will still pick up.
+
+07:47:37 --> 07:47:42
+Tyler Collins: the components that you need, whether they're atomic components or page-level components.
+
+07:47:42 --> 07:47:45
+Tyler Collins: Um, the other thing is, like, if…
+
+07:47:45 --> 07:47:59
+Tyler Collins: uh, so that's, like, the lowest effort solution, but I totally hear you on, like, okay, maybe you don't know the exact, you know, internals of your entire codebase, so that's fine. I think, um, Zach and Mitch.
+
+07:47:59 --> 07:48:04
+Tyler Collins: This could just be as easy as adding one extra…
+
+07:48:05 --> 07:48:07
+Zachary Yankiver: Yep.
+
+07:48:05 --> 07:48:09
+Tyler Collins: LLM call in that sequence.
+
+07:48:09 --> 07:48:16
+Tyler Collins: And, uh, given a user's… you know, we could… we could have users put, like, a steering prompt.
+
+07:48:16 --> 07:48:22
+Tyler Collins: So, go look at the whole codebase. Also, by the way, this is exactly what I'm looking for, so…
+
+07:48:22 --> 07:48:32
+Tyler Collins: Um, you know, the CLI will scan the whole codebase, it'll get all the components, and then… and then it looks at your searing prompt, like, hey, I'm looking to upgrade…
+
+07:48:32 --> 07:48:35
+Tyler Collins: My, whatever, blog page.
+
+07:48:35 --> 07:48:43
+Tyler Collins: And then it could go find the creative components that are related to the blog post, but still get all of the…
+
+07:48:43 --> 07:48:46
+Tyler Collins: You know, the accuracy that we built in Google Static.
+
+07:48:46 --> 07:48:50
+Tyler Collins: Static analyzer and then the Agentic kind of revision steps.
+
+07:48:50 --> 07:48:54
+Tyler Collins: I'll pause there. How does that sit with people?
+
+07:48:55 --> 07:48:57
+Konstantin Shtondenko: Yeah, Jen, go ahead.
+
+07:48:59 --> 07:49:04
+James Andres: Um, yeah, no, I think that these are good ideas. I think they're headed in the…
+
+07:49:04 --> 07:49:11
+James Andres: in… in the direction that we're looking for. I just wanted to, um… I don't know if everybody's, um…
+
+07:49:11 --> 07:49:29
+James Andres: um, aware yet of some of the slight pivots we've been taking, because Konstantin's touched on a few of them, but I was thinking just to kind of working the problem from the other side, I'll just try throwing over some, uh, how it would look ideally from our perspective, um, or at least these are some.
+
+07:49:29 --> 07:49:44
+James Andres: things that we've been thinking. And, um, yeah, we'll just see, uh, what might be possible. So, like, right now, um, our end users are working, um, within, uh, an agent, so they're working in Codex or Claude.
+
+07:49:44 --> 07:50:01
+James Andres: They're not working in the terminal directly. So a 2E is not so helpful. Something more like a skill is helpful. I think potentially it's something that's already available to us, but we just haven't tried tinkering with it. So that's like low hanging fruit maybe.
+
+07:50:01 --> 07:50:16
+James Andres: Um, I think one thing we have noticed, though, like, about the 400 components, uh, components that Constantine was describing is we're looking at, um, pivoting our solution to be much more focused on a partial upgrade. So this would be.
+
+07:50:16 --> 07:50:32
+James Andres: Something like migrate this particular page entry, something like that, and then being able to deterministically spider out from the content model side what the bounds of that is going to look like. What we're looking at as well on what would be ideal for us is.
+
+07:50:32 --> 07:50:35
+James Andres: If the agent was able to, uh.
+
+07:50:36 --> 07:50:51
+James Andres: kind of do the same thing across the code base and identify those coded components sort of specifically this way. And I think being able to inject some prompts would definitely help.
+
+07:50:51 --> 07:51:07
+James Andres: I think one key bit that's missing for us though is having the coded components just fully created in EXO is a little bit tricky. It doesn't quite align so well with our tool because our tool today is an ephemeral workspace.
+
+07:50:55 --> 07:50:57
+Zachary Yankiver: Okay.
+
+07:51:07 --> 07:51:19
+James Andres: So you're kind of ideating on EXO… on potential EXO entities, but you haven't actually created them yet. So it's like a fast way to add and delete and whatever. So if…
+
+07:51:19 --> 07:51:35
+James Andres: If the DSI could be feeding into that, which I think is as simple as just dumping a list of the coded components and data assemblies and things it's suggesting, if it can do something more like that or potentially dumping even more abstract context into our agent.
+
+07:51:35 --> 07:51:41
+James Andres: Something in this space would be potentially quite impactful, I think.
+
+07:51:41 --> 07:51:42
+James Andres: Um…
+
+07:51:42 --> 07:51:48
+James Andres: Constantine, have I missed anything? I think that those are some of the key areas that we're kind of focusing on now.
+
+07:51:50 --> 07:51:51
+Konstantin Shtondenko: That's correct.
+
+07:51:53 --> 07:52:09
+James Andres: Yeah, all right. So I'll pause there. But yeah, generally it's being able to have DSI sort of interactive within the agent directly, having DSI more providing context to our agent and or providing.
+
+07:52:09 --> 07:52:16
+James Andres: um… sort of EXO component suggestions, but not literally creating them. I think something in this space.
+
+07:52:16 --> 07:52:20
+James Andres: is more malleable for our tool.
+
+07:52:24 --> 07:52:31
+Tyler Collins: That makes a lot of sense. And I put a comment in the chat. A JSON output already exists today.
+
+07:52:31 --> 07:52:35
+Tyler Collins: So, in theory, that could be used for…
+
+07:52:36 --> 07:52:42
+Tyler Collins: That second piece of what you're saying there, have you given that a try yet?
+
+07:52:42 --> 07:52:43
+Tyler Collins: By chance?
+
+07:52:42 --> 07:52:46
+James Andres: No, we have not, yeah.
+
+07:52:46 --> 07:52:50
+Tyler Collins: Okay, yeah, you… you don't have to have the tool.
+
+07:52:46 --> 07:52:48
+James Andres: Okay, that's good to know.
+
+07:52:51 --> 07:52:55
+Tyler Collins: you know, do the API calls for you. Um, that is a…
+
+07:52:55 --> 07:52:58
+Tyler Collins: That's an optional set, so…
+
+07:52:58 --> 07:53:07
+Tyler Collins: there's… yeah, it'll just output a hole at the end of the sequence after it's done both the static analysis and the Agentic analysis.
+
+07:53:07 --> 07:53:10
+Tyler Collins: It'll output a JSON document.
+
+07:53:10 --> 07:53:15
+Tyler Collins: Uh, or two, if you're also doing design tokens, it'll… one, one for each.
+
+07:53:15 --> 07:53:22
+Tyler Collins: And yeah, has the whole like final representation there.
+
+07:53:22 --> 07:53:29
+Tyler Collins: So give that a try and let us know if that works for your use case and then we can, you know.
+
+07:53:29 --> 07:53:32
+Tyler Collins: Obviously, also make some, um…
+
+07:53:33 --> 07:53:40
+Tyler Collins: Let's kind of put that into a more agent-friendly kind of context packet if we wanted to.
+
+07:53:40 --> 07:53:48
+Tyler Collins: I think that's an option. It's pretty low lift, I would think. But yeah, that tool exists today.
+
+07:53:48 --> 07:53:56
+James Andres: Okay, cool. Um, one other thing just to stack on the wish list while we're here is, um, I constantly touched on, but is, uh…
+
+07:53:56 --> 07:53:58
+James Andres: um…
+
+07:53:58 --> 07:53:59
+James Andres: having, uh…
+
+07:53:59 --> 07:54:03
+James Andres: Uh, having the DSI tool focus on…
+
+07:54:03 --> 07:54:18
+James Andres: something like CDA usage, which I know sounds a bit random, but for us, that's a pretty direct way to view how you lift and shift an existing website into EXO. Because if you think of, like, what is.
+
+07:54:18 --> 07:54:23
+James Andres: an XO-rendered page, well, it's a sort of one-shot API call that gets you.
+
+07:54:23 --> 07:54:41
+James Andres: you know, all of your stuff in one go, and it's… it's, you know, it's kind of like GraphQL as a service, or something like that, GraphQL fragments as a service. So, um, if we think about it in that way, and we're really just trying to migrate one page at a time, then having… you really need to look at the codebase through the lens of.
+
+07:54:41 --> 07:54:54
+James Andres: which components, um, are relevant to making API queries, because that's… those are the ones that we need to… and it kind of… maybe it helps us to ring-fence where a component.
+
+07:54:54 --> 07:54:57
+James Andres: is a component. So like we're looking at.
+
+07:54:57 --> 07:55:10
+James Andres: is a component just prop drilling some data all the way through, but some particular component is the one that fetched it originally. This is… it's a bit hand-wavy, I appreciate, but this is kind of the space we're thinking might be.
+
+07:55:10 --> 07:55:20
+James Andres: a little bit… a little bit more direct to help us decide what these coded components would look like in Excel. That is, if you're doing, like, a direct kind of transpose of old websites.
+
+07:55:20 --> 07:55:23
+James Andres: Uh it's a new EXO website.
+
+07:55:20 --> 07:55:34
+Konstantin Shtondenko: Yeah, especially in the code base where you're doing the mapping in the code base of your content model to components. Like, this kind of code base basically justifies this kind of…
+
+07:55:34 --> 07:55:36
+Konstantin Shtondenko: information.
+
+07:55:36 --> 07:55:43
+James Andres: And so I guess my… oops, sorry, I guess my question is, like, does the AST approach that you guys are using, does that…
+
+07:55:36 --> 07:55:38
+Zachary Yankiver: Is that more…
+
+07:55:38 --> 07:55:39
+Zachary Yankiver: Mmhm.
+
+07:55:43 --> 07:55:50
+James Andres: kind of jive with this? Or is there some fundamental incompatibility?
+
+07:55:52 --> 07:55:55
+Tyler Collins: I mean, the AST will not…
+
+07:55:55 --> 07:56:00
+Tyler Collins: pick up that nuance? No, it will only pick up…
+
+07:56:00 --> 07:56:07
+Tyler Collins: It really only looks at type signatures and looks for specific type signatures that indicate that something is.
+
+07:56:07 --> 07:56:10
+Tyler Collins: a component, whether Atomics or Pace Webber.
+
+07:56:10 --> 07:56:19
+Tyler Collins: So, yeah, I mean, it doesn't look in the internals of components to see what they do, namely whether they…
+
+07:56:19 --> 07:56:21
+Tyler Collins: make CDA calls.
+
+07:56:21 --> 07:56:30
+Tyler Collins: Um, that is… I mean, that's another step that we could, in theory, add. It wouldn't be in the AST, it would be in the Agentic analysis piece.
+
+07:56:30 --> 07:56:31
+James Andres: Mm-hmm.
+
+07:56:30 --> 07:56:32
+Tyler Collins: So…
+
+07:56:32 --> 07:56:43
+Tyler Collins: you know, gather all of the components in aggregate, and then go find which ones do the actual CDA calls. The code is linked in each, um…
+
+07:56:43 --> 07:56:47
+Tyler Collins: Within the steps, the actual code that I…
+
+07:56:47 --> 07:56:53
+Tyler Collins: a JSON representation of what the bona came from is linked to that JSON representation, so we could always go look at it.
+
+07:56:53 --> 07:56:54
+Tyler Collins: Throughout.
+
+07:56:54 --> 07:56:59
+Tyler Collins: Um, the other thing that comes to mind, though, is…
+
+07:56:59 --> 07:57:00
+Tyler Collins: like.
+
+07:57:00 --> 07:57:04
+Tyler Collins: That… that idea…
+
+07:57:05 --> 07:57:10
+Tyler Collins: Suggest that customers would be.
+
+07:57:10 --> 07:57:13
+Tyler Collins: Basically, lifting and shifting, they're…
+
+07:57:14 --> 07:57:18
+Tyler Collins: their websites onto EXO, but…
+
+07:57:19 --> 07:57:21
+Tyler Collins: It's…
+
+07:57:24 --> 07:57:31
+Tyler Collins: I mean, like, surely there's going to be some amount of work that customers will need to do in these components.
+
+07:57:31 --> 07:57:34
+Tyler Collins: And in particular, if it's…
+
+07:57:35 --> 07:57:48
+Tyler Collins: going from fetching CDA data to fetching experiences, like we were saying before, it's… fetching an experience is like a one-shot, wholesale.
+
+07:57:48 --> 07:57:50
+Tyler Collins: Kind of API call, so…
+
+07:57:51 --> 07:57:55
+Tyler Collins: I just, I don't know, I kind of question the notion that.
+
+07:57:55 --> 07:57:58
+Tyler Collins: those existing…
+
+07:57:59 --> 07:58:06
+Tyler Collins: API call sites will translate one-to-one in EXO, but maybe I'm not thinking about it right.
+
+07:58:07 --> 07:58:14
+James Andres: Yeah, no, it's fair. We're not really totally sure about that too. I think from our side at the moment, we are…
+
+07:58:14 --> 07:58:30
+James Andres: we're more thinking about this as a way to lower the bar for the project, and to just simplify our challenge more than we're looking at as a way to… as the ideal migration strategy. I'm sure for a long time, we were hoping that we could also improve.
+
+07:58:30 --> 07:58:32
+James Andres: Kind of the customers.
+
+07:58:33 --> 07:58:38
+James Andres: website as… as… as we went along with the upgrade path, but I think…
+
+07:58:38 --> 07:58:40
+James Andres: To be a bit more realistic, it's…
+
+07:58:41 --> 07:58:47
+James Andres: It's definitely simpler to do incremental changes, um, in a safe and…
+
+07:58:47 --> 07:58:59
+James Andres: digestible manner, and then have other agents, exo-agent and so on, applying improvements afterwards. But yeah, it's still a hypothesis. Yeah.
+
+07:58:56 --> 07:58:58
+Konstantin Shtondenko: It would be…
+
+07:58:58 --> 07:59:04
+Konstantin Shtondenko: It would be cool if the tool that looks into my codebase could tell me.
+
+07:59:04 --> 07:59:09
+Konstantin Shtondenko: whether I can reuse what I have with, like, minimal changes.
+
+07:59:09 --> 07:59:16
+Konstantin Shtondenko: or whether I should go for rewrite. I actually, like, I do not recommend you use those 400 components.
+
+07:59:16 --> 07:59:31
+Konstantin Shtondenko: you're not gonna have a good time with them in Excel. Let's actually create 40 components that you need for Excel that are better, and, like, you're gonna have easier time maintaining them, because you don't need 400 of them. Like, I would… I would…
+
+07:59:31 --> 07:59:37
+Konstantin Shtondenko: It seems like from Contentful.com, the reason they have 400 components is because they didn't have Excel.
+
+07:59:37 --> 07:59:43
+Konstantin Shtondenko: And they created all of those things and variations and stuff in code.
+
+07:59:43 --> 07:59:53
+Konstantin Shtondenko: And which would be the case with many customers as well. And also, like, right now, the tool doesn't do this, it just tells me, here's 400 components, go nuts.
+
+07:59:53 --> 07:59:55
+Konstantin Shtondenko: Yep.
+
+07:59:54 --> 07:59:55
+Zachary Yankiver: Okay.
+
+07:59:58 --> 08:00:05
+Tyler Collins: Yeah, that makes sense. I know we're at time here, so just kind of to close the loop, I think…
+
+07:59:58 --> 07:59:59
+James Andres: Okay.
+
+08:00:06 --> 08:00:08
+Tyler Collins: So…
+
+08:00:08 --> 08:00:17
+Tyler Collins: you know, we've seen that for the simple use case, the tool does what it needs to do. Um, I don't think we should rip.
+
+08:00:17 --> 08:00:23
+Tyler Collins: any of that up, because I think there are perfectly valid use cases, like.
+
+08:00:23 --> 08:00:31
+Tyler Collins: where you want to start from scratch. In fact, we have several design partner customers starting from scratch on net new pages, and so…
+
+08:00:31 --> 08:00:37
+Tyler Collins: you know, we still need the atomic level capabilities of what we have so far, but I think they're…
+
+08:00:37 --> 08:00:51
+Tyler Collins: There are things that we can add on top of it, like steering for specific use cases. Hey, I'm upgrading this very specific page. I only care about these components. By the way, I only care about the page-level components.
+
+08:00:51 --> 08:00:58
+Tyler Collins: Um, those can be additional steps that we put into, like, kind of throughout the pipeline.
+
+08:00:58 --> 08:01:15
+Tyler Collins: And then take a look at the JSON output as it exists today, and let us know if we need to make any additions or modifications there to make it useful for the upgrade pipeline as well. But as a recap, how does that sound?
+
+08:01:15 --> 08:01:17
+Tyler Collins: To everyone.
+
+08:01:19 --> 08:01:21
+Konstantin Shtondenko: Sounds directionally right.
+
+08:01:19 --> 08:01:21
+James Andres: Yeah, I think we'll…
+
+08:01:21 --> 08:01:30
+James Andres: Yeah, it sounds good. And I think also, just I guess for like full transparency on our side, we're kind of making a decision if it would be.
+
+08:01:21 --> 08:01:22
+Tyler Collins: Okay.
+
+08:01:30 --> 08:01:35
+James Andres: It will be best for us to invest some time investigating, uh, like a full Agentic.
+
+08:01:36 --> 08:01:45
+James Andres: a skill which is very focused on the upgrade use case to just analyze a code base and produce like an upgrade specific.
+
+08:01:45 --> 08:01:53
+James Andres: recommendation of where the coded components would sit. It's still something we're looking at. It's like, yeah, this or…
+
+08:01:53 --> 08:01:58
+James Andres: this or that. Hopefully I don't step on your words there, Constantine.
+
+08:01:59 --> 08:02:15
+James Andres: So yeah, we'll look into the JSON output for sure. And then if there is some way that we can shoehorn in some prompt adjustments as well, that might be potentially interesting. Well, I wonder if the — does the JSON output give us maybe pointers to which file?
+
+08:02:15 --> 08:02:23
+James Andres: the components correspond to, because we might be able to also point our agent that way to get a bit more context.
+
+08:02:24 --> 08:02:29
+Tyler Collins: I believe it does. If it doesn't today, it's an easy…
+
+08:02:29 --> 08:02:41
+Tyler Collins: fix. We… like I said earlier, we track where, like, the code snippet that a particular component came from throughout the pipeline internally in the little SQLite database that we have.
+
+08:02:41 --> 08:02:47
+Tyler Collins: So that data exists. It'll be easy to expose if it's not already there.
+
+08:02:49 --> 08:03:01
+Konstantin Shtondenko: There's just one last closing point, folks. It's rather a question. Also, while doing this, I noticed that it's all non-visual. I cannot even preview.
+
+08:02:49 --> 08:02:50
+James Andres: Okay.
+
+08:03:01 --> 08:03:08
+Konstantin Shtondenko: those components as I'm doing it. Did you consider, maybe before you start component import, you set up a preview?
+
+08:03:08 --> 08:03:24
+Konstantin Shtondenko: And then, like, import those, I don't know, 30 components, put them on a, like, made-up experience page, just like all of them, like, you know, how we did in, like, 10 years ago when we were doing web development, just a page with all of the components from my design system.
+
+08:03:25 --> 08:03:40
+Konstantin Shtondenko: And just showing it to the user so they could say, oh yeah, I could see myself creating a page out of those. Or no, those are totally wrong. Anyway, it's just food for thought, I guess. And the question, if you consider making a preview setup.
+
+08:03:40 --> 08:03:52
+Konstantin Shtondenko: a step before you do component import, because I think it could help people make sense and review the things you're creating in the environment versus just blindly trusting AI.
+
+08:03:52 --> 08:04:02
+Zachary Yankiver: Yeah, that was an original ask when we were trying to do this, but I don't believe we were able to render those components given what we had.
+
+08:04:02 --> 08:04:04
+Zachary Yankiver: I forget the detail.
+
+08:04:02 --> 08:04:09
+Konstantin Shtondenko: I think you could, like, without the content, you could still, like, they would show placeholder content, but that's still something.
+
+08:04:09 --> 08:04:14
+Konstantin Shtondenko: And it's all a matter of having a preview set up.
+
+08:04:16 --> 08:04:24
+Konstantin Shtondenko: Yeah, anyway, just think about it. I think it's like potential for the project as well. All right, thanks all.
+
+08:04:16 --> 08:04:17
+Zachary Yankiver: You bet.
+
+08:04:24 --> 08:04:25
+Konstantin Shtondenko: Yeah.
+
+08:04:25 --> 08:04:27
+Zachary Yankiver: Thank you.
