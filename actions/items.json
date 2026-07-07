@@ -827,7 +827,7 @@
     {
       "id": "A0065",
       "title": "Find OAuth/security review support (likely Bob) for Scott's Figma widget login workaround",
-      "status": "todo",
+      "status": "done",
       "owner": "Zachary Yankiver",
       "project": "applied-ai-solutions",
       "category": "Figma Integration",
@@ -835,7 +835,7 @@
       "source": "/Users/zachary.yankiver/personal-context/projects/applied-ai-solutions/summaries/meetings/2026-07-06-figma-widget-scott-rouse.md",
       "notes": "Jared proposed pulling Bob's capacity. Nudge Scott if timing gets critical.",
       "created_at": "2026-07-06",
-      "updated_at": "2026-07-06"
+      "updated_at": "2026-07-07"
     },
     {
       "id": "A0066",
