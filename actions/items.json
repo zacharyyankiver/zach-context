@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "next_id": 70,
+  "next_id": 71,
   "items": [
     {
       "id": "A0002",
@@ -483,10 +483,14 @@
       "owner": "Michael Pineiro",
       "co_owner": null,
       "source": "projects/applied-ai-solutions/summaries/meetings/2026-06-29-dsi-legal-review-m2.md",
-      "status": "open",
+      "status": "todo",
       "priority": "medium",
       "due": null,
-      "notes": "Add to existing legal support ticket once app is out of early testing"
+      "notes": "Add to existing legal support ticket once app is out of early testing",
+      "project": "applied-ai-solutions",
+      "category": "Legal/Compliance",
+      "created_at": "2026-06-29",
+      "updated_at": "2026-06-29"
     },
     {
       "id": "dsi-legal-m2-002",
@@ -494,10 +498,14 @@
       "owner": "Michael Pineiro",
       "co_owner": "Zachary Yankiver",
       "source": "projects/applied-ai-solutions/summaries/meetings/2026-06-29-dsi-legal-review-m2.md",
-      "status": "open",
+      "status": "todo",
       "priority": "high",
       "due": null,
-      "notes": "Diagrams recently completed; package into a doc for Colin"
+      "notes": "Diagrams recently completed; package into a doc for Colin",
+      "project": "applied-ai-solutions",
+      "category": "Legal/Compliance",
+      "created_at": "2026-06-29",
+      "updated_at": "2026-06-29"
     },
     {
       "id": "dsi-legal-m2-003",
@@ -505,10 +513,14 @@
       "owner": "Michael Pineiro",
       "co_owner": null,
       "source": "projects/applied-ai-solutions/summaries/meetings/2026-06-29-dsi-legal-review-m2.md",
-      "status": "open",
+      "status": "todo",
       "priority": "medium",
       "due": null,
-      "notes": "Legal needs this to assess pseudonymization risk; regulators may not treat hashing as true anonymization"
+      "notes": "Legal needs this to assess pseudonymization risk; regulators may not treat hashing as true anonymization",
+      "project": "applied-ai-solutions",
+      "category": "Legal/Compliance",
+      "created_at": "2026-06-29",
+      "updated_at": "2026-06-29"
     },
     {
       "id": "dsi-legal-m2-004",
@@ -516,10 +528,14 @@
       "owner": "Michael Pineiro",
       "co_owner": null,
       "source": "projects/applied-ai-solutions/summaries/meetings/2026-06-29-dsi-legal-review-m2.md",
-      "status": "open",
+      "status": "todo",
       "priority": "medium",
       "due": null,
-      "notes": "Matthew initial read: product improvement. Needs cleaner articulation before legal can opine."
+      "notes": "Matthew initial read: product improvement. Needs cleaner articulation before legal can opine.",
+      "project": "applied-ai-solutions",
+      "category": "Legal/Compliance",
+      "created_at": "2026-06-29",
+      "updated_at": "2026-06-29"
     },
     {
       "id": "dsi-legal-m2-005",
@@ -527,10 +543,14 @@
       "owner": "Zachary Yankiver",
       "co_owner": null,
       "source": "projects/applied-ai-solutions/summaries/meetings/2026-06-29-dsi-legal-review-m2.md",
-      "status": "open",
+      "status": "todo",
       "priority": "high",
       "due": null,
-      "notes": "Current expectation is to proceed on proposed path; verify once PRAQ is submitted"
+      "notes": "Current expectation is to proceed on proposed path; verify once PRAQ is submitted",
+      "project": "applied-ai-solutions",
+      "category": "Legal/Compliance",
+      "created_at": "2026-06-29",
+      "updated_at": "2026-06-29"
     },
     {
       "id": "A0043",
@@ -887,6 +907,19 @@
       "category": "Design System Import",
       "priority": "medium",
       "source": "/Users/zachary.yankiver/personal-context/projects/applied-ai-solutions/summaries/meetings/2026-07-07-dsi-for-exo-upgrade.md",
+      "notes": "",
+      "created_at": "2026-07-07",
+      "updated_at": "2026-07-07"
+    },
+    {
+      "id": "A0070",
+      "title": "Create app category field (3PI/Utility/Agent) on Marketplace app listings and populate it",
+      "status": "todo",
+      "owner": "Zachary Yankiver",
+      "project": "marketplace-integrations",
+      "category": "Marketplace Apps",
+      "priority": "medium",
+      "source": "/Users/zachary.yankiver/personal-context/projects/marketplace-integrations/summaries/meetings/2026-07-06-app-category-field-product-strategy-dashboard.md",
       "notes": "",
       "created_at": "2026-07-07",
       "updated_at": "2026-07-07"
