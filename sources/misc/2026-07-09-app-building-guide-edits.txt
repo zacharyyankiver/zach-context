@@ -1,0 +1,992 @@
+07:30:52 --> 07:30:54
+Anna Romanko: Good, good. How are you doing?
+
+07:30:54 --> 07:30:59
+Zachary Yankiver: Good. Thanks for setting this time up. I, uh…
+
+07:30:59 --> 07:31:02
+Zachary Yankiver: I just want to make sure.
+
+07:31:02 --> 07:31:04
+Zachary Yankiver: We're on the same page here, and…
+
+07:31:04 --> 07:31:11
+Zachary Yankiver: Yeah, I feel like if these instructions aren't straightforward, then we should probably just talk through it a little bit.
+
+07:31:11 --> 07:31:26
+Anna Romanko: Yeah, sure. So I kind of went over them once again, and some of them I actually already incorporated, like I added them to the pages. And yeah, I just.
+
+07:31:23 --> 07:31:25
+Zachary Yankiver: Okay.
+
+07:31:27 --> 07:31:35
+Anna Romanko: On the others, I commented so that I, you know, do not forget what my question was here.
+
+07:31:33 --> 07:31:35
+Zachary Yankiver: Okay.
+
+07:31:35 --> 07:31:45
+Anna Romanko: So update recommendations for AI building. This one I already added.
+
+07:31:47 --> 07:31:51
+Anna Romanko: Let me, I actually have a preview here.
+
+07:31:55 --> 07:31:59
+Anna Romanko: No, it's not here. I don't know.
+
+07:31:59 --> 07:32:01
+Anna Romanko: Let me refresh.
+
+07:32:03 --> 07:32:10
+Anna Romanko: I don't know. For some reason, it didn't get added over here.
+
+07:32:08 --> 07:32:10
+Zachary Yankiver: No problem.
+
+07:32:10 --> 07:32:16
+Anna Romanko: No, wait. Ah, OK. Sorry. I'm looking at the wrong page. It's this one.
+
+07:32:17 --> 07:32:20
+Anna Romanko: Started with Contentful Skills.
+
+07:32:18 --> 07:32:20
+Zachary Yankiver: Yep, here we go.
+
+07:32:20 --> 07:32:21
+Zachary Yankiver: Yep.
+
+07:32:20 --> 07:32:27
+Anna Romanko: So there is an overview and after that the contentful skills and after that the rest.
+
+07:32:28 --> 07:32:29
+Anna Romanko: Darren?
+
+07:32:28 --> 07:32:30
+Zachary Yankiver: Awesome. Yep.
+
+07:32:29 --> 07:32:37
+Anna Romanko: Okay. Understood. Also, what I did here, I added a link over here.
+
+07:32:37 --> 07:32:39
+Zachary Yankiver: Perfect.
+
+07:32:40 --> 07:32:45
+Anna Romanko: I think that's better that they just have the link immediately.
+
+07:32:45 --> 07:32:46
+Zachary Yankiver: Yeah.
+
+07:32:46 --> 07:32:48
+Anna Romanko: Um…
+
+07:32:48 --> 07:33:05
+Anna Romanko: Then what's next? Next is update strategies and prompting. The suggestion here is there is a suggested prompt for a new app and suggested prompt for an existing app.
+
+07:33:05 --> 07:33:13
+Anna Romanko: But the thing is, like, I didn't really get where we… where to add them, uh, in the actual page.
+
+07:33:13 --> 07:33:16
+Anna Romanko: Because, you know, like, if you look through the…
+
+07:33:16 --> 07:33:18
+Anna Romanko: Examples.
+
+07:33:18 --> 07:33:19
+Anna Romanko: Oh.
+
+07:33:20 --> 07:33:22
+Anna Romanko: I don't know, I just…
+
+07:33:23 --> 07:33:26
+Anna Romanko: Uh, send you the link.
+
+07:33:27 --> 07:33:36
+Anna Romanko: If you look through the examples, they are more specific than just creating a new app or…
+
+07:33:36 --> 07:33:37
+Zachary Yankiver: Yeah.
+
+07:33:36 --> 07:33:38
+Anna Romanko: um…
+
+07:33:44 --> 07:33:47
+Zachary Yankiver: Yeah, good point. Um…
+
+07:33:48 --> 07:33:53
+Zachary Yankiver: I don't know, because skills have now, like, allowed…
+
+07:33:54 --> 07:33:56
+Zachary Yankiver: to kind of cover more.
+
+07:34:02 --> 07:34:07
+Zachary Yankiver: I feel like those can be replaced, those examples.
+
+07:34:13 --> 07:34:15
+Zachary Yankiver: So…
+
+07:34:15 --> 07:34:19
+Zachary Yankiver: So you can we can replace the examples with the with the prompts here.
+
+07:34:23 --> 07:34:25
+Zachary Yankiver: I believe.
+
+07:34:25 --> 07:34:29
+Zachary Yankiver: But does like the strategy change, I guess is the question is.
+
+07:34:30 --> 07:34:31
+Anna Romanko: Uh-huh.
+
+07:34:48 --> 07:34:52
+Zachary Yankiver: Yeah, maybe we can just keep the prompting strategies.
+
+07:34:52 --> 07:34:54
+Zachary Yankiver: As is.
+
+07:34:54 --> 07:34:56
+Zachary Yankiver: I still think it…
+
+07:34:56 --> 07:34:58
+Zachary Yankiver: It makes sense.
+
+07:34:59 --> 07:35:04
+Zachary Yankiver: It would just be using the skill instead of the agent rules.
+
+07:35:06 --> 07:35:10
+Zachary Yankiver: So it still makes sense to use those prompts.
+
+07:35:10 --> 07:35:17
+Zachary Yankiver: and unit testing and all that stuff. So this strategy and prompting maybe.
+
+07:35:17 --> 07:35:20
+Zachary Yankiver: We don't need to go with what I had.
+
+07:35:19 --> 07:35:21
+Anna Romanko: Mm-hmm.
+
+07:35:21 --> 07:35:26
+Zachary Yankiver: And then it would just mostly just be replacing the agent rules.
+
+07:35:27 --> 07:35:30
+Zachary Yankiver: page with… with…
+
+07:35:30 --> 07:35:36
+Zachary Yankiver: Information about skills, which I think I had something in the doc. Let me go back to the doc.
+
+07:35:40 --> 07:35:51
+Anna Romanko: Maybe, like, in the strategies and prompting page, we could as well add some notes or a paragraph about Contentful skills.
+
+07:35:52 --> 07:35:53
+Zachary Yankiver: Yes.
+
+07:35:54 --> 07:35:57
+Anna Romanko: So that there is this context.
+
+07:36:00 --> 07:36:03
+Zachary Yankiver: Mm-hmm, yeah, uh…
+
+07:36:13 --> 07:36:21
+Zachary Yankiver: I'm just trying to think. Sorry, I put this document together a while ago, and now I'm just trying to wrap my head around it again.
+
+07:36:21 --> 07:36:27
+Anna Romanko: Yeah, sorry, you actually requested that update a couple of weeks ago.
+
+07:36:26 --> 07:36:28
+Zachary Yankiver: No, no, no worries.
+
+07:36:29 --> 07:36:33
+Zachary Yankiver: Maybe instead, we can…
+
+07:36:35 --> 07:36:40
+Zachary Yankiver: Let's see if go back to the strategy and prompting.
+
+07:36:42 --> 07:36:44
+Zachary Yankiver: Maybe we could just like.
+
+07:36:45 --> 07:36:48
+Zachary Yankiver: add something…
+
+07:36:48 --> 07:36:50
+Zachary Yankiver: Above…
+
+07:36:53 --> 07:36:55
+Zachary Yankiver: Um…
+
+07:36:56 --> 07:37:00
+Zachary Yankiver: Manual exploration strategy.
+
+07:37:00 --> 07:37:07
+Zachary Yankiver: Like above prompt, or maybe with the prompting strategies, we can just —.
+
+07:37:09 --> 07:37:11
+Zachary Yankiver: say, like…
+
+07:37:12 --> 07:37:16
+Zachary Yankiver: I'm trying to find exactly where to plug it in.
+
+07:37:16 --> 07:37:18
+Zachary Yankiver: But maybe.
+
+07:37:21 --> 07:37:28
+Zachary Yankiver: Before UI prototyping or after UI prototyping? I'm thinking before test generation.
+
+07:37:28 --> 07:37:31
+Zachary Yankiver: We can probably add…
+
+07:37:31 --> 07:37:33
+Zachary Yankiver: those…
+
+07:37:33 --> 07:37:39
+Zachary Yankiver: It's like general skills prompting.
+
+07:37:40 --> 07:37:43
+Zachary Yankiver: So we can add.
+
+07:37:44 --> 07:37:47
+Zachary Yankiver: Suggested prompt for a new app.
+
+07:37:47 --> 07:37:52
+Zachary Yankiver: Using the skills and stress prompting for existing app.
+
+07:37:57 --> 07:37:59
+Zachary Yankiver: Yeah, I'm thinking…
+
+07:37:59 --> 07:38:05
+Zachary Yankiver: Well, right after the UI before the test generation.
+
+07:38:05 --> 07:38:09
+Zachary Yankiver: But I feel like that just might get nested too low.
+
+07:38:11 --> 07:38:14
+Zachary Yankiver: But we do want to still, like, enforce tests.
+
+07:38:14 --> 07:38:18
+Zachary Yankiver: Driven development.
+
+07:38:19 --> 07:38:24
+Zachary Yankiver: We want them to do exploration first, st and then like, yeah.
+
+07:38:27 --> 07:38:30
+Zachary Yankiver: Future planning and implementation.
+
+07:38:32 --> 07:38:37
+Zachary Yankiver: Strategy works, ideation phase, implementation phase.
+
+07:38:38 --> 07:38:42
+Zachary Yankiver: And then I guess, yeah, right after that.
+
+07:38:45 --> 07:38:53
+Zachary Yankiver: before the refining phase, maybe. Maybe there could be, like, general app building, or, like, an app building phase.
+
+07:38:53 --> 07:38:57
+Anna Romanko: So, between the UI prototyping and test generation?
+
+07:38:58 --> 07:39:01
+Zachary Yankiver: No, even maybe before that…
+
+07:39:01 --> 07:39:05
+Zachary Yankiver: There's the implementation phase.
+
+07:39:05 --> 07:39:09
+Zachary Yankiver: And then there's the refining phase, so like…
+
+07:39:08 --> 07:39:10
+Anna Romanko: Uh-huh.
+
+07:39:09 --> 07:39:14
+Zachary Yankiver: After the implementation phase, maybe we put, like, an app building phase?
+
+07:39:16 --> 07:39:17
+Zachary Yankiver: Um…
+
+07:39:16 --> 07:39:18
+Anna Romanko: Okay…
+
+07:39:17 --> 07:39:19
+Zachary Yankiver: We can call it, like…
+
+07:39:19 --> 07:39:26
+Zachary Yankiver: App building phased, and then we can do these suggested prompts for.
+
+07:39:26 --> 07:39:31
+Zachary Yankiver: Building a new app or building or existing app.
+
+07:39:33 --> 07:39:36
+Zachary Yankiver: And then from there, they would refine it.
+
+07:39:36 --> 07:39:39
+Zachary Yankiver: and do some UI prototyping if they need.
+
+07:39:41 --> 07:39:43
+Zachary Yankiver: Does that make sense?
+
+07:39:44 --> 07:39:48
+Anna Romanko: Yeah, that makes sense. Um…
+
+07:39:48 --> 07:39:49
+Zachary Yankiver: Oh.
+
+07:39:48 --> 07:39:57
+Anna Romanko: Refine. Yeah. Okay. So I have building phase and just just like add this.
+
+07:39:56 --> 07:39:59
+Zachary Yankiver: Yeah, add these prompts.
+
+07:39:57 --> 07:40:00
+Anna Romanko: Examples over here, yeah.
+
+07:39:59 --> 07:40:01
+Zachary Yankiver: Examples, yeah, and like…
+
+07:40:01 --> 07:40:04
+Zachary Yankiver: We'll call it the, like, yeah, just do that.
+
+07:40:05 --> 07:40:10
+Zachary Yankiver: New prompt for a new app and prompt for an existing app enhancement.
+
+07:40:10 --> 07:40:12
+Anna Romanko: Mmhm.
+
+07:40:15 --> 07:40:20
+Anna Romanko: Okay, I'll… yeah, I'll just leave it over here, and then I…
+
+07:40:20 --> 07:40:26
+Anna Romanko: take another look and, like, make it look nicer later.
+
+07:40:31 --> 07:40:36
+Zachary Yankiver: All right. And then agent rules. Now just get —.
+
+07:40:37 --> 07:40:39
+Zachary Yankiver: replaced by the skills.
+
+07:40:39 --> 07:40:54
+Anna Romanko: Agent rules. Yeah, so this page suggests that we rename it to optional repository rules or repository rules for AI app building.
+
+07:40:54 --> 07:40:56
+Anna Romanko: But then, um…
+
+07:40:57 --> 07:41:06
+Anna Romanko: Uh, through the text, there are mentions of agent rules, so I was wondering, like, should those be, uh…
+
+07:41:06 --> 07:41:08
+Anna Romanko: Also renamed.
+
+07:41:07 --> 07:41:09
+Zachary Yankiver: No.
+
+07:41:11 --> 07:41:16
+Anna Romanko: Yeah, because this page is basically about agent rules.
+
+07:41:15 --> 07:41:22
+Zachary Yankiver: Yeah, maybe it's more a, like, Contentful Skills page, or like a…
+
+07:41:22 --> 07:41:25
+Zachary Yankiver: Yeah, or maybe we…
+
+07:41:29 --> 07:41:32
+Zachary Yankiver: Maybe it's like…
+
+07:41:33 --> 07:41:35
+Zachary Yankiver: uh…
+
+07:41:35 --> 07:41:38
+Zachary Yankiver: AI coding skills.
+
+07:41:42 --> 07:41:47
+Zachary Yankiver: Condominal skills provide and maintain condominal specific guidance for AI coding agents.
+
+07:41:48 --> 07:41:50
+Zachary Yankiver: But they're focused on project.
+
+07:41:58 --> 07:42:00
+Zachary Yankiver: Yes, let me.
+
+07:42:10 --> 07:42:12
+Zachary Yankiver: Yeah, cause it's…
+
+07:42:12 --> 07:42:14
+Zachary Yankiver: You want to create…
+
+07:42:16 --> 07:42:20
+Zachary Yankiver: the skills in your own repository, right?
+
+07:42:25 --> 07:42:27
+Zachary Yankiver: So.
+
+07:42:28 --> 07:42:33
+Zachary Yankiver: Maybe we call it installing…
+
+07:42:33 --> 07:42:36
+Zachary Yankiver: Contentful skills.
+
+07:42:42 --> 07:42:44
+Zachary Yankiver: or…
+
+07:42:45 --> 07:42:47
+Zachary Yankiver: Hmm.
+
+07:43:05 --> 07:43:08
+Anna Romanko: Installing Contentful Skills.
+
+07:43:09 --> 07:43:13
+Zachary Yankiver: Yeah, I gotta give this some thought, maybe.
+
+07:43:13 --> 07:43:16
+Zachary Yankiver: Avoid duplicate element.
+
+07:43:25 --> 07:43:28
+Zachary Yankiver: Or maybe…
+
+07:43:29 --> 07:43:35
+Zachary Yankiver: Let me go back to the actual page.
+
+07:43:52 --> 07:43:54
+Zachary Yankiver: Okay.
+
+07:44:03 --> 07:44:08
+Zachary Yankiver: Yeah, so basically the way I had it was like you could.
+
+07:44:08 --> 07:44:11
+Zachary Yankiver: These are, like, optional…
+
+07:44:12 --> 07:44:18
+Zachary Yankiver: But we can keep the rules, but along with the skills is the way.
+
+07:44:18 --> 07:44:31
+Zachary Yankiver: I was thinking about it, so we… these are optional repository rules that you can sit in the repo if they don't want to… like, if they want to compound it with the skills, I almost think that…
+
+07:44:31 --> 07:44:34
+Zachary Yankiver: It's just not necessary anymore.
+
+07:44:34 --> 07:44:39
+Anna Romanko: Do you want to go away from agent rules naming?
+
+07:44:39 --> 07:44:44
+Zachary Yankiver: Yeah, yeah, I think it's just we remove agent rules altogether.
+
+07:44:45 --> 07:44:53
+Anna Romanko: Uh, yeah, so then we can, uh, you know, like, just call them repository rules throughout the text, like, just to…
+
+07:44:53 --> 07:44:59
+Anna Romanko: Uh, the, uh, find and replace.
+
+07:44:56 --> 07:44:59
+Zachary Yankiver: Yeah, but I'm thinking we…
+
+07:44:59 --> 07:45:03
+Zachary Yankiver: Yeah, but I'm even thinking the whole page is not necessary anymore.
+
+07:45:02 --> 07:45:04
+Anna Romanko: Ah, okay.
+
+07:45:04 --> 07:45:09
+Zachary Yankiver: Because now this context all sits within the skills.
+
+07:45:09 --> 07:45:11
+Anna Romanko: Yeah.
+
+07:45:11 --> 07:45:13
+Zachary Yankiver: So…
+
+07:45:13 --> 07:45:23
+Zachary Yankiver: I guess maybe, yeah, let's call it optional repository rules and then just change out the text with repository rules.
+
+07:45:22 --> 07:45:27
+Anna Romanko: What do we do with the agent's MD file then?
+
+07:45:27 --> 07:45:33
+Zachary Yankiver: That's, it's still a rules file. It's still, it's still.
+
+07:45:30 --> 07:45:32
+Anna Romanko: Mmhm.
+
+07:45:33 --> 07:45:38
+Zachary Yankiver: Can be leveraged if people want to use it as like.
+
+07:45:38 --> 07:45:40
+Zachary Yankiver: Um…
+
+07:45:40 --> 07:45:46
+Zachary Yankiver: as a companion or replacement for the skills if they don't want to use skills.
+
+07:45:46 --> 07:45:49
+Zachary Yankiver: So maybe we need to, like, define that.
+
+07:45:49 --> 07:45:56
+Zachary Yankiver: in the header somewhere, the way I called — that's the way I called it out.
+
+07:45:56 --> 07:45:58
+Zachary Yankiver: Um…
+
+07:46:00 --> 07:46:06
+Zachary Yankiver: Here, if you go back to that doc, that paragraph kind of helps.
+
+07:46:04 --> 07:46:05
+Anna Romanko: Yeah.
+
+07:46:06 --> 07:46:08
+Zachary Yankiver: Helps define that, right?
+
+07:46:08 --> 07:46:10
+Anna Romanko: Mm-hmm.
+
+07:46:08 --> 07:46:18
+Zachary Yankiver: Maintain Contentful-specific guidance for AI coding agent. Repositories are still useful, but they should focus on your project's local conventions, package manager. Yeah.
+
+07:46:18 --> 07:46:19
+Zachary Yankiver: So.
+
+07:46:19 --> 07:46:22
+Zachary Yankiver: I think if we put this.
+
+07:46:24 --> 07:46:26
+Zachary Yankiver: If we put this…
+
+07:46:26 --> 07:46:29
+Zachary Yankiver: Um, at the…
+
+07:46:29 --> 07:46:31
+Zachary Yankiver: Top.
+
+07:46:34 --> 07:46:38
+Zachary Yankiver: And we, and we like make, we call this out as optional.
+
+07:46:38 --> 07:46:42
+Zachary Yankiver: And we put that verbiage in at the top, then…
+
+07:46:43 --> 07:46:50
+Zachary Yankiver: It's still useful, folks can do it, but it's not necessary if they're leveraging the skills.
+
+07:46:52 --> 07:47:04
+Zachary Yankiver: I don't know, what do you think when it comes to, like, just, like, doc hygiene? Is it worth keeping, or is it… should we just throw out the agent rules completely?
+
+07:47:05 --> 07:47:18
+Anna Romanko: I mean, if we encourage users to use contentful skills, then we should throw out. But at the same time, if there are…
+
+07:47:18 --> 07:47:25
+Anna Romanko: Existing users that are actively using it, and they need this doc, then we should keep it for them.
+
+07:47:26 --> 07:47:35
+Zachary Yankiver: Um, they might be using it, I don't know, there's no way to, like, track, um, so I have no idea if they've, like…
+
+07:47:31 --> 07:47:32
+Anna Romanko: Mm-hmm.
+
+07:47:35 --> 07:47:38
+Zachary Yankiver: Moved on from this since this was like.
+
+07:47:38 --> 07:47:51
+Zachary Yankiver: you know, technology for… for, you know, for vibe coding and AI-assisted coding, like, as of, like, last year, when we released it, and that has all shifted.
+
+07:47:51 --> 07:47:58
+Zachary Yankiver: It's gonna be interesting, because I wonder if skills are gonna shift, and then we're gonna have to change this again.
+
+07:47:56 --> 07:48:00
+Anna Romanko: Yeah, that's very possible.
+
+07:47:59 --> 07:48:01
+Zachary Yankiver: Yeah, uh…
+
+07:48:00 --> 07:48:02
+Anna Romanko: Very likely.
+
+07:48:02 --> 07:48:09
+Zachary Yankiver: Yeah, I'm thinking… let's just kill this page, and then… I don't know, we have…
+
+07:48:10 --> 07:48:13
+Zachary Yankiver: We have a skills, like…
+
+07:48:13 --> 07:48:16
+Zachary Yankiver: Doc already right in here.
+
+07:48:18 --> 07:48:25
+Anna Romanko: Uh, no, I'm not sure. No, like, you mean, like, a dedicated Contentful Skills page?
+
+07:48:25 --> 07:48:27
+Zachary Yankiver: Yeah.
+
+07:48:26 --> 07:48:28
+Anna Romanko: No, uh-uh.
+
+07:48:28 --> 07:48:31
+Zachary Yankiver: Yeah, so we might need to work with Nico.
+
+07:48:33 --> 07:48:44
+Zachary Yankiver: And maybe that's what we put there instead. But also there's other skills that are not app building skills that have been released.
+
+07:48:44 --> 07:48:49
+Zachary Yankiver: Um, but maybe we just replace that agent rules.
+
+07:48:49 --> 07:48:51
+Zachary Yankiver: with…
+
+07:48:51 --> 07:48:57
+Zachary Yankiver: I don't know, maybe I'm… maybe I'm overthinking it, because we do have what you added.
+
+07:48:57 --> 07:49:05
+Zachary Yankiver: And the recommendation for AI app building in that other section at the top.
+
+07:49:03 --> 07:49:06
+Anna Romanko: Mm-hmm. Yeah.
+
+07:49:05 --> 07:49:08
+Zachary Yankiver: So in here, we've already included.
+
+07:49:06 --> 07:49:09
+Anna Romanko: I'm sorry.
+
+07:49:08 --> 07:49:10
+Zachary Yankiver: Yeah, we've already.
+
+07:49:09 --> 07:49:10
+Anna Romanko: Here.
+
+07:49:10 --> 07:49:17
+Zachary Yankiver: Yeah, start with Contentful Skills. This section basically replaces the Agent Rules page.
+
+07:49:16 --> 07:49:18
+Anna Romanko: Mm-hmm.
+
+07:49:19 --> 07:49:29
+Anna Romanko: We can take down the agent rules page and set a redirect from it to recommendations for AI building.
+
+07:49:28 --> 07:49:30
+Zachary Yankiver: Okay, let's do that.
+
+07:49:31 --> 07:49:36
+Anna Romanko: Okay, I'll just leave myself a comment over here.
+
+07:49:50 --> 07:49:52
+Anna Romanko: Okay, good.
+
+07:49:52 --> 07:49:54
+Anna Romanko: Um…
+
+07:49:54 --> 07:49:57
+Anna Romanko: Should we move to the next one?
+
+07:49:58 --> 07:50:02
+Zachary Yankiver: Yeah, so you said, should this flow…
+
+07:50:02 --> 07:50:06
+Zachary Yankiver: Replace the Creative Project section. Where is the Creative Project?
+
+07:50:05 --> 07:50:15
+Anna Romanko: Yes, tutorial and building with AI. And yeah, there is a part that is called create your project. So I was wondering, like.
+
+07:50:15 --> 07:50:21
+Anna Romanko: this recommended steps, which ones, like, do they…
+
+07:50:21 --> 07:50:25
+Anna Romanko: Replace the entire flow over here.
+
+07:50:25 --> 07:50:32
+Zachary Yankiver: I don't see the create your project. I'm trying to find it. Where is it?
+
+07:50:33 --> 07:50:36
+Zachary Yankiver: AI tutorial.
+
+07:50:35 --> 07:50:39
+Anna Romanko: AI tutorial, yeah, uh…
+
+07:50:37 --> 07:50:39
+Zachary Yankiver: Okay.
+
+07:50:43 --> 07:50:46
+Zachary Yankiver: Yeah, let's see.
+
+07:50:54 --> 07:51:00
+Zachary Yankiver: Yes, I believe that's the right move. The replacing that create the project.
+
+07:51:01 --> 07:51:13
+Anna Romanko: Mm-hmm, uh, okay, and, uh, validate locally and in a non-production contentful space, and, uh, this screenshot, is it supposed to stay here?
+
+07:51:14 --> 07:51:17
+Zachary Yankiver: Let me look at it on my end.
+
+07:51:44 --> 07:51:49
+Zachary Yankiver: No, because, like, if we're replacing the whole Create Your Project…
+
+07:51:50 --> 07:51:55
+Zachary Yankiver: I don't think we need any of this anymore.
+
+07:52:02 --> 07:52:04
+Zachary Yankiver: She's…
+
+07:52:07 --> 07:52:14
+Zachary Yankiver: Yeah, like all that content is no longer necessary because that's all happening behind the scenes.
+
+07:52:13 --> 07:52:15
+Anna Romanko: Mmhm.
+
+07:52:15 --> 07:52:17
+Zachary Yankiver: Um, let me look back at this.
+
+07:52:26 --> 07:52:30
+Zachary Yankiver: Build the blog post metrics sidebar app.
+
+07:52:31 --> 07:52:35
+Zachary Yankiver: Alloy locally in a non-production containable space. So I think…
+
+07:52:36 --> 07:52:38
+Zachary Yankiver: Maybe…
+
+07:52:38 --> 07:52:40
+Zachary Yankiver: Because, like, we are, like…
+
+07:52:41 --> 07:52:48
+Zachary Yankiver: doing that same example that we want to validate it there.
+
+07:52:58 --> 07:53:07
+Zachary Yankiver: I would say, like, create your project, like, we could keep it… maybe I can, like, go back and kind of map and, like, remove…
+
+07:53:07 --> 07:53:14
+Zachary Yankiver: pieces that would be done by the skill versus what would be done here.
+
+07:53:14 --> 07:53:16
+Zachary Yankiver: Um…
+
+07:53:17 --> 07:53:22
+Zachary Yankiver: Yeah, I might have to take that back. I'll take this as an action to…
+
+07:53:22 --> 07:53:24
+Anna Romanko: Okay, thank you.
+
+07:53:24 --> 07:53:26
+Zachary Yankiver: Yeah, to kind of…
+
+07:53:26 --> 07:53:29
+Zachary Yankiver: Let's map this section.
+
+07:53:29 --> 07:53:31
+Zachary Yankiver: Sorry about that.
+
+07:53:30 --> 07:53:33
+Anna Romanko: No, no, no worries.
+
+07:53:38 --> 07:53:43
+Anna Romanko: I, it was, I was just, you know, like looking into this and like, I.
+
+07:53:38 --> 07:53:40
+Zachary Yankiver: Okay.
+
+07:53:43 --> 07:53:48
+Anna Romanko: Like, I don't get it. What's happening?
+
+07:53:43 --> 07:53:46
+Zachary Yankiver: Yeah, it's uh…
+
+07:53:46 --> 07:53:47
+Zachary Yankiver: So.
+
+07:53:47 --> 07:53:55
+Zachary Yankiver: It's so frustrating, because, like, this is all moving so fast, and I feel like by the time we do this, something else will be…
+
+07:53:56 --> 07:53:58
+Zachary Yankiver: Done, like, even, like…
+
+07:53:58 --> 07:54:08
+Zachary Yankiver: do we have… want to keep the app examples here? I don't think so. It doesn't, like, make sense anymore, because that was all using the agent rules, and…
+
+07:54:08 --> 07:54:13
+Zachary Yankiver: Not skills. So, alright, give me some time to…
+
+07:54:13 --> 07:54:20
+Zachary Yankiver: to figure this out, I'll try and have something updated by next week for you. I'm like…
+
+07:54:21 --> 07:54:32
+Zachary Yankiver: crunched for time on the BRD cycle stuff, so I'm trying to get a bunch of documentation written for that. Um, so I'll… I'll try and have something…
+
+07:54:33 --> 07:54:37
+Zachary Yankiver: Next week, but I, like, I don't know, there's, like, maybe…
+
+07:54:37 --> 07:54:41
+Zachary Yankiver: We could do, like, a slimmed-down, like, version…
+
+07:54:41 --> 07:54:44
+Zachary Yankiver: For now, and just, like, hide…
+
+07:54:45 --> 07:54:48
+Zachary Yankiver: Some of these pages, and just, like…
+
+07:54:48 --> 07:54:51
+Zachary Yankiver: Focus on, like, the first…
+
+07:54:51 --> 07:54:53
+Zachary Yankiver: Three.
+
+07:54:53 --> 07:55:01
+Anna Romanko: Yeah, I could kinda… I could release the… yeah, I can release the changes that…
+
+07:54:55 --> 07:54:58
+Zachary Yankiver: In the short term?
+
+07:55:01 --> 07:55:05
+Anna Romanko: I have done to other pages, and then we'll just…
+
+07:55:03 --> 07:55:07
+Zachary Yankiver: Yeah, and maybe just, like, hide.
+
+07:55:07 --> 07:55:09
+Zachary Yankiver: And…
+
+07:55:09 --> 07:55:10
+Zachary Yankiver: Um…
+
+07:55:10 --> 07:55:17
+Zachary Yankiver: and reroute them to, like, the main page, the ones that you've hidden? Is it, like, that… is that possible?
+
+07:55:17 --> 07:55:20
+Anna Romanko: Sorry, what do you mean by hiding them?
+
+07:55:17 --> 07:55:19
+Zachary Yankiver: So, like…
+
+07:55:19 --> 07:55:21
+Zachary Yankiver: So, like…
+
+07:55:21 --> 07:55:25
+Zachary Yankiver: Instead of, like, completely removing them, just, like.
+
+07:55:25 --> 07:55:35
+Zachary Yankiver: make… making them not public to customers, and then if they try and hit that URL, just taking them back to the main page? Does that… is that possible?
+
+07:55:36 --> 07:55:43
+Zachary Yankiver: So keep recommendations for AI building strategies and prompting.
+
+07:55:43 --> 07:55:48
+Zachary Yankiver: And then all the other subpages just…
+
+07:55:49 --> 07:55:51
+Zachary Yankiver: make them non-visible.
+
+07:55:49 --> 07:55:51
+Anna Romanko: Bye.
+
+07:55:52 --> 07:55:55
+Anna Romanko: Okay, we can try and do that.
+
+07:55:55 --> 07:56:00
+Anna Romanko: But we kind of can hide.
+
+07:56:00 --> 07:56:02
+Anna Romanko: I'm not sure we can…
+
+07:56:02 --> 07:56:10
+Anna Romanko: Okay, so you wanna, like, hide these pages, uh, that they are, like, not available completely?
+
+07:56:10 --> 07:56:22
+Zachary Yankiver: Yeah, yeah, because I don't think it makes sense. Nobody's gonna leverage them, and if they do, they're gonna get confused if we, like, have some skills and then some of the documentation not relate… not…
+
+07:56:22 --> 07:56:31
+Zachary Yankiver: suggesting based on the skills, but if we keep the changes we made to the first two pages, I think that gives them enough to, like.
+
+07:56:31 --> 07:56:37
+Zachary Yankiver: go run with the skills. Um, and then we can add more context as…
+
+07:56:37 --> 07:56:43
+Zachary Yankiver: As I have the opportunity to, like, make some, like, give you some of these edits.
+
+07:56:42 --> 07:56:50
+Anna Romanko: Okay, so you basically want to leave only this recommendations page public?
+
+07:56:43 --> 07:56:44
+Zachary Yankiver: So yeah.
+
+07:56:48 --> 07:56:54
+Zachary Yankiver: And the strategies and prompting, 'cause we, I think we started.
+
+07:56:52 --> 07:56:54
+Anna Romanko: Strategies…
+
+07:56:54 --> 07:56:59
+Zachary Yankiver: We sorted that one out too, right? And then everything else, just like…
+
+07:56:54 --> 07:56:56
+Anna Romanko: Uh-huh.
+
+07:56:59 --> 07:57:00
+Zachary Yankiver: Remove it.
+
+07:57:00 --> 07:57:08
+Anna Romanko: Uh, okay, hide them, like, hide them and set redirects from them to the recommendations page.
+
+07:57:00 --> 07:57:02
+Zachary Yankiver: Like…
+
+07:57:07 --> 07:57:09
+Zachary Yankiver: Yeah.
+
+07:57:09 --> 07:57:12
+Anna Romanko: Okay, I will, yeah, I will try to do that.
+
+07:57:09 --> 07:57:10
+Zachary Yankiver: Yeah. And…
+
+07:57:10 --> 07:57:14
+Zachary Yankiver: That way we don't lose the existing content, and I can…
+
+07:57:14 --> 07:57:16
+Zachary Yankiver: I don't know.
+
+07:57:16 --> 07:57:22
+Zachary Yankiver: The only problem is how am I going to be able to go back to it if we've hit it?
+
+07:57:22 --> 07:57:26
+Zachary Yankiver: Am I going to be able to access them?
+
+07:57:28 --> 07:57:31
+Zachary Yankiver: I know there was a way to like.
+
+07:57:32 --> 07:57:36
+Zachary Yankiver: Just not make the URL public.
+
+07:57:34 --> 07:57:39
+Anna Romanko: I mean, we can hide them from navigation, but they will.
+
+07:57:39 --> 07:57:43
+Anna Romanko: stay available by the direct URL.
+
+07:57:42 --> 07:57:48
+Zachary Yankiver: Okay, I'm okay with that, and that way I can still see them via the URL.
+
+07:57:48 --> 07:57:50
+Anna Romanko: Okay, okay.
+
+07:57:50 --> 07:57:55
+Zachary Yankiver: Alright, let's do that, and then over the next couple weeks, I'll try and…
+
+07:57:51 --> 07:57:52
+Anna Romanko: Here.
+
+07:57:56 --> 07:58:01
+Zachary Yankiver: Get the other sections in a better place that we can.
+
+07:58:01 --> 07:58:04
+Zachary Yankiver: make them available again via the Navigate.
+
+07:58:02 --> 07:58:04
+Anna Romanko: Okay, makes sense.
+
+07:58:05 --> 07:58:09
+Anna Romanko: Okay, thanks for going over this with me.
+
+07:58:05 --> 07:58:06
+Zachary Yankiver: Alright.
+
+07:58:08 --> 07:58:20
+Zachary Yankiver: Yeah, thank you. Thanks for questioning. I mean, I'll be honest, like, I did a little bit, but I also, like, used Glean to help me, like, come up with some of these suggestions, so maybe that's…
+
+07:58:20 --> 07:58:22
+Zachary Yankiver: Why they're not all…
+
+07:58:22 --> 07:58:33
+Zachary Yankiver: Making perfect sense here, so, um… so I'll, uh, go back and try and work through the other pages and give you…
+
+07:58:33 --> 07:58:35
+Zachary Yankiver: What we should do there.
+
+07:58:37 --> 07:58:39
+Zachary Yankiver: Awesome.
+
+07:58:39 --> 07:58:42
+Zachary Yankiver: Sounds good. Thanks, Anna.

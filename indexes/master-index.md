@@ -5,6 +5,7 @@
 - [Applied AI Solutions](../projects/applied-ai-solutions/index.md)
 - [Assets](../projects/assets/index.md)
 - [Marketplace Integrations](../projects/marketplace-integrations/index.md)
+- [Help Docs](../projects/help-docs/index.md)
 
 ## Key Sources
 
@@ -55,3 +56,4 @@
 - [Figma Widget Sync with Scott Rouse — July 6 2026](../projects/applied-ai-solutions/summaries/meetings/2026-07-06-figma-widget-scott-rouse.md) - Storage blocker resolved (interim) via Figma variables instead of a database; new OAuth/security review ask with Bob proposed; TJ Maxx signed, Amazon/CVS interested, raising enterprise-scale storage questions early.
 - [DSI for ExO Upgrade Follow-up — July 7 2026](../projects/applied-ai-solutions/summaries/meetings/2026-07-07-dsi-for-exo-upgrade.md) - Follow-up to 06-29 ExO Upgrade DSI Dependency call; pilot upgrades confirm atomic-only DSI output unreviewable at scale; direction set toward coded components/templates only + partial upgrade scoping; James's team wants DSI's JSON output as agent context (ephemeral EXO workspace, not a committer); open threads on CDA-usage detection, pre-import preview, and steering-prompt scoping.
 - [App Category Field for Product Strategy Dashboard — July 6 2026](../projects/marketplace-integrations/summaries/meetings/2026-07-06-app-category-field-product-strategy-dashboard.md) - Ben Golden/Craig Dickson Slack thread retiring the "Contentful App" dashboard metric; Zach to add a 3PI/Utility/Agent categorization field to app listing entries and populate it.
+- [Anna Romanko Sync — App Building Guide Edits — July 9 2026](../projects/help-docs/summaries/meetings/2026-07-09-anna-app-building-guide-edits.md) - Reframed the App Building Guide around Contentful Skills instead of Agent Rules; retired the Agent Rules page (redirect to Recommendations for AI Building); added an App Building phase with new Skills-based prompts to Strategies and Prompting; short-term interim plan to hide/redirect all other guide subpages; Zach owns mapping the Create Your Project tutorial section to Skills vs. manual content.
