@@ -948,7 +948,8 @@
       "source": "/Users/zachary.yankiver/personal-context/projects/applied-ai-solutions/summaries/meetings/2026-07-13-dsi-upgrade-alignment.md",
       "notes": "Konstantin is writing a new PRD this week explicitly stating DSI is not a dependency for upgrade, to be circulated to leadership. Once outcome is confirmed, pull/update related Asana tasks so DSI is no longer called out as a dependency.",
       "created_at": "2026-07-13",
-      "updated_at": "2026-07-13"
+      "updated_at": "2026-07-13",
+      "archived_at": "2026-07-13"
     },
     {
       "id": "A0073",
