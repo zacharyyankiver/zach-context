@@ -152,7 +152,7 @@
     {
       "id": "A0018",
       "title": "Bring concrete Design System Import requirements to the agent/platform group",
-      "status": "todo",
+      "status": "in_progress",
       "owner": "Zachary Yankiver",
       "project": "applied-ai-solutions",
       "category": "Design System Import",
@@ -160,7 +160,7 @@
       "source": "/Users/zachary.yankiver/personal-context/projects/applied-ai-solutions/summaries/meetings/2026-06-17-zach-stephen-1-1.md",
       "notes": "Frame the ask around workflow, requirements, and proposed solution rather than a generic capability gap.",
       "created_at": "2026-06-17",
-      "updated_at": "2026-06-17"
+      "updated_at": "2026-07-13"
     },
     {
       "id": "A0019",
