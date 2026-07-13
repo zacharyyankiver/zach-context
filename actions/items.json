@@ -217,14 +217,14 @@
     {
       "id": "A0023",
       "title": "Follow up on primitive vs. semantic design token handling in XO during Figma import",
-      "status": "todo",
+      "status": "in_progress",
       "owner": "Zachary Yankiver",
       "project": "applied-ai-solutions",
       "priority": "medium",
       "source": "/Users/zachary.yankiver/personal-context/projects/applied-ai-solutions/summaries/meetings/2026-06-23-figma-integration-denise.md",
       "notes": "Denise asked about this; loop in XO team. Key question: how XO handles primitive vs. semantic tokens when importing from Figma.",
       "created_at": "2026-06-23",
-      "updated_at": "2026-06-23",
+      "updated_at": "2026-07-13",
       "category": "Figma Integration"
     },
     {
