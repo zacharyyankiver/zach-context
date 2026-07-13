@@ -178,7 +178,7 @@
     {
       "id": "A0020",
       "title": "Work on the Brand Audit BRD context model for AI and DAM/PIM inputs",
-      "status": "todo",
+      "status": "on_hold",
       "owner": "Zachary Yankiver",
       "project": "applied-ai-solutions",
       "category": "Brand Audit",
@@ -186,7 +186,7 @@
       "source": "/Users/zachary.yankiver/personal-context/projects/applied-ai-solutions/summaries/meetings/2026-06-18-contentful-front-end-erp-external-content-reference-strategy.md",
       "notes": "Capture how brand context should be structured for AI, and how Brand Audit should interoperate with DAM/PIM-sourced external content context. 2026-06-23 update: Carl meeting evolved the framing to broader context capture for what agents need on Contentful. Working with Prashant; ILLI pulled in for research. BRD needs to be rewritten/resubmitted with the new framing.",
       "created_at": "2026-06-18",
-      "updated_at": "2026-06-23"
+      "updated_at": "2026-07-13"
     },
     {
       "id": "A0021",
