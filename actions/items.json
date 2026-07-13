@@ -953,7 +953,7 @@
     {
       "id": "A0073",
       "title": "Pull unique signal count (+ customer/ARR) from GitHub opportunity-context ahead of 07-14 Carl review",
-      "status": "todo",
+      "status": "done",
       "owner": "Zachary Yankiver",
       "project": "applied-ai-solutions",
       "category": "Brand Audit",
