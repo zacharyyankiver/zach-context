@@ -1,0 +1,1526 @@
+09:37:30 --> 09:37:32
+Zachary Yankiver: You there?
+
+09:37:32 --> 09:37:33
+Zachary Yankiver: There you are.
+
+09:37:33 --> 09:37:35
+James O'Brien: Hey Zach, how are you?
+
+09:37:34 --> 09:37:35
+Zachary Yankiver: I'm…
+
+09:37:35 --> 09:37:39
+Zachary Yankiver: Good, I'm so sorry. Just, uh, on the…
+
+09:37:39 --> 09:37:45
+Zachary Yankiver: Phone with the upgrade team and trying to figure out some stuff so.
+
+09:37:45 --> 09:37:47
+Zachary Yankiver: Went a little over.
+
+09:37:47 --> 09:37:51
+James O'Brien: All good. How's, uh, how's everything, and…
+
+09:37:51 --> 09:37:56
+James O'Brien: I guess the new team, the AI platform team, how's that all going?
+
+09:37:53 --> 09:37:54
+Zachary Yankiver: Okay.
+
+09:37:54 --> 09:38:01
+Zachary Yankiver: Solutions and AI platform. Everything's good. I mean.
+
+09:38:01 --> 09:38:07
+Zachary Yankiver: You know, mixing things up a little bit, but it's like we're in this kind of limbo.
+
+09:38:07 --> 09:38:19
+Zachary Yankiver: state where I'm… we're still kind of covering our old stuff, but then trying to work towards the new, and uh… decide how that all works out and gets resourced and planned, so…
+
+09:38:19 --> 09:38:23
+Zachary Yankiver: You know, a little shaky, but we're figuring it out.
+
+09:38:22 --> 09:38:30
+James O'Brien: Are most of your priorities still, then, around, like, marketplace, um, and that kind…
+
+09:38:28 --> 09:38:30
+Zachary Yankiver: Yeah, so I…
+
+09:38:30 --> 09:38:39
+Zachary Yankiver: Yeah, so I think, like, Denver, Prod, Dev, we're, like, kind of all sharing it now. I'll still own it from, like, a product perspective.
+
+09:38:30 --> 09:38:31
+James O'Brien: Yes.
+
+09:38:38 --> 09:38:40
+James O'Brien: Yeah.
+
+09:38:39 --> 09:38:50
+Zachary Yankiver: and still support it, but, like, when it comes to resourcing, it's, like, we've got this new matrix model, and so, like, whoever's just available will take on these things, but… yeah, I'm still…
+
+09:38:50 --> 09:38:55
+Zachary Yankiver: owning, getting things on the marketplace, and I think it's just now.
+
+09:38:55 --> 09:39:02
+Zachary Yankiver: plus to whatever else I'll be doing for the Applied Solutions team. So more work.
+
+09:38:58 --> 09:39:00
+James O'Brien: Okay.
+
+09:39:00 --> 09:39:08
+James O'Brien: Yeah. Yeah, Alex Wood now. Alex Wood on your team now, too. So we technically reported to the same guy.
+
+09:39:04 --> 09:39:06
+Zachary Yankiver: Yeah, yeah.
+
+09:39:08 --> 09:39:10
+Zachary Yankiver: I know, we're on the same team.
+
+09:39:09 --> 09:39:14
+James O'Brien: Yeah, uh…
+
+09:39:10 --> 09:39:12
+Zachary Yankiver: Okay.
+
+09:39:13 --> 09:39:23
+Zachary Yankiver: It's been fun. It's been good to have him as like another leader on the team and a new perspective. But he's also, you know.
+
+09:39:23 --> 09:39:32
+Zachary Yankiver: So, you know how he works. It's just his mind. He's got a brilliant mind, but it's all over the place sometimes.
+
+09:39:29 --> 09:39:31
+James O'Brien: Yeah, yeah.
+
+09:39:31 --> 09:39:46
+James O'Brien: Yeah, yeah. All right, should we chat? So there's a couple BRDs, right, on your plate. We got the Figma integration one, but you also have the Brand Guardian on your plate.
+
+09:39:39 --> 09:39:40
+Zachary Yankiver: Yep.
+
+09:39:46 --> 09:39:48
+Zachary Yankiver: Mm-hmm.
+
+09:39:46 --> 09:39:54
+James O'Brien: Um, maybe let's focus on the Brand Guardian one. Um, so…
+
+09:39:54 --> 09:39:59
+James O'Brien: Are you… are you presenting this tomorrow to Carl?
+
+09:40:00 --> 09:40:03
+Zachary Yankiver: Uh, I've already…
+
+09:40:03 --> 09:40:08
+Zachary Yankiver: I've already given him, like, my pitch, and, like.
+
+09:40:07 --> 09:40:09
+James O'Brien: Okay.
+
+09:40:08 --> 09:40:13
+Zachary Yankiver: done a… done, like, a review of them, I think, like, the first… first stage gate.
+
+09:40:14 --> 09:40:22
+Zachary Yankiver: Uh, but I do see brand touch point, but that's for context storage, and I guess, and brand guidelines. So yeah, I guess I am…
+
+09:40:21 --> 09:40:24
+James O'Brien: Okay, okay, okay.
+
+09:40:22 --> 09:40:26
+Zachary Yankiver: That was new news to me, but yeah.
+
+09:40:24 --> 09:40:26
+James O'Brien: All right.
+
+09:40:26 --> 09:40:27
+James O'Brien: Um…
+
+09:40:27 --> 09:40:34
+James O'Brien: Yeah, I guess, like, is Carl going through the BRD, expecting opportunity sizing ahead of tomorrow?
+
+09:40:34 --> 09:40:36
+Zachary Yankiver: Um…
+
+09:40:36 --> 09:40:48
+Zachary Yankiver: honestly, like, this just showed… like, I just… I saw this on my calendar, and I saw contact storage, and I thought I just, like, needed to be there as, like, a dep… you know, one of the…
+
+09:40:48 --> 09:40:53
+Zachary Yankiver: the BRDs that's dependent on context storage.
+
+09:40:53 --> 09:40:55
+Zachary Yankiver: But I guess…
+
+09:40:53 --> 09:40:56
+James O'Brien: Yeah, I think you got item on the agenda.
+
+09:40:56 --> 09:41:00
+Zachary Yankiver: Yeah, so I'm… I guess I'm also…
+
+09:41:00 --> 09:41:07
+Zachary Yankiver: going to pitch the brand guidelines. I mean, if you… if you don't have something ready by then, I don't…
+
+09:41:07 --> 09:41:15
+Zachary Yankiver: I feel like we'll have to just roll with it. I don't know. I didn't expect it to get booked so quickly, to be honest.
+
+09:41:07 --> 09:41:09
+James O'Brien: Yeah.
+
+09:41:15 --> 09:41:23
+James O'Brien: Product ops have to at least let the PMs know if they're on the docket to present.
+
+09:41:15 --> 09:41:17
+Zachary Yankiver: I'm, like, I'm still, like…
+
+09:41:23 --> 09:41:31
+Zachary Yankiver: I mean, I was out Friday, but I didn't see any, like, missed communication from anyone, so I'm just very confused.
+
+09:41:29 --> 09:41:30
+James O'Brien: Yeah.
+
+09:41:30 --> 09:41:45
+James O'Brien: I should have reached out. Okay. Alright. So that's kind of like the time. So I guess, like, in terms of priority, then, probably brand guardian, we should be focused on. Figma integration isn't being shared out.
+
+09:41:45 --> 09:41:48
+James O'Brien: For a couple days, or next week.
+
+09:41:47 --> 09:41:56
+Zachary Yankiver: I don't see that one yet. Let me see. Maybe something got thrown on the calendar and I missed that too.
+
+09:41:57 --> 09:42:00
+Zachary Yankiver: I don't see the Figma integration.
+
+09:42:01 --> 09:42:04
+Zachary Yankiver: Yeah, and…
+
+09:42:04 --> 09:42:06
+Zachary Yankiver: So…
+
+09:42:06 --> 09:42:07
+Zachary Yankiver: Awesome.
+
+09:42:07 --> 09:42:09
+Zachary Yankiver: But yeah, that'll be…
+
+09:42:10 --> 09:42:14
+Zachary Yankiver: The next one, for sure. I don't see it on the calendar.
+
+09:42:14 --> 09:42:15
+James O'Brien: Okay.
+
+09:42:15 --> 09:42:20
+Zachary Yankiver: But I'm assuming, let's see.
+
+09:42:20 --> 09:42:21
+Zachary Yankiver: No.
+
+09:42:22 --> 09:42:27
+Zachary Yankiver: But I'm assuming that'll just get thrown out on there at some point soon too.
+
+09:42:27 --> 09:42:35
+James O'Brien: Yeah. Alright. Let's focus on the Brand Guardian one. I left some comments too. I don't know if we wanna discuss those.
+
+09:42:33 --> 09:42:40
+Zachary Yankiver: I saw those. We can just talk through those, too. I think… I saw those, and I saw the meeting on the calendar, so I was like, we could just talk through them.
+
+09:42:40 --> 09:42:49
+James O'Brien: Yeah. Maybe let's talk through the comments first before I explain my thinking. That would be, I think, best use.
+
+09:42:45 --> 09:42:46
+Zachary Yankiver: Okay.
+
+09:42:47 --> 09:42:54
+Zachary Yankiver: Yeah, so with your first comment, the like 47 signals listed.
+
+09:42:54 --> 09:42:58
+Zachary Yankiver: Here it would be closed out if we followed through with the BRD, like…
+
+09:42:58 --> 09:43:03
+Zachary Yankiver: I don't know. To be honest, I have no idea.
+
+09:43:03 --> 09:43:04
+James O'Brien: Okay.
+
+09:43:04 --> 09:43:14
+Zachary Yankiver: Yeah, I mean, this was all, like, previous research that I leveraged. I wasn't part of the conversation, so I'd have to, like, follow up with the…
+
+09:43:14 --> 09:43:22
+Zachary Yankiver: CSMs or some… or whoever, like, the account managers are to, like, confirm. There is just more assumption at this point.
+
+09:43:22 --> 09:43:34
+James O'Brien: Because you have a doc in… that you reference in there that… I think it's called, like, Brand Audit or something, that pulls a bunch of evidence that you're claiming to be your signals.
+
+09:43:24 --> 09:43:26
+Zachary Yankiver: Yep.
+
+09:43:28 --> 09:43:30
+Zachary Yankiver: Yep.
+
+09:43:34 --> 09:43:35
+Zachary Yankiver: Mm-hmm.
+
+09:43:34 --> 09:43:35
+James O'Brien: um.
+
+09:43:35 --> 09:43:40
+James O'Brien: Was that, like, is that a different PM that…
+
+09:43:39 --> 09:43:41
+Zachary Yankiver: Yeah, so…
+
+09:43:40 --> 09:43:43
+James O'Brien: Did that audit Alex Wake or someone?
+
+09:43:41 --> 09:43:48
+Zachary Yankiver: Yeah. Yeah, it was… it was Alex Wake that put it together, but I think it's mostly just, like…
+
+09:43:48 --> 09:43:54
+Zachary Yankiver: He did some sort of, like, glean query, and probably just, like, anywhere that…
+
+09:43:54 --> 09:43:57
+Zachary Yankiver: It talked about using…
+
+09:43:58 --> 09:44:06
+Zachary Yankiver: uh, you know, some sort of brand consistency check, or brand audit, and, like, scaling with AI is what…
+
+09:44:06 --> 09:44:08
+Zachary Yankiver: He kind of pulled.
+
+09:44:08 --> 09:44:11
+Zachary Yankiver: you know, where he was able to pull this all together from.
+
+09:44:11 --> 09:44:13
+James O'Brien: Okay.
+
+09:44:13 --> 09:44:17
+James O'Brien: Okay, that's good to know. What other comments did I leave?
+
+09:44:17 --> 09:44:33
+Zachary Yankiver: Um… the other one was… what's the rationale to, like, focus in on tone of voice first? So, the rationale is more of, like, not a customer signal, but more of, like, a product decision on, like, just…
+
+09:44:25 --> 09:44:27
+James O'Brien: Oh, yeah.
+
+09:44:33 --> 09:44:41
+Zachary Yankiver: where our existing platform stands, and, like, the… how easily we can, like, move forward. Like, we already have a lot of…
+
+09:44:41 --> 09:44:47
+Zachary Yankiver: context, given that we're storing the content around it. So it's just like the the.
+
+09:44:47 --> 09:44:52
+Zachary Yankiver: the easiest problem to solve for, and also has a lot of signals behind it.
+
+09:44:52 --> 09:45:07
+James O'Brien: Okay, okay, yeah. I guess I was approaching it from the angle of, like, you know, EXO coming down the pipe and, um, bringing in the whole, you know, components and visual elements into it that they're going to be using our platform.
+
+09:44:54 --> 09:44:56
+Zachary Yankiver: Um, the more…
+
+09:45:05 --> 09:45:23
+Zachary Yankiver: Yeah, so that would be the follow… yeah, that would be, like, a follow-up, maybe as part of this… of, like, a break-off of this BRD, or, like, a new BRD, but we know that would be, like, the next logical step. Like, in my… in the one-pager, I kind of pitched it holistically, and then, uh, Carl…
+
+09:45:07 --> 09:45:08
+James O'Brien: Yeah. Okay.
+
+09:45:17 --> 09:45:19
+James O'Brien: Yeah. Okay.
+
+09:45:23 --> 09:45:27
+Zachary Yankiver: asked me to narrow it down to tone of voice. Um, like, he asked, like.
+
+09:45:26 --> 09:45:27
+James O'Brien: Okay.
+
+09:45:27 --> 09:45:39
+Zachary Yankiver: He was like asking about tone of voice and like what we, did we think it had standalone value? And the answer was yes. And that given…
+
+09:45:35 --> 09:45:37
+James O'Brien: Mmm.
+
+09:45:39 --> 09:45:43
+Zachary Yankiver: We can capture the context with the existing content model.
+
+09:45:43 --> 09:45:47
+Zachary Yankiver: It makes sense to go down that path.
+
+09:45:46 --> 09:45:47
+James O'Brien: Okay.
+
+09:45:48 --> 09:45:52
+Zachary Yankiver: That's kind of why we took that approach, I think.
+
+09:45:50 --> 09:45:52
+James O'Brien: So…
+
+09:45:52 --> 09:46:08
+James O'Brien: Sorry, was the original pitch to Carl, the one-pager, was that more like… this brand BRD has been surfaced every round, this is the third time we're bringing it up, right? Was the original pitch basically the same thing again, and then Carl was like, narrow it down?
+
+09:45:52 --> 09:45:54
+Zachary Yankiver: Oh, also.
+
+09:46:02 --> 09:46:04
+Zachary Yankiver: Yeah, yeah.
+
+09:46:08 --> 09:46:21
+Zachary Yankiver: No, so the big difference now is the scalability based on, like, customers using AI to create content. Now, how do you, like, create that.
+
+09:46:21 --> 09:46:40
+Zachary Yankiver: governance at that same, you know, scale. And in order to do that, like, this just builds a bigger case for this brand audit capability and capturing that context so that there can be those kind of stage gates before content gets published.
+
+09:46:33 --> 09:46:34
+James O'Brien: Yep.
+
+09:46:40 --> 09:46:53
+Zachary Yankiver: Um, based on whatever, whether it was manually created content or, most likely, AI-created content, whether it was externally or within the Contentful platform, there needs to be that, um…
+
+09:46:40 --> 09:46:41
+James O'Brien: Yep.
+
+09:46:54 --> 09:47:02
+Zachary Yankiver: that kind of toll gate to make sure everything is compliant and consistent with brand before it gets published and goes out.
+
+09:47:02 --> 09:47:04
+James O'Brien: Yeah, yeah.
+
+09:47:02 --> 09:47:16
+Zachary Yankiver: So I… so I think before, we were… there was just, like, this blanket statement of, like, we just… we need this because customers are asking for it, and it just makes logical sense to build it in, but I think now, like, the… the… with the…
+
+09:47:13 --> 09:47:14
+James O'Brien: Mm-hmm.
+
+09:47:16 --> 09:47:17
+Zachary Yankiver: Would.
+
+09:47:17 --> 09:47:24
+Zachary Yankiver: Customers leveraging AI to scale their operations, it makes this.
+
+09:47:24 --> 09:47:26
+Zachary Yankiver: way more valuable.
+
+09:47:27 --> 09:47:30
+James O'Brien: Does it only focus on…
+
+09:47:30 --> 09:47:41
+James O'Brien: like, the… the point at which, like, it's prior to publish? Like, are we touching any of the creation of content piece being on-brand?
+
+09:47:38 --> 09:47:48
+Zachary Yankiver: Yeah, so it's gonna… it's two-sided, yeah, it's two-sided. It's… I call it the, like, proactive and reactive side of it. So the proactive side is, like.
+
+09:47:41 --> 09:47:42
+James O'Brien: Okay.
+
+09:47:48 --> 09:48:01
+Zachary Yankiver: once you've loaded in your brand guidelines, um, and, like, we are opinionated about what information is important and how that needs to be structured, now…
+
+09:48:01 --> 09:48:03
+Zachary Yankiver: Um…
+
+09:48:03 --> 09:48:05
+Zachary Yankiver: You can.
+
+09:48:05 --> 09:48:09
+Zachary Yankiver: Leverage that to now, now, like…
+
+09:48:09 --> 09:48:24
+Zachary Yankiver: sort through all of the existing content and, like, bubble up what… what, uh… what may come up that's outside of your brand. And then there's the, like, upon creation and, like, inputting into, like, an entry.
+
+09:48:24 --> 09:48:27
+Zachary Yankiver: Uh, any…
+
+09:48:24 --> 09:48:26
+James O'Brien: Mmhm.
+
+09:48:27 --> 09:48:30
+Zachary Yankiver: any content, we can now, like…
+
+09:48:30 --> 09:48:39
+Zachary Yankiver: read… use the product to, like, read through it, and then grade it, or, like, give it some sort of, like, flag. Um, and then…
+
+09:48:38 --> 09:48:40
+James O'Brien: Mm-hmm.
+
+09:48:39 --> 09:48:55
+Zachary Yankiver: Have that visibility at the entry level and then like add like a whole like org or space level, like giving some sort of dashboard and visibility into like content that exists, content that's being created and like how, how well is it performing against your brand guidelines?
+
+09:48:54 --> 09:49:11
+James O'Brien: Mhmm. Yeah. So, like, if you're, yeah, if you're sort of looking at this opportunity through those two sides, like the proactive and the reactive, when you look at the market, there's tools out there for the proactive side, but as you mentioned in the BRD, there's nothing really out there standalone or within our.
+
+09:49:11 --> 09:49:20
+James O'Brien: competitors that's doing the, I guess it would be the reactive portion, like the governance stage gated thing prior to publish.
+
+09:49:19 --> 09:49:21
+Zachary Yankiver: Yeah.
+
+09:49:20 --> 09:49:21
+James O'Brien: Um…
+
+09:49:21 --> 09:49:25
+James O'Brien: So I'm trying to think through from like a.
+
+09:49:25 --> 09:49:43
+James O'Brien: a monetization point of view of, like, where's the angle there? Because our competitors, like Storyblock, for example, they don't monetize it directly, but they're only in the creation side of things. Whereas there are standalone tools out there, like Jasper AI and Markup AI.
+
+09:49:43 --> 09:49:54
+James O'Brien: that do have, like, these brand guardians that would, you know, scan your content, and it would do an audit for you. Um…
+
+09:49:48 --> 09:49:49
+Zachary Yankiver: Hmm.
+
+09:49:54 --> 09:50:00
+James O'Brien: Where's your head at in terms of monetization approach that we think we might be able to take here?
+
+09:49:58 --> 09:50:02
+Zachary Yankiver: Yeah, I think… I think…
+
+09:50:05 --> 09:50:18
+Zachary Yankiver: one piece could be it's gonna all be powered by AI, so is this, like, AI usage, um, and is that the approach we want to take? I don't know, that seems like it's been painful in the past, but maybe…
+
+09:50:17 --> 09:50:18
+James O'Brien: Yeah.
+
+09:50:18 --> 09:50:23
+Zachary Yankiver: With the agent platform, we can think through it differently.
+
+09:50:23 --> 09:50:26
+Zachary Yankiver: The other piece could be just like.
+
+09:50:28 --> 09:50:34
+Zachary Yankiver: Don't monetize, but like this is a big sale like sales opportunity. This is a big like.
+
+09:50:34 --> 09:50:39
+Zachary Yankiver: Way to bring on net new customers, as well as, like, retain existing customers, so…
+
+09:50:39 --> 09:50:44
+Zachary Yankiver: You know, just looking at it from that, like, global level.
+
+09:50:44 --> 09:50:45
+James O'Brien: Mmhm.
+
+09:50:44 --> 09:50:55
+Zachary Yankiver: But, um, yeah, monetization, I think there's, like, many ways we can look at it. We can do it based on usage, we can, like.
+
+09:50:56 --> 09:51:04
+Zachary Yankiver: have it, you know, as, like, an add-on product, which I think doesn't make too much sense. I think it needs to just be, like.
+
+09:51:04 --> 09:51:09
+Zachary Yankiver: Part of our native product, but maybe the like.
+
+09:51:09 --> 09:51:20
+Zachary Yankiver: Being able to use it, you need to leverage AI, and we do pile on some pricing related to that the way we do now is that.
+
+09:51:19 --> 09:51:20
+James O'Brien: Yeah. Yeah.
+
+09:51:20 --> 09:51:36
+James O'Brien: Yeah, because I was, like, I wasn't sure if this is, like, the scale at which you're thinking about this one, if it's, like, are we talking about, you know, like, uh, like, the AEO products that we release out to market, is it, like, that kind of scale, or just, like, a little, like.
+
+09:51:36 --> 09:51:49
+James O'Brien: uh… I don't know, a dashboard or something within Contentful that… that someone could go to. Um… trying to get, like, a sense of the scale of what we're proposing here.
+
+09:51:47 --> 09:51:50
+Zachary Yankiver: Yeah, I think… yeah, I think, like…
+
+09:51:50 --> 09:52:02
+Zachary Yankiver: early stage, like, first versions, it's more of that, like, dashboard and auditability, um, at a glance, but I think it can scale up.
+
+09:52:03 --> 09:52:08
+Zachary Yankiver: Beyond that, for sure. And I do think like.
+
+09:52:06 --> 09:52:07
+James O'Brien: Mm-hmm. Mm-hmm.
+
+09:52:08 --> 09:52:17
+Zachary Yankiver: having the ability to see this, like, do this across your organization, not just space by space, um… um, and, like…
+
+09:52:18 --> 09:52:34
+Zachary Yankiver: Being able to take that like proactive and reactive approach and being able to like continuously update that context and then personalize or I guess maybe like regionalize that context depending on like market, you know, or maybe depending on.
+
+09:52:34 --> 09:52:45
+Zachary Yankiver: personalization, and the end user, and who, like, what are those segments? We need to, like, there needs to be different context according to that, so I think there's gonna be, like, a lot of, like.
+
+09:52:43 --> 09:52:45
+James O'Brien: Yeah.
+
+09:52:45 --> 09:52:56
+Zachary Yankiver: configuration and setup behind it to make sure that, like, based on what documentation you're bringing in, how does that, like, how do we make sure it…
+
+09:52:56 --> 09:52:57
+Zachary Yankiver: It's…
+
+09:52:57 --> 09:52:59
+Zachary Yankiver: auditing the right.
+
+09:52:59 --> 09:53:03
+Zachary Yankiver: Persona or the the right end user who who would be like.
+
+09:53:03 --> 09:53:08
+Zachary Yankiver: viewing that content, and is it aligned and compliant with that?
+
+09:53:08 --> 09:53:19
+James O'Brien: Mm, mm-hmm, yeah. Um, and I know you have it registered as a near-term bookings currently, but you're also open to strategic impact.
+
+09:53:19 --> 09:53:22
+Zachary Yankiver: I have it as strategic impact.
+
+09:53:19 --> 09:53:20
+James O'Brien: Um…
+
+09:53:22 --> 09:53:26
+James O'Brien: Oh, sorry, I think, uh, one of the many spreadsheets…
+
+09:53:24 --> 09:53:27
+Zachary Yankiver: But I'm open to near-term booking, yeah.
+
+09:53:26 --> 09:53:30
+James O'Brien: One of the many spreadsheets has it as near-term bookings. Okay.
+
+09:53:29 --> 09:53:32
+Zachary Yankiver: Yeah, I was having that conversation with…
+
+09:53:33 --> 09:53:36
+Zachary Yankiver: Alex Wood, and I was like, most of my…
+
+09:53:36 --> 09:53:47
+Zachary Yankiver: most of what I'm… what I'm seeing goes towards, like, strategic impact, but I could be convinced either way, and it, like, kind of touches on all three in some sort of way.
+
+09:53:44 --> 09:53:46
+James O'Brien: Yeah.
+
+09:53:46 --> 09:53:47
+James O'Brien: Yeah.
+
+09:53:47 --> 09:53:48
+James O'Brien: Yeah.
+
+09:53:47 --> 09:53:57
+Zachary Yankiver: But, like, that's what I feel like most of these BRDs are. I guess you just have to, like, pick which one is, like, the most. It is the most. Um…
+
+09:53:52 --> 09:53:53
+James O'Brien: Okay.
+
+09:53:53 --> 09:53:56
+James O'Brien: Yeah, yeah, yeah.
+
+09:53:57 --> 09:54:01
+Zachary Yankiver: But like I said, I could be convinced either way.
+
+09:54:00 --> 09:54:20
+James O'Brien: Yeah, I kind of lean for this one, honestly, towards strategic impact, because how I like to think about strategic impact is one of the criteria being, are we going after a new persona? And with this brand, like, are we bringing new personas into Contentful with this.
+
+09:54:20 --> 09:54:37
+James O'Brien: capability. You could argue that it's not necessarily content editors that own the brand tone of voice, it's more so, like, brand managers inside of organizations that historically know nothing about Contentful, they don't touch it, so…
+
+09:54:36 --> 09:54:38
+Zachary Yankiver: Yeah, I'm…
+
+09:54:37 --> 09:54:48
+James O'Brien: that could… this could be an avenue into bringing that group of people into our platform. So, that's why I lean towards strategic impact on this one. Um…
+
+09:54:41 --> 09:54:43
+Zachary Yankiver: Mm-hmm.
+
+09:54:43 --> 09:54:44
+Zachary Yankiver: Mm-hmm.
+
+09:54:47 --> 09:54:49
+Zachary Yankiver: Yeah, yeah, I mean…
+
+09:54:49 --> 09:55:03
+Zachary Yankiver: 100%, but depending on the organization, like, the marketers could be the brand owners as well, right? So, like, but I agree, I think it is, like, whether or not the persona wears the same hat is a new persona.
+
+09:54:56 --> 09:54:58
+James O'Brien: That's true.
+
+09:55:03 --> 09:55:05
+James O'Brien: Yeah, yeah.
+
+09:55:05 --> 09:55:07
+James O'Brien: Um…
+
+09:55:07 --> 09:55:12
+James O'Brien: Okay. Um, you said it could be retention. When you say that, like…
+
+09:55:13 --> 09:55:15
+James O'Brien: The signals…
+
+09:55:13 --> 09:55:26
+Zachary Yankiver: I mean, there's just… yeah, there's just signals around, like, requests to add, but I don't think there's anybody saying, I'm, like, gonna leave if you don't… if you don't, uh, enable us here.
+
+09:55:23 --> 09:55:24
+James O'Brien: Yeah. Okay.
+
+09:55:26 --> 09:55:27
+James O'Brien: Right.
+
+09:55:26 --> 09:55:30
+Zachary Yankiver: So that's probably the least of the three.
+
+09:55:29 --> 09:55:31
+James O'Brien: Okay.
+
+09:55:31 --> 09:55:35
+James O'Brien: And are we logging any of the signals in JPD?
+
+09:55:35 --> 09:55:37
+James O'Brien: For this.
+
+09:55:36 --> 09:55:48
+Zachary Yankiver: Yeah, I… I mean, JP… uh, I… there are some there, but they're kind… yeah, yeah, yeah, but they're kind of scattered. Um, I've basically created this, like, opportunity context.
+
+09:55:39 --> 09:55:42
+James O'Brien: Sorry, Jira, Jira, yes.
+
+09:55:49 --> 09:56:00
+Zachary Yankiver: Uh, file in GitHub, and I've created a Ask Me Anything prompt, so, like, I could… that's something we could probably, like, leverage.
+
+09:56:00 --> 09:56:10
+Zachary Yankiver: the… the skill to, like, just, like, if you want to get specifics, like, where… because I'm pulling the signals from, like, not just JPD, but, like.
+
+09:56:10 --> 09:56:11
+James O'Brien: Mm.
+
+09:56:10 --> 09:56:15
+Zachary Yankiver: Out externally, chorus, Slack messages, like everything.
+
+09:56:15 --> 09:56:18
+Zachary Yankiver: So I could probably.
+
+09:56:18 --> 09:56:21
+Zachary Yankiver: narrow that down if we need to.
+
+09:56:22 --> 09:56:42
+James O'Brien: Yeah. I mean, the other angle I was looking at here, I'll just share screen, it's my, like, spreadsheet, and this is kind of coming at the point of view, is this, like, something more around the AEO product that we've just released? So, it's like, making some assumptions around this, you kind of, like, look at it from two angles, you gotta factor in.
+
+09:56:42 --> 09:56:59
+James O'Brien: Price, and then the volume at which you're trying to address. So, the price assumptions, I just kind of looked at competitive benchmarks of Markup AI, Jasper AI, and then Palmata, too. Like, what are the, like, size of deals that we're selling? I know it's very early on.
+
+09:56:51 --> 09:56:53
+Zachary Yankiver: Mm-hmm.
+
+09:56:59 --> 09:57:15
+James O'Brien: But it's kinda looking like within the enterprise segment, we're selling them at around, like, fifteen k. So then what you can do is you can have, like, an estimated enterprise price point of, let's say, fifteen k. Just take this lightly because we've just.
+
+09:57:15 --> 09:57:36
+James O'Brien: discussed that this isn't going to be a Palmetto-type scale thing, but this is how I was thinking about it. So that's price, and then separately, you kind of look at volume, and it's like, how do you, like, narrow down the volume to a point that, like, it's a reasonable sample size of people that would actually want to use this and be actively using this in the future, once we.
+
+09:57:36 --> 09:57:53
+James O'Brien: release this out to market. So, like, I think what we're talking about is we're not releasing a completely separate monetizable product, so our pool is confined to Contentful customers, S&P customers, not, like, self-serving.
+
+09:57:38 --> 09:57:39
+Zachary Yankiver: Mmhm.
+
+09:57:53 --> 09:58:00
+James O'Brien: and free. And then making some assumptions of, like, how can we, like, get this into…
+
+09:57:53 --> 09:57:55
+Zachary Yankiver: Mm-hmm.
+
+09:58:00 --> 09:58:11
+James O'Brien: an actual more, like, confident group of people that are going to need this capability. So I've I've got a few assumptions here to narrow this twenty one seventy four down.
+
+09:58:11 --> 09:58:28
+James O'Brien: One of the assumptions is maybe enterprise, this would appeal more to the enterprise segment because they're going to be larger institutions. Remaining on-brand is going to be more important to them rather than small and medium-sized businesses.
+
+09:58:27 --> 09:58:30
+Zachary Yankiver: Exactly. Yep.
+
+09:58:29 --> 09:58:46
+James O'Brien: Um, so this is an enterprise cut that brings us to $9.53. And then I was thinking, okay, how can we get this, like, a little bit more, like, granular? It's like, well, also, like, you can… not all enterprises are gonna need this. Potentially, certain industries are gonna want to be more cautious about.
+
+09:58:46 --> 09:59:01
+James O'Brien: the content they're producing with AI to remain on brand. So you can take a regulated industry cut of this. So I kind of looked at, these are our enterprise customer counts by the different industries.
+
+09:59:01 --> 09:59:21
+James O'Brien: And then I just, like, pulled out ones which are clearly, like, more highly regulated over the others, like financial, uh, services, um, government and public services, for example, the ones highlighted in green. And then you just sum those together, so then that brings the 953 down to 626.
+
+09:59:21 --> 09:59:39
+James O'Brien: And then I was like, how… this is… this number is still massive. Like, I think it's unrealistic that 620… maybe it is, I don't know. In the future, 626 enterprise customers using it. So then I was using your signals to get a sense of, okay, what is a re… like, the smallest sample that we can actually.
+
+09:59:39 --> 09:59:42
+James O'Brien: Target here, um…
+
+09:59:42 --> 09:59:46
+James O'Brien: Which might be okay, but it's a little bit, as you said, you're not.
+
+09:59:46 --> 10:00:03
+James O'Brien: to, like, Alex Waite kinda put that together. So, so my attempt was to kinda just do a TAM, SAM, SOM estimate. So you what you would do is you just multiply the price by these different volume amounts. So then that gives you a TAM, which would be all contentful customers against that price point.
+
+10:00:03 --> 10:00:19
+James O'Brien: you'd have a SAM of, like, regulated enterprise-only customers against that price point, and then the SOM would be the 15K price point against the 47 signals that we would have, where we're more… or more… most confident.
+
+10:00:19 --> 10:00:28
+James O'Brien: that we would have some type of need, uh, for this capability. That's how I was approaching it, but, um, I don't know how…
+
+10:00:26 --> 10:00:37
+Zachary Yankiver: Yeah, my only counter to the regulated… I think, like, the regulated enterprise is still a good segment, it's just, I don't know…
+
+10:00:37 --> 10:00:39
+Zachary Yankiver: with…
+
+10:00:39 --> 10:00:52
+Zachary Yankiver: the early stages of this, if we're really going to be, like, meeting their needs directly. Like, if we… if we need to support regulated industries, then we need to make sure that this thing is, like.
+
+10:00:52 --> 10:01:08
+Zachary Yankiver: very powerful and doing exactly what they needed to do, or else we're putting ourselves in a very sketchy situation. Um, so, like, to say we're enabling regulated industries out the gate is gonna be…
+
+10:01:02 --> 10:01:03
+James O'Brien: Yeah.
+
+10:01:08 --> 10:01:15
+Zachary Yankiver: very tough. Um, do I think we could get there? Yeah, but I think it's gonna take iterations and, like.
+
+10:01:15 --> 10:01:18
+Zachary Yankiver: Darcy Kitching, focus on the Darcy Kitching, the less.
+
+10:01:18 --> 10:01:30
+Zachary Yankiver: um, governed areas to make sure that, like, we get it right before we, like, enable those, like, very specific regulated customs.
+
+10:01:30 --> 10:01:46
+James O'Brien: So do you think… I mean, maybe industry cut isn't the way to go, that's just a suggestion. Um, and what you're saying is that maybe, actually, regulated industries would be harder, like, maybe less likely to use this because they…
+
+10:01:36 --> 10:01:37
+Zachary Yankiver: Yep.
+
+10:01:45 --> 10:01:46
+Zachary Yankiver: Yeah.
+
+10:01:46 --> 10:02:04
+James O'Brien: a more, like, um, yeah, like, risk-averse of using AI in these types of instances, and it might actually be the opposite. It's, like, non-regular… maybe it's, like, these ones, like, tech that would be more inclined to use it, or media, um, like, maybe the ones that are not.
+
+10:02:01 --> 10:02:03
+Zachary Yankiver: Yeah.
+
+10:02:03 --> 10:02:09
+Zachary Yankiver: I think media and internet is, like, a big one, too, because, like, I think it's, like…
+
+10:02:09 --> 10:02:11
+Zachary Yankiver: I would focus in on, like.
+
+10:02:11 --> 10:02:32
+Zachary Yankiver: the multi-channel industries, which most are, but, like, folks that, like, but organizations that really hone in on that, um, and, like, maybe even, like, the top, like, personalization customers, like, those are, I feel like those are the types of customers that need something like this at scale, because they're already.
+
+10:02:33 --> 10:02:48
+Zachary Yankiver: uh, looking at leveraging other tools to, like, personalize content and attack multiple markets and multiple, um, languages. I think, like, translation customers, too, like, would be a big target here, like.
+
+10:02:48 --> 10:02:52
+Zachary Yankiver: Those are the types of customers that, now that they've, like.
+
+10:02:53 --> 10:03:00
+Zachary Yankiver: complicated their operational workflow to get content out. They're gonna want that visibility.
+
+10:03:00 --> 10:03:17
+James O'Brien: Yeah. So I can look at the personalization customers, and then maybe what we can do is we can focus in on, like, the big ones, like the enterprise segments, personalization customers. You said translations could be an angle. Translation customers…
+
+10:03:17 --> 10:03:22
+James O'Brien: we don't have a Translations product yet. Are you meaning, like, AI Actions use cases?
+
+10:03:20 --> 10:03:29
+Zachary Yankiver: Yeah, it could be AI Actions. I know… I don't know, like, how much adoption AI Actions has, if that, you know, and if, like, it's worth…
+
+10:03:29 --> 10:03:33
+Zachary Yankiver: Leveraging those numbers since, like, the tooling hasn't pro…
+
+10:03:33 --> 10:03:41
+Zachary Yankiver: I'm making an assumption here, but, like, the tooling hasn't produced high numbers, but maybe, like, the, like…
+
+10:03:33 --> 10:03:35
+James O'Brien: Yeah.
+
+10:03:41 --> 10:03:54
+Zachary Yankiver: if we can somehow segment out, like, the highest usage AI action type, like, either industries or types of customers, we could probably leverage that, too.
+
+10:03:54 --> 10:04:02
+James O'Brien: Actually, this brings up a question. Do you think this is a BRD that's intended to drive…
+
+10:04:02 --> 10:04:14
+James O'Brien: more AI action adoption of our existing AI action customers, or is it intended to bring net new customers into AI actions?
+
+10:04:14 --> 10:04:17
+Zachary Yankiver: Ooh, um…
+
+10:04:17 --> 10:04:19
+Zachary Yankiver: Probably…
+
+10:04:20 --> 10:04:28
+Zachary Yankiver: probably the first, because I don't know how much we're trying to, like, drive customers to AI actions, like, I think we're looking to, like.
+
+10:04:28 --> 10:04:31
+Zachary Yankiver: create new solutions.
+
+10:04:30 --> 10:04:33
+James O'Brien: Mm-hmm. Okay.
+
+10:04:31 --> 10:04:44
+Zachary Yankiver: Um, that service our customers better. Um, like, the, like, translations, like, like, those high uses, high usage AI actions type products are the ones that, like, are gonna have their own spin-off.
+
+10:04:44 --> 10:04:56
+Zachary Yankiver: real, um, not real, but, like, more thought through and scalable, um, and robust solutions. So translations, even this brand guideline.
+
+10:04:56 --> 10:05:00
+Zachary Yankiver: One is like a spinoff of an AI action, right?
+
+10:05:00 --> 10:05:02
+James O'Brien: Yeah, yeah.
+
+10:05:02 --> 10:05:06
+James O'Brien: I just assumed this came out of…
+
+10:05:06 --> 10:05:22
+James O'Brien: this whole opportunity came out of, like, AI action blockers. It's like, oh, I don't want to adopt… adopt AI action because I'm fearful that the… the content that it's going to produce is going to be off-brand. Um, and then… so it's more of, like, a…
+
+10:05:11 --> 10:05:13
+Zachary Yankiver: Probably, yeah.
+
+10:05:20 --> 10:05:21
+Zachary Yankiver: Yep.
+
+10:05:22 --> 10:05:26
+James O'Brien: By doing this, we alleviate that concern.
+
+10:05:26 --> 10:05:33
+James O'Brien: So it could, it could counter what you're saying right now, right? Where it could be like, it could actually be driving.
+
+10:05:33 --> 10:05:38
+James O'Brien: more adoption of AI actions across our existing base.
+
+10:05:38 --> 10:05:40
+Zachary Yankiver: 100% could, yeah.
+
+10:05:41 --> 10:05:42
+James O'Brien: Yeah.
+
+10:05:43 --> 10:05:44
+Zachary Yankiver: which…
+
+10:05:45 --> 10:05:51
+Zachary Yankiver: would be an interesting and probably beneficial end result.
+
+10:05:51 --> 10:05:57
+Zachary Yankiver: But, yeah, if I'm an AI action user to, like, do…
+
+10:05:57 --> 10:06:01
+Zachary Yankiver: Do my translations and or do.
+
+10:06:01 --> 10:06:13
+Zachary Yankiver: I don't know, my, like, SEO and keywords or whatever, and then making sure that, like, those things are staying on brand using the brand audit, I think makes a lot of sense.
+
+10:06:13 --> 10:06:14
+James O'Brien: Yeah.
+
+10:06:15 --> 10:06:18
+James O'Brien: Um, okay, um…
+
+10:06:18 --> 10:06:26
+James O'Brien: This is helpful. I'm trying to think what we can get done by tomorrow. I can do a cut of… yeah.
+
+10:06:23 --> 10:06:28
+Zachary Yankiver: Yeah, I don't know if, like… I don't know if we need to be, like… like, have, like…
+
+10:06:28 --> 10:06:35
+Zachary Yankiver: really solidified, or maybe just, like, some rough estimates, um, should be good enough.
+
+10:06:35 --> 10:06:36
+James O'Brien: Yeah.
+
+10:06:35 --> 10:06:36
+Zachary Yankiver: I'm wondering if, like…
+
+10:06:37 --> 10:06:42
+Zachary Yankiver: I'm wondering what they're going to really tie their decision making on.
+
+10:06:42 --> 10:06:53
+Zachary Yankiver: And, like, is the expectation that our BRD is, like, fully done by the time we get there? Like, I don't know.
+
+10:06:53 --> 10:06:57
+Zachary Yankiver: But, like, I don't know if you're using, uh, like…
+
+10:06:53 --> 10:06:55
+James O'Brien: And…
+
+10:06:57 --> 10:07:03
+Zachary Yankiver: um, Claude or, or ChatGPT, or, or Codex, um, to, like.
+
+10:07:03 --> 10:07:10
+Zachary Yankiver: build some skills, but, um, I did create a skill as part of this BRD, so, like.
+
+10:07:10 --> 10:07:23
+Zachary Yankiver: it will go back and reference anything that I've, like, captured as context for this opportunity, so if you've got, like, follow-ups that you want to, like, dig deeper into, definitely reference it. Like, open the BRD.
+
+10:07:24 --> 10:07:30
+Zachary Yankiver: I did it for the Figma integration, too. You have the tab open, or the tab. Yeah.
+
+10:07:24 --> 10:07:26
+James O'Brien: Uh…
+
+10:07:28 --> 10:07:29
+James O'Brien: Yeah, yeah, yeah.
+
+10:07:30 --> 10:07:36
+Zachary Yankiver: Yeah, so here, if you just copy that Ask Me Anything reviewer skill.
+
+10:07:36 --> 10:07:40
+Zachary Yankiver: If you just copy that into, like, Claude, or…
+
+10:07:40 --> 10:07:43
+Zachary Yankiver: Um, Codex, or wherever you're…
+
+10:07:44 --> 10:07:51
+Zachary Yankiver: Using the AI companion but needs access to code because you would need access to GitHub.
+
+10:07:50 --> 10:07:51
+James O'Brien: Yeah.
+
+10:07:52 --> 10:07:57
+Zachary Yankiver: Give it a shot, see if that might help you, like, get to what you need faster.
+
+10:07:58 --> 10:08:02
+James O'Brien: Because, what, like, all the signals are connected into this?
+
+10:08:02 --> 10:08:09
+Zachary Yankiver: Yeah, I could share quickly my screen if it will help.
+
+10:08:11 --> 10:08:15
+Zachary Yankiver: Basically, when I was doing all my research.
+
+10:08:11 --> 10:08:13
+James O'Brien: I mean, yeah.
+
+10:08:15 --> 10:08:17
+Zachary Yankiver: Um… I don't know.
+
+10:08:19 --> 10:08:25
+Zachary Yankiver: and, like, compiling everything Alex did, I just created…
+
+10:08:25 --> 10:08:32
+Zachary Yankiver: Um, so in this workflow, if I'm writing BRD, no, I think I'm in the review state, so…
+
+10:08:32 --> 10:08:35
+Zachary Yankiver: BRD review.
+
+10:08:35 --> 10:08:41
+Zachary Yankiver: Brand guidelines, audit. So now I've got this opportunity document that has…
+
+10:08:41 --> 10:08:54
+Zachary Yankiver: everything referenced, um, all the market research I did, um, along with, like, all the linked artifacts, and don't worry about scoring, and then, like.
+
+10:08:54 --> 10:09:04
+Zachary Yankiver: a bunch of other just things I've compiled and added on and added on. So the skill will reference this.
+
+10:09:04 --> 10:09:17
+Zachary Yankiver: to, like, pull and answer any questions that you might have about the opportunity. I didn't throw everything into the BRD, or else the BRD would be massive, but this has the majority of the context, so if you…
+
+10:09:13 --> 10:09:14
+James O'Brien: Yep.
+
+10:09:17 --> 10:09:22
+Zachary Yankiver: If you need to leverage… if you want to, like, dig into anything that we still have.
+
+10:09:22 --> 10:09:24
+Zachary Yankiver: You know, any sort of…
+
+10:09:24 --> 10:09:29
+Zachary Yankiver: links to or, you know, artifacts related to it, it can answer it.
+
+10:09:28 --> 10:09:29
+James O'Brien: Yep.
+
+10:09:30 --> 10:09:37
+Zachary Yankiver: That's the goal of that skill. Hopefully, it's helpful. It's my first attempt at trying something like that.
+
+10:09:36 --> 10:09:43
+James O'Brien: Yeah, I don't… honestly, I'm probably not gonna have time to be able to play around with that ahead of your meeting tomorrow.
+
+10:09:41 --> 10:09:48
+Zachary Yankiver: I'm not asking to play around, but maybe it's helpful to, like, narrow down or get some answers specific to, like…
+
+10:09:48 --> 10:09:55
+Zachary Yankiver: Um, if it's, like, you know, a specific type of customer…
+
+10:09:55 --> 10:09:56
+Zachary Yankiver: Or like…
+
+10:09:56 --> 10:10:07
+Zachary Yankiver: you know, across our enterprise customers, it can probably, like, see who… which ones meet certain industries, I don't know, without having to, like…
+
+10:10:07 --> 10:10:15
+Zachary Yankiver: do a lot of the manual work yourself. That's… I'm hoping it's, like, a helpful tool in that way, but maybe it won't be.
+
+10:10:10 --> 10:10:11
+James O'Brien: Oh, yeah.
+
+10:10:15 --> 10:10:17
+James O'Brien: Maybe.
+
+10:10:15 --> 10:10:17
+Zachary Yankiver: I haven't.
+
+10:10:17 --> 10:10:19
+James O'Brien: Um, okay.
+
+10:10:20 --> 10:10:28
+James O'Brien: Alright, maybe, like, this is… this is helpful in terms of, like, the… what we've discussed around, like, maybe, like, non-regulated…
+
+10:10:28 --> 10:10:33
+James O'Brien: Uh, industries, it appealing more to them.
+
+10:10:33 --> 10:10:35
+James O'Brien: Ah, that.
+
+10:10:34 --> 10:10:39
+Zachary Yankiver: Customers using personalization, customers using AI actions.
+
+10:10:36 --> 10:10:38
+James O'Brien: Yeah.
+
+10:10:39 --> 10:10:42
+James O'Brien: Yeah. Now, the, the, the…
+
+10:10:42 --> 10:10:49
+James O'Brien: that kind of gets us to a volume amount. Price point, I don't know if we're not gonna be…
+
+10:10:49 --> 10:10:52
+James O'Brien: Monetizing it? I'm not really sure, like…
+
+10:10:50 --> 10:10:57
+Zachary Yankiver: I don't — I mean, maybe we could — I don't know, like, what goes into making that decision.
+
+10:10:57 --> 10:11:01
+Zachary Yankiver: We can kind of give the options.
+
+10:11:01 --> 10:11:17
+James O'Brien: Yeah. Maybe we — the approach that I've taken in price versus price times volume, I can adjust the numbers, but kind of be like, this is one approach of looking at it. And that's kind of just what we provide in the BRD ahead of tomorrow.
+
+10:11:01 --> 10:11:03
+Zachary Yankiver: Uh, like, I don't…
+
+10:11:12 --> 10:11:14
+Zachary Yankiver: Mm-hmm.
+
+10:11:17 --> 10:11:19
+James O'Brien: Um…
+
+10:11:19 --> 10:11:20
+James O'Brien: Yeah.
+
+10:11:20 --> 10:11:24
+Zachary Yankiver: Yeah, I don't know if… do we have some sort of, like…
+
+10:11:24 --> 10:11:28
+Zachary Yankiver: AI token usage, like, when…
+
+10:11:28 --> 10:11:36
+Zachary Yankiver: cost, or, like, something like that, or is it… I know, like, for our enterprise customers, some of them, we…
+
+10:11:36 --> 10:11:50
+Zachary Yankiver: we just say they can use unlimited, but, uh, depending on the product, but I thought we had some sort of, like, limit, and then beyond that, there's some, like, additional pricing, so maybe if we could, like, assume based on volume…
+
+10:11:51 --> 10:11:54
+Zachary Yankiver: We can come up with something there.
+
+10:11:52 --> 10:11:53
+James O'Brien: Mmm.
+
+10:11:53 --> 10:12:01
+James O'Brien: Yeah, I mean, like AI actions, we have committed use cases of the ones that use AI actions a lot.
+
+10:12:01 --> 10:12:09
+James O'Brien: Um, we have a handful… I actually haven't checked recently, but, like, it's usually around the 10K amount that they pay us.
+
+10:12:09 --> 10:12:20
+James O'Brien: Uh, as, like, an expansion add-on. Uh… I don't know. So it's kind of around the same price point of the $15K with Palmata.
+
+10:12:20 --> 10:12:21
+Zachary Yankiver: Mm-hmm.
+
+10:12:20 --> 10:12:22
+James O'Brien: And, um…
+
+10:12:22 --> 10:12:26
+James O'Brien: Uh, so, yeah, I mean…
+
+10:12:26 --> 10:12:34
+James O'Brien: I think we're just, like, it's gonna have to be very back of napkin math ahead of tomorrow. I think that's fine. I'll adjust the volume amounts.
+
+10:12:34 --> 10:12:47
+James O'Brien: Um, we have benchmarks in place of Palmata deals. I think it's okay to use that. Like, it's defensible. Even if it's way off, it's at least defensible. Um, so…
+
+10:12:47 --> 10:12:49
+James O'Brien: Uh… yeah.
+
+10:12:49 --> 10:12:56
+James O'Brien: I'll just, like, I'll look and adjust the volume amount based on what we've discussed, and we'll just try to…
+
+10:12:56 --> 10:12:59
+James O'Brien: Just put lots of disclaimers in your BRD.
+
+10:12:57 --> 10:13:07
+Zachary Yankiver: Yeah. I honestly don't know what the expectation is in this round of the BRD review.
+
+10:13:07 --> 10:13:08
+James O'Brien: Yeah.
+
+10:13:07 --> 10:13:20
+Zachary Yankiver: I'll just… we could just get what we can get done and hope for the best. I'm not, like, expecting anything crazy. It also looks like it's the only person that hasn't seen.
+
+10:13:20 --> 10:13:28
+Zachary Yankiver: this, like, my one-pager proposal is Jeff, so maybe it'll just, like, stay on the more technical side, and then…
+
+10:13:27 --> 10:13:33
+James O'Brien: Yeah, where's your one-pager? Is it… yeah, where is it?
+
+10:13:32 --> 10:13:34
+Zachary Yankiver: I can share it with you.
+
+10:13:34 --> 10:13:43
+James O'Brien: Yeah, do you mind sharing that with me? Or alternatively, with just the opportunity section, we just, like, use the signals that you have.
+
+10:13:35 --> 10:13:37
+Zachary Yankiver: No problem.
+
+10:13:43 --> 10:13:44
+James O'Brien: Um…
+
+10:13:46 --> 10:13:50
+James O'Brien: Is forty seven account signals like a complete count?
+
+10:13:51 --> 10:13:53
+Zachary Yankiver: Um…
+
+10:13:51 --> 10:13:58
+James O'Brien: Of the brand stuff? Or does your GitHub have a bunch of other signals outside of the 47?
+
+10:13:56 --> 10:14:01
+Zachary Yankiver: It has other, that's like specifically from JAR, I believe.
+
+10:14:02 --> 10:14:06
+Zachary Yankiver: or whatever, Jira Discovery.
+
+10:14:10 --> 10:14:13
+Zachary Yankiver: There might be, there's probably more.
+
+10:14:15 --> 10:14:20
+Zachary Yankiver: All right, that should give you access to the one pager.
+
+10:14:25 --> 10:14:35
+James O'Brien: Would you be able to scan your GitHub ahead of tomorrow, just to get, like, uh, customer count and associated ARR amount?
+
+10:14:31 --> 10:14:32
+Zachary Yankiver: Total amount.
+
+10:14:36 --> 10:14:42
+Zachary Yankiver: Um, so associated ARR might be tough because all this…
+
+10:14:42 --> 10:14:45
+Zachary Yankiver: Oh, I'll try. I'll see what I can get.
+
+10:14:45 --> 10:15:01
+James O'Brien: Yeah, or customer count. If that's all we can get, that's fine. Just to get, like, a total unique count of the signals that you have, if that 47 isn't reflective of what you actually already have.
+
+10:15:01 --> 10:15:06
+Zachary Yankiver: Yeah, I'll run that right now and see if I can get something.
+
+10:15:06 --> 10:15:07
+James O'Brien: Okay.
+
+10:15:07 --> 10:15:14
+James O'Brien: Alright, um… okay, did you want to chat Figma integration quickly?
+
+10:15:14 --> 10:15:15
+Zachary Yankiver: Sure.
+
+10:15:16 --> 10:15:18
+James O'Brien: Um…
+
+10:15:16 --> 10:15:24
+Zachary Yankiver: Yeah, I watched your video this morning. That was really helpful and insightful, so thank you for putting that together.
+
+10:15:24 --> 10:15:29
+James O'Brien: Yeah, what questions do you have related to the Figma plugin?
+
+10:15:31 --> 10:15:33
+Zachary Yankiver: What questions do I have?
+
+10:15:34 --> 10:15:41
+James O'Brien: Well, I haven't even read your PRD. Like, are you, like, do you want, like, sizing help on that one, or are you, um…
+
+10:15:34 --> 10:15:35
+Zachary Yankiver: like…
+
+10:15:39 --> 10:15:47
+Zachary Yankiver: Yeah, I think it's just opportunity sizing, I mean, it's really just big XO enablement, and like…
+
+10:15:47 --> 10:15:55
+Zachary Yankiver: you know, beating out our competitors in that space.
+
+10:15:55 --> 10:16:00
+Zachary Yankiver: The BRD mostly just focuses on like the…
+
+10:16:00 --> 10:16:04
+Zachary Yankiver: Workflow, um, for, like, bringing in…
+
+10:16:04 --> 10:16:20
+Zachary Yankiver: layouts, templates, like those larger pieces from Figma, those larger visual pieces from Figma into EXO. However, I do touch a little bit on, here, let me see if I have it up, yeah.
+
+10:16:13 --> 10:16:14
+James O'Brien: Yep.
+
+10:16:20 --> 10:16:29
+Zachary Yankiver: I do touch a little bit on, like, if we go to, like, some future solution milestones and, like…
+
+10:16:29 --> 10:16:39
+Zachary Yankiver: there… we have, like, a Figma widget that's, like, already in place, where it's, like, binding content to components that exist in Figma. Um…
+
+10:16:39 --> 10:16:45
+Zachary Yankiver: And so, like, designers can visualize what content will look like as they're, like.
+
+10:16:45 --> 10:16:50
+Zachary Yankiver: creatively adjusting some components and, like, visual layers. Um, that, like…
+
+10:16:50 --> 10:17:01
+Zachary Yankiver: uh… Scott Rouse already built, and, like, we're looking to get that on the Figma Marketplace soon, but it's a good complementary piece to this. Um…
+
+10:17:01 --> 10:17:03
+Zachary Yankiver: And then, like…
+
+10:17:01 --> 10:17:12
+James O'Brien: Isn't… isn't Scott Rouse's Figma thing that he's built out, isn't that just pulling content from Contentful to Figma so that they can…
+
+10:17:10 --> 10:17:13
+Zachary Yankiver: Yeah, it's just binding cut. Yeah.
+
+10:17:12 --> 10:17:14
+James O'Brien: Yeah, yeah, okay.
+
+10:17:13 --> 10:17:37
+Zachary Yankiver: Yeah, so it's just that one way, but it's complimentary in which, like, they might want to do that in Figma as they build out the components and, like, templates, and then once they have, like, a template or a page layout ready, they'll then import it via the Figma integration, and then we'll be able to leverage.
+
+10:17:37 --> 10:17:47
+Zachary Yankiver: their coded components from their design system import along with the structure of the page from Figma to be able to represent that in EXO is the goal.
+
+10:17:47 --> 10:17:49
+James O'Brien: Mm-hmm, mm-hmm.
+
+10:17:48 --> 10:17:50
+Zachary Yankiver: Um…
+
+10:17:50 --> 10:17:51
+James O'Brien: Okay.
+
+10:17:50 --> 10:18:04
+Zachary Yankiver: And then there's other, like, there's other future opportunities, like, same as the Google Drive integration, like, using it to import content. Some people just, like, build their content in store, and, like.
+
+10:18:05 --> 10:18:13
+Zachary Yankiver: collaborate on it in Figma before they bring it into Contentful. And then, like, another use case is…
+
+10:18:13 --> 10:18:15
+Zachary Yankiver: being able to, um…
+
+10:18:16 --> 10:18:19
+Zachary Yankiver: What was it? Use it for brand.
+
+10:18:19 --> 10:18:31
+Zachary Yankiver: compliance, right? And so, like, that would be, like, future… once we're, like, got brand for tone of voice in a good place, and we want to get into, like, the visualization… the visual layer of brand.
+
+10:18:31 --> 10:18:41
+Zachary Yankiver: well, then we can leverage the Figma integration to get there as well. So those are, like… but initially, it's just really solving for, like, how do we take these, like…
+
+10:18:41 --> 10:18:52
+Zachary Yankiver: larger level design pieces and like assemble them into XO based on Figma and your code.
+
+10:18:53 --> 10:18:55
+James O'Brien: So would like.
+
+10:18:55 --> 10:19:00
+James O'Brien: AI, like, try to… like, you would click on your page inside of…
+
+10:19:00 --> 10:19:07
+James O'Brien: Figma and AI would try to interpret all the components that are on that page you've built.
+
+10:19:05 --> 10:19:19
+Zachary Yankiver: Yes. Yeah, so I think there's, like, certain things Figma has come out with recently, where they, like, convert… they can convert the designs into code, so, like, maybe it's, like, a load… you, like, upload…
+
+10:19:19 --> 10:19:34
+Zachary Yankiver: the coded version of your design, along with the visual layer of your design, and then we map that to your existing components that we've already imported and have in EXO, and we can give you that full visual representation of, like, a page.
+
+10:19:34 --> 10:19:42
+Zachary Yankiver: layout or a template in XO with, you know, just by leveraging that instead of having to, like.
+
+10:19:35 --> 10:19:36
+James O'Brien: Mmhm.
+
+10:19:42 --> 10:19:44
+Zachary Yankiver: import all your…
+
+10:19:44 --> 10:19:49
+Zachary Yankiver: atomic components and then reconstruct what you have in Figma.
+
+10:19:48 --> 10:19:54
+James O'Brien: Yeah, I think having that awareness and contentful of…
+
+10:19:54 --> 10:20:09
+James O'Brien: the components that you're building inside of Figma is pretty critical. Like, designers don't use story blocks because of the, um… it just pulls and duplicates all the components. Um, and it really struggles to interpret.
+
+10:20:09 --> 10:20:18
+James O'Brien: like, the nested hierarchy of the components, I don't know how we're gonna address that.
+
+10:20:18 --> 10:20:27
+Zachary Yankiver: Yeah, we've already — we've addressed the nested hierarchy of components in the design system import already.
+
+10:20:18 --> 10:20:20
+James O'Brien: But…
+
+10:20:26 --> 10:20:28
+James O'Brien: Okay. Okay.
+
+10:20:27 --> 10:20:35
+Zachary Yankiver: So… so we… we can, like, look at front-end code and make out what the, like.
+
+10:20:35 --> 10:20:51
+Zachary Yankiver: hierarchy of your, like, components are, and every component that… that subcomponent that's associated to that. So, if they've done that… if they've already done that via the design system import, and we look at the design in Figma.
+
+10:20:44 --> 10:20:45
+James O'Brien: Yeah. Okay.
+
+10:20:51 --> 10:20:59
+Zachary Yankiver: And the, like, version of that design, we're hoping we can leverage AI to kind of map the two, and then it can just…
+
+10:20:51 --> 10:20:53
+James O'Brien: Yeah. Okay.
+
+10:20:59 --> 10:21:15
+Zachary Yankiver: like, say, out of that whole template that's been designed, like, only 50% of those components actually exist in Contentful. We'll be able to, like, do some sort of diff, say, these components already exist, here are the net new components you'll need to create this template.
+
+10:21:08 --> 10:21:09
+James O'Brien: Mm.
+
+10:21:15 --> 10:21:22
+Zachary Yankiver: Let's go import those, bring them in via your design system import as well.
+
+10:21:22 --> 10:21:26
+Zachary Yankiver: Now we'll be able to give you the full visual template within IXO.
+
+10:21:26 --> 10:21:32
+James O'Brien: How would you be able to match the hard-coded stuff in your front end to…
+
+10:21:32 --> 10:21:37
+James O'Brien: like a visual like screenshot of the AI is interpreting from Figma.
+
+10:21:36 --> 10:21:53
+Zachary Yankiver: Well, because it would prob… I don't know, like, we gotta get deeper into, like, the proof of concept and understand, like, what's truly possible. My assumption is that if we can get the visual representation and the code, like, the Figma-to-code representation.
+
+10:21:41 --> 10:21:43
+James O'Brien: Yeah, yeah, yeah.
+
+10:21:53 --> 10:21:58
+Zachary Yankiver: And then map that against what we already have in, like…
+
+10:21:53 --> 10:21:54
+James O'Brien: Em.
+
+10:21:58 --> 10:22:10
+Zachary Yankiver: in their GitHub code as the design system. Between… between, like, all those pieces of context, we could probably make some good assumptions, and then give them some human…
+
+10:22:08 --> 10:22:11
+James O'Brien: A good guess. Yeah.
+
+10:22:10 --> 10:22:15
+Zachary Yankiver: Yeah, and then give them some human-in-the-loop capability to, like, bridge the rest of the gap.
+
+10:22:15 --> 10:22:16
+James O'Brien: Okay.
+
+10:22:16 --> 10:22:26
+James O'Brien: Okay. Um, cool. Um, well, let me know when that's in a place that, um… I know you're just starting out the BRD, you shared it with me today. Um…
+
+10:22:25 --> 10:22:34
+Zachary Yankiver: Yeah, I think, like, unfortunately, I was hoping to get Denise's input before, like, we start getting much further, but…
+
+10:22:26 --> 10:22:28
+James O'Brien: Bye.
+
+10:22:34 --> 10:22:38
+James O'Brien: She's on PTO for the next, like, three weeks.
+
+10:22:34 --> 10:22:43
+Zachary Yankiver: the fact that she's on PTO… yeah, and then I go on PTO right out, I'm, like, kind of freaking out about that, because, like, we're sharing this, and then we're gonna.
+
+10:22:43 --> 10:22:59
+Zachary Yankiver: both stumble into Prod Dev Summit without, like, having really spoken to each other. Um, so that'll be fun. But I think, um… and also, like, I don't know how she's gonna… I guess I'm gonna be doing the, like, next touch point for this with Carl since…
+
+10:22:59 --> 10:23:08
+Zachary Yankiver: Since she's out. So I think it's worth starting to come come up with the.
+
+10:23:01 --> 10:23:03
+James O'Brien: Yeah.
+
+10:23:08 --> 10:23:21
+Zachary Yankiver: uh, opportunity sizing now, um, but I think you've got enough to go on, um, to start putting that together, so if you have any questions on that, just let me know.
+
+10:23:10 --> 10:23:12
+James O'Brien: Yeah, yeah.
+
+10:23:20 --> 10:23:37
+James O'Brien: Okay, sounds good. I've come to the end of my day, my time, but I will go into your BRD and add stuff tomorrow morning. But like you said, who knows what the expectations are for these sessions.
+
+10:23:37 --> 10:23:43
+James O'Brien: Let's just throw together what we have. Let's not stress too much about it. Yeah.
+
+10:23:37 --> 10:23:39
+Zachary Yankiver: No.
+
+10:23:41 --> 10:23:46
+Zachary Yankiver: Yeah, exactly. I'll stick to my game plan and just…
+
+10:23:46 --> 10:23:58
+Zachary Yankiver: propose the value and and see how it goes. If, like, if it's like we have to go back and make some changes and edits, then wouldn't be the first time. I'm not. I'm not.
+
+10:23:55 --> 10:24:08
+James O'Brien: Yeah, that'll be it. Yeah, if you can find today, uh, just a unique count of all the signals that you have, uh, throw that in, and then, if anything, we'll just use that.
+
+10:23:58 --> 10:23:59
+Zachary Yankiver: Okay.
+
+10:24:05 --> 10:24:07
+Zachary Yankiver: Yeah, I'll see…
+
+10:24:07 --> 10:24:11
+Zachary Yankiver: I'll see what my skills can do with that. I'll try it out.
+
+10:24:08 --> 10:24:09
+James O'Brien: Yeah. Yeah.
+
+10:24:11 --> 10:24:14
+James O'Brien: Alright. Sounds good. Okay. Thanks, Zach.
+
+10:24:13 --> 10:24:20
+Zachary Yankiver: Thank you. Appreciate it. I know you're probably swamped with so many of these again.
+
+10:24:15 --> 10:24:16
+James O'Brien: Alright.
+
+10:24:18 --> 10:24:23
+James O'Brien: Yeah, I know. It always happens. Make the same mistake every round.
+
+10:24:23 --> 10:24:31
+Zachary Yankiver: I don't know how to change it. We got to figure something out. Can't put you under this pressure anymore.
+
+10:24:27 --> 10:24:29
+James O'Brien: Yeah, so. Yeah.
+
+10:24:30 --> 10:24:40
+James O'Brien: Well, I have Deborah now, so we can actually, like, split some of the VRDs, but she's kind of getting a bit ramped up with, like, how to size, too, and yeah, yeah, so…
+
+10:24:31 --> 10:24:32
+Zachary Yankiver: Alright.
+
+10:24:38 --> 10:24:46
+Zachary Yankiver: Yeah, yeah, and maybe she can come, like, now that she'll see the pain, maybe she could come up with a game plan to, like, train all of us.
+
+10:24:46 --> 10:24:48
+James O'Brien: Yeah.
+
+10:24:46 --> 10:24:53
+Zachary Yankiver: PMs to, like, approach it a little bit differently so that we're not making you all.
+
+10:24:53 --> 10:24:58
+Zachary Yankiver: Swamped with these things, like, two weeks out from the summit.
+
+10:24:56 --> 10:24:58
+James O'Brien: Yeah.
