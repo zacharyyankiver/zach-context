@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "next_id": 75,
+  "next_id": 81,
   "items": [
     {
       "id": "A0002",
@@ -323,13 +323,13 @@
     },
     {
       "id": "A0031",
-      "title": "Own EXO design properties documentation page — coordinate with Sarah & Francisco",
+      "title": "Own EXO design properties documentation page \u2014 coordinate with Sarah & Francisco",
       "status": "in_progress",
       "owner": "Zachary Yankiver",
       "project": "applied-ai-solutions",
       "priority": "high",
       "source": "/Users/zachary.yankiver/personal-context/projects/applied-ai-solutions/summaries/meetings/2026-06-23-ben-1-1.md",
-      "notes": "Hannah (tech writer) requested. Page should cover: design tokens (reference DTCG, list types) + manual values. Sarah Francisco owns EXO side context. ASAP but not hard-blocking DPP; becomes critical before scaled preview release when white-glove support is removed. May need development support — get on board. Ping Hannah to kick off.",
+      "notes": "Hannah (tech writer) requested. Page should cover: design tokens (reference DTCG, list types) + manual values. Sarah Francisco owns EXO side context. ASAP but not hard-blocking DPP; becomes critical before scaled preview release when white-glove support is removed. May need development support \u2014 get on board. Ping Hannah to kick off.",
       "created_at": "2026-06-23",
       "updated_at": "2026-06-23",
       "category": "EXO"
@@ -607,13 +607,13 @@
     },
     {
       "id": "A0047",
-      "title": "Prepare bidirectionality position for Carl meeting (Figma ↔ Contentful)",
+      "title": "Prepare bidirectionality position for Carl meeting (Figma \u2194 Contentful)",
       "status": "done",
       "owner": "Zachary Yankiver",
       "project": "applied-ai-solutions",
       "priority": "high",
       "source": "/Users/zachary.yankiver/personal-context/projects/applied-ai-solutions/summaries/meetings/2026-06-30-alex-1-1.md",
-      "notes": "Be ready to debate trade-offs — Zach's view is bidirectionality is lower priority if template import works well.",
+      "notes": "Be ready to debate trade-offs \u2014 Zach's view is bidirectionality is lower priority if template import works well.",
       "created_at": "2026-06-30",
       "updated_at": "2026-06-30",
       "category": "Figma Integration"
@@ -653,7 +653,7 @@
       "project": "applied-ai-solutions",
       "priority": "medium",
       "source": "/Users/zachary.yankiver/personal-context/projects/applied-ai-solutions/summaries/meetings/2026-06-30-alex-1-1.md",
-      "notes": "Unknown what GitHub will require (e.g., domain rename like BLM-era master→main). Flag blockers early. App underway; confident done before Sept 1.",
+      "notes": "Unknown what GitHub will require (e.g., domain rename like BLM-era master\u2192main). Flag blockers early. App underway; confident done before Sept 1.",
       "created_at": "2026-06-30",
       "updated_at": "2026-06-30",
       "category": "Design System Import",
@@ -680,7 +680,7 @@
       "project": "applied-ai-solutions",
       "priority": "medium",
       "source": "/Users/zachary.yankiver/personal-context/projects/applied-ai-solutions/summaries/meetings/2026-06-30-alex-wood-brand-brd-prep.md",
-      "notes": "Denise shared the link. Alex Wood couldn't find it — only found the dating app. Needed for competitive analysis in Brand BRD.",
+      "notes": "Denise shared the link. Alex Wood couldn't find it \u2014 only found the dating app. Needed for competitive analysis in Brand BRD.",
       "created_at": "2026-06-30",
       "updated_at": "2026-06-30",
       "category": "Brand Audit",
@@ -694,7 +694,7 @@
       "project": "applied-ai-solutions",
       "priority": "high",
       "source": "/Users/zachary.yankiver/personal-context/projects/applied-ai-solutions/summaries/meetings/2026-06-30-alex-wood-brand-brd-prep.md",
-      "notes": "Alex Wood connected Claude Desktop to Figma MCP live during the call. Use for Figma integration prototyping — APIs/MCP preferred over scraping.",
+      "notes": "Alex Wood connected Claude Desktop to Figma MCP live during the call. Use for Figma integration prototyping \u2014 APIs/MCP preferred over scraping.",
       "created_at": "2026-06-30",
       "updated_at": "2026-06-30",
       "category": "Figma Integration",
@@ -708,7 +708,7 @@
       "project": "applied-ai-solutions",
       "priority": "high",
       "source": "/Users/zachary.yankiver/personal-context/projects/applied-ai-solutions/summaries/meetings/2026-06-30-alex-wood-brand-brd-prep.md",
-      "notes": "The PRD built on prior Domi/Alex Wood research in Miro. More scoped than the original BRD. Use as foundation — don't start from scratch.",
+      "notes": "The PRD built on prior Domi/Alex Wood research in Miro. More scoped than the original BRD. Use as foundation \u2014 don't start from scratch.",
       "created_at": "2026-06-30",
       "updated_at": "2026-07-02",
       "category": "Brand Audit",
@@ -742,7 +742,7 @@
     },
     {
       "id": "A0057",
-      "title": "Build the Figma Integration BRD (Denise leads/co-owned with Zach; P0 confirmed by Karl — templates-first sequencing, include Figma↔Code↔Contentful mapping model)",
+      "title": "Build the Figma Integration BRD (Denise leads/co-owned with Zach; P0 confirmed by Karl \u2014 templates-first sequencing, include Figma\u2194Code\u2194Contentful mapping model)",
       "status": "todo",
       "owner": "Denise Stokowski and Zachary Yankiver",
       "project": "applied-ai-solutions",
@@ -927,7 +927,7 @@
     },
     {
       "id": "A0071",
-      "title": "Map the Create Your Project / Tutorial: Building with AI section — determine which steps are now handled by Contentful Skills vs. what still needs manual guide content",
+      "title": "Map the Create Your Project / Tutorial: Building with AI section \u2014 determine which steps are now handled by Contentful Skills vs. what still needs manual guide content",
       "status": "todo",
       "owner": "Zachary Yankiver",
       "project": "help-docs",
@@ -977,6 +977,84 @@
       "notes": "First attempt at an AMA skill against the GitHub opportunity-context file; use it to speed up narrowing segment/industry questions before the 2026-07-14 Carl review.",
       "created_at": "2026-07-13",
       "updated_at": "2026-07-13"
+    },
+    {
+      "id": "A0075",
+      "title": "Add persona column to Brand Audit BRD's high-level solution-summary table",
+      "status": "todo",
+      "owner": "Zachary Yankiver",
+      "project": "applied-ai-solutions",
+      "category": "brand-audit",
+      "priority": "medium",
+      "source": "/Users/zachary.yankiver/personal-context/projects/applied-ai-solutions/summaries/meetings/2026-07-15-alex-wood-brd-checkin.md",
+      "notes": "",
+      "created_at": "2026-07-16",
+      "updated_at": "2026-07-16"
+    },
+    {
+      "id": "A0076",
+      "title": "Revisit Brand Audit BRD milestones for a clear end-to-end steel-thread workflow",
+      "status": "todo",
+      "owner": "Zachary Yankiver",
+      "project": "applied-ai-solutions",
+      "category": "brand-audit",
+      "priority": "medium",
+      "source": "/Users/zachary.yankiver/personal-context/projects/applied-ai-solutions/summaries/meetings/2026-07-15-alex-wood-brd-checkin.md",
+      "notes": "",
+      "created_at": "2026-07-16",
+      "updated_at": "2026-07-16"
+    },
+    {
+      "id": "A0077",
+      "title": "Add 'right to win' / competitive-differentiation section to Brand Audit BRD (continuous learning, extensibility, brand modeling) with markup.ai comparison",
+      "status": "todo",
+      "owner": "Zachary Yankiver",
+      "project": "applied-ai-solutions",
+      "category": "brand-audit",
+      "priority": "high",
+      "source": "/Users/zachary.yankiver/personal-context/projects/applied-ai-solutions/summaries/meetings/2026-07-15-alex-wood-brd-checkin.md",
+      "notes": "",
+      "created_at": "2026-07-16",
+      "updated_at": "2026-07-16"
+    },
+    {
+      "id": "A0078",
+      "title": "Push DSI/Upgrade alignment: get Konstantin's PRD, propose joint requirements workshop for planning week, keep Alex/Ben looped in",
+      "status": "todo",
+      "owner": "Zachary Yankiver",
+      "project": "applied-ai-solutions",
+      "category": "dsi-upgrade",
+      "priority": "high",
+      "source": "/Users/zachary.yankiver/personal-context/projects/applied-ai-solutions/summaries/meetings/2026-07-15-alex-wood-brd-checkin.md",
+      "notes": "",
+      "created_at": "2026-07-16",
+      "updated_at": "2026-07-16"
+    },
+    {
+      "id": "A0079",
+      "title": "Run customer-discovery calls to validate brand-review workflow before PRD stage",
+      "status": "todo",
+      "owner": "Zachary Yankiver",
+      "project": "applied-ai-solutions",
+      "category": "brand-audit",
+      "priority": "medium",
+      "source": "/Users/zachary.yankiver/personal-context/projects/applied-ai-solutions/summaries/meetings/2026-07-15-alex-wood-brd-checkin.md",
+      "notes": "",
+      "created_at": "2026-07-16",
+      "updated_at": "2026-07-16"
+    },
+    {
+      "id": "A0080",
+      "title": "Explore recycling Gormley's Figma page-scraper prototype for a planning-week Figma-to-components prototype",
+      "status": "todo",
+      "owner": "Zachary Yankiver",
+      "project": "applied-ai-solutions",
+      "category": "figma-integration",
+      "priority": "low",
+      "source": "/Users/zachary.yankiver/personal-context/projects/applied-ai-solutions/summaries/meetings/2026-07-15-alex-wood-brd-checkin.md",
+      "notes": "",
+      "created_at": "2026-07-16",
+      "updated_at": "2026-07-16"
     }
   ]
 }
