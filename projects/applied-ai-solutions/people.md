@@ -69,3 +69,14 @@
 - Jared Jolton (previously "Jared") - saw the widget demo for the first time; proposed pulling in Bob for an OAuth/security review; will help bubble up resourcing with Zach.
 - Jeff Eaton (previously "Jeff") - framed the widget's strategic relationship to XO (design-first ideation tool, not a competitor); recapped the OAuth review ask and long-term data-storage/legal considerations.
 - Bob - Contentful's OAuth/security expert; proposed by Jared for a review of Scott's login-flow workaround (not yet confirmed).
+
+## Design Tokens for ExO Agent - 2026-07-17
+
+- Zachary Yankiver - explained DSI's design-token architecture (opaque identifiers, no stored resolved values), pointed to the Design Token API and Tyler Washington/Tyler Collins as resources, and committed to checking Michael Pineiro's Berlin guest-sprint dates.
+- Stephen Gormley - ExO agent team; raised the design-token resolution gap blocking the agent from setting design properties; plans to reach out to Tyler Collins and Michael Pineiro in Berlin next week.
+- Elliot Massen - ExO agent team; dug into the linked RFC/RAPID doc live on the call, flagged that any resolver needs to stay dynamic/conditional-safe and channel-agnostic.
+- Erin Sandoval - attended briefly; flagged Michael wasn't on the call.
+- Tyler Washington - built the Design Token API; primary contact for current-state documentation.
+- Tyler Collins - staff engineer with context on the original architectural decision not to store resolved token values; Stephen to meet him in Berlin next week.
+- Michael Pineiro - DSI opportunity lead, deeply familiar with the Design Token API; doing a guest half-sprint in Berlin starting week of 2026-07-20, good resource/timezone overlap for Stephen/Elliot's follow-up.
+- Daniel Werner - likely author of the RAPID doc with deeper design-token debate (referenced but not confirmed on the call).

@@ -61,3 +61,11 @@
 - Is Bob available/willing to take on the OAuth review, and does his prior integration work surface any shortcuts for Scott?
 - What does Contentful's data-transparency documentation for the public Figma Store submission need to say, and who signs off?
 - How should storage strategy evolve once XO integration begins sharing more binding/data with this widget?
+
+## Design Tokens for ExO Agent - 2026-07-17
+
+- Can the current Design Token API be enhanced to support live/on-demand resolution of token identifiers to actual values (not just one-way pull into Contentful), and would that fit within DSI's Beta/M2 scope without blowing it up?
+- What was the original architectural rationale (per Tyler Collins) for deciding not to store resolved token values, and does it still hold given the ExO agent's needs?
+- Does the RAPID doc (likely Daniel Werner's) already resolve this debate, or is it still open in the comments?
+- If Contentful can't resolve values outside of live-preview-configured rendering, is there any DSI-import-time capture opportunity (snapshotting identifier→value at initial import) that could partially unblock the ExO agent?
+- What are Michael Pineiro's exact guest-sprint dates in Berlin, so Stephen/Elliot can time their follow-up with him and Tyler Collins?

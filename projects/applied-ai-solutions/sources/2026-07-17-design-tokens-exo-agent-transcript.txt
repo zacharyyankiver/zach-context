@@ -1,0 +1,773 @@
+09:01:03 --> 09:01:04
+Stephen Gormley: Mute.
+
+09:01:05 --> 09:01:06
+Erin Sandoval: Hello.
+
+09:01:07 --> 09:01:12
+Zachary Yankiver: That's just what happens. I said happy Friday.
+
+09:01:11 --> 09:01:14
+Stephen Gormley: Happy Friday, folks.
+
+09:01:16 --> 09:01:19
+Stephen Gormley: How are we all doing?
+
+09:01:21 --> 09:01:26
+Zachary Yankiver: Friggin' just BRD world right now. Jesus.
+
+09:01:26 --> 09:01:29
+Stephen Gormley: What one do…
+
+09:01:30 --> 09:01:32
+Stephen Gormley: What's your…
+
+09:01:33 --> 09:01:36
+Stephen Gormley: Current data, current thinking.
+
+09:01:37 --> 09:01:41
+Zachary Yankiver: Like, what am I proposing? What are my BRDs?
+
+09:01:41 --> 09:01:44
+Zachary Yankiver: Which aren't my BRDs, is the question.
+
+09:01:44 --> 09:02:00
+Zachary Yankiver: I've got the brand audit, the Figma integration, contributing to new assets, primitives, contributing to the workflows, new agent AI workflows stuff.
+
+09:01:44 --> 09:01:46
+Stephen Gormley: Okay.
+
+09:02:00 --> 09:02:02
+Stephen Gormley: Okay.
+
+09:02:02 --> 09:02:04
+Stephen Gormley: Nice.
+
+09:02:04 --> 09:02:06
+Zachary Yankiver: It's never ending.
+
+09:02:04 --> 09:02:05
+Stephen Gormley: Thanks.
+
+09:02:07 --> 09:02:10
+Stephen Gormley: I have none to write this time.
+
+09:02:13 --> 09:02:17
+Zachary Yankiver: Um, I feel like we should ping the team, because…
+
+09:02:18 --> 09:02:23
+Zachary Yankiver: For some reason, they seem to miss these meetings sometimes.
+
+09:02:23 --> 09:02:26
+Stephen Gormley: Yeah, I think who would I add to this?
+
+09:02:26 --> 09:02:27
+Zachary Yankiver: Yes.
+
+09:02:26 --> 09:02:30
+Stephen Gormley: Michael, I think.
+
+09:02:28 --> 09:02:31
+Zachary Yankiver: Yeah, I'll ping Michael directly.
+
+09:02:31 --> 09:02:38
+Stephen Gormley: And, Aaron, my apologies in advance, I'm not entirely sure there'll be a huge amount of design…
+
+09:02:38 --> 09:02:41
+Stephen Gormley: Needs here, but.
+
+09:02:41 --> 09:02:48
+Stephen Gormley: Yeah, so if we're going in a direction you're like, this isn't useful to me, please feel free to drop.
+
+09:02:48 --> 09:02:58
+Stephen Gormley: Um, I just wasn't sure who exactly we'd need on this, and then we had a chat yesterday that cleared up some things, um, so yeah, I think this would probably be a little more…
+
+09:02:58 --> 09:03:03
+Stephen Gormley: Technical, but yeah, feel free to stay or to go as you see fit.
+
+09:03:11 --> 09:03:14
+Zachary Yankiver: Yeah, I don't know.
+
+09:03:13 --> 09:03:15
+Stephen Gormley: Hmm.
+
+09:03:14 --> 09:03:17
+Zachary Yankiver: Michael will be fine.
+
+09:03:15 --> 09:03:16
+Stephen Gormley: I can.
+
+09:03:17 --> 09:03:21
+Stephen Gormley: Yeah. Well, maybe, like, look, I think…
+
+09:03:21 --> 09:03:27
+Stephen Gormley: Uh, so if he jumps in, that's great, but I think what I can do is maybe just give you guys an overview of the issue, and…
+
+09:03:27 --> 09:03:36
+Stephen Gormley: an idea that we had, and Elliot, you can keep me honest in any, like, crazy assertions I'm making or whatever, right? Um…
+
+09:03:42 --> 09:03:44
+Erin Sandoval: Like he's not on.
+
+09:03:42 --> 09:03:44
+Zachary Yankiver: Oh, good catch, Aaron.
+
+09:03:45 --> 09:04:03
+Stephen Gormley: All right. So yeah, and you guys can, you can relay this to the team, I suppose, and then we can just, you can just ping us on Slack and we can go from there. So yeah, we can, we can, we can run through this. So what we've, we've did the experience orchestration agent, right? And that can go and it can.
+
+09:04:03 --> 09:04:06
+Stephen Gormley: You ask it something, and it goes, and it gets…
+
+09:04:06 --> 09:04:19
+Stephen Gormley: the right template, it adds the right components to that template, it adds content into, you know, the kind of design it's created. And the last thing that we were looking at is.
+
+09:04:19 --> 09:04:30
+Stephen Gormley: the agent now needs to kind of set design properties, right? So you can imagine, um… and I'll let this run maybe in the background while we chat, but uh…
+
+09:04:34 --> 09:04:35
+Stephen Gormley: Okay.
+
+09:04:35 --> 09:04:46
+Stephen Gormley: So, yeah, you can ask something like this. So it'll go and it'll do all the experience assembly for you. And, yeah, we need the agent to be able to do stuff with design. So we want people to be able to say.
+
+09:04:46 --> 09:04:48
+Stephen Gormley: You know, I don't…
+
+09:04:48 --> 09:04:58
+Stephen Gormley: it's kind of hard right now, because we… no one's using this, but, like, you can easily imagine a world where people say, you know, I kind of want the colors to be a little different, because I want to emphasize…
+
+09:04:58 --> 09:05:05
+Stephen Gormley: The the the button itself, so the contrast needs to be better with the background or.
+
+09:05:05 --> 09:05:16
+Stephen Gormley: you know, the padding isn't quite right here because of this reason, you know, I have a very visually heavy blog, can you update these things? Um, and what we discovered… go for it, yeah.
+
+09:05:16 --> 09:05:29
+Zachary Yankiver: Yeah, I'm just curious about the workflow here. Is the expectation that those components are already established in the component library, or is the expectation.
+
+09:05:25 --> 09:05:26
+Stephen Gormley: Mm-hmm.
+
+09:05:29 --> 09:05:41
+Zachary Yankiver: that… that might not already be established, and they'll need some help with that, too. Um, because, like, in my mind, like, where the… where, like, the ownership stops is…
+
+09:05:34 --> 09:05:36
+Stephen Gormley: No.
+
+09:05:41 --> 09:05:44
+Zachary Yankiver: Our team, we're…
+
+09:05:44 --> 09:05:46
+Zachary Yankiver: At least for, like.
+
+09:05:46 --> 09:05:49
+Zachary Yankiver: current scope, we're bringing in.
+
+09:05:49 --> 09:06:10
+Zachary Yankiver: the design system from code into your component library. We're working now on like nested components and being able to like, bring in not just flat flat components, but like ones that are high level with nested components, and then as well as the design tokens that relate to those components.
+
+09:06:10 --> 09:06:25
+Zachary Yankiver: But then that's all just going to be sitting in the component library, which I would assume your agent can then leverage what's sitting in the component library to go and understand what those guardrails are and enable what you're looking for.
+
+09:06:12 --> 09:06:14
+Stephen Gormley: Hmm. Okay.
+
+09:06:25 --> 09:06:43
+Zachary Yankiver: So I, I'm just, I just want to make sure, like, what we're talking about, is there, like, additional details that need to come with the components via the import to enable your agents, or is this just, like, you'll have what you need once those components are in the component library?
+
+09:06:28 --> 09:06:29
+Stephen Gormley: Yep.
+
+09:06:42 --> 09:06:48
+Stephen Gormley: Yeah, the first one there. So, we had followed the same assumption as you, is that.
+
+09:06:48 --> 09:07:00
+Stephen Gormley: you know, given an existing setup, you know, the agent just gets access to these bad boys, and it's able to set them. But what we found… what we found out is that the…
+
+09:06:56 --> 09:06:58
+Zachary Yankiver: Uh-huh.
+
+09:07:00 --> 09:07:07
+Stephen Gormley: the design tokens are only pointers and not necessarily the actual values. So.
+
+09:07:05 --> 09:07:08
+Zachary Yankiver: By design, yeah.
+
+09:07:07 --> 09:07:09
+Stephen Gormley: Yeah, yeah, so we were…
+
+09:07:09 --> 09:07:12
+Stephen Gormley: We wanted to chat with you guys on…
+
+09:07:12 --> 09:07:19
+Stephen Gormley: Like, if the agent doesn't know what the… like, that could just say font primary, font secondary, right? And the user could…
+
+09:07:17 --> 09:07:19
+Zachary Yankiver: Yeah.
+
+09:07:19 --> 09:07:22
+Stephen Gormley: So what we wanted to do was kind of ask you guys.
+
+09:07:22 --> 09:07:33
+Stephen Gormley: The only point right now where we see what those values might actually be is in, we are thinking, is in the design import, and we were wondering.
+
+09:07:33 --> 09:07:37
+Stephen Gormley: Is it possible for you guys to.
+
+09:07:38 --> 09:07:43
+Stephen Gormley: Maybe start storing them. Is that something we can look at?
+
+09:07:42 --> 09:07:51
+Zachary Yankiver: I mean, we have our design token API that maybe you can leverage to then get the source of what the value is.
+
+09:07:52 --> 09:07:58
+Stephen Gormley: Okay. Do you guys have that kind of documented somewhere that we can look at?
+
+09:07:57 --> 09:08:07
+Zachary Yankiver: Yeah, yeah, that was its own PRD for design tokens, and that was, like, just strictly building out that API so that we can go…
+
+09:08:08 --> 09:08:22
+Zachary Yankiver: back and forth and, like, via this opaque, unique identifier reference, where… what that… what the actual values are, and then bring those into XO. So you could probably leverage the same API.
+
+09:08:22 --> 09:08:38
+Elliot Massen: And just to be clear there, so if we had a design token that was like primary, right, and it's a reference as a color, that API allows us to map from that token name of primary to like the actual like hex code or whatever that it represents.
+
+09:08:37 --> 09:08:53
+Zachary Yankiver: I would assume so, I'd have to confirm with the team, but like, yeah, that's the idea behind it, is so that we don't have to store what the value is, it just will call back to wherever the source code references it, and then.
+
+09:08:53 --> 09:08:56
+Zachary Yankiver: bring it back into Contentful.
+
+09:08:57 --> 09:08:59
+Stephen Gormley: Hmm, okay.
+
+09:08:58 --> 09:09:04
+Elliot Massen: Yeah, if that, it would be great to get confirmation, because if so, that's a big…
+
+09:09:01 --> 09:09:16
+Zachary Yankiver: Yeah, I mean, I think at this point, it's just one way, you know, just pulling it into Contentful. I don't know if, like, we need to enhance the API to, like, trigger and go back and pull it for, like.
+
+09:09:04 --> 09:09:05
+Elliot Massen: breaths.
+
+09:09:16 --> 09:09:31
+Zachary Yankiver: the EXO agent, if that makes sense. Like, I don't know, that's more smart… smarter people than me to… to understand and… and figure out. Um, I don't know if the current scope of the API would enable what you're looking for, but I don't.
+
+09:09:31 --> 09:09:39
+Zachary Yankiver: I don't see why we couldn't enhance that API to give you what you need. I mean, as long as.
+
+09:09:39 --> 09:09:47
+Zachary Yankiver: It's not, uh… it's not going to blow up scope for what we're trying to deliver for Beta and M2.
+
+09:09:47 --> 09:09:49
+Stephen Gormley: Hmm.
+
+09:09:49 --> 09:09:53
+Zachary Yankiver: Are you looking at the documentation, Steven? Yeah.
+
+09:09:52 --> 09:09:53
+Stephen Gormley: Hmm.
+
+09:09:54 --> 09:09:59
+Zachary Yankiver: It's pretty well documented, I'm sure.
+
+09:09:59 --> 09:10:06
+Zachary Yankiver: not just the RFC, but, like, the work that was planned and everything should also be in confluence, I think.
+
+09:10:05 --> 09:10:07
+Stephen Gormley: Yeah. Okay.
+
+09:10:06 --> 09:10:14
+Zachary Yankiver: Tyler Washington, who built out the API, should have more than just this in Confluence somewhere.
+
+09:10:09 --> 09:10:11
+Stephen Gormley: Cool.
+
+09:10:15 --> 09:10:16
+Stephen Gormley: Cool.
+
+09:10:15 --> 09:10:24
+Zachary Yankiver: Yeah, and you can definitely reach out directly to him to get more information on how this, like, what capabilities this API will give you.
+
+09:10:23 --> 09:10:27
+Stephen Gormley: Yeah. So yeah, it gives us the…
+
+09:10:28 --> 09:10:35
+Stephen Gormley: Okay, so it looks like it gives us the information that lives in Contamful. I don't see where…
+
+09:10:36 --> 09:10:39
+Stephen Gormley: An endpoint that gives us the…
+
+09:10:39 --> 09:10:43
+Stephen Gormley: You know, given this contemptful information, go get me the thing.
+
+09:10:46 --> 09:10:52
+Stephen Gormley: Okay. Yeah, no, this is cool. We can use this as a starting point. We'll reach out to Tyler.
+
+09:10:52 --> 09:11:00
+Zachary Yankiver: Yeah, and then just let me know if there's any gaps, and then we can figure out how to mitigate that and plan for it.
+
+09:10:52 --> 09:10:53
+Stephen Gormley: Ah, okay.
+
+09:11:00 --> 09:11:01
+Stephen Gormley: There.
+
+09:11:02 --> 09:11:08
+Zachary Yankiver: But I… yeah, but intentionally, we do not want to store the values, because then what hap… like…
+
+09:11:08 --> 09:11:11
+Zachary Yankiver: How do we continue to, like…
+
+09:11:12 --> 09:11:24
+Zachary Yankiver: say that go… they go… the designer says, we've got a new value for this component that we want to have, like, these three other colors from a rebrand. Now they're gonna have to, like.
+
+09:11:24 --> 09:11:34
+Zachary Yankiver: make those changes, and then we have to, like, make sure that we are staying consistent with that. I think that, like, adds some complexity that we didn't want to own.
+
+09:11:34 --> 09:11:44
+Stephen Gormley: Yeah, no, makes total sense. Yeah, we don't want them to have to manage the same thing in two different places, right? Yeah, and all we need, I guess, is the ability to resolve them.
+
+09:11:44 --> 09:12:00
+Stephen Gormley: At some time, right? So given the contemptful information that we do have, is there somewhere that we can ping to kind of get the actual information itself? Because if we don't have that, then we can't make any decisions on the agent side. So cool. We can have a…
+
+09:11:54 --> 09:11:55
+Zachary Yankiver: Yep.
+
+09:12:01 --> 09:12:08
+Stephen Gormley: We can have a look through those. Yeah, so nice short meeting. I think that was it. That was all I kind of wanted to cover. Um…
+
+09:12:07 --> 09:12:08
+Zachary Yankiver: Wait.
+
+09:12:10 --> 09:12:13
+Stephen Gormley: Any… nothing from your side, Elliot? Well, we can both…
+
+09:12:13 --> 09:12:25
+Elliot Massen: Yeah, I'm just skimming that document. It sounds like storing the values might be future scope, and I'm seeing a bit of an in-depth discussion in the comments between Manuel and people about.
+
+09:12:13 --> 09:12:15
+Stephen Gormley: the…
+
+09:12:16 --> 09:12:17
+Stephen Gormley: Yeah.
+
+09:12:25 --> 09:12:27
+Elliot Massen: the intricacies of doing that.
+
+09:12:27 --> 09:12:34
+Elliot Massen: If it was the case that that future scope, and maybe not anytime soon.
+
+09:12:34 --> 09:12:39
+Elliot Massen: I'm just wondering, coming back to what we were initially wondering, Stephen, whether there's any kind of.
+
+09:12:39 --> 09:12:48
+Zachary Yankiver: I think there was a RAPID document that really got deep into that. If you want to review that, I could probably find that.
+
+09:12:44 --> 09:12:45
+Elliot Massen: Okay.
+
+09:12:49 --> 09:12:51
+Zachary Yankiver: Let's see.
+
+09:12:50 --> 09:12:52
+Stephen Gormley: Open this block.
+
+09:12:52 --> 09:12:53
+Zachary Yankiver: Bye.
+
+09:12:54 --> 09:12:55
+Zachary Yankiver: I'm sorry.
+
+09:12:54 --> 09:12:59
+Stephen Gormley: Design system source and design tokens, is that that?
+
+09:12:58 --> 09:13:04
+Zachary Yankiver: Design system import source, I believe. Yes.
+
+09:13:04 --> 09:13:05
+Zachary Yankiver: No.
+
+09:13:05 --> 09:13:14
+Zachary Yankiver: Was it this one? No, that wasn't it. Can you drop the link into the one you're looking at? I want to make sure it's not this.
+
+09:13:13 --> 09:13:18
+Stephen Gormley: No, I'm looking at one that actually Dinesh created, so I doubt that's…
+
+09:13:18 --> 09:13:21
+Zachary Yankiver: Yeah, there was another one…
+
+09:13:22 --> 09:13:29
+Zachary Yankiver: I'd have to dig it up, that Daniel Werner had put together.
+
+09:13:26 --> 09:13:27
+Stephen Gormley: Mmhm.
+
+09:13:29 --> 09:13:35
+Stephen Gormley: Okay. If we have, like, if now that Daniel Warner has put something together, I can have a look.
+
+09:13:35 --> 09:13:38
+Stephen Gormley: Cool.
+
+09:13:39 --> 09:13:44
+Stephen Gormley: Yeah, I guess I can. So I think.
+
+09:13:44 --> 09:13:50
+Stephen Gormley: If we have the ability to resolve them on the fly, Elliot, like that kind of gives us our path forward, right?
+
+09:13:51 --> 09:13:56
+Elliot Massen: If if yeah, if we can do that, that would be that would.
+
+09:13:53 --> 09:13:55
+Stephen Gormley: Yes.
+
+09:13:55 --> 09:14:03
+Stephen Gormley: And then there is a longer term… if we just natively stored this, we could save ourselves some calls and latency and all of this type of stuff.
+
+09:14:04 --> 09:14:13
+Elliot Massen: Yeah. Yeah, I think it hinges on, yeah, is there any way that we can resolve them? If so, then unlocks a lot of stuff. And then if not, then…
+
+09:14:13 --> 09:14:14
+Stephen Gormley: the…
+
+09:14:13 --> 09:14:16
+Elliot Massen: Yeah, we're doing something a bit different.
+
+09:14:16 --> 09:14:18
+Zachary Yankiver: Yeah.
+
+09:14:18 --> 09:14:20
+Stephen Gormley: Okay.
+
+09:14:23 --> 09:14:27
+Stephen Gormley: Yeah. I don't know. From your initial scan of that, I'm not sure.
+
+09:14:27 --> 09:14:31
+Stephen Gormley: We can resolve the value, can we?
+
+09:14:33 --> 09:14:49
+Elliot Massen: Well, yeah, I mean, this comes back to a lot of my questions about it. It's like, it could be dynamic, it could be conditional on things outside. So if there is a resolver, I'd be very interested in how it works, but it would be very useful. It's just, yeah, I'm seeing…
+
+09:14:45 --> 09:14:46
+Stephen Gormley: Hmm.
+
+09:14:50 --> 09:14:52
+Elliot Massen: Stuff on this doc.
+
+09:14:52 --> 09:14:55
+Elliot Massen: Ma'am, I'm making the case that we should not.
+
+09:14:55 --> 09:15:10
+Elliot Massen: have access to that, if that makes sense, because it needs to be agnostic to be, like, cross-channel and stuff like that. So, I don't know, maybe there's… yeah, there's stuff here to dig into, I suppose. Maybe if I go through these docs, follow up with a few of these people and try and…
+
+09:15:10 --> 09:15:12
+Elliot Massen: Get to the bottom of where this landed.
+
+09:15:12 --> 09:15:22
+Zachary Yankiver: Yeah, so there's also two RFCs. There's the design token API, and then there's the same for the M2 model alignment update, maybe that.
+
+09:15:22 --> 09:15:27
+Zachary Yankiver: And then it also has some link. There's the rapid.
+
+09:15:27 --> 09:15:39
+Zachary Yankiver: Um, that is linked in there as well. So everything… I'm gonna drop this doc in the chat. That has, like, all the source document linked into it and the top of it as well.
+
+09:15:39 --> 09:15:40
+Stephen Gormley: Hmm.
+
+09:15:40 --> 09:15:42
+Elliot Massen: Perfect. Okay.
+
+09:15:45 --> 09:15:49
+Stephen Gormley: Yeah, I don't know. I don't know if we do resolve the…
+
+09:15:46 --> 09:15:47
+Zachary Yankiver: So…
+
+09:15:50 --> 09:15:59
+Stephen Gormley: On the APIs that you guys have. It kind of calls out here since design tokens are opaque identifiers.
+
+09:15:53 --> 09:15:55
+Zachary Yankiver: Okay.
+
+09:16:00 --> 09:16:09
+Stephen Gormley: Uh, ba-ba-bam. Without resolving or hydrating token values, customers resolve these identifiers to actual design values in their own code base.
+
+09:16:09 --> 09:16:17
+Zachary Yankiver: Yeah, so they're just staying behind the scene, but I feel like we have to resolve them in some way on the, like…
+
+09:16:09 --> 09:16:11
+Stephen Gormley: Okay.
+
+09:16:17 --> 09:16:24
+Zachary Yankiver: experience assembly page to be able to see what they are.
+
+09:16:22 --> 09:16:23
+Stephen Gormley: That's what.
+
+09:16:23 --> 09:16:28
+Stephen Gormley: That's what we that's what we had a chat with the core team on. They.
+
+09:16:28 --> 09:16:41
+Stephen Gormley: If the customer is live preview configured, they can, but they resolve them in their own applications. We've no way of knowing what the other one would be without actually creating an experience that.
+
+09:16:41 --> 09:16:49
+Stephen Gormley: You know, is rendered by their application for live preview, or is rendered by their code somewhere else, so yeah.
+
+09:16:50 --> 09:16:51
+Stephen Gormley: Ugh.
+
+09:16:51 --> 09:16:52
+Stephen Gormley: Okay.
+
+09:16:52 --> 09:17:02
+Zachary Yankiver: Wish I had better news for you then. Um… Okay, then… then, yeah, let's just, like, define what the gap is, and then…
+
+09:17:02 --> 09:17:13
+Stephen Gormley: And so, just for my understanding, then, something you can maybe ask the team, or if you know, it'd be great, like, when we do, like you said, when we do the initial import, right, so the customer does.
+
+09:17:02 --> 09:17:03
+Zachary Yankiver: We can…
+
+09:17:14 --> 09:17:19
+Stephen Gormley: an import. In order to do that import, do you guys…
+
+09:17:19 --> 09:17:32
+Stephen Gormley: look at… like, get stuff from their codebase? Like, do we… okay, so at some point in time, we would be able to… even if it's only on initial import, we're able to know.
+
+09:17:32 --> 09:17:35
+Stephen Gormley: This value is this identifier.
+
+09:17:35 --> 09:17:36
+Zachary Yankiver: Yeah.
+
+09:17:35 --> 09:17:39
+Stephen Gormley: At the moment, we don't… we… at the moment, we don't store it.
+
+09:17:39 --> 09:17:44
+Stephen Gormley: Right? But the reason you guys didn't store it is because we don't wanna have to, kind of.
+
+09:17:44 --> 09:17:46
+Stephen Gormley: proactively…
+
+09:17:46 --> 09:17:52
+Stephen Gormley: get the user to manage it. There was no, like, legal considerations, it wasn't like…
+
+09:17:51 --> 09:18:03
+Zachary Yankiver: No, and I think just architecturally, you'd have to talk to Tyler Collins a little bit more on the decision made there. But I know there was a lot of debate around it.
+
+09:18:03 --> 09:18:09
+Zachary Yankiver: so I I can't really speak to that. But we do like current M. 2 scope.
+
+09:18:06 --> 09:18:07
+Stephen Gormley: Oh.
+
+09:18:09 --> 09:18:17
+Zachary Yankiver: What we like. So let me take a step back in the existing design system import right now.
+
+09:18:17 --> 09:18:32
+Zachary Yankiver: we are importing design tokens and components separately, and then we have to, like, force the user to go into Exo to realize those values and assign them to components. So, big pain point. Next step is…
+
+09:18:28 --> 09:18:30
+Stephen Gormley: Mm-hmm.
+
+09:18:32 --> 09:18:34
+Zachary Yankiver: looking at their.
+
+09:18:34 --> 09:18:48
+Zachary Yankiver: front-end code and being able to, like, auto-assign those values to those components so that it comes in via the import. Maybe the next step after that could be, now that we.
+
+09:18:48 --> 09:18:53
+Zachary Yankiver: are knowing which tokens belong to which components. Now, how do we, like.
+
+09:18:53 --> 09:19:05
+Zachary Yankiver: have those value… have, like, not just the, like, opaque identifier value, but the actual value somewhere within the API or something like that that the agent can leverage.
+
+09:19:04 --> 09:19:10
+Stephen Gormley: And your M2 scope, you're in the… you're doing that at the minute, and it is due to be wrapped up.
+
+09:19:12 --> 09:19:14
+Stephen Gormley: When, or…
+
+09:19:12 --> 09:19:14
+Zachary Yankiver: Um…
+
+09:19:15 --> 09:19:20
+Zachary Yankiver: What is the end of October?
+
+09:19:18 --> 09:19:26
+Stephen Gormley: Oh, sorry. Yeah, sorry. So it has to be in place for It's EXOM2. Sorry, sorry. Yeah, yeah, yeah, yeah.
+
+09:19:25 --> 09:19:29
+Zachary Yankiver: Yeah, so that piece, I don't think, will be for beta.
+
+09:19:29 --> 09:19:44
+Zachary Yankiver: for Beta, we're focusing on our GitHub integration, because right now they're just, like, linking to the source code locally, um, so we don't have, like, the actual integration with GitHub to, like, be able to.
+
+09:19:44 --> 09:19:48
+Zachary Yankiver: Get the source code, and then also…
+
+09:19:48 --> 09:19:53
+Zachary Yankiver: create a JSON version of their design system.
+
+09:19:53 --> 09:19:59
+Zachary Yankiver: that we could leverage in Exo, um, we would do that via the GitHub integration that we're working on.
+
+09:19:59 --> 09:20:02
+Stephen Gormley: Okay, cool. Um…
+
+09:20:03 --> 09:20:08
+Stephen Gormley: Alright. Now that's good info, dude. I think we can take that way. We might follow-up with.
+
+09:20:08 --> 09:20:12
+Stephen Gormley: With you, I guess, like, cause if… if we can, like…
+
+09:20:12 --> 09:20:24
+Stephen Gormley: look for… Tyler Collins in Berlin next week, so I might actually chat to him a bit when he's there as well. If we can look for opportunities to, like, expand what you guys are doing in a very minimal way, like, not to add, like, loads of burden or whatever, it would definitely…
+
+09:20:24 --> 09:20:29
+Stephen Gormley: make this stuff easier for us, because I think right now, Elliot, we're in a…
+
+09:20:29 --> 09:20:34
+Stephen Gormley: Very… in a, like, non-trivial position to do this, essentially.
+
+09:20:34 --> 09:20:42
+Zachary Yankiver: I mean, what is the, like, where does this sit on your, like, priority and, like, how critical this is for what you're, what you're planning?
+
+09:20:42 --> 09:20:56
+Stephen Gormley: Yeah, it's, like, central to, like, if they're, like, you're kind of seeing the flow I described there, right? Like, if we have an agent that we say creates experiences, but it hasn't got a clue about design properties, then it kind of is, like…
+
+09:20:56 --> 09:20:59
+Stephen Gormley: You know, how good is it, you know?
+
+09:21:00 --> 09:21:05
+Stephen Gormley: Yeah, like, it's hard to know, because ultimately, like, no one is using EXO, and we don't have, like, lots of…
+
+09:21:05 --> 09:21:07
+Zachary Yankiver: Mm-hmm.
+
+09:21:05 --> 09:21:23
+Stephen Gormley: you know, qualitative information about, like, you know, it's complicated to set design properties. We want to set them, like, and… you know, I want to be able to iterate through them, you know, side by side, so as I can see them, and blah blah blah. We don't… we don't actually know how people want to use this thing a lot yet, but I think it's a fairly, um…
+
+09:21:24 --> 09:21:32
+Stephen Gormley: I think it's a fairly solid assumption to say that if the agent can't do anything with design properties, it'll feel incomplete. So yeah, it's pretty…
+
+09:21:32 --> 09:21:34
+Stephen Gormley: Pretty cool.
+
+09:21:32 --> 09:21:34
+Zachary Yankiver: Okay.
+
+09:21:35 --> 09:21:38
+Zachary Yankiver: Alright, I'm sure…
+
+09:21:38 --> 09:21:40
+Zachary Yankiver: I'm sure.
+
+09:21:40 --> 09:22:00
+Zachary Yankiver: we can come up with something that meets you maybe even halfway, or whatever it might be. Um… I just don't know, from a capacity standpoint, how we're gonna handle it, but we'll figure that out. Let's… let's figure out what the gaps are. Let's come up with some, like, high-level solutions after that, and then we could kind of take it from there. Um…
+
+09:22:00 --> 09:22:04
+Zachary Yankiver: Is this something you're trying to deliver for M2 or for Beta?
+
+09:22:05 --> 09:22:06
+Stephen Gormley: And…
+
+09:22:06 --> 09:22:08
+Stephen Gormley: I am too, yeah.
+
+09:22:07 --> 09:22:12
+Zachary Yankiver: Okay. So that, I think, gives us a little bit more time.
+
+09:22:11 --> 09:22:21
+Stephen Gormley: Yeah, yeah, we'll have a chat with Tyler Collins next week and I said we maybe can reach out to you guys then as a follow-on. We're in the following week, so…
+
+09:22:18 --> 09:22:20
+Zachary Yankiver: Yeah, also…
+
+09:22:20 --> 09:22:31
+Zachary Yankiver: Are you… are you just gonna be in Berlin for that week of the… of the summit? Okay, because I was gonna say, if you've got anyone.
+
+09:22:31 --> 09:22:34
+Zachary Yankiver: in Berlin. Is Moe in Berlin?
+
+09:22:35 --> 09:22:42
+Zachary Yankiver: Alright, I'm just wondering, because we have… Michael's going to be in Berlin the week before, or…
+
+09:22:35 --> 09:22:37
+Stephen Gormley: Yep.
+
+09:22:43 --> 09:22:44
+Zachary Yankiver: 2 weeks before.
+
+09:22:44 --> 09:22:58
+Zachary Yankiver: for, like, starting next week? I don't remember exactly the dates, but he's doing a guest sprint in Berlin as well, um, to collaborate with the upgrade team, so he can also be a good resource here, and he's very familiar with the.
+
+09:22:58 --> 09:23:09
+Zachary Yankiver: Design Token API, he's our opportunity lead for the design system import, so if we want to leverage him being there, at least he'll be on your time zone, so there'll be some good overlap.
+
+09:23:09 --> 09:23:10
+Stephen Gormley: Yeah, yeah, but.
+
+09:23:09 --> 09:23:14
+Zachary Yankiver: I could look at the calendar for when he's actually on the guest sprint.
+
+09:23:14 --> 09:23:18
+Stephen Gormley: Yeah. Yeah, no, that makes sense to reach out. That's Michael Pinero, is it?
+
+09:23:18 --> 09:23:19
+Zachary Yankiver: Yep.
+
+09:23:19 --> 09:23:24
+Stephen Gormley: Okay, cool. Yeah, I can reach out. I'll reach out to him and Tyler next week and with Elliot.
+
+09:23:22 --> 09:23:26
+Zachary Yankiver: Yeah, so he'll be there.
+
+09:23:26 --> 09:23:29
+Zachary Yankiver: The week of the 27th.
+
+09:23:30 --> 09:23:31
+Zachary Yankiver: I believe.
+
+09:23:33 --> 09:23:40
+Zachary Yankiver: And then maybe overlapping with the summit that week, too. I'm not sure. I think it's just the week before.
+
+09:23:43 --> 09:23:46
+Zachary Yankiver: So it's not a guest sprint, it's a guest half sprint.
+
+09:23:48 --> 09:23:49
+Stephen Gormley: Mm-hmm.
+
+09:23:49 --> 09:23:51
+Stephen Gormley: Cool.
+
+09:23:52 --> 09:24:03
+Zachary Yankiver: Alright, yeah, reach out if you've got anything else, um, and yeah, if you want, like, somebody to help you dig into current state, definitely Tyler Washington is your guy.
+
+09:24:04 --> 09:24:07
+Stephen Gormley: Yeah, I appreciate it. Thank you both.
+
+09:24:07 --> 09:24:09
+Stephen Gormley: And.
+
+09:24:09 --> 09:24:16
+Stephen Gormley: Yeah, cool beans. Back to… back to the drawing board. I got my hopes up there for a minute. And then they were dashed.
+
+09:24:14 --> 09:24:16
+Zachary Yankiver: I'm sorry.
+
+09:24:16 --> 09:24:19
+Stephen Gormley: Violently dashed against the rocks of…
+
+09:24:16 --> 09:24:17
+Zachary Yankiver: Thank you.
+
+09:24:20 --> 09:24:26
+Stephen Gormley: Uh, reality. Um, but yeah, thank you. Enjoy your weekend, folks. I shall, uh.
+
+09:24:25 --> 09:24:27
+Zachary Yankiver: You too.
+
+09:24:27 --> 09:24:28
+Zachary Yankiver: Have a good one.
