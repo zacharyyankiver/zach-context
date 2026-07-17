@@ -7,6 +7,7 @@ Tracking Contentful's Assets / DAM strategy — BRD/PRD work, DAM positioning de
 ## Key Sources
 
 - [Assets BRD Alignment — June 26 2026](summaries/meetings/2026-06-26-assets-brd-alignment.md) — BRD status, DAM positioning debate, Bynder integration, video punt decision, and cross-BRD collaboration asks.
+- [Bynder / Contentful - Use Cases + Integration Roadmap — July 17 2026](../marketplace-integrations/summaries/meetings/2026-07-17-bynder-use-cases-integration-roadmap.md) — Bynder integration/permissions friction, Gen AI image-modification and federated search asks, Adobe GenStudio native-app precedent relevant to Bynder integration strategy.
 
 ## Decisions
 

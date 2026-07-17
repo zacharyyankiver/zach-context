@@ -1,0 +1,259 @@
+Bynder / Contentful - Use Cases + Integration Roadmap
+Call date: 2026-07-17, 9:30am
+
+Attendees:
+- Meghan Dussault (Bynder)
+- Toni Aquino (Bynder) — Group Product Manager, Integrations & Content Distribution / CX Omnichannel
+- Karl Vassallo (Bynder) — Head of Strategy
+- Adam Weinstein (Contentful) — Lead Product Partnerships
+- Zachary Yankiver (Contentful) — Product Manager, Applied AI Solutions / Marketplace
+
+---
+
+Meghan Dussault - 0:07 - Wow. Something must be going on. But yeah, Erin can probably attest. Today actually is beautiful, but Tuesday and Wednesday, it was crazy. Yeah, Wednesday was ridiculous. I've never seen anything like it out here personally, this far east.
+
+Meghan Dussault - 0:24 - I hope you didn't have to commute or anything that day, Megan. No, I did. I had a partner lunch in Cambridge and then I saw after, I didn't think too much of it. And then I saw on the news. That night, They said being outside for half an hour was something like the equivalent of smoking 10 cigarettes because of how many particles were in the air. Yeah. Wow.
+
+Adam Weinstein - 0:43 - What was the AQI? Do you know? Or? Do you remember? I?
+
+Meghan Dussault - 0:46 - Don't know exactly.
+
+Adam Weinstein - 0:47 - It was like, 158. I looked at one point. Okay. That's getting up there. It feels high on the cigarette scale, but I don't actually remember what maps to what. The one that's crazy to me.
+
+Adam Weinstein - 1:01 - Is I'll see if I can pull up a link of this. And SF kind of like, it was, let's see, what day was this? September, 9th, 2020. There was the wildfire up North in Napa. And I just sent a link and that's in the middle of the day. And like looking out at the Bay bridge and it just feels like you're on like Tatooine. So like the sun was up, but like, it was the sun hitting the smoke in the air that like, caused this. Like orange blow. And it was creepy. It.
+
+Meghan Dussault - 1:39 - Literally did. It looks like something out of the end of a world, the world movie.
+
+Adam Weinstein - 1:42 - Here. Yeah. That's the Bay bridge, right? Like just sitting like, I think it's like 10 AM or something in that shot. So who knew? But yeah, hopefully, wildfires go go away you've had them in Colorado, still 2 to that, right?
+
+Zachary Yankiver - 1:59 - That's just like a standard summer day for us here.
+
+Adam Weinstein - 2:03 - Every summer.
+
+Zachary Yankiver - 2:05 - Multiple days are like, yeah, their quality is top 3. Worst in the world. Really? I'm surprised. It's just the forest fires, all that. Just like fires up to Denver.
+
+Meghan Dussault - 2:18 - Awesome. I think we have everyone here on both sides. So Contentful team, it's great to see you all again. And catch up. I have 2 folks on the binder side, who I'm very excited to either introduce you to or maybe reintroduce if there's been some sort of past connection. So. Maybe if we want to go ahead and do a quick round of intros. And then in terms of content, we of course want to keep this conversational. Would love any updates on your side. But we had a pretty cool use case around our joint work with Contentful at FIFA. That we're super excited to share with you all. And then also, I think we're hoping to touch on some of the work we're doing with Salesforce, because that will, of course, be relevant to you all. Soon. And we would love to see if there's anything either in the interim or just that we can get excited about from a future planning standpoint. So that was on our agenda.
+
+Meghan Dussault - 3:07 - Today. Anything else specific from the Contentful side you were hoping to cover or get out of today's call?
+
+Adam Weinstein - 3:12 - No, I was hoping we'd have some stuff ready to share around this new product launch in. November. I checked this morning and earlier this week, we don't have the content yet. Quite locked in a place to share externally. And I think it's like, while we feel comfortable completely sharing where we are now, I don't want to like, prematurely share the way something's set up and then have it shift beneath our feed. So I think it's still a couple of weeks out, hopefully less, but I thought it would be July 1st. But yeah, that's something we should come back to. Is this thing we're internally calling experience, orchestration or XO. Is worth talking through once. We get there, but probably not for today. Okay.
+
+Meghan Dussault - 3:49 - Awesome. Yeah, we can certainly schedule that as a follow up. And if it's something's, come up in conversation that you think might be relevant, even if it's not totally set in stone, we're always interested to hear what you all are working on. And we certainly won't have have any expectations around things, not shifting a little bit, but might still be interesting for the sake of conversation. So Tony, do you want to introduce yourself and then I'll hand it to Carl? And then we can have the Contentful team go through their intros?
+
+Toni Aquino - 4:14 - Yeah, sure. Thing. So nice to meet everyone. If I haven't met before and we may have over the years. We've worked together. But my name is Tony Aquino. I'm one of the group product managers here at Binder. I work over the integration side as well as content distribution with CX Omni channel. So a lot of overlap with what we do, obviously, with Contentful and Salesforce. So I've been tapping. Megan to get an introduction together. So I appreciate the time today, too.
+
+Karl Vassallo - 4:38 - Hi, everyone. Nice to meet you. All. I'm Carl Vassello, head of the strategy. I focus on our customers at Jason, Tech and positioning of the DOM within those integration landscapes.
+
+Adam Weinstein - 4:50 - Awesome. Zach, do you want to go? I'll go.
+
+Zachary Yankiver - 4:55 - Yeah, sure. Just had to find my mouse to unmute myself. Zach Ankiver. I'm a product manager for our Applied AI Solutions team, team as well as our marketplace and building out integrations and extensibility features via our applications.
+
+Adam Weinstein - 5:16 - Adam, lead product partnerships and to some extent, I guess you call it. BD, maybe more classical terms, but joined Contentful in December as part of a small acquisition. And I've really tried to think through in partnership with Zach, how we tell a better integration story and... Extend the marketplace. And we'll certainly change and evolve in a Salesforce world. But nonetheless, today's sort of business as usual.
+
+Meghan Dussault - 5:40 - Certainly. And I guess. One last thing that I'd love to flag is you all are going to be sponsoring our flagship customer event, Binder Connect, over in Amsterdam. I don't know if that's gotten on anyone on this call's radar yet, but it is September 9th and 10th, and you have a gold sponsorship. So that will involve the speaking opportunity and something that Shannon Shannon Kelly has asked of me. And part of the reason that I brought my note taker is we really do want to make sure that we are aligning the messaging to kind of like that future state and what the next stage of our partnership will look like. So hoping that as we talk through some different things on the call today, we might be able to bring some nuggets back from a marketing perspective in terms of how we can best tell the binder and Contemplable Story, not only as how it stands today, but some of the exciting be able to do together down the road.
+
+Adam Weinstein - 6:27 - Yeah. And that timing is kind of fortuitous. Technically, I mean not set in. Stone, nothing I would share externally, but like, technically the close is targeted for the first week of September. We're waiting on regulators. No can't predict that one. Right. But at the same time, if that does come to fruition at that date, then like, we should be more free to share and talk about future state. I don't know that we'll have strategy locked in, but we'll at least be able to talk about Salesforce as opposed to a Contentful in some small way, which could be interesting. So fingers crossed if that all goes according to plan. But that's an interesting timing.
+
+Meghan Dussault - 7:04 - Yeah, great. In terms of a jumping point, Tony, did you want to start by running through the use case for FIFA? Or did we want to jump into some of the work that we're working on in terms of Data360 with Salesforce and see if Contentful might have any feedback feedback? Around how that could either influence or supplement what we're doing from a roadmap perspective with them.
+
+Toni Aquino - 7:26 - Yeah, I mean, maybe we can start there because I think with the FIFA one, it's a bit of a showcase. This one's a little bit more, I'm not even sure where this fits, but I'm sure at some point it will kind of conversation. So we start there. So obviously we're aware of the news and obviously the acquisition has taken place and it could change and probably has changed the direction that Contentful is going in. And then previously, I think what kicked up this conversation, we had a pending project of a new, I think, content field that we were looking to integrate with. And then this snowballed into a better opportunity of how do we work better in the future. So. Just to give you some context, over the last probably year, year and a half, we've been working with Salesforce to integrate content into their platform in 2 different ways. More of the traditional manner where it's an asset picker scenario, you copy assets over, over. And, And it was something they released at Dreamforce last year called DAM Connect, where you can have external content providers. Essentially serve directly into the ecosystem. Now, funnily. Enough, we spent probably more time working on that integration. And by the time we got to Dreamforce, they switched all the way over to Data360. And I think what you guys are.
+
+Toni Aquino - 8:35 - Probably connecting to the Headless360 approach as well. Fortunately for us, we had already started that
+
+Toni Aquino - 8:40 - That. Sort of structured data approach where we're copying all of the information into Binder. And in that case, using a different method where we were leveraging our reference URLs or CX Omni channel as the asset reference inside of Salesforce. And. So our customers have sort of 2 ways, the very visual way to pull in content into a page or anything downstream. And then more of this programmatic way where we look at the taxonomy and be able to make decisions around what content is being displayed. Described. The latter portion, I feel, is maybe the direction we will end up kind of meeting in some form down the road, considering just all the work around Agentic and maybe, Adam, a little bit of what you started to allude to as maybe being available. But I'll pause.
+
+Toni Aquino - 9:26 - There. Just sort of, one, if I don't, I'll probably go into a million other use cases and talk through it, and others just want to make sure, is this resonate? Is there anything any I can clarify too or thoughts on?
+
+Adam Weinstein - 9:38 - Yeah. Such a top, it's a topic I want to talk about forever. And it's a topic I feel like I. Can't not because of, well, there's probably a legal aspect, but there's also just the, we actually haven't as companies really come together on this because of that legal aspect. Right. So like, there's this really, I don't know, unfortunate limbo phase, right? Where acquisitions announced hasn't closed. Closed, hasn't gotten regulatory approval, but like, technically we're still 2 separate.
+
+Adam Weinstein - 10:05 - Companies. We can do planning, but planning hasn't really gotten to the depth of product that I feel like we would have expected it to. A lot of other things have gotten slightly more it's the word discovered so more go to market sales. Process, that kind of thing. But you're spot on. That. I think that like, but if I take my conceptual hat off and I look at what we do and what they do, So, marketing cloud and kind of that headless data cloud, both will have hooks into what it is that we are, how that shapes up, what the timeline looks like, how often, how long we're sort of independent, but a subsidiary to some extent, right? I don't think we have any real concept for at this point. I think. That's something that we can't really talk about.
+
+Adam Weinstein - 10:47 - Until post close. I imagine if I'm them and again just taking my consentful hat off here and not speaking on behalf of the company, like getting a marketing cloud story up and running. ASAP is going to be Crucial. How much of that is supported through kind of headless or data cloud out of the gate? I don't know can you have APIs, agents, things that make it easy to connect the products, but that maybe don't route through that. 360 layer? I don't know. Like that's sort of the, I don't know, devil in the details, I feel like, but
+
+Toni Aquino - 11:22 - Also, the question we continue to ask. So I completely, I understand where we are in timing, what can be probably discussed, what it even can be planned on, which can all be up in the air and they could decide tomorrow pivot a little bit and everything kind of goes in that direction. But we've had the same questions. Is there going to be a world in which we also bypass that data layer and just bring in our agentic solution and connect at the top, which is also probably not that far off in the future of being asked. It's just which direction, both directions, all of the above. So I get it.
+
+Adam Weinstein - 11:57 - It's, I mean, having, having been an outsider to Salesforce and I was at ExactTarget many, many years ago and we were partners before they, I left before they were acquired, but
+
+Adam Weinstein - 12:08 - I feel like the game in a Salesforce partner ecosystem or app, exchange, agent, exchange, whatever they call it. These days is like, you do what you need to to support your business first. And. Then when Salesforce decides they pick a direction, then you switch. Like the weight on their sort of final strategy. Heck, sometimes it'll get announced that Dreamforce never even come to fruition, right? So like there's, I think what you guys are doing. Coming to the front door. Makes the most sense for now if I'm you. I'm not speaking on behalf of Salesforce, Markentown, or anything, just like me thinking out loud, right? But I also think that at a certain point, they'll figure it out because they're also working on marketing cloud and next, which is its own can of
+
+Toni Aquino - 12:48 - Worms probably is also very familiar with it was the same. It's the same with us, right? We started with the data piece and they said well, can we apply it in marketing cloud next which gave us the sales force marketing cloud previously. Exact target migration path. So yes, I think we've read the same novel or subscribe to the same feed of information.
+
+Adam Weinstein - 13:09 - Yeah, yeah. It's just logic love. And reason, right? It's like, well, it makes the most.
+
+Adam Weinstein - 13:16 - But you know, there's, there's, I will say this, that like I don't think I would be saying this out of turn.
+
+Adam Weinstein - 13:25 - The dam story is going to become even more relevant, I think their
+
+Adam Weinstein - 13:30 - Reliance on us and our partner ecosystem for dam capabilities I think is going to become even more more important to like, multi channel asset management. I think video is going to become a pretty substantial area of opportunity.
+
+Adam Weinstein - 13:49 - And then even some of like, the niche stuff, we had a couple of conversations already about 3D, which I feel like was talked is always talked about in opportunities, but rarely used. I mean, there's some, but like not, not, I don't know, 1%, maybe something like that, maybe less. So yeah, like those types of things, I feel like a Salesforce will probably push us more on because they've just got such a large enterprise customer base.
+
+Toni Aquino - 14:14 - Then maybe the right way to look at it, what we can do now.
+
+Toni Aquino - 14:17 - Is there anything that we can do from the joint partnership with Binder and Contentful? To know that is in back of mind as a potential direction, but we obviously have a very longstanding partnership and a lot of success in then the joint joy customer base. I think there's a lot of stuff that we're doing on sort of the asset variation, best way to say it, creation piece. Like you said, what we're doing with image on the fly, what you're doing with video as well, and then how that essentially fits into the headless. Space. I know in the past, we kind of went the route of this single select asset picker, which was our traditional way of implementing an integration on the CMS side. And we saw that caused not the best use experience, of course, and we've made some adjustments since then. Maybe. That's what would help us understand with what we're looking at and what we're developing, how can we continuously improve the experience? So just small things, not to go into the nitty
+
+Toni Aquino - 15:13 - Gritty details, right? But we can do asset selection based on taxonomy. So something called predictable URLs, which gives you the ability to sort of set the URL in advance. I don't think that is something something that we promote or push on the contentful side because it's not the traditional way that we think about mapping assets over. And. So those types of ways that we can maybe improve, right? Or if we look vertical, specific, we're doing a lot with our Gen AI and transformation agent. And how it connects down to delivery. Where is the right time and place in the workflow inside the CMS to initiate some of that? And those are the types of things that we're really not good at guessing. Without some collaboration, too.
+
+Adam Weinstein - 15:56 - Yeah. One other area that might be interesting to talk about. So we're doing another, I would say, pass at trying to improve the integration surface, if you will. So APIs, things like that. And this is AssetsBirdies Act.
+
+Adam Weinstein - 16:12 - And search and just sort of discovery. And like, if you imagine you're a marketer or sort of that marketing athlete going to create a new piece of content, how you search and find kind of a cross Contentful and Binder. Unfortunately, we're always going to have people that will upload 3 random assets to Contentful and then 97% or 3% rather, 97% to Binder. And. So how do you make that search easy? And maybe it's the opposite direction. Maybe we actually if you configure a dam, we somehow like, block off media, but like, I don't know that we want to do that. Not because it's not good hygiene just because like, I don't know, someone will probably bark. It's like, oh, I don't want these that. Yeah, there's one logo.
+
+Adam Weinstein - 17:01 - We don't need it minor. We're just going to keep it where else but anyhow yeah, curious. If any other folks have brought up, like just search as a broad semantics search AI tagging, getting some of that into contentful to make it easy to kind of discover across both that kind of thing.
+
+Toni Aquino - 17:23 - Think give an answer where it's probably a little of all of that, but not all in the same sort of research project, right? And if we look at the improvements in and around search, we've made a lot in the area of AI search in order to and then bringing that down into compact views So bringing that forward, does that solve the federated Federation? Search with the contentful assets? Not in that case, right? That will keep it separately. We also look at a lot of the enrichment capabilities we see on the front. And so assets that are coming into the binder have that layer of AI tagging and additional enrichment tools from an agentic perspective, just to make sure that we're building in the right rules for downstream delivery.
+
+Toni Aquino - 18:02 - I think in other areas, I agree. It would be difficult to say, don't use one part of the this product and opt for the other, unless it was a well integrated experience. And so what I mean by that, if I were to upload to Contentful or through Contentful straight into Binder, does that solve the idea that you still have it doesn't solve that they have a third solution, for example. But what's interesting about talking about it, this way is how do we combine all the things that are happening for that joint solution? Yep.
+
+Adam Weinstein - 18:31 - Yep. And I mean, I've almost thought about can we... I don't know, can part of the integration be basically exposing a search endpoint that would allow for like a federated search? I think that's complicated from which direction things go. Now. It's basically an iframe. So. It's easy. To deploy or think about how does that backend communicate with that iframe. But if it were being initiated from within Contentful, basically it did seem native, neat. But then it would rely on, okay, something from our system calling, and then you have to figure out authentication, authorization, all that kind of fun stuff. But.
+
+Karl Vassallo - 19:12 - Adam, that's the case, right? And then I think it would be more of a rebuild where it's a Contentful app. We had one actually happen very recently on Adobe Experience. Manager sites. The latest one. They have, I forgot what they call it's part of their cx content, which is Adobe experience sites, but it's the latest and greatest it has a very weird name, but actually one of our partners managed to build our ucv inside Adobe as an app and leverage every possible endpoint and functionality of search within it where you don't know that it's the ucv anymore because it is not they read rebuilt an inbuilt app.
+
+Adam Weinstein - 19:59 - It feels native,
+
+Karl Vassallo - 19:59 - Basically. It looks like Adobe. No one knows that it's Binder. We just know that it's Binder because they told us because no one would actually know. Then, of course, the methodology is still the same where you return references to assets within their side of things. I think it's possible, right? The fact that. It got done in Adobe, it didn't get done in their old tools. That I forgot what it is called.
+
+Adam Weinstein - 20:26 - I'd be curious what, I mean. I will show it to you. What that kind of feels like.
+
+Karl Vassallo - 20:32 - I will show it to you because I have a screenshot.
+
+Adam Weinstein - 20:36 - And I'm also curious, like within the existing iframe, are there, is there metadata, I guess maybe is the phrase, that is not visible in the integration, but that might be visible in the binder UI? Filtering taxonomies, I don't know, any sort of metadata that we could look to add that might be causing pain.
+
+Karl Vassallo - 20:58 - This is why these guys did this, where they said, well, I. Don't want to see all these things in the UCB. I want to customize things. So. Why are you not allowing me to do that? It's Adobe CX enterprise. It's Adobe experience manager site, but you can see it's very new I've yeah. Seen a lot of Adobe.
+
+Adam Weinstein - 21:18 - Yeah, that doesn't look as bad as I'm used to. This is
+
+Karl Vassallo - 21:20 - Part of their whole thing of remodernizing, UI of Gen Studio and everything. This is Binder, but it's not. I mean, it is Binder in the background. They are leveraging metadata, our metadata. They decided which feeds they want to show themselves to close down on the ability to just search wherever on top of other permissions we have already, right? And then I level this and actually 2 of our integrations lately or with Adobe are like this where Adobe is also pushing vendors, sometimes to do this because studio, they also made us like, it can't look like anything else about Adobe.
+
+Karl Vassallo - 22:06 - They told us on their app listing and it looks, looks it's on GenStudio and looks exactly like this. This is what our developer had to build with their own design system.
+
+Adam Weinstein - 22:18 - Are the fields, like the channel status and usage, are those configurable or would you
+
+Karl Vassallo - 22:23 - Imagine like in a perfect world? These are binder metadata on the scale, right? So they are configurable in binder, but yes, they decided that these are the 3 metadata fields that people in the CMS need. They don't need any more, but they can, of course, add more. If they want suddenly. Now, it gets more. Maintained, needs more maintenance, right? Of course. But all customization needs maintenance.
+
+Adam Weinstein - 22:49 - Within the contentful integration, sort of back to the previous question, are there metadata fields that today are not visible? Or imagine?
+
+Karl Vassallo - 22:59 - Customers... No, everything that's visible. As long as they have the permissions to see them. Them. So. We operate on the exact level of what permissions does the user have that is logging in through Contentful to Binder. That's what they would get visible. Now, what you see sometimes is that content authors, right, may not need that much visibility. And then you enter into another thing as well. Should I be logging in as a user in Binder or should I be locking gainers as a content.
+
+Karl Vassallo - 23:32 - Author in the CMS and there's a group of content, author permissions that is much less granular than a person itself. That gets sometimes in the way of our content authoring process for CMSs. Got.
+
+Adam Weinstein - 23:51 - It. Yeah. I feel like there were fields that when I last saw binder product were not visible. Some of the AI tag tagging or, gosh, what else?
+
+Karl Vassallo - 24:04 - Tony, I'm not, doesn't everything show in our use of it? I think there's
+
+Toni Aquino - 24:10 - One that's like the advanced filter that I think is not showing, but that's more of the default stuff for DPI. I think all the custom fields do show, but depending on when you saw it last, it could have been prior to when we did 5.0 and AI search was available. Because that would have been probably, well, that was towards the end of last year when it made it to everywhere, but yeah, it could have been just the timing of when it's
+
+Adam Weinstein - 24:34 - Available. Okay. That makes sense. Yeah. Cause that, I mean, it was the AI piece that I think was, was felt missing. Slight gap between the 2 UIs. That makes sense. Okay. So what about, is there anything that, I know we started talking about FIFA, is there anything there that
+
+Adam Weinstein - 24:52 - Worth pushing on anything you feel like we can do to help anything that they're waiting on from us in terms of improvement or optimization or friction I guess you could say.
+
+Toni Aquino - 25:03 - Not that I'm aware of I haven't been as close to the particular deployment for it. I know was time to just in time to make everything for the world cup. So I'm assuming you guys were on on deck to make sure that everything was smooth sailing on our side, or on your side as well.
+
+Toni Aquino - 25:24 - But I think from what we've seen, it was a success. We haven't heard there's some hiccups along the way, not on both sides, but I think in how we were getting the images and, of course, processing. But all in all, I'm very pleased with the results. I don't know. Carl, you might have been closer. Megan, do you guys have anything to add on that one specifically?
+
+Karl Vassallo - 25:44 - No. Happy with that. That's good.
+
+Adam Weinstein - 25:50 - Yeah, I was trying to look at if there were any account, notes related to it, but nothing there that would be useful to me. Mostly just... I.
+
+Karl Vassallo - 25:58 - Mean, their account, their integration, right, for FIFA can be considered sometimes a bit basic because it's on media, photos, right, that people have to select at a point and do. So they don't have super data pipelines in this case because it's all news,
+
+Karl Vassallo - 26:20 - Today. So they will have a lot of publishers.
+
+Adam Weinstein - 26:25 - Makes sense. Yeah, no, I hadn't heard anything. There either. Just was curious if there was something that maybe was missed.
+
+Toni Aquino - 26:32 - Sometimes it's good when you don't hear anything. Because then probably it went as. Things are going well. There's never the fanfare when it's successful. It's usually the opposite. Wow. Mean, going.
+
+Karl Vassallo - 26:42 - Back to what you said in terms of not seeing metadata, well, it depends how you look at it, right? So you see our filtering methodology in this case, and you're seeing the metadata I have access to as I logged in as a user. But effectively, right, I can't go into an asset window. I can't get to that. You can't get to the detail. I can, but I need to go away. I need to go inside binder. Now I am ended up inside binder as an asset record and I move screen away. So what are you seeing now? Are you seeing the asset record or still the compact field?
+
+Adam Weinstein - 27:21 - No, no. We see the record in binder. Yeah. So.
+
+Karl Vassallo - 27:23 - You see now I have everything, but this is a binder. This is not binder in content. Full. I have moved. The window. I can only be here. And I'm not sure. There's it's not a contentful problem. In this case. I think it's
+
+Adam Weinstein - 27:38 - Now, I mean, it's
+
+Karl Vassallo - 27:39 - Our way of working where the ucv doesn't need to enlarge the view yet, yeah.
+
+Adam Weinstein - 27:44 - It's hard to think about, I mean, in an iframe or in a compact view how you'd fit all that. I mean, you could split it and you could have like a right rail detail view, but then you're only going to see 6 assets or something on the left. And that's pretty limiting. So I don't know that there's a
+
+Karl Vassallo - 28:00 - Right. Or wrong. Any tags. Tags, auto tags or non auto tags will actually show up. But they are on the search. Level. You can't see, okay, what metadata does this asset effectively have until I select it, and then you have to query the record inside the content for content entry.
+
+Adam Weinstein - 28:21 - Yeah. Out of curiosity, on video, is that same?
+
+Adam Weinstein - 28:27 - Transformations are available or if any any on video for the compact view.
+
+Toni Aquino - 28:33 - Yeah, we have the adaptive streaming available through the ucv this quarter. They're also bringing in the video derivatives. So you have sort of the both just the traditional public links and then obviously where we're looking from an adaptive perspective.
+
+Adam Weinstein - 28:46 - Okay. Okay. Cool. But that's this quarter then? Like
+
+Toni Aquino - 28:50 - As in yeah. Yeah. One thing that they're also looking at, which is going to to improve the view. So as you can see, that derivative list for most customers is getting pretty long as the more you configure. So. They'll break that down into the preset groups that you have in the dam. So bringing that. So just the experience itself will be cleaner. So there's a bunch, a couple of those paperclip type things or papercut type things that'll go in this quarter. They're also running a proof of concept, right? Now. And this is the one that we're not quite sure how it fits into the flow, but bringing in the Gen AI features. So. If you have an image that you want to modify specifically for the page that you're on, that you're able to invoke that there. But again, I don't know who once you get into the cms who has access to certain steps.
+
+Toni Aquino - 29:33 - So it'd be interesting if that's something that we would do prior to things getting to a certain page. Is it in a certain part of the content editor? What do we do if they're programmatically putting stuff in? So we'll have more as we get through the proof of concept this quarter will likely try to pilot it in what we have with CXUC, CX user community. So the presentation layer inside a binder, but it would be good to get your guys' input. Does that fit into the flow? Is it something that would be too permission gated to allow at that level? That, kind of feedback is super helpful for us.
+
+Adam Weinstein - 30:07 - Yeah. Zach, any thoughts on that one?
+
+Zachary Yankiver - 30:13 - Yeah. I mean, sounds like a really interesting capability and something I'm sure customers would be excited to leverage. It's just a matter of some decisions that are higher up than me, right? Now. And I just don't know what direction we want to go in there. Maybe you have more. Yeah.
+
+Adam Weinstein - 30:31 - No, I mean, one thing we could think about is just agentic workflow, broadly speaking. I feel like we've not done a great job messaging. This will change in the next couple of weeks around or how like what of contentful what is contentful AI wise? Like we talk about AI actions, which is kind of silly one shotting execute this prompt in an lm and then take the response and do something with it, right? but we are trying to be more open to external platforms, invoking contentful functionality and that could be everything from updating a piece of content all the way through assembling an entire experience or site.
+
+Adam Weinstein - 31:15 - And I wonder from an integration standpoint, can that play nice with Binder integration? I think it can as it stands, but I don't know if that would actually be through the app or actually through probably API calls direct into Binder. And that it's a fascinating topic. I think. Just to think about marketplace, marketplaces, integrations, and agentic. Workflow. Because a lot of apps or marketplaces are just iframes that aren't usually the most agent friendly.
+
+Toni Aquino - 31:49 - Yeah.
+
+Adam Weinstein - 31:51 - So, I don't know if you guys have thought about that at all. Just as I'm sure we're one of many places that that's probably a relevant story.
+
+Toni Aquino - 32:01 - Well, that's a what maybe I would suggest is I think there's a couple couple options. We're talking on our side where we're looking at the MCP approach and the integration space and kind of looking at V0 and what that looks like to evolve into the ecosystem. And. So we're also at a time where I don't know exactly. You've got the compact view way, which is a UI element. So our users are used to it. And. It's not like you said, an agent's going to do that. So maybe what we could do is maybe look at more of like a tech focused tech framework call where we can go into some of what the teams are building. I'm not the one that's going to be able to describe it in a way that's going to make anyone feel better or worse about it, right? Or just can talk about what the bigger picture looks like. But what we can maybe suggest is have our product manager for integrations who's working on all of our initiatives around API extensibility, the improvements around CompactView and sort of how we work in the ecosystem. It might make sense to also bring, I don't know, Carl, what you think, MK. He's one of our solution architects who worked on the GenStudio one that Carl had mentioned. So. He has a bit more experience on blending what is available in the current UCV and then what we can do sort of differently.
+
+Toni Aquino - 33:13 - If we want to approach it separately. Maybe that way. It'll give us the time to kind of let the couple of weeks roll out on getting some information together. It gives us a better space around what we're releasing, both for the quarter and in the future, and then maybe get some of the tech minds together to figure out how they can fit together where they do and then how we might be able to, to work together on it.
+
+Adam Weinstein - 33:36 - Yeah. So I just sent over a link to our documentation. So we actually have remote MCP server that's live. We, I don't think have announced it yet. I mean, it's this.
+
+Zachary Yankiver - 33:46 - Month.
+
+Adam Weinstein - 33:46 - Yeah. This month, it'll be, but like, it's already there. So you can go use it. We just I wouldn't say, prematurely launched. We really just want to let people organically find it.
+
+Toni Aquino - 33:57 - We're kind of in the same boat. It's technically out there. If you look, you can find it. We're selectively looking at some partners to see with the caveat that it's not going to be giving you the outputs that you expect, right? Now, but let's start with something. So that would be, thank you for sharing that. We can also Yeah. That would be interesting.
+
+Adam Weinstein - 34:17 - And I almost wonder, that's a good demo story too, right? A conference or a presentation or whatever it might be, like to be able to say, okay, I'm using, I don't know, Claude or something. And go take these actions across both MCP servers and then bring them together, right? Like kind of an interesting, sorry, Zach, I didn't want to cut you off. No,
+
+Zachary Yankiver - 34:36 - No, I'm just like from like a product strategy perspective and like, just the way we're thinking about enabling not just agents internally, but externally really aligns with what you're kind of talking about. Like. We understand customers are doing a lot of their like, content creation or even asset creation outside of Contentful. And. So like, we are thinking through like, what does that look like for a user journey? And what can we do to enable them to do that externally and then bring that into Contentful that can get surfaced on your like, whatever channel you're leveraging. So I think we're definitely able aligned. There. I just don't know.
+
+Zachary Yankiver - 35:17 - Yet what direction we're going to go in and what our standards are going to be around that.
+
+Toni Aquino - 35:23 - Totally get it. And things changed almost every other week, right? And we're just here for the ride in some of it. And so I think it's good that we're kind of thinking in the right way. And. So we can be prepared for whichever way it lands.
+
+Adam Weinstein - 35:37 - Yeah. And like we mentioned at the beginning of they call like the Salesforce. Salesforce unknown, right, to an extent should help this. But like I imagine okay, now, we're just going to have more channels. You'll have a Salesforce marketing cloud. Component. You'll have I don't know if like Pardot will be in there or not, but maybe it's sort of still in the marketing cloud realm, but separate. So yeah, there's lots of opportunity.
+
+Toni Aquino - 36:01 - Yeah, that question or asking about what that future looks like? May have been a tiny bit of a Hail Mary. I didn't think. You guys would be in a state to know exactly what the direction. We've been working with. Salesforce and started five, 6 years ago. So we've gone through marketing, cloud, commerce, cloud, this core platform data 360. We've also done this with them as well. So maybe it was even just, Hey, if you got anything, we could also, because
+
+Adam Weinstein - 36:28 - Sometimes it
+
+Toni Aquino - 36:30 - Also helps.
+
+Adam Weinstein - 36:31 - They're aware of nature of partnership in terms of you know, okay, what are the sort of core sets of partners that we have? It's Dan, partners, commerce, partners, marketing automation, which fits with part of the strategy behind the acquisition. And they've also got commerce cloud to your point and you know, and others, but yeah, so there's, those 3 tend to be the focus. Then there's, we have a kind of separate set around distribution, which is mostly just AWS, but, yeah that'll be front and center on the other side of close. And they're aware that it's important to us. Today. So that much is known. Just to simply a matter of, okay, now what? That will come out soon.
+
+Adam Weinstein - 37:16 - All right. Well, if there's not anything else, I know we have some things to go. Dig into. Maybe bringing Nico, Zach for our next call if we talk MCP would be interesting. Fellow Denver resident. Resident, but he's been building out on same team as Zach, but like, building out the MCP side of things. And I think we continue to look for good stories to tell there from a use case case study, kind of standpoint. So maybe even thinking about how we can improve the like, standard demo that we do for prospects, right. And using something like that, I feel like could be an interesting one as well.
+
+Toni Aquino - 37:48 - Mutual support on, and then we could probably position things a little different too. Well then Megan, do you think we could ask your help on getting this sort of coordinated? I can at least get the side those from our side on who I think would be good to attend where it will be our developer is in Amsterdam. So we'll have a little bit of the time zones to work with, but he's used to getting calls on me on the West coast so we can make something work.
+
+Adam Weinstein - 38:15 - We'll be in Berlin in 3 weeks. Is that right, Zach?
+
+Zachary Yankiver - 38:22 - Yes. Yes. Not that.
+
+Adam Weinstein - 38:23 - We want to take a lot of we have like a product off site once a year. So I guess it's a got it. But I don't know time zones might help in that front, wouldn't help you Tony. But
+
+Toni Aquino - 38:32 - It's actually funny. I think the week before so in 2 weeks, I'll be in our Barcelona office, so I will be on that side. So maybe if we land it, right, we will get in some sort of place, but understanding travel and where we are sort of preparing for everything. We'll try to look in the next few weeks to get something coordinated just so we can kind of think what does the next next person look like. And then if we, from a binder connect perspective, as you guys start to think about what you're looking to maybe present, if there's anything that we can do to support, right? So some of the stuff that we're talking about here with joint use cases, obviously, we'll have some sessions there as well, but if there's anything to help prepare what could look like or even support from a demo perspective, we're here to help too.
+
+Adam Weinstein - 39:12 - Okay. No, no. So ditto, ditto. And like, please don't hesitate to ask. If we know something, we'll share it. Right? Like I've been through these enough times that like there's no harm in asking about sort of strategy around Salesforce. But I think by the time, certainly we're on the other side of user conference, but hopefully, like the week before, we should be able to have a little bit more clarity on short term things.
+
+Toni Aquino - 39:33 - Awesome. I appreciate the time and going through it. And like I said, being candid. Also helps us kind of redirect where we need to. So it's best for the partnership. We stay that way.
+
+Adam Weinstein - 39:43 - Totally, totally. Yeah. Well, thank thank you. Thank you. And we'll follow up here in the next couple of weeks, but let us know if there's anything we do in the interim and happy to help if there's questions on MCP or making sure you guys have access to it, that kind of thing.
+
+Meghan Dussault - 39:52 - That's awesome. So I will work with Aaron on next steps and it does sound, Adam, do you think it maybe makes sense until you all have a little bit more information on your end to kind of try to schedule something? Yeah. For a term after that.
+
+Adam Weinstein - 40:03 - Yeah, there's some enablement material that's literally in flight. This is like Kim, Aaron, if you're curious, it's kind of working on this on CIA. That I thought would be ready for today, but should be ready in the next week. That's probably the gating factor for us having next next call, but we can check on that and make sure that we're thoroughly on the other side. But my sense is it'll be end of this month.
+
+Meghan Dussault - 40:26 - Sounds good.
+
+Adam Weinstein - 40:28 - Awesome. All right. Well, thank you all and have a good day take.
+
+Meghan Dussault - 40:32 - Care. Have a good weekend. Bye.
