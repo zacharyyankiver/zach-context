@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "next_id": 87,
+  "next_id": 90,
   "items": [
     {
       "id": "A0002",
@@ -105,9 +105,9 @@
       "category": "CDF (Career Development)",
       "priority": "medium",
       "source": "/Users/zachary.yankiver/personal-context/projects/applied-ai-solutions/summaries/meetings/2026-06-15-cdf-career-development.md",
-      "notes": "Capture personally shipped apps, app improvements, and later add usage or impact evidence.",
+      "notes": "Capture personally shipped apps, app improvements, and later add usage or impact evidence. 2026-07-20 update: still just an outline, no details filled in yet. Ben confirmed promotion cycles are frozen during the Salesforce acquisition (no exceptions); Ben would promote Zach today if it were solely his call but needs Alex/Karl buy-in. Zach to keep collecting evidence (incl. personal app-building/context-automation work) now and refresh the case once cycle timing is clearer.",
       "created_at": "2026-06-16",
-      "updated_at": "2026-06-16"
+      "updated_at": "2026-07-20"
     },
     {
       "id": "A0015",
@@ -1132,6 +1132,45 @@
       "priority": "medium",
       "source": "/Users/zachary.yankiver/personal-context/projects/applied-ai-solutions/summaries/meetings/2026-07-20-figma-integration-final-brd-review.md",
       "notes": "",
+      "created_at": "2026-07-20",
+      "updated_at": "2026-07-20"
+    },
+    {
+      "id": "A0087",
+      "title": "Add explicit MCP/third-party-agent consideration to Bethany's review-platform BRD",
+      "status": "in_progress",
+      "owner": "Zachary Yankiver",
+      "project": "applied-ai-solutions",
+      "category": "BRD Process",
+      "priority": "medium",
+      "source": "/Users/zachary.yankiver/personal-context/projects/applied-ai-solutions/summaries/meetings/2026-07-20-cdf-career-development.md",
+      "notes": "Bethany's BRD phase-2 extension section (third-party/external agent support) doesn't mention MCP; Zach flagged it and started adding the note live on the call. Niko likely to weigh in too.",
+      "created_at": "2026-07-20",
+      "updated_at": "2026-07-20"
+    },
+    {
+      "id": "A0088",
+      "title": "Apply Alex Wood's 'steel thread' persona\u2192problem\u2192solution\u2192milestone structure to future BRDs",
+      "status": "todo",
+      "owner": "Zachary Yankiver",
+      "project": "applied-ai-solutions",
+      "category": "BRD Process",
+      "priority": "low",
+      "source": "/Users/zachary.yankiver/personal-context/projects/applied-ai-solutions/summaries/meetings/2026-07-20-cdf-career-development.md",
+      "notes": "Restructure high-level solution sections as a story-mapped vertical slice (persona, problem, solution, milestone) instead of a flat capability list; already applied to Bethany's BRD review.",
+      "created_at": "2026-07-20",
+      "updated_at": "2026-07-20"
+    },
+    {
+      "id": "A0089",
+      "title": "Whiteboard a scoped, skill-based app-modification flow for non-technical editors",
+      "status": "todo",
+      "owner": "Zachary Yankiver and Ben Golden",
+      "project": "applied-ai-solutions",
+      "category": "Marketplace Apps",
+      "priority": "low",
+      "source": "/Users/zachary.yankiver/personal-context/projects/applied-ai-solutions/summaries/meetings/2026-07-20-cdf-career-development.md",
+      "notes": "Explore whether ~80-90% of custom Marketplace app needs fall into ~3 common formats that could be covered by a narrow, guardrailed skill-based editor flow (precedent: closest-preview app's configurable slug field). Not currently prioritized.",
       "created_at": "2026-07-20",
       "updated_at": "2026-07-20"
     }
