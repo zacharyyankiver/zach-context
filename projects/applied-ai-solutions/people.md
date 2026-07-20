@@ -80,3 +80,11 @@
 - Tyler Collins - staff engineer with context on the original architectural decision not to store resolved token values; Stephen to meet him in Berlin next week.
 - Michael Pineiro - DSI opportunity lead, deeply familiar with the Design Token API; doing a guest half-sprint in Berlin starting week of 2026-07-20, good resource/timezone overlap for Stephen/Elliot's follow-up.
 - Daniel Werner - likely author of the RAPID doc with deeper design-token debate (referenced but not confirmed on the call).
+
+## Figma Integration Final BRD Review - 2026-07-20
+
+- Zachary Yankiver - presented the workshop-validated #1 Figma integration priority, confirmed the biggest workflow value-add, surfaced the code-generation gap for Figma-only design systems, and committed to updating the BRD and responding to Karl's comments.
+- Karl Rumelhart - pressed on and helped nail down the single highest-priority Figma integration scenario, restated the recognize/flag/assemble workflow correctly, pushed on the Figma-only-design-system-to-code gap, and reframed the business case around the Contentful/Code/Figma triad.
+- Jeff Gabriel - raised the structured-vs-loose Figma user population distinction, questioned previewer technology choices in the preceding mobile discussion, and connected "what does success look like" framing to both segments.
+- Alex Wood - asked about template-vs-instance import priority and Figma user population data; clarified the two ends of the Figma-usage spectrum.
+- Niko Berry - presented the mobile/XO business case (value realization + lost-deal win-rate) in the segment preceding the Figma review; committed to reviewing Preview tech research and continuing async.

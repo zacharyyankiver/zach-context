@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "next_id": 83,
+  "next_id": 87,
   "items": [
     {
       "id": "A0002",
@@ -1082,6 +1082,58 @@
       "notes": "",
       "created_at": "2026-07-17",
       "updated_at": "2026-07-17"
+    },
+    {
+      "id": "A0083",
+      "title": "Add opinionated tooling rule to Figma Integration BRD (DSI for code+Figma design systems, Figma import for Figma-only)",
+      "status": "todo",
+      "owner": "Zachary Yankiver",
+      "project": "applied-ai-solutions",
+      "category": "Figma Integration",
+      "priority": "high",
+      "source": "/Users/zachary.yankiver/personal-context/projects/applied-ai-solutions/summaries/meetings/2026-07-20-figma-integration-final-brd-review.md",
+      "notes": "",
+      "created_at": "2026-07-20",
+      "updated_at": "2026-07-20"
+    },
+    {
+      "id": "A0084",
+      "title": "Resolve gap: how a Figma-only design system eventually gets created in/mapped to code",
+      "status": "todo",
+      "owner": "Zachary Yankiver",
+      "project": "applied-ai-solutions",
+      "category": "Figma Integration",
+      "priority": "medium",
+      "source": "/Users/zachary.yankiver/personal-context/projects/applied-ai-solutions/summaries/meetings/2026-07-20-figma-integration-final-brd-review.md",
+      "notes": "",
+      "created_at": "2026-07-20",
+      "updated_at": "2026-07-20"
+    },
+    {
+      "id": "A0085",
+      "title": "Respond to Karl's outstanding comments on the Figma Integration BRD",
+      "status": "todo",
+      "owner": "Zachary Yankiver",
+      "project": "applied-ai-solutions",
+      "category": "Figma Integration",
+      "priority": "high",
+      "source": "/Users/zachary.yankiver/personal-context/projects/applied-ai-solutions/summaries/meetings/2026-07-20-figma-integration-final-brd-review.md",
+      "notes": "",
+      "created_at": "2026-07-20",
+      "updated_at": "2026-07-20"
+    },
+    {
+      "id": "A0086",
+      "title": "Scope at PRD level: template recognition vs. page-instance import as primary Figma workflow entry point",
+      "status": "todo",
+      "owner": "Zachary Yankiver",
+      "project": "applied-ai-solutions",
+      "category": "Figma Integration",
+      "priority": "medium",
+      "source": "/Users/zachary.yankiver/personal-context/projects/applied-ai-solutions/summaries/meetings/2026-07-20-figma-integration-final-brd-review.md",
+      "notes": "",
+      "created_at": "2026-07-20",
+      "updated_at": "2026-07-20"
     }
   ]
 }

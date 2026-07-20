@@ -32,3 +32,10 @@
 - Customers may need brand-governance support in Contentful, including ways to store guidelines and flag or prevent content that falls outside brand rules.
 - Brand context may live in PDFs, Figma, or other existing systems, and discovery needs to understand which sources customers trust.
 - CSM books of business may surface customers with useful custom-app examples and common custom-app use cases.
+
+## Figma Integration Final BRD Review - 2026-07-20
+
+- Zero exceptions in Denise Stokowski's customer research: every customer conversation has surfaced a stated need for Figma import, regardless of how structured their Figma usage is.
+- Large-enterprise ICP norms (working assumption, not yet validated with hard data): design work is expected to be handed to the dev team pixel-perfect and ready to go, which pushes the integration toward structured/disciplined Figma usage rather than freeform "make this pretty" usage.
+- Only a small percentage of customers specifically want content imported from Figma (most content-import demand points to other sources like Google Docs); pairing a Figma template with real existing content (via Scott Rouse's widget) resonated as valuable for previewing templates with real text.
+- Contentful's own web team is a real-world example of the idiosyncratic content-from-Figma ask — reinforces it's a real but non-majority use case.

@@ -69,3 +69,12 @@
 - Does the RAPID doc (likely Daniel Werner's) already resolve this debate, or is it still open in the comments?
 - If Contentful can't resolve values outside of live-preview-configured rendering, is there any DSI-import-time capture opportunity (snapshotting identifier→value at initial import) that could partially unblock the ExO agent?
 - What are Michael Pineiro's exact guest-sprint dates in Berlin, so Stephen/Elliot can time their follow-up with him and Tyler Collins?
+
+## Figma Integration Final BRD Review - 2026-07-20
+
+- How does a Figma-only design system (no code equivalent) ever get created in code — AI-generated code, Figma's own code-generation capability, or something else?
+- What is the actual population split between highly structured/disciplined Figma users and loose/"mirror with more buttons" Figma users, and how does that affect the realistic hit rate of an automated import experience?
+- Is template recognition/import or page-instance import the higher-priority entry point for the workflow?
+- Should Contentful target a specific cross-platform (TypeScript/HTML-based) previewer technology for mobile, and is an aspect-ratio-adjusted web previewer sufficient, or does mobile require a genuinely different component set?
+- What specific, backed-up outcome (market share %, deal win rate) does a larger Preview investment buy?
+- Is Figma trending toward becoming a direct publishing/distribution competitor over the longer term, beyond its current design-of-record role?
