@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "next_id": 91,
+  "next_id": 92,
   "items": [
     {
       "id": "A0002",
@@ -1172,6 +1172,19 @@
       "source": "/Users/zachary.yankiver/personal-context/projects/applied-ai-solutions/summaries/meetings/2026-07-20-cdf-career-development.md",
       "notes": "Explore whether ~80-90% of custom Marketplace app needs fall into ~3 common formats that could be covered by a narrow, guardrailed skill-based editor flow (precedent: closest-preview app's configurable slug field). Not currently prioritized.",
       "created_at": "2026-07-20",
+      "updated_at": "2026-07-21"
+    },
+    {
+      "id": "A0091",
+      "title": "Dropdown smoke test",
+      "status": "todo",
+      "owner": "Zachary Yankiver",
+      "project": "help-docs",
+      "category": "Testing",
+      "priority": "low",
+      "source": "Manually added via Action Board",
+      "notes": "",
+      "created_at": "2026-07-21",
       "updated_at": "2026-07-21"
     }
   ]
