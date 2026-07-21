@@ -1167,12 +1167,12 @@
       "status": "todo",
       "owner": "Zachary Yankiver and Ben Golden",
       "project": "applied-ai-solutions",
-      "category": "Marketplace Apps",
+      "category": "Marketplace Apps Test",
       "priority": "low",
       "source": "/Users/zachary.yankiver/personal-context/projects/applied-ai-solutions/summaries/meetings/2026-07-20-cdf-career-development.md",
       "notes": "Explore whether ~80-90% of custom Marketplace app needs fall into ~3 common formats that could be covered by a narrow, guardrailed skill-based editor flow (precedent: closest-preview app's configurable slug field). Not currently prioritized.",
       "created_at": "2026-07-20",
-      "updated_at": "2026-07-20"
+      "updated_at": "2026-07-21"
     }
   ]
 }
