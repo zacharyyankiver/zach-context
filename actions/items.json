@@ -1151,7 +1151,7 @@
     {
       "id": "A0088",
       "title": "Apply Alex Wood's 'steel thread' persona→problem→solution→milestone structure to future BRDs",
-      "status": "todo",
+      "status": "done",
       "owner": "Zachary Yankiver",
       "project": "applied-ai-solutions",
       "category": "BRD Process",
@@ -1159,7 +1159,7 @@
       "source": "/Users/zachary.yankiver/personal-context/projects/applied-ai-solutions/summaries/meetings/2026-07-20-cdf-career-development.md",
       "notes": "Restructure high-level solution sections as a story-mapped vertical slice (persona, problem, solution, milestone) instead of a flat capability list; already applied to Bethany's BRD review.",
       "created_at": "2026-07-20",
-      "updated_at": "2026-07-20"
+      "updated_at": "2026-07-21"
     },
     {
       "id": "A0089",
