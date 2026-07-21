@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "next_id": 92,
+  "next_id": 93,
   "items": [
     {
       "id": "A0002",
@@ -1172,6 +1172,19 @@
       "source": "/Users/zachary.yankiver/personal-context/projects/applied-ai-solutions/summaries/meetings/2026-07-20-cdf-career-development.md",
       "notes": "Explore whether ~80-90% of custom Marketplace app needs fall into ~3 common formats that could be covered by a narrow, guardrailed skill-based editor flow (precedent: closest-preview app's configurable slug field). Not currently prioritized.",
       "created_at": "2026-07-20",
+      "updated_at": "2026-07-21"
+    },
+    {
+      "id": "A0092",
+      "title": "TEST: no-project default check",
+      "status": "todo",
+      "owner": "Zachary Yankiver",
+      "project": "applied-ai-solutions",
+      "category": "testing",
+      "priority": "low",
+      "source": "Manually added via Action Board",
+      "notes": "",
+      "created_at": "2026-07-21",
       "updated_at": "2026-07-21"
     }
   ]
