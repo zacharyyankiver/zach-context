@@ -13,6 +13,8 @@
 
 - [Stage/Merge and Assets Strategy](../projects/applied-ai-solutions/summaries/meetings/2026-06-16-stage-merge-assets.md) - XO staging primitives, design system import change safety, release-based staging, new assets/DAM strategy, and brand audit / AI context overlap.
 
+- [Assets BRD Review — July 22 2026](../projects/assets/summaries/meetings/2026-07-22-assets-brd-review.md) - Consensus leaning toward partner-deeply DAM model; Cloudinary flagged as a hostile partner with Salesforce advising removal; Fastly under evaluation as replacement.
+
 ## Action Tracking
 
 - [Action Board](../actions/board.md) - Current action items grouped by status.
