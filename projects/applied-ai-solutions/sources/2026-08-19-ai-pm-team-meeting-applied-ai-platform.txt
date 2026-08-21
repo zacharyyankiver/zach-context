@@ -1,0 +1,1310 @@
+08:02:43 --> 08:02:45
+Ben Golden: Yeah, good call. I can do that.
+
+08:02:44 --> 08:02:46
+Alex Wood: Yeah, cool. Um…
+
+08:02:58 --> 08:02:59
+Alex Wood: So.
+
+08:03:12 --> 08:03:14
+Ben Golden: How you feeling, Niko?
+
+08:03:18 --> 08:03:25
+Niko Berry: A lot better than yesterday, on account that they gave me the good shit cough syrup, the kind that makes me feel like I've had a drink, like…
+
+08:03:22 --> 08:03:30
+Alex Wood: It's the kind of cough syrup that if you drink too much, you end up naked and hallucinating in the middle of a highway, yelling at cars.
+
+08:03:30 --> 08:03:31
+Alex Wood: Right.
+
+08:03:30 --> 08:03:33
+Niko Berry: Precisely.
+
+08:03:33 --> 08:03:37
+Zachary Yankiver: That's like step one to purple drink, I think, right?
+
+08:03:37 --> 08:03:38
+Niko Berry: Mm-hmm.
+
+08:03:38 --> 08:03:41
+Stephen Gormley: That's it.
+
+08:03:39 --> 08:03:41
+Ben Golden: The syrup.
+
+08:03:40 --> 08:03:46
+Zachary Yankiver: That's scissor. Scissor.
+
+08:03:41 --> 08:03:42
+Stephen Gormley: The type. Right.
+
+08:03:41 --> 08:03:43
+Niko Berry: Lean.
+
+08:03:45 --> 08:03:49
+Stephen Gormley: The type of cough syrup that we have banned in the EU.
+
+08:03:49 --> 08:03:51
+Zachary Yankiver: Probably.
+
+08:03:49 --> 08:03:51
+Niko Berry: Definitely.
+
+08:03:54 --> 08:04:00
+Niko Berry: The fun stuff. Anyway, I cannot make any promises for what it means for the quality of my work today.
+
+08:04:00 --> 08:04:02
+Ben Golden: Okay.
+
+08:04:01 --> 08:04:04
+Niko Berry: Since you are all my colleagues, I apologize.
+
+08:04:06 --> 08:04:13
+Ben Golden: Well, I'm glad you're feeling better at least, and hopefully those antibiotics finish with the cough syrup starts.
+
+08:04:13 --> 08:04:16
+Ben Golden: Or at least I assume they give you antibiotics, I don't know.
+
+08:04:13 --> 08:04:14
+Niko Berry: Yeah.
+
+08:04:15 --> 08:04:25
+Niko Berry: Oh, I got antibiotics, I got steroids, like, I'm… I'm not gonna be allowed into a Tour de France with, like, all the shit the doctor gave me.
+
+08:04:26 --> 08:04:28
+Ben Golden: Nice.
+
+08:04:28 --> 08:04:33
+Ben Golden: Um, I think Bethany's back, yeah? Are we…
+
+08:04:32 --> 08:04:33
+Alex Wood: Yeah, she's back.
+
+08:04:34 --> 08:04:38
+Alex Wood: I don't know if Konstantin likes us. He never accepts our meetings.
+
+08:04:38 --> 08:04:40
+Alex Wood: to check these.
+
+08:04:40 --> 08:04:41
+Alex Wood: Busy.
+
+08:04:40 --> 08:04:50
+Ben Golden: Uh, looks like Bethany has a PMPMM… yeah, PMPMM sync right now, so maybe she'll join us a little later.
+
+08:04:47 --> 08:04:49
+Alex Wood: All right, we'll let him.
+
+08:04:49 --> 08:04:54
+Alex Wood: We'll let them sync on localization. All right, cool.
+
+08:04:51 --> 08:04:54
+Ben Golden: Yeah, yeah, that's important.
+
+08:04:54 --> 08:05:10
+Alex Wood: Uh, maybe I can kick off, and I don't know if I have any particular context, business context I need to share with folks, but, like, maybe we'll kick off with, like, welcome, we now have the AIPM Supergroup, like, we need a kind of band name or something. It's never really made sense that we've…
+
+08:05:10 --> 08:05:17
+Alex Wood: met on the off weeks and different things, getting us all together. Ah, hey, Konstantin, makes sense. So, like.
+
+08:05:17 --> 08:05:32
+Alex Wood: why we brought everyone together, because actually our AI roadmap should be a consolidated AI roadmap, because the things that we're doing in discovery up here in brand should affect what we're thinking about in platform, and the things that we're thinking about in platform should affect what we're doing everywhere else.
+
+08:05:32 --> 08:05:46
+Alex Wood: Um, I think the overall goal, I think, is our group should be to drive an overall consolidated AI roadmap for Contentful. That does include the stuff that lives outside, but we've got such a critical mass of stuff here that… and we're all under one roof.
+
+08:05:46 --> 08:05:52
+Alex Wood: We should kind of drive that, but let's not keep… let's not forget that we need to keep an eye on what's happening else.
+
+08:05:52 --> 08:05:54
+Alex Wood: Um, I'd like us to…
+
+08:05:54 --> 08:06:10
+Alex Wood: get towards having that consolidated roadmap view and opportunity view. I think one of the things we don't have figured out is exactly how we want that to be formed. What I propose we do later today is Stephen can walk you through some of his Miro stuff, looking at the agent platform roadmap.
+
+08:06:10 --> 08:06:21
+Alex Wood: Which I think he shared in advance, which is great. We can maybe have a look at our opportunity pipeline manager and where we're at in that. We'll need to think about how we bring all of those things together.
+
+08:06:21 --> 08:06:23
+Alex Wood: I'm.
+
+08:06:23 --> 08:06:33
+Alex Wood: I think that the purpose of this meeting is less like status updates on work that's been done, although.
+
+08:06:33 --> 08:06:49
+Alex Wood: If something is important, this might be. I think in particular, like platform things, maybe we need to do that. Although, again, I would like to have the wider AI practitioners group that we want to set up, set up, and that can be the place we say, the platform now does this, you should think about this when you're building.
+
+08:06:49 --> 08:06:57
+Alex Wood: So really, I want us to be focused on what's our opportunity pipeline, who's working discovery on what opportunities, etc.
+
+08:06:58 --> 08:07:07
+Alex Wood: That's kind of the overall kind of like goal purpose of the meeting. Questions, Ben, have I missed anything? Does that make sense to folks?
+
+08:07:08 --> 08:07:10
+Ben Golden: No, no messes.
+
+08:07:10 --> 08:07:16
+Alex Wood: Cool. So maybe where we're at, we discussed a lot.
+
+08:07:16 --> 08:07:31
+Alex Wood: 2 weeks ago in Berlin, the need for like an overarching AI strategy, which I have desperately been trying to find time to work on alongside the Salesforce meetings in San Francisco this week. What I can share today is some early thinking cliff notes.
+
+08:07:31 --> 08:07:45
+Alex Wood: to digest, and then I'm hoping to share a doc with this group. This group is my first group I share with, I think, maybe Karl, uh, because I'd like your guys' feedback on it. Um, it's not… I don't want to just write a strategy and I retire, but I think, essentially.
+
+08:07:45 --> 08:07:57
+Alex Wood: The thing that I observe is that it's, like, fundamentally in any pace of Agentic creation of experiences, be that an agent creating.
+
+08:07:57 --> 08:08:16
+Alex Wood: responding to you in a second in a chat, be that an agent creating an email in minutes and then sending it to people, be that an agent supporting humans assembling your new landing page, or assembling an entire new website. Throughout all of that, like, the steps in the supply chain are similar.
+
+08:08:16 --> 08:08:18
+Alex Wood: Just the speed is different.
+
+08:08:18 --> 08:08:24
+Alex Wood: Today, Contentful sits underneath as, like, the bread and butter platform for people.
+
+08:08:25 --> 08:08:42
+Alex Wood: largely at the publishing end, but increasingly further down the pipeline through like the scaling and the assembling into experiences. Pipeline sits alongside humans. And in that world we are talking about how we use AI to accelerate stuff that takes weeks to stuff that takes days.
+
+08:08:42 --> 08:08:45
+Alex Wood: It's an acceleration, not like an automation.
+
+08:08:45 --> 08:08:55
+Alex Wood: I think that if the world is going towards this one-to-one, dynamically created experiences and personalization, whether that be a dynamically created web page or a chat.
+
+08:08:56 --> 08:09:13
+Alex Wood: I think the insight is that the learnings and the work that you do, and the reviews, and the feedback, and the human in the loop, alongside the slow side of that production pipeline, is what we can use to train and build the context, the review agents, whatever is needed.
+
+08:09:13 --> 08:09:16
+Alex Wood: For the fast agentic side of that chain.
+
+08:09:16 --> 08:09:27
+Alex Wood: It's like my core premise of this experience factory creation thing that sits in the middle of this optimization loop.
+
+08:09:28 --> 08:09:41
+Alex Wood: Following on from that become a bunch of things about like, hey, where should we build agents? Where should we not? How do we think about extending the context we have in our platform versus connecting to external context? There's a whole bunch of stuff under the surface.
+
+08:09:41 --> 08:09:47
+Alex Wood: Maybe I'll pause. Am I smoking crack? Do people resonate with that, like, framing of…
+
+08:09:47 --> 08:09:53
+Alex Wood: We, we build, we build, we build the agents to support the slow ones so that we can learn to support the fast one.
+
+08:09:57 --> 08:09:58
+Alex Wood: You can…
+
+08:09:57 --> 08:09:59
+Konstantin Shtondenko: I think that ordering makes sense to me.
+
+08:09:59 --> 08:10:00
+Alex Wood: Yep.
+
+08:09:59 --> 08:10:05
+Konstantin Shtondenko: Right. It wouldn't work the other way. Like, otherwise it just gets a bunch of slow.
+
+08:10:02 --> 08:10:04
+Alex Wood: Yeah.
+
+08:10:05 --> 08:10:08
+Alex Wood: Yeah, and I think like.
+
+08:10:08 --> 08:10:09
+Niko Berry: Yeah.
+
+08:10:08 --> 08:10:19
+Alex Wood: That, to me, should be maybe our North Star goal of like, how can we make agents reliable to be able to produce stuff that they can get to the point where they trust it to produce stuff on the fly?
+
+08:10:19 --> 08:10:21
+Alex Wood: And I think that the way you do that is by.
+
+08:10:21 --> 08:10:28
+Alex Wood: Doing the work to produce good stuff with humans in the loop, and learning from that until the point you trust it, so that you trust it to go on the fly.
+
+08:10:28 --> 08:10:44
+Alex Wood: And underneath that is all the stuff that we talked about when we were in Berlin. Nothing changes significantly in the what, but it might help us frame the how and how we prioritize. You still need the context substrates, like content, data, presentation, additional context.
+
+08:10:44 --> 08:10:59
+Alex Wood: there's a key point here about turning things deterministic, which we need to talk about at some point. Like, great, I want to actually model relationships in a way that a human can query which blogs relate to which product, not just an agent. I want to be able to.
+
+08:10:59 --> 08:11:15
+Alex Wood: govern specifically the context of the external agent in a deterministic way. So if I'm in Agentforce, and I know that this agent is creating a marketing campaign for this person that is in this market, I only let it look at the slice of content. Like, I can deterministically let it look at the.
+
+08:11:15 --> 08:11:33
+Alex Wood: slice of context that's relevant to that market, and not let it accidentally crawl and translate something that applies in the German market and send it in the French market, like, things like that. So, but anyway, the context and the governed ability to layer it, you have the operations substrate on top of this, like, how do I start tracking.
+
+08:11:33 --> 08:11:49
+Alex Wood: How do I start making sure that there were workflows, reviews? How do I do that in a way that supports both agents and humans doing it? We start to talk about the review agents like brand getting to the point where it's review by exception rather than review by default.
+
+08:11:49 --> 08:12:08
+Alex Wood: you maybe start by review by default and build trust over time, and then the connectivity and some of the agents that we build that sit on top of this and support this, and how we enable external agents to talk about that. So that stack diagram we drew is still largely the same. I think it just is a framing of what's the business outcome we're going, and it will help us prioritize through that stack diagram.
+
+08:12:11 --> 08:12:12
+Alex Wood: Cool.
+
+08:12:11 --> 08:12:14
+Alex Wake: So the goal is to build.
+
+08:12:14 --> 08:12:26
+Alex Wake: build help customers build trust with AI so that they eventually become or adopt it more autonomously than kind of the current situation that they have.
+
+08:12:32 --> 08:12:33
+Alex Wood: Yes.
+
+08:12:33 --> 08:12:52
+Alex Wood: And so, you know, that means the right government context layer for some agent in Agent 4 speaking to a customer. I have a belief that that context layer is also that can be the same context layer that supports an agent helping someone assemble a landing page or review a landing page.
+
+08:12:52 --> 08:12:54
+Alex Wood: That's kind of the core belief.
+
+08:12:54 --> 08:12:56
+Alex Wood: Umm.
+
+08:12:56 --> 08:13:12
+Alex Wood: And so the context question we need to have more discussions on. But like to me, that is extending the graph that we have about the entities that we model and the things that we know about those entities and starting to know things like when was this, was this, has this been approved by a human?
+
+08:13:12 --> 08:13:27
+Alex Wood: Was this reviewed by a brand? When was it reviewed? By which person? Process data and process context around the content and entities that we have is also suddenly becomes important. And I know you've been talking about this for ages, Stephen, but I like I violently agree with it.
+
+08:13:27 --> 08:13:36
+Alex Wood: Like that, that type of process context being captured in a sensible way also is what will allow you to be able to.
+
+08:13:36 --> 08:13:40
+Alex Wood: A train our agents, but B train the contacts in the platform.
+
+08:13:40 --> 08:13:57
+Alex Wood: And you can't do all of this at once, so we'll have to decide how we take slices of this out, which is where I think you look at a commercial business opportunity, you run it through the whole stack of like great localization is a commercial opportunity what down the stack in terms of like context adding to the graph.
+
+08:13:57 --> 08:13:59
+Alex Wood: reviews through as it needed.
+
+08:13:59 --> 08:14:01
+Alex Wood: Um, yeah.
+
+08:14:04 --> 08:14:09
+Alex Wood: I've rambled. I need to write this in a doc, but at least it's starting to become clearer to me.
+
+08:14:08 --> 08:14:09
+Zachary Yankiver: Okay.
+
+08:14:10 --> 08:14:15
+Alex Wood: I'll put it down and then you can shred it once it's in the bullet points.
+
+08:14:16 --> 08:14:19
+Alex Wood: Please do shred it once it's in bullet points.
+
+08:14:19 --> 08:14:20
+Alex Wood: Right.
+
+08:14:21 --> 08:14:32
+Alex Wood: I'm happy to talk about this for a bit, but I think probably I'll let people digest, I'll write some shit in the document, and then you can all critique it. It's probably the best move forwards, rather than just debating in the abstract here.
+
+08:14:32 --> 08:14:41
+Alex Wood: But I wanted to at least set that out. I am thinking about that. I wanted to get to that. Then we need to think about like what's our, how do we operate in that one?
+
+08:14:41 --> 08:14:56
+Alex Wood: maybe taking an aside, alongside that, that should guide, like, our overall roadmap, but I think our… one of our general goals, as I stated, I think we want to end up having the consolidated AI roadmap with the company, and good news is a lot of it lives within this group, so that we can prioritize the platform stuff.
+
+08:14:56 --> 08:15:14
+Alex Wood: I figure maybe it would be helpful. We haven't got the right way of doing this fully yet. We don't know where this should live. Should this live in the Opportunity Pipeline Manager? Is it a Miro? How do we collaborate with the other groups? But Stephen's been doing some great work in looking at, like, where we are at from a platform perspective. I thought maybe.
+
+08:15:14 --> 08:15:24
+Alex Wood: now's a good time for you to kind of share that, walk people through it, we can ask some sort of questions on how we collaborate on it, and then maybe we can do something similar with the Opportunity Pipeline.
+
+08:15:24 --> 08:15:27
+Alex Wood: Uh, manager, and then we can maybe discuss…
+
+08:15:27 --> 08:15:32
+Alex Wood: How do we think about bringing this stuff together into a coherent approach? Sound good?
+
+08:15:32 --> 08:15:35
+Stephen Gormley: Yeah, sure. Um…
+
+08:15:35 --> 08:15:42
+Stephen Gormley: Give me one second… share… uh… so I guess, like, I don't see this as a…
+
+08:15:42 --> 08:15:56
+Stephen Gormley: Did I actually click share there? Obviously. I don't see it. Like, I think everything should end up in the opportunity thing, right? Like, this wasn't an idea to to go with a different route. It was just like, how do we decide.
+
+08:15:52 --> 08:15:53
+Alex Wood: Thank you.
+
+08:15:56 --> 08:16:01
+Stephen Gormley: Like, from a platform perspective, what opportunities…
+
+08:15:59 --> 08:16:01
+Alex Wood: Yep.
+
+08:16:01 --> 08:16:07
+Stephen Gormley: like, might be worthwhile, right? So I guess the bit that's missing on this is just a… I have taken it as a…
+
+08:16:07 --> 08:16:11
+Stephen Gormley: If we are building everything in our BRD list.
+
+08:16:11 --> 08:16:12
+Stephen Gormley: Um…
+
+08:16:13 --> 08:16:27
+Stephen Gormley: you know, what are the platform things that fall out of that? And I guess, you know, maybe we don't build everything in our BRD list, and all of that type of stuff. So this mirror was there for folks, right? You've got the list of things that we.
+
+08:16:28 --> 08:16:35
+Stephen Gormley: Like have prioritized and then a bunch of things that are like carryover and or coming off cycle.
+
+08:16:35 --> 08:16:39
+Stephen Gormley: Um, this gives a row per…
+
+08:16:39 --> 08:16:45
+Stephen Gormley: you know, BRD and capability, I guess, and I tried to frame these as very much like.
+
+08:16:45 --> 08:16:52
+Stephen Gormley: platform capabilities, right? They presuppose that other things will exist, um…
+
+08:16:52 --> 08:16:57
+Stephen Gormley: I started to break them out into teams and ideas. That didn't really work for me. Um…
+
+08:16:57 --> 08:17:04
+Stephen Gormley: Folks added their own kind of notes and stuff, but I guess what I landed on was…
+
+08:17:04 --> 08:17:19
+Stephen Gormley: Um, something like this, and to explain this a little bit before we go into the thing, was here's all the agents. Green is ones that are in planning, or thinking… we're thinking about. Orange exists on our platform, red, you know, exists not on our platform.
+
+08:17:19 --> 08:17:24
+Stephen Gormley: There's also… this isn't a neat thing either, right? But, like, how do we make these things accessible external?
+
+08:17:24 --> 08:17:37
+Stephen Gormley: Um… So, yeah, just took that and put it into a… the thing I showed, and I guess, like… The big one that comes out, I suppose, is like…
+
+08:17:37 --> 08:17:48
+Stephen Gormley: And how I tried to frame, like, say, layer one of this stuff was, like, not quite a problem statement, but, like, a… not a solution either, really, right? But, like, this idea of…
+
+08:17:45 --> 08:17:46
+Alex Wood: Yep.
+
+08:17:48 --> 08:17:53
+Stephen Gormley: So like agents need knowledge to perform effectively and.
+
+08:17:54 --> 08:18:02
+Stephen Gormley: And you can kind of like go in and see what it was referenced by. In the matrix, you can kind of.
+
+08:18:02 --> 08:18:04
+Stephen Gormley: and…
+
+08:18:05 --> 08:18:09
+Stephen Gormley: You'll get, like, maybe a slight more breakdown of it, um…
+
+08:18:09 --> 08:18:14
+Stephen Gormley: Detail, you can kind of get in it, and you can see then…
+
+08:18:14 --> 08:18:25
+Stephen Gormley: an aspect of that knowledge. Again, it's just, like, a rough attempt to try and do these things. The most common thing in this, I guess, is the ability to understand the customer setup.
+
+08:18:25 --> 08:18:26
+Alex Wood: Yep.
+
+08:18:25 --> 08:18:29
+Stephen Gormley: Um, so again, if we were building…
+
+08:18:29 --> 08:18:37
+Stephen Gormley: you know, any of these agents, I think a pretty sensible thing for us to do from a platform perspective is to make sure that we can.
+
+08:18:38 --> 08:18:39
+Stephen Gormley: And.
+
+08:18:39 --> 08:18:54
+Stephen Gormley: create the knowledge for those agents to perform effectively, in this case, by understanding the customer setup in terms of their entities. And we can debate whether or not these are all, like, absolutely necessary or whatever, but, like, that was kind of the…
+
+08:18:54 --> 08:18:55
+Alex Wood: Yep.
+
+08:18:54 --> 08:18:56
+Stephen Gormley: And.
+
+08:18:56 --> 08:19:10
+Stephen Gormley: the idea around it. And, um, like, some interesting… not interesting, but kind of ways I tried to think about doing it was, like, brand application. I've called it… rather than just having, like, a brand agent, right? Like, you want to apply brand…
+
+08:19:10 --> 08:19:27
+Stephen Gormley: stuff to a bunch of agents. Um… so again, that was, like, the idea there would be, like, is there a common sub-agent that we, as a platform team, build and maintain? And then any time you scaffold your new agent for, like, a particular job you're interested in.
+
+08:19:27 --> 08:19:30
+Stephen Gormley: We've handled that.
+
+08:19:30 --> 08:19:35
+Stephen Gormley: Yeah, brand bit of it, so you don't need to worry about it, yeah, because it's a cross-cutting thing.
+
+08:19:35 --> 08:19:36
+Stephen Gormley: And.
+
+08:19:37 --> 08:19:46
+Stephen Gormley: I suppose things that aren't called out here, so Konstantin, the migration stuff isn't called out here just because it's a harmless piece, but yeah.
+
+08:19:44 --> 08:20:01
+Konstantin Shtondenko: I think it rather follows your classification here because I'm looking at it that strikes me as super familiar thing. Like for us also was a cornerstone to figure out, to put into the agent the context about customer setup.
+
+08:20:01 --> 08:20:08
+Konstantin Shtondenko: And what we figured is they need to have a customer set up about the content model and the entries, and we need a code.
+
+08:20:01 --> 08:20:02
+Stephen Gormley: Mmhm.
+
+08:20:08 --> 08:20:14
+Konstantin Shtondenko: set up to make it work. So yeah, I think we're following the blueprints you have here.
+
+08:20:10 --> 08:20:11
+Alex Wood: Hmm. Okay.
+
+08:20:14 --> 08:20:21
+Alex Wood: Yeah, and actually, I do think it's probably worth you having a discussion on that and putting this into this framework, because what's really…
+
+08:20:21 --> 08:20:26
+Alex Wood: Interesting about that one is, as Konstantin says, on the commonality side.
+
+08:20:26 --> 08:20:42
+Alex Wood: it's gonna be through the more extensibility side, like, hey, plug this into your coding harness so that we don't have to touch your code. But, under the hood, it still was gonna rely on best practices for how to… how to use… instructions on how to use Contentful.
+
+08:20:42 --> 08:20:58
+Alex Wood: and things like this which are now probably becoming common needs across agents. So there's like knowledge to perform effectively also around that like just simply. And there's this. I know you've been speaking about this, Stephen, but like this skills library of how to use different Apis and things.
+
+08:20:46 --> 08:20:48
+Stephen Gormley: Mm-hmm.
+
+08:20:50 --> 08:20:52
+Stephen Gormley: And.
+
+08:20:57 --> 08:21:06
+Stephen Gormley: And that's why these things don't fit in there nicely like because they're kind of, I suppose, cross-coding. So Niko to kind of.
+
+08:21:01 --> 08:21:02
+Alex Wood: Correct.
+
+08:21:06 --> 08:21:22
+Stephen Gormley: I'm kind of, because you're more familiar with that side of things, I see, kind of, say we've a brand application agent, right? So we brand ingestion, and then the application of that ingested information. There's probably three ways to expose that, right? There's the raw.
+
+08:21:22 --> 08:21:29
+Stephen Gormley: MCP tools connected to that context, which I think the guy's built for contextual, maybe some skills.
+
+08:21:29 --> 08:21:47
+Stephen Gormley: you know, that's one, that's, like, this person over here just wants to build their own shit over here and handle all of that. Um… there's an intermediary one, where it's like, okay, we've got some sensitivity here, but what we want to use is your brand application logic, but use that externally, right? Or say we want to build a…
+
+08:21:47 --> 08:21:50
+Stephen Gormley: I think, Zach, in your brand…
+
+08:21:50 --> 08:21:59
+Stephen Gormley: B or D, there's a, you know, if I'm working in Google Docs, can we build a Google Doc plugin that uses our brand application agent.
+
+08:21:59 --> 08:22:12
+Stephen Gormley: Right? So you're not, like, kind of in… your Google Doc app doesn't need to contain all the logic for the applying of this thing. It can just send over a blob of context and get back information. And then there's the kind of more, I want to work in the web app.
+
+08:22:12 --> 08:22:28
+Stephen Gormley: thing, so there's kind of those three levels to it, which is kind of why I wasn't sure how to break these, but I guess, like, that's… for most of these things, those three levels, I guess, is how we should think about things. The other… what I thought, as well, was kind of interesting in this is when you look at, um…
+
+08:22:30 --> 08:22:36
+Stephen Gormley: Um… kind of some of the needs, another big thing that came up, I don't know why, why is it I've filtered.
+
+08:22:36 --> 08:22:41
+Stephen Gormley: This is, uh, L-Vibe coding, and it's fine. Um…
+
+08:22:38 --> 08:22:45
+Alex Wood: We love, we love vibe coded apps. It's a much easier way to present stuff these days.
+
+08:22:41 --> 08:22:43
+Stephen Gormley: Good.
+
+08:22:43 --> 08:22:49
+Stephen Gormley: The review piece was, like, quite a… quite a big thing, um…
+
+08:22:46 --> 08:22:48
+Alex Wood: Huge.
+
+08:22:49 --> 08:22:53
+Stephen Gormley: And again, when I tried to think about reviews, there's, like…
+
+08:22:53 --> 08:22:59
+Stephen Gormley: Uh, where are the kind of different trees of reviews? Uh…
+
+08:23:01 --> 08:23:06
+Stephen Gormley: Yeah, so you've got this in this particular… in the Google Docs bit, right?
+
+08:23:06 --> 08:23:18
+Stephen Gormley: one of the things that, like, work with other agents, right? Like, so Google Doc comes in, and Zach, you got this from Canva, right? Where they said, I want to add tags and metadata, and we already have an agent that can do that. Um, you want to be able to review.
+
+08:23:18 --> 08:23:23
+Stephen Gormley: you know, the work across multiple things, and I guess then…
+
+08:23:23 --> 08:23:38
+Stephen Gormley: if there are things wrong with it, then you maybe want to assign that out, you maybe want to score things, so as we're not reviewing everything, you want to configure that score, but then there are, I guess, other times where maybe you're just in the intent management.
+
+08:23:31 --> 08:23:32
+Alex Wood: Yep.
+
+08:23:38 --> 08:23:55
+Stephen Gormley: Um, you just apply the initial set of intents, and then you just review it once in that instance, right? It's not like a, I have to distribute this work that resulted from these reviews out to these other people, or whatever. So, um, but yeah, that was kind of another…
+
+08:23:52 --> 08:23:53
+Alex Wood: Yeah.
+
+08:23:56 --> 08:24:06
+Stephen Gormley: big need that came up. Um, and then, I guess, the ability to work across multiple things, right? Like, it doesn't… it actually makes no sense that our agents can't talk to each other.
+
+08:24:05 --> 08:24:12
+Alex Wood: Yeah, yeah. This is awesome. So maybe a couple of thoughts and then some questions for the group.
+
+08:24:12 --> 08:24:29
+Alex Wood: One, I really love the mind mapping that maps us from the agent opportunities that we see, including some internal and external. And we should, I think actually you should think of migrations as one of those examples of a external agent to help us flesh out how you connect the needs underneath them.
+
+08:24:23 --> 08:24:24
+Stephen Gormley: Go on.
+
+08:24:29 --> 08:24:47
+Alex Wood: And I think, like, trying to maintain this on an ongoing basis is probably will benefit us massively, because very easily then I go, great, the platform need here supports these things. I know who exactly I need to go, what topics I need to go and do discovery on to actually identify what is needed here.
+
+08:24:47 --> 08:24:54
+Alex Wood: And we also can draw the connection of how this gives us leverage across many applications. So, like, I love the concept of it.
+
+08:24:54 --> 08:24:55
+Alex Wood: um…
+
+08:24:55 --> 08:24:59
+Alex Wood: I guess a couple of questions. One question is.
+
+08:24:59 --> 08:25:04
+Alex Wood: How do we maintain something like this on an ongoing basis?
+
+08:25:04 --> 08:25:06
+Alex Wood: Um…
+
+08:25:07 --> 08:25:22
+Alex Wood: And I welcome any thoughts on that. And then maybe related to that Are each of these like labels or category areas like platform opportunities. So we should view great. We could work on.
+
+08:25:22 --> 08:25:38
+Alex Wood: knowledge to perform effectively. And there's subparts of knowledge to perform effectively. We know which ones matter for which things that becomes a platform opportunity. We go great. That one's the top one. Let's go work on that one. Is that how we view this? So those things essentially down the left hand side there are like the platform opportunities.
+
+08:25:36 --> 08:25:37
+Stephen Gormley: The easiest.
+
+08:25:38 --> 08:25:42
+Stephen Gormley: Basically, yeah, only if you do it by need.
+
+08:25:42 --> 08:26:02
+Stephen Gormley: Right, so when you just put it into rank, like, review is an aspect of a solution. Um, and maybe it's bad framing, I guess, but, like, I had seen review as a… agents should be a stakeholder in that. But maybe not the driver of it, right? Because people have to review things, and…
+
+08:26:02 --> 08:26:10
+Stephen Gormley: it's not an automation, results have to be reviewed, and… so that's… I guess, so if you want to see it, I think go into Deed, and I think…
+
+08:26:04 --> 08:26:06
+Alex Wood: Yes.
+
+08:26:08 --> 08:26:09
+Alex Wood: Okay.
+
+08:26:10 --> 08:26:15
+Stephen Gormley: In here, we've got, like, the platform aspects.
+
+08:26:15 --> 08:26:21
+Stephen Gormley: Specifically, in like some sort of kind of grouping.
+
+08:26:21 --> 08:26:22
+Stephen Gormley: Ben?
+
+08:26:23 --> 08:26:24
+Ben Golden: Pardon me?
+
+08:26:24 --> 08:26:36
+Ben Golden: At the risk of derailing, I wanted to hit on your, sort of, the first half of your question there, Alex, of, like, how do we maintain this? I mean, what I have in mind, and Steven, you can…
+
+08:26:30 --> 08:26:32
+Alex Wood: Yep.
+
+08:26:36 --> 08:26:41
+Ben Golden: You know, tell me if you think this sounds feasible. It's kind of like… it's like…
+
+08:26:41 --> 08:26:56
+Ben Golden: AI guild, for want of a better name, that we've been talking about, of, like, having this recurring meeting with everybody who's doing AI shit, and, you know, you're kind of leading a meeting with the PMs and understanding what they're doing, or what they're planning, and that sort of stuff. Like, that, to me, would be the input.
+
+08:26:47 --> 08:26:48
+Stephen Gormley: Mm-hmm.
+
+08:26:56 --> 08:27:11
+Ben Golden: Into you, to have the understanding, and then it would be sort of like, you know, a weekly or bi-weekly or whatever task for you to kind of distill what you learn from those conversations into keeping this maintained over time.
+
+08:26:56 --> 08:26:57
+Alex Wood: Yeah.
+
+08:27:08 --> 08:27:10
+Alex Wood: Yep.
+
+08:27:10 --> 08:27:23
+Stephen Gormley: Yeah, yeah, and this, I see, like, I wouldn't necessarily persist with this, or the mind map, and it's like a… at a given point in time, that was one of the only ways I could think of.
+
+08:27:23 --> 08:27:28
+Stephen Gormley: trying to work through topics, right? But if we have a more ongoing meeting, maybe it becomes much easier.
+
+08:27:28 --> 08:27:43
+Alex Wood: Yeah, well, I mean, personally, I actually think that, like, something like this actually does make sense for us gathering something, because I see two things. One is, you can show up to this guild with this initial map, and also the menu of things, the menu of topics.
+
+08:27:43 --> 08:27:58
+Alex Wood: that will help people engage and go. Oh, yeah. Actually, I do want to talk about that one with you versus just it going in conversations. It helps people async. Say, Oh, I think, actually, yeah, yeah, no, it's really I. Let's talk about auditing bulk apply. I haven't thought about that. I need it. So.
+
+08:27:58 --> 08:28:04
+Alex Wood: I do think maintaining this menu, I actually kind of feel that we should almost have a…
+
+08:28:04 --> 08:28:18
+Alex Wood: eyeballed sequencing view of it, that we can then use this as a discovery to iterate which ones we think become most important when, or whatever. Um, I also think that if we were to build something out like this a little bit more thoroughly.
+
+08:28:18 --> 08:28:32
+Alex Wood: underneath each of these, you can almost gather the actual needs of each of them. Um, maybe that's too much, and maybe that's just… we say, here's a topic, and we go and do discovery. Like, for instance, the needs on…
+
+08:28:32 --> 08:28:36
+Alex Wood: knowledge to perform effectively on process. Well…
+
+08:28:36 --> 08:28:37
+Stephen Gormley: Mmhm.
+
+08:28:36 --> 08:28:38
+Alex Wood: If you open that up.
+
+08:28:38 --> 08:28:43
+Alex Wood: Well, each of those automation creation, brand application, and Figma designer.
+
+08:28:43 --> 08:28:57
+Alex Wood: do they have the same need, or different? Maybe you're gonna say that that actually should just be part of a separate process and part of discovery. We map the overall needs, and then we go, yeah, you're gonna go do some discovery on this. How do you see that working, Stephen?
+
+08:28:57 --> 08:29:08
+Stephen Gormley: Yeah, and I can't see it now, but the way I tried to do this was that they'd be the same needs. So if there was a distinct need in the Figma agent, it would actually be…
+
+08:29:08 --> 08:29:20
+Stephen Gormley: you know, a distinct line by itself, so I tried to keep the labeling consistent. Right now, where I haven't gone is, like, understand… oh, shit, shouldn't have clicked that… understanding customer setup. I guess, like.
+
+08:29:12 --> 08:29:13
+Alex Wood: Hmm. Okay.
+
+08:29:20 --> 08:29:31
+Stephen Gormley: You know, defining that, I guess, I think I do have some… Ah, because it clicks fucking… No, all right. There is some…
+
+08:29:34 --> 08:29:42
+Stephen Gormley: leafs that will come off this in terms of goals. And like, you can definitely go down and like, what's the process?
+
+08:29:36 --> 08:29:37
+Alex Wood: Yeah.
+
+08:29:41 --> 08:29:43
+Alex Wood: what I see you need.
+
+08:29:42 --> 08:29:57
+Stephen Gormley: You know, from, yeah, but I, I just felt like we were getting into deep leaves. So I think at a, at a high level. Also, I felt, I also, I think it's difficult and especially with something like context until you actually start applying this thing. But the idea was that.
+
+08:29:46 --> 08:29:47
+Alex Wood: it…
+
+08:29:57 --> 08:30:03
+Stephen Gormley: it was common. If it was something that I thought was distinct, it would have its own distinct leaf.
+
+08:29:58 --> 08:29:59
+Alex Wood: Yep.
+
+08:30:01 --> 08:30:02
+Konstantin Shtondenko: Thank you.
+
+08:30:03 --> 08:30:12
+Konstantin Shtondenko: But the process would be different though for each application, like with the Figma, the process would be one and so on. So that's probably hard to do.
+
+08:30:03 --> 08:30:05
+Alex Wood: Agreed.
+
+08:30:11 --> 08:30:27
+Alex Wood: That was my exact point. Like, if there's a process for how do I launch a campaign versus a process for how do I configure an automation versus a process for how I change my content model, there are different aspects of it. But maybe what I think I'm hearing is, like.
+
+08:30:25 --> 08:30:26
+Stephen Gormley: Hmm.
+
+08:30:27 --> 08:30:29
+Alex Wood: That.
+
+08:30:29 --> 08:30:42
+Alex Wood: the topic makes sense, and then that's… when we say that opportunity is worth us working on, that's when you go and do the discovery of, as you say, the individual agent's needs. We don't need to have that up front before we decide importance of you looking at that topic, for instance.
+
+08:30:37 --> 08:30:38
+Stephen Gormley: Bye.
+
+08:30:41 --> 08:30:49
+Stephen Gormley: Yeah, from, I guess, from a platform perspective, right? Like, we would, for storing and processing of process data.
+
+08:30:49 --> 08:30:55
+Stephen Gormley: in my head, it's very similar, right? Like, some team might come along and go.
+
+08:30:55 --> 08:31:01
+Stephen Gormley: For my, uh, for my, yeah, Figma, I need to understand.
+
+08:31:01 --> 08:31:11
+Stephen Gormley: blah, right? But from our side of things, what we're trying to infer on the platform side is, you know, ideally, someone is going to want to give us a blob of, maybe.
+
+08:31:12 --> 08:31:32
+Stephen Gormley: time series data, for example, and we are going to need to process that into how does the process of this thing work? So, yeah, that, I guess, that's why it's a little removed from use case, but, like, in my head, it was… and I guess, like, understanding customer setup is different to process, because understanding the customer setup is, we kind of know.
+
+08:31:32 --> 08:31:44
+Stephen Gormley: We can precompute that from the start. Right? Process, maybe we need things to happen for a while or there's a little bit more uncertainty in it. But, like, so that's why there may be distinct pillars for a platform team.
+
+08:31:33 --> 08:31:34
+Alex Wood: Yeah.
+
+08:31:47 --> 08:31:50
+Ben Golden: Konstantin, did you still have something?
+
+08:31:47 --> 08:31:49
+Stephen Gormley: I don't know.
+
+08:31:48 --> 08:32:04
+Konstantin Shtondenko: Hey, just a small thought on like, how do we maintain this view? I'm looking at it, it just reminds me entitlements table that I've been maintaining during my initialization. It has been a really good resource.
+
+08:32:04 --> 08:32:08
+Konstantin Shtondenko: To get all of the teams aligned about…
+
+08:32:08 --> 08:32:09
+Stephen Gormley: Mm-hmm.
+
+08:32:08 --> 08:32:11
+Konstantin Shtondenko: Well, so our platform…
+
+08:32:11 --> 08:32:12
+Konstantin Shtondenko: About, uh…
+
+08:32:13 --> 08:32:29
+Konstantin Shtondenko: It's immensely helpful in the platform team scenario. So I think you have something better here. Like I had a shitty spreadsheet. Uh, this, uh, this is so much nicer. So I think if you just.
+
+08:32:30 --> 08:32:45
+Konstantin Shtondenko: Like make yourself a maintainer because it needs a maintainer to to be useful. Like it needs the one person that that is directly responsible for keeping this a source of truth. But then you get immense value and like you shorten the time to explain things to people.
+
+08:32:30 --> 08:32:31
+Stephen Gormley: the…
+
+08:32:42 --> 08:32:43
+Stephen Gormley: Yes.
+
+08:32:45 --> 08:32:49
+Stephen Gormley: Ultimately, this is just a a table.
+
+08:32:49 --> 08:32:50
+Stephen Gormley: Which is what?
+
+08:32:50 --> 08:33:06
+Stephen Gormley: cheaters. So it's Claude actually did. I only wanted a table. I can show you the prompt. It's just connected to the Miro Mcb. And I was like, just give me a table, and then all of a sudden it was like throwing me this. So anyway. But yeah, I think so that I.
+
+08:33:06 --> 08:33:11
+Stephen Gormley: Again, how much of this needs to be maintained and stuff, I don't know. The idea was to just kind of go…
+
+08:33:11 --> 08:33:13
+Stephen Gormley: If we are…
+
+08:33:13 --> 08:33:23
+Stephen Gormley: Like right now, this would support like say six agents, but there's like, I suppose, a good bit of uncertainty. There's no guarantee that we're building all of these agents.
+
+08:33:23 --> 08:33:36
+Stephen Gormley: now, you know what I mean? Um, so I guess, like, as we come to prioritize, there are things we need to consider. Also, I guess, things that aren't in this right now are the knowledge to perform, like, it's…
+
+08:33:36 --> 08:33:38
+Stephen Gormley: Very.
+
+08:33:38 --> 08:33:48
+Stephen Gormley: open-ended. It's very iterative, right? Like, it's like, okay, we can… we can get access to the understanding of the customer setup very easily, because we'll have it and we process it.
+
+08:33:48 --> 08:33:52
+Stephen Gormley: The application of that and its… its… its benefits is…
+
+08:33:52 --> 08:34:09
+Stephen Gormley: like, how long is a piece of string, right? Like, it's… so we know from pre-computing golden context, for example, that it does make things cheaper and quicker for agents, but there's no guarantee that that scales to our customer base and so on. So, like, there are other things when it comes to prioritization that.
+
+08:34:10 --> 08:34:15
+Stephen Gormley: You know, this doesn't capture, uh, also this, like, knowledge to perform effectively.
+
+08:34:15 --> 08:34:31
+Stephen Gormley: uh, you know, me and Konstantin were talking about it yesterday, like, we probably need, like, the field team involved at some level, right? Like, so it's a bigger cross-functional effort as a, you know, all I've captured here is very much if, you know.
+
+08:34:31 --> 08:34:35
+Stephen Gormley: From a platform perspective, we would need a pipeline to be able to.
+
+08:34:35 --> 08:34:39
+Stephen Gormley: To to turn process data into agent context.
+
+08:34:40 --> 08:34:42
+Stephen Gormley: Ben?
+
+08:34:42 --> 08:35:03
+Ben Golden: Yeah I mean I kinda wanted to double down on something you said Alex and then also Wake's comment before he dropped uh in chat which is I think like this the the way you said it Alex was like having a menu like if we had a canonical definition of these sort of like I don't know what we're calling them but needs for want of a better term.
+
+08:35:03 --> 08:35:17
+Ben Golden: that, like, the platform could sort of solve for. And, like, as you were describing, Steven, maybe they are… there's layers to them, right? Like, maybe there's knowledge to pour effectively, and then there's, you know, the…
+
+08:35:03 --> 08:35:05
+Stephen Gormley: Mm-hmm.
+
+08:35:17 --> 08:35:42
+Ben Golden: setup, uh, Contentful setup, or whatever, and yada yada yada. But, like, if we had, like, a menu of that first, and we sort of maintain that, and we say, this is the canonical set, all of Contentful, when you're thinking about agent stuff, you should be thinking about these things, and then, you know, if we get feedback and change them over time, of course we do that. But I think that will, A, give people a really, uh, really, like, powerful.
+
+08:35:18 --> 08:35:19
+Stephen Gormley: Mm-hmm.
+
+08:35:42 --> 08:35:50
+Ben Golden: vocabulary to start talking to you, Steven, and to Alex, and, like, the platform teams in general.
+
+08:35:50 --> 08:36:06
+Ben Golden: and two, you know, it just… it makes the maintenance of this table, if you will, much more useful, because there's sort of a thing to reference back to and understand what it actually is meaning in some authoritative sense. I think that would be, like, super valuable as kind of, like.
+
+08:36:03 --> 08:36:04
+Stephen Gormley: Mm-hmm.
+
+08:36:06 --> 08:36:21
+Ben Golden: a next step to start to turn this, you know, point-in-time POC into, to Konstantin's point, a permanently maintained catalog of, like, what the platform has and needs and might add.
+
+08:36:21 --> 08:36:26
+Stephen Gormley: Yeah, yeah, yeah. I think it's fair call out.
+
+08:36:22 --> 08:36:24
+Alex Wood: Yeah. Okay.
+
+08:36:24 --> 08:36:25
+Alex Wood: Bye.
+
+08:36:25 --> 08:36:40
+Alex Wood: And I think, like, if you do this right, this also links nicely back into what do we already have here, and the, like, the documentation of the platform for builders building on it. So, like, I do think continuing to flesh that, but yeah, you end up with…
+
+08:36:39 --> 08:36:41
+Stephen Gormley: Yep.
+
+08:36:40 --> 08:36:55
+Alex Wood: a canonical menu of things. Here's what we got on these things. Here are the ideas of these future things. We can map those to opportunities, and then we can pick up pieces of that and go, that's an opportunity worth digging into and exploring more fully, based on the feedback from people.
+
+08:36:41 --> 08:36:42
+Stephen Gormley: It it it.
+
+08:36:51 --> 08:36:52
+Stephen Gormley: Mm-hmm.
+
+08:36:55 --> 08:37:02
+Stephen Gormley: Yeah. I guess on on just on on one point there, the these are all net new things.
+
+08:37:01 --> 08:37:02
+Alex Wood: Yes.
+
+08:37:02 --> 08:37:07
+Stephen Gormley: So, this isn't the platform I would argue supports.
+
+08:37:07 --> 08:37:10
+Stephen Gormley: None of these things.
+
+08:37:09 --> 08:37:10
+Alex Wood: Cool.
+
+08:37:10 --> 08:37:18
+Stephen Gormley: Like, it can, like, on some… there are different levels of things, but, like, if you were to look, for example, on…
+
+08:37:18 --> 08:37:19
+Stephen Gormley: And.
+
+08:37:19 --> 08:37:28
+Stephen Gormley: Yeah, like the single review or proactive application of a thing, right? Like, right now, the…
+
+08:37:29 --> 08:37:30
+Stephen Gormley: um…
+
+08:37:31 --> 08:37:43
+Stephen Gormley: Improve web app context is that the agent doesn't necessarily it's got the ability to know where it is on the on the on the the the web app. Right? If the team that's building the agent builds that.
+
+08:37:42 --> 08:37:44
+Alex Wood: Yep.
+
+08:37:43 --> 08:37:55
+Stephen Gormley: You know what I mean? But we haven't taken it to the, I suppose, full platform level of having a, like, a common pattern for doing that, right? So right now, the agent will not know if a…
+
+08:37:49 --> 08:37:50
+Alex Wood: Yeah.
+
+08:37:55 --> 08:38:05
+Stephen Gormley: you know, if you want to apply, you know, brand guidelines and context, you know, you don't want the agent… when… when does the agent apply it as the editor's working through it? Because the…
+
+08:38:05 --> 08:38:08
+Stephen Gormley: The entry mightn't be finished and things like that.
+
+08:38:07 --> 08:38:12
+Alex Wood: Yeah, and when does it know where it is and stuff? Yeah, this makes sense.
+
+08:38:10 --> 08:38:13
+Stephen Gormley: Yeah, so these would… these would all be…
+
+08:38:12 --> 08:38:13
+Alex Wood: Beautiful.
+
+08:38:13 --> 08:38:19
+Stephen Gormley: These would all be net new kind of themes to build on.
+
+08:38:18 --> 08:38:34
+Alex Wood: Okay, so I guess then maybe concrete next steps on this are make sure that they're the right entities and there's a description of what they are, right, and the menu of the things, so it's easier for people to engage in. So to Alex's point, what actually is the opportunity?
+
+08:38:32 --> 08:38:33
+Stephen Gormley: Yep.
+
+08:38:34 --> 08:38:45
+Alex Wood: super high level, because I think this is the opportunity… platform opportunity pipeline that allows us to go, we should focus on that one, we should focus on that one, and allow it to shuffle.
+
+08:38:40 --> 08:38:41
+Stephen Gormley: Mm-hmm.
+
+08:38:43 --> 08:38:45
+Stephen Gormley: Mm-hmm.
+
+08:38:45 --> 08:38:56
+Alex Wood: Um, and then separately to have a think about how to, uh, like, maintain this on an ongoing basis moving forwards. I actually do think something like what you got, but maybe…
+
+08:38:56 --> 08:38:59
+Alex Wood: A bit more robustly would be would be useful.
+
+08:39:00 --> 08:39:01
+Alex Wood: Cool.
+
+08:39:01 --> 08:39:11
+Alex Wood: Other folks, anything that you see on that list that, like, how would this help you guys engage with what you need from the platform, what makes sense, like…
+
+08:39:11 --> 08:39:17
+Alex Wood: You know, if we're going to try and do this AI guild with everyone building with AI. We've got a good group here.
+
+08:39:17 --> 08:39:22
+Alex Wood: What would you need to be able to articulate the platform needs? Does this work?
+
+08:39:22 --> 08:39:25
+Alex Wood: Is this good enough? Have you got other gaps like.
+
+08:39:25 --> 08:39:32
+Konstantin Shtondenko: Well, I would say it's a must to understand the current platform capabilities. I don't think I have a view of that.
+
+08:39:30 --> 08:39:31
+Alex Wood: Okay.
+
+08:39:33 --> 08:39:39
+Alex Wood: That's a very good point, and that, like, maybe the answer is that you also need… you need to maintain the menu of.
+
+08:39:39 --> 08:39:43
+Alex Wood: What we got and where we're at on those things as well, in some way.
+
+08:39:42 --> 08:39:45
+Stephen Gormley: I can…
+
+08:39:45 --> 08:39:47
+Stephen Gormley: So, let me…
+
+08:39:46 --> 08:39:51
+Alex Wood: Because then opportunities are improvements to those things rather than net new things, right?
+
+08:39:52 --> 08:39:53
+Stephen Gormley: Yeah. Okay.
+
+08:39:54 --> 08:39:58
+Stephen Gormley: So, like, I guess one of the things that that would be…
+
+08:39:58 --> 08:40:04
+Stephen Gormley: agents should be just built on top of the platform, unless there's a specific thing not. Like, right now, we have enough.
+
+08:40:04 --> 08:40:13
+Stephen Gormley: Konstantin, yours is a bit of a different one. You have, like, this harness external agent type thing, right? So that's definitely something we would need to talk about, but there's no agents.
+
+08:40:13 --> 08:40:17
+Stephen Gormley: On our road map right now that.
+
+08:40:17 --> 08:40:34
+Stephen Gormley: couldn't… that wouldn't benefit from using the platform straight out of the box. We've got the baseline set of capabilities that any Agentic system, um, would need. Um, so I'll share, like, a doc that maybe is a bit too…
+
+08:40:34 --> 08:40:36
+Stephen Gormley: So, um…
+
+08:40:37 --> 08:40:40
+Stephen Gormley: Detail-y, but, um…
+
+08:40:41 --> 08:40:42
+Stephen Gormley: Yeah.
+
+08:40:41 --> 08:40:56
+Ben Golden: I think what you just said, Steven, is, like, useful context, you know, like, basically, like, anything you possibly do, the agent platform can support. Um, but I think, uh, we need a way for people to understand that that's not just hearing it from you. You know what I mean?
+
+08:40:55 --> 08:40:56
+Stephen Gormley: Mm-hmm.
+
+08:40:56 --> 08:40:58
+Ben Golden: um…
+
+08:40:57 --> 08:40:59
+Stephen Gormley: Mm-hmm.
+
+08:40:58 --> 08:41:04
+Ben Golden: I think that's where the, sort of, what does the agent platform have today could potentially answer that question.
+
+08:41:04 --> 08:41:06
+Ben Golden: Just itself.
+
+08:41:05 --> 08:41:06
+Alex Wood: it…
+
+08:41:06 --> 08:41:17
+Alex Wood: Yeah, and in terms of the menu of enhancements, that's also where I think… so, like, just opening your MD file, right? Governance, entitlements, guardrails. Great. You've got 3 things in there that make some sense.
+
+08:41:17 --> 08:41:31
+Alex Wood: If that were a section in this, you could add the, well, we have had a conversation and thought about these future opportunities, and like, yeah, one thing might have wanted them at some point, but at least then you've got the menu, so that when someone comes to you and goes.
+
+08:41:25 --> 08:41:26
+Stephen Gormley: Mmhm.
+
+08:41:31 --> 08:41:42
+Alex Wood: you say, oh, I've got evals. They go, no, no, I need this form of evals. You go, okay, great, well, I can stick that in my opportunities, track it, see if we should go and think about prioritizing working on that, or if it's just for…
+
+08:41:42 --> 08:41:43
+Stephen Gormley: Mm-hmm.
+
+08:41:42 --> 08:42:01
+Alex Wood: on agents. So I think, yes, they're like the making this a full menu, including where we at, as well as the gaps that we know about that we could prioritize will help us then educate people, get people to engage and help you build a case for. Yeah, yeah, we should. This set of things is stuff that we should go and focus on now.
+
+08:42:01 --> 08:42:05
+Alex Wood: Because it's the highest leverage support for the agents we're building.
+
+08:42:04 --> 08:42:15
+Stephen Gormley: Yeah. Can I can I so I think, like, we can do that. Right? And I will, like, we I'll I'll kind of integrate this a little bit more. The the thing I would say is, like, I I almost feel like.
+
+08:42:15 --> 08:42:25
+Stephen Gormley: From a senior leadership level, we need to just decide what we're doing. Like, are we doing all those things on that list? Because I guess.
+
+08:42:25 --> 08:42:31
+Stephen Gormley: Like, there's a lot, right? There's…
+
+08:42:31 --> 08:42:33
+Alex Wood: All right.
+
+08:42:31 --> 08:42:38
+Stephen Gormley: 20 prioritized BRDs, and a bunch of carryovers, so yeah.
+
+08:42:35 --> 08:42:38
+Alex Wood: Agreed. We don't, we weren't…
+
+08:42:38 --> 08:42:58
+Alex Wood: I agree in terms of the ones that we're doing right now. We're in this like state where, until a month or 2's time, we won't really know how much capacity we have for the net new agents and the net new things. So what we can at least help you with is what's committed. You've already got that right, by the way, like translation should be on this list like what translations need for it.
+
+08:42:49 --> 08:42:50
+Stephen Gormley: Mm-hmm.
+
+08:42:55 --> 08:42:56
+Stephen Gormley: Okay.
+
+08:42:58 --> 08:43:09
+Alex Wood: But yes, I know we don't — I can't tell you if we're going to prioritize and have capacity to do brand at what point. I can't tell you yet if we're going to prioritize and do intents at what point.
+
+08:43:09 --> 08:43:10
+Stephen Gormley: Mm-hmm.
+
+08:43:10 --> 08:43:11
+Alex Wood: Mmhm.
+
+08:43:11 --> 08:43:14
+Alex Wood: I guess this is this is where.
+
+08:43:14 --> 08:43:29
+Alex Wood: The highest value signal for us in the platform is what's currently in flight, the green ones, right? Stuff that is in flight and is being worked on gives us our highest priority signal. The future things we should talk about gives us a lower priority signal.
+
+08:43:19 --> 08:43:20
+Stephen Gormley: Mmhm.
+
+08:43:26 --> 08:43:36
+Stephen Gormley: So, yeah. I guess in terms of things that are in flight, we've seen a lot, like Google Docs is kind of, and Zach, correct me if I'm wrong here, but like, that's one, but that's kind of.
+
+08:43:36 --> 08:43:41
+Stephen Gormley: done as scoped, right? The guys are working through some improvements, and then it's…
+
+08:43:41 --> 08:43:56
+Zachary Yankiver: Yeah, I think it just depends on, um, what we end up doing with memory, and, like, if we need to support that, I think… I think you've got most of what we need in the platform, but I don't know, until we put it in practice, there might be some support there.
+
+08:43:55 --> 08:44:09
+Stephen Gormley: Yeah. And then there's… content ops, which, as scoped, is done and… EXO assembly agent, which will be done for M2. So after that, there's like…
+
+08:44:09 --> 08:44:16
+Stephen Gormley: That's what I mean, I said to your point, like, Alex, like, I guess… what, what, what then? Like, none of those…
+
+08:44:16 --> 08:44:27
+Stephen Gormley: like, Google Docs, for example, doesn't have, like, an explicit additional need, and neither does Content Ops right now. Like, explicit, right? But the needs that I've captured in that thing are, like.
+
+08:44:27 --> 08:44:28
+Stephen Gormley: You know.
+
+08:44:28 --> 08:44:35
+Stephen Gormley: the ability to work across multiple things, you know, multiple things being agents and or automations or whatever. Like.
+
+08:44:35 --> 08:44:45
+Stephen Gormley: we don't, like, you know what I mean? Should, like, I think we should do that, but then, if we go and we build a Figma agent, plus, you know.
+
+08:44:37 --> 08:44:38
+Alex Wood: Cool.
+
+08:44:45 --> 08:44:48
+Stephen Gormley: Some other agent, then, you know, maybe we don't do that.
+
+08:44:49 --> 08:44:59
+Stephen Gormley: Yeah, that's kind of my thinking is that it's very hard right now to go And we could definitely do all the work and we should be chatting about it, but I guess.
+
+08:45:00 --> 08:45:01
+Stephen Gormley: Yeah, yeah, yeah.
+
+08:45:00 --> 08:45:12
+Alex Wood: Agreed. I think that's actually what I would like to get this meeting to be about, as we can look across this and we can make judgment calls about where we focus our energy. Right now, my steer is…
+
+08:45:12 --> 08:45:21
+Alex Wood: On the face of it is that the stuff that we've got, I want to work up a proposal on making our agents exposed externally.
+
+08:45:21 --> 08:45:22
+Stephen Gormley: Mm-hmm.
+
+08:45:21 --> 08:45:33
+Alex Wood: by API, or in Slack, or whatever, like, I need… that is a clear need, right? Karl was like, hey, it's API first, remember? Like, yes, okay, we're gonna get to a proposal on that, and a proposal on…
+
+08:45:34 --> 08:45:39
+Alex Wood: Unifying our agents internally, so you don't have the insane drop-down.
+
+08:45:39 --> 08:45:53
+Alex Wood: that's my current things of platform things that I can clearly see. I also do think that we can propose something that goes, there is a common quality problem across these things, and this is the highest leverage thing to improve it.
+
+08:45:44 --> 08:45:45
+Stephen Gormley: Mm-hmm.
+
+08:45:52 --> 08:45:54
+Stephen Gormley: Mm-hmm.
+
+08:45:53 --> 08:46:08
+Alex Wood: Um, I just don't quite know what that is, but probably that's, that merits us reviewing the list, making sure that we're comfortable with the list, understand what the list is, understand what we think will improve or not improve with that list, and then we can have that discussion as this group to prioritize.
+
+08:46:11 --> 08:46:12
+Alex Wood: Zach.
+
+08:46:12 --> 08:46:28
+Zachary Yankiver: Yeah, I'm just looking at the Miro and, like, the extensible section. Is that, like, you know, going down the headless route and customization and, like, being able to build your own agents? Is that, like, what that extensible piece means?
+
+08:46:28 --> 08:46:32
+Stephen Gormley: Yeah, so, like, right now, we've got, like, I suppose the…
+
+08:46:32 --> 08:46:39
+Stephen Gormley: the chat components and things like that, so if someone wants to come in and build an agent, they can use our chat components, right? But then…
+
+08:46:39 --> 08:46:42
+Stephen Gormley: You know, what do we…
+
+08:46:43 --> 08:46:49
+Stephen Gormley: what does it mean to make agents, like, to make agents extensible on our platform? Like, maybe…
+
+08:46:49 --> 08:47:06
+Stephen Gormley: they go and they build an agent app. Okay, they get the chat interface. But maybe they actually want to integrate with some of our tools. You know what I mean, or they want to extend some of our tools, or they want to make sure that any agents they build use the same storage mechanism as native agents that we have, so they can work together. So that that'd be kind of the.
+
+08:47:06 --> 08:47:16
+Stephen Gormley: Yeah. People building an app on our system, you know, an agent app on our system and then just ex making the agent's API extensible. And what does that mean?
+
+08:47:16 --> 08:47:18
+Alex Wood: Yep.
+
+08:47:16 --> 08:47:18
+Zachary Yankiver: Love.
+
+08:47:17 --> 08:47:31
+Ben Golden: Is there another…grouping somewhere for sort of like, using the using the agents that we have built from outside of our platform? Like I feel like that could be a thing that that extensible means to some people conversationally as well.
+
+08:47:25 --> 08:47:27
+Alex Wood: That needs to be in the extensive.
+
+08:47:30 --> 08:47:36
+Stephen Gormley: I've called that external for that exact reason. I was like, what?
+
+08:47:32 --> 08:47:34
+Alex Wood: Cool.
+
+08:47:32 --> 08:47:36
+Ben Golden: External. Cool, cool.
+
+08:47:35 --> 08:47:39
+Alex Wood: Happy with that. I think, like, again, generally…
+
+08:47:37 --> 08:47:40
+Zachary Yankiver: External extensible.
+
+08:47:38 --> 08:47:41
+Stephen Gormley: Thank you.
+
+08:47:39 --> 08:47:58
+Alex Wood: Yeah, generally, generally, just to, like, state where my head's at on the strategy of this thing, which I think makes sense, is we want to be the best platform for external agents to operate on and in, and if that means that sometimes those need to come into our sidebar, great. If that means that we need to do something on permissions, great.
+
+08:47:58 --> 08:48:13
+Alex Wood: if that means that we need to expose skills and tools in the right way. Like, that's one area. Then the other area is that we want people to be able to use our agents from outside. If we've done all the work, and we have some leverage in our brand agent, or in our, uh…
+
+08:48:13 --> 08:48:26
+Alex Wood: content ops agent, but it's good at doing things inside our system. I want external agents and external tools to be able to come to it and go do the thing. Now, I don't think that when you're talking about extensibility, we're going the whole way of like.
+
+08:48:27 --> 08:48:33
+Alex Wood: Build your own agent, agent orchestration platform. Agentforce exists for that.
+
+08:48:33 --> 08:48:34
+Stephen Gormley: Mm-hmm.
+
+08:48:33 --> 08:48:47
+Alex Wood: he figured that one out. Um, but that doesn't mean that there might not be some other opportunities in, like, customizing the agents in some way. Um, but, like, that's at least where my head's at, rather than what you said, Zach, which is, like, being able to come in and…
+
+08:48:47 --> 08:48:53
+Alex Wood: maybe deploy your own agent. I don't think we want that. I think you deploy an agent somewhere, make it work in our system.
+
+08:48:53 --> 08:49:02
+Alex Wood: And use our agents regardless of whether you're using them plugged into Agentforce or Claude or a workflow machine outside of Contentful or our workflows and automations.
+
+08:49:03 --> 08:49:08
+Zachary Yankiver: Yeah, I wonder if, like, we need to come up with some sort of, like, external agent framework that, like.
+
+08:49:08 --> 08:49:09
+Alex Wood: We do.
+
+08:49:08 --> 08:49:12
+Zachary Yankiver: had guardrails for.
+
+08:49:12 --> 08:49:16
+Zachary Yankiver: how they need to work within Contentful.
+
+08:49:15 --> 08:49:22
+Alex Wood: For sure. I think the big other topic that I know Bethany's gone, but I think we should probably run out.
+
+08:49:22 --> 08:49:29
+Alex Wood: is reviews the operational backbone piece like it's so fundamental that.
+
+08:49:29 --> 08:49:45
+Alex Wood: But now everything is doing its own thing. And if I'm going to have, if I think about capturing process data, a key piece of process data is did a human sign this off or not on which human and what date? And that data can help us do other things with agents, you know.
+
+08:49:45 --> 08:50:00
+Alex Wood: Now I can in content ops. I can go. I am suspicious. I want to check everything that's not that's been reviewed and not approved by a human right like that information process. Information in a graph allows you to do a shitload of operations.
+
+08:49:59 --> 08:50:00
+Stephen Gormley: Awesome.
+
+08:50:00 --> 08:50:06
+Stephen Gormley: On that, I tend to agree on that one, like, but I guess on that, like, that's like a…
+
+08:50:06 --> 08:50:11
+Stephen Gormley: it's not, like, XO level stuff, right? But it's, like, something like…
+
+08:50:10 --> 08:50:11
+Alex Wood: Big.
+
+08:50:11 --> 08:50:22
+Stephen Gormley: Yeah, can we get… like, because that's not even, like, an… I'm, like, some sort of weird process monkey, right? Like, it's not, like, an official BRD or whatever right now, like, do we…
+
+08:50:21 --> 08:50:23
+Alex Wood: We want to make it.
+
+08:50:23 --> 08:50:26
+Stephen Gormley: Yeah, can we start doing that, like…
+
+08:50:25 --> 08:50:26
+Alex Wood: Yeah.
+
+08:50:26 --> 08:50:27
+Stephen Gormley: Yeah, okay.
+
+08:50:27 --> 08:50:42
+Alex Wood: Yes, we we kind of like drafted a draft. Brd is a stalking horse. Some other brds. We had some discussions. There's energy around the topic, but like there needs to be more work on doing that like the challenge is just bandwidth and focus. But yeah.
+
+08:50:39 --> 08:50:40
+Stephen Gormley: Cool.

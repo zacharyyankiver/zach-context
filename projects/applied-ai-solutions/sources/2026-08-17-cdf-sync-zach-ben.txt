@@ -1,0 +1,1040 @@
+15:35:16 --> 15:35:18
+Zachary Yankiver: It's a good time.
+
+15:35:18 --> 15:35:21
+Ben Golden: Uh, no worries, no worries, I do that shit all the time.
+
+15:35:22 --> 15:35:30
+Zachary Yankiver: Yeah, first X on the report card for my development is late to meetings.
+
+15:35:29 --> 15:35:34
+Ben Golden: Needs improvement.
+
+15:35:31 --> 15:35:32
+Zachary Yankiver: Okay.
+
+15:35:32 --> 15:35:36
+Zachary Yankiver: Needs improvement.
+
+15:35:37 --> 15:35:42
+Zachary Yankiver: Oh, man. Moving slow, though. It's so friggin' hot in this garage.
+
+15:35:37 --> 15:35:38
+Ben Golden: the…
+
+15:35:42 --> 15:35:49
+Ben Golden: Hmm, yeah, man. I can only imagine. I sat on my back porch for a little while around lunchtime.
+
+15:35:49 --> 15:35:54
+Ben Golden: And I was like, oh, it's too fucking hot out here, I gotta go back inside.
+
+15:35:53 --> 15:35:58
+Zachary Yankiver: Yeah, I'm thinking of installing a mini split in this thing.
+
+15:35:58 --> 15:36:00
+Ben Golden: A mini split?
+
+15:35:58 --> 15:36:03
+Zachary Yankiver: I feel like it's… yeah, you know, like, those European ACs that are, like…
+
+15:36:03 --> 15:36:05
+Ben Golden: Oh, yeah.
+
+15:36:04 --> 15:36:10
+Zachary Yankiver: The ones, like, heating and cooling, but they, like, sit on the wall. Um…
+
+15:36:08 --> 15:36:10
+Ben Golden: Uh-huh.
+
+15:36:10 --> 15:36:14
+Zachary Yankiver: With the remote, I feel like that would make it…
+
+15:36:12 --> 15:36:14
+Ben Golden: Are those…
+
+15:36:14 --> 15:36:17
+Ben Golden: Is that, like, a heat pump?
+
+15:36:17 --> 15:36:19
+Ben Golden: Like, how do those work?
+
+15:36:19 --> 15:36:25
+Zachary Yankiver: They're electric, but the heat, I don't know exactly.
+
+15:36:24 --> 15:36:25
+Ben Golden: Yeah.
+
+15:36:25 --> 15:36:35
+Zachary Yankiver: I have to double check, but I know it does both. And I think Colorado offers some rebates too for installing these things.
+
+15:36:35 --> 15:36:46
+Ben Golden: Yeah, I mean, I… like, heat… heat pumps have started to become more popular for doing both, since you can use that crazy pressure…
+
+15:36:46 --> 15:36:50
+Ben Golden: condensing thing to both heat and cool.
+
+15:36:49 --> 15:36:51
+Zachary Yankiver: I think that's what it is.
+
+15:36:51 --> 15:36:53
+Zachary Yankiver: And that's what it uses.
+
+15:36:52 --> 15:37:01
+Ben Golden: Yeah. I mean, I'd just be worried about whether it could keep up with your fucking… the square footage of your garage, you know? Like…
+
+15:37:01 --> 15:37:09
+Zachary Yankiver: I mean, it's already insulated, and it's not like I'm gonna use it all the time, it's just, like, in the extreme.
+
+15:37:08 --> 15:37:10
+Ben Golden: Yeah, okay.
+
+15:37:09 --> 15:37:14
+Zachary Yankiver: Summer and extreme winter, but like fall and spring are not too bad. I could survive.
+
+15:37:14 --> 15:37:16
+Ben Golden: Yeah, yeah.
+
+15:37:15 --> 15:37:17
+Zachary Yankiver: No.
+
+15:37:16 --> 15:37:37
+Ben Golden: You could use my approach. I have a fucking… I have, like, two freezers in my garage, um, both for general food purposes, but also because I make all my own ice for our river trips. Uh, and so I have, like, a freezer that's full of these ice blocks, so, like, on really hot days, I'm just like, I'm gonna grab an ice block and put it in front of a fan in my…
+
+15:37:17 --> 15:37:18
+Zachary Yankiver: Anyway.
+
+15:37:28 --> 15:37:30
+Zachary Yankiver: Hmm.
+
+15:37:37 --> 15:37:41
+Ben Golden: Kitchen and find a cool house down.
+
+15:37:40 --> 15:37:49
+Zachary Yankiver: Yeah. Yeah, I do have a freezer. I could just keep that open, see if that'll cool off the garage.
+
+15:37:48 --> 15:37:50
+Ben Golden: Hmm.
+
+15:37:49 --> 15:37:58
+Zachary Yankiver: Yeah, I was also thinking of, like, a swamp cooler, like, those portable ones you could get for, like, 500 bucks on Amazon, and just stick the thing out the window, and…
+
+15:37:58 --> 15:38:01
+Zachary Yankiver: Yeah, but I don't know.
+
+15:37:58 --> 15:38:00
+Ben Golden: Yeah, yeah.
+
+15:38:01 --> 15:38:05
+Zachary Yankiver: We'll see. Anyways, enough about my suffering.
+
+15:38:02 --> 15:38:04
+Ben Golden: Yep, yep.
+
+15:38:04 --> 15:38:07
+Ben Golden: Yeah.
+
+15:38:07 --> 15:38:14
+Ben Golden: Uh, CDF, uh, I did not put anything in the doc, uh…
+
+15:38:12 --> 15:38:21
+Zachary Yankiver: Neither did I. I don't know. Like, I guess after the last we spoke where everything is kind of on hold, I think.
+
+15:38:19 --> 15:38:20
+Ben Golden: Yeah. Okay.
+
+15:38:21 --> 15:38:30
+Zachary Yankiver: I've kind of stopped when I shouldn't have. I should still write some shit, um, but I'm thinking what I'm gonna do is, like.
+
+15:38:30 --> 15:38:34
+Zachary Yankiver: Get a hold of the V2 mom and start like.
+
+15:38:34 --> 15:38:40
+Zachary Yankiver: trying to fit it into that framework going forward, and like…
+
+15:38:40 --> 15:38:45
+Zachary Yankiver: Start building my case in that, if that makes sense.
+
+15:38:45 --> 15:38:49
+Ben Golden: Yeah. Oh, sorry. Hang on. Somebody's knocking on my door.
+
+15:38:50 --> 15:38:52
+Ben Golden: What's up, buddy?
+
+15:38:54 --> 15:38:58
+Ben Golden: Oh, you guys are leaving? Okay. I'll see you in a little bit, okay? Bye. Bye.
+
+15:38:58 --> 15:39:02
+Zachary Yankiver: Just so you know.
+
+15:39:01 --> 15:39:03
+Ben Golden: Okay.
+
+15:39:02 --> 15:39:04
+Zachary Yankiver: We're getting out of here.
+
+15:39:03 --> 15:39:08
+Ben Golden: Yeah. Yeah.
+
+15:39:05 --> 15:39:06
+Zachary Yankiver: Okay.
+
+15:39:06 --> 15:39:08
+Zachary Yankiver: Okay.
+
+15:39:08 --> 15:39:13
+Ben Golden: Um, yeah, I mean, I think that's a great idea, starting a V2 mom.
+
+15:39:13 --> 15:39:15
+Ben Golden: Though, like…
+
+15:39:15 --> 15:39:18
+Ben Golden: You know, I think, uh…
+
+15:39:18 --> 15:39:30
+Ben Golden: I'm, like, less in a hurry about, sort of, the bureaucracy side of that shit, because, like, you know, we'll sort of learn what we learn once all this deal goes through and all that sort of shit. Yeah.
+
+15:39:26 --> 15:39:30
+Zachary Yankiver: Yeah, we could fill the template. Yeah.
+
+15:39:30 --> 15:39:39
+Ben Golden: Um, whereas, you know, like, Steven and I had one of these earlier today, and we're just sort of talking more, like, conceptually, you know what I mean? Like, what, uh…
+
+15:39:39 --> 15:39:51
+Ben Golden: Which I think is… maybe, in my mind, the second most important reason to have these sessions. I mean, one is, of course, to sort of…
+
+15:39:51 --> 15:40:03
+Ben Golden: you know, it's good to stay on top of the bureaucracy so that when the day comes to make the case, we have a case to make. That, of course, is probably the most important thing, just pragmatically speaking.
+
+15:39:59 --> 15:40:00
+Zachary Yankiver: Mm-hmm.
+
+15:40:03 --> 15:40:18
+Ben Golden: But I think, too, you know, it's like… I feel like it's, like, a healthy thing to just sort of stop every once in a while, and check in on sort of, you know, just organically what's happening in your career, and whether it's going the direction you want, and uh…
+
+15:40:18 --> 15:40:30
+Ben Golden: You know, how… how you want to focus your own learning, or how the company is asking you to be, and how that aligns with what you want to do, and that kind of stuff, you know?
+
+15:40:30 --> 15:40:33
+Zachary Yankiver: Yeah, yeah, but it's like.
+
+15:40:33 --> 15:40:39
+Zachary Yankiver: Even that is hard to envision yet until we know what the heck is what.
+
+15:40:34 --> 15:40:36
+Ben Golden: It's true.
+
+15:40:37 --> 15:40:38
+Ben Golden: It's true.
+
+15:40:38 --> 15:40:40
+Ben Golden: Yeah, yeah.
+
+15:40:39 --> 15:40:40
+Zachary Yankiver: Like.
+
+15:40:40 --> 15:40:47
+Zachary Yankiver: if the news didn't come up, I'd probably, like, we'd probably put my case forward for Senior PM, and then I would start talking to you about, like.
+
+15:40:47 --> 15:40:52
+Zachary Yankiver: things that I did early on that I haven't had the opportunity to do, which was, like.
+
+15:40:53 --> 15:40:56
+Zachary Yankiver: you know, coaching Jenny and getting her…
+
+15:40:56 --> 15:41:11
+Zachary Yankiver: like, familiar with being a PM, like, trying to get into that people management role, and, like, see… even if it's, like, some… I feel like it's something I'd really enjoy, but, like, I don't… I don't know until I start doing the thing.
+
+15:41:11 --> 15:41:13
+Ben Golden: Yeah.
+
+15:41:11 --> 15:41:24
+Zachary Yankiver: Um, and I feel like I'm at that crossroads after senior PM will be like, do I go to people management, or do I do the, like, IC stuff? Um, I think I have, like, strengths on both ends.
+
+15:41:20 --> 15:41:21
+Ben Golden: Yep.
+
+15:41:24 --> 15:41:38
+Zachary Yankiver: But, like, would love to, like, chat, like, what does that decision mean for my career? What's the direction of our industry? What makes the most sense? Like, how can I, like… I don't know, I'd be interested just to get your perspective on, like.
+
+15:41:38 --> 15:41:43
+Zachary Yankiver: For job security is going to people management.
+
+15:41:40 --> 15:41:42
+Ben Golden: Mmhm.
+
+15:41:43 --> 15:41:52
+Zachary Yankiver: necessarily the right move, um, or not? I don't know. Like, I have no idea what these things really look like in today's day and age.
+
+15:41:51 --> 15:41:55
+Ben Golden: Yeah, yeah, fair. I mean, uh…
+
+15:41:55 --> 15:42:00
+Ben Golden: first respond to that, and then I have another thought I want to share, but the first of that is, like…
+
+15:42:00 --> 15:42:20
+Ben Golden: You know, Karl made a point to me at one time when we were having a conversation about my career development, and, you know, I was telling him how, like, I really want to get into a director role, um, at Contentful, because I, I, you know, you're, you're a little bit less far along in knowing which one of those two paths you want to.
+
+15:42:20 --> 15:42:39
+Ben Golden: to pursue, I, fortunately for me, am, like, a bit further along in that, or unfortunately, I suppose, either way, but, like, I definitely really like, um, coaching people, like, I just, like, get a lot of satisfaction, and, like, you know, like, it's just very much where I'd like to take my career, so I was, like, saying that to him, and.
+
+15:42:40 --> 15:42:45
+Ben Golden: He was like, yeah, that's cool and great, but, you know.
+
+15:42:45 --> 15:42:58
+Ben Golden: don't… like, be careful not to lose your ability to actually do the work. You know, like, even if you are, like, director or even VP, like, you are…
+
+15:42:52 --> 15:42:54
+Zachary Yankiver: Mm-hmm.
+
+15:42:58 --> 15:43:13
+Ben Golden: so much more safe and set up if you continue to, like, maintain your, like, just core PM capacity. And, like, you know, that was, I thought, useful feedback to get from him, you know.
+
+15:43:13 --> 15:43:25
+Ben Golden: knowing what he values and stuff in our org. But, like, also, as I thought about it more, I, like, hard agree with him. Like, the era that we're living in, I think middle management is, like.
+
+15:43:25 --> 15:43:41
+Ben Golden: really dicey, like, you know, like, I worry about… frankly, I worry about Mike sometimes, because, like, he is… he's, like, a classic example of this, where he's, like, a really good manager, he's, like, really good at people management, all that sort of stuff, but he's totally lost his ability to be an engineer.
+
+15:43:41 --> 15:43:51
+Ben Golden: Like, in an IC sense, because of just, you know, how he's calibrated himself. Um, and like, I think that is a dangerous place to be…
+
+15:43:51 --> 15:43:53
+Ben Golden: In the AI era, you know?
+
+15:43:52 --> 15:43:55
+Zachary Yankiver: Yeah, 100%. I definitely, like…
+
+15:43:55 --> 15:43:59
+Zachary Yankiver: I definitely think there needs to be a balance, and I mean, I feel like.
+
+15:43:59 --> 15:44:15
+Zachary Yankiver: given our org structure, I'm a little further away from getting to the people… I still need to get the senior level before I even get to people management. But, like, I do want to dip my toes into that space, like, I enjoy coaching people.
+
+15:44:15 --> 15:44:18
+Zachary Yankiver: And I enjoy, you know…
+
+15:44:18 --> 15:44:24
+Zachary Yankiver: Um, you know, collaborating and talking through and helping organize and, and, like.
+
+15:44:24 --> 15:44:33
+Zachary Yankiver: figure out how to navigate career stuff, like, that's all… that's all stuff that I feel like I would really enjoy to… and, like.
+
+15:44:34 --> 15:44:43
+Zachary Yankiver: thrive out of, like, being able to offer that. But until I put it to practice, I wouldn't know, but I don't even know how to…
+
+15:44:37 --> 15:44:39
+Ben Golden: Uh-huh, uh-huh.
+
+15:44:43 --> 15:44:53
+Zachary Yankiver: start there, like, I take my opportunities when they come, like, when Jenny was here, or even, like, little things with Niko, like, I'll try and coach him up, like.
+
+15:44:53 --> 15:44:59
+Zachary Yankiver: where I can, um, where I see I can offer some feedback, but, like.
+
+15:44:55 --> 15:44:57
+Ben Golden: Uh-huh, uh-huh.
+
+15:44:59 --> 15:45:03
+Zachary Yankiver: Other than that, it's kind of sparse.
+
+15:45:01 --> 15:45:17
+Ben Golden: Yeah, yeah, for sure. I mean, we're definitely in a get-shit-done phase. I mean, to your earlier point, like, to a certain degree, we'll have to wait and see what happens with Salesforce. Um, but, you know, I think, like, if Alex and I.
+
+15:45:17 --> 15:45:35
+Ben Golden: get our way, uh, so to speak. Like, he's gonna be… you know, he's a senior director today, he's pushing to be a VP, I'm a group PM pushing to be a director. If both of us were to get those promotions, right, then, like, it becomes very likely that I'd be managing, like, everyone in our group.
+
+15:45:35 --> 15:45:40
+Ben Golden: And Alex is kind of.
+
+15:45:40 --> 15:45:45
+Ben Golden: uh… purview would expand beyond just our group. He'd probably take on, like, some additional…
+
+15:45:45 --> 15:45:56
+Ben Golden: responsibilities or something. Or maybe he won't, because he does so much strategy stuff, maybe he'd just lean in there, I don't know, but whatever, not the point. But, like, I guess what I'm getting at is, like.
+
+15:45:56 --> 15:46:06
+Ben Golden: if Salesforce is amenable to, like, how he and I want to progress our own careers, then we'll kind of relatively soon be in a place where…
+
+15:46:06 --> 15:46:08
+Ben Golden: Um…
+
+15:46:08 --> 15:46:10
+Ben Golden: You know, like, having…
+
+15:46:10 --> 15:46:23
+Ben Golden: a sort of backfill me, if you will, you know? Like, I would be the day-to-day manager of our team, and of course, we'd have, like, the supervision from Alex, uh, and he would be involved in all sorts of stuff, I'm sure, but, like.
+
+15:46:23 --> 15:46:28
+Ben Golden: you know, I think, like, Alex and I have been really… it's been really helpful that they're sort of…
+
+15:46:28 --> 15:46:35
+Ben Golden: redundancy between us, to a certain degree, and our, like, people management skills. And so, like.
+
+15:46:31 --> 15:46:32
+Zachary Yankiver: Mm-hmm.
+
+15:46:35 --> 15:46:42
+Ben Golden: You know, if all that happens, then, like, one of all of us, uh, like, would probably need to…
+
+15:46:42 --> 15:46:55
+Ben Golden: you know, start taking on more management-type stuff, whether that's official or not, you know, like, maybe it's a step towards that, uh, before someone gets promoted to Group PM, but, like, still there's just, like, some work to be done there that you could be…
+
+15:46:55 --> 15:47:03
+Ben Golden: You know, doing to both prove your career progression path, as well as just explore what you want to do a bit more.
+
+15:47:03 --> 15:47:08
+Ben Golden: You know, I'm, I'm, it's all speculative, but, uh, yeah.
+
+15:47:06 --> 15:47:21
+Zachary Yankiver: Exactly. Yeah, yeah, that's fair. And that's what I assumed the outcome of this conversation would be, but like still worth vocalizing and reiterating what I've probably already told you.
+
+15:47:21 --> 15:47:26
+Zachary Yankiver: But now that I'm feel like I've really hit my stride in like.
+
+15:47:26 --> 15:47:40
+Zachary Yankiver: the day-to-day of my role. Um, I want to be able to, like, see where… where is it worth expanding? Is it… is that the right direction? What else can I dip my toes in? Or, like…
+
+15:47:28 --> 15:47:30
+Ben Golden: Yeah. Okay.
+
+15:47:34 --> 15:47:35
+Ben Golden: Uh-huh.
+
+15:47:40 --> 15:47:44
+Zachary Yankiver: Take on, you know, that next level up.
+
+15:47:44 --> 15:47:45
+Zachary Yankiver: Um…
+
+15:47:45 --> 15:47:55
+Zachary Yankiver: role in some manner, like, I don't know, like, from a principal perspective, if I wanted to go that route, like, what are the gaps.
+
+15:47:55 --> 15:47:57
+Zachary Yankiver: there, like, I feel like…
+
+15:47:57 --> 15:48:07
+Zachary Yankiver: I don't know, maybe I'm overshooting, and, like, I feel like I've covered a lot of the senior stuff, I want to start thinking about that next level, too, and, like, how do I start…
+
+15:48:05 --> 15:48:06
+Ben Golden: Mm-hmm.
+
+15:48:07 --> 15:48:14
+Zachary Yankiver: putting myself in a position to learn and gain those skills so I could prove out those skills as soon as possible.
+
+15:48:15 --> 15:48:21
+Ben Golden: Yeah, yeah, totally makes sense, and actually that's a good segue into the other thing I wanted to bring up, which is that, like…
+
+15:48:21 --> 15:48:31
+Ben Golden: you know, one of the things I've been processing, just for my own accord, but certainly it extends to, you know, you and Niko and everybody else, is that, like.
+
+15:48:31 --> 15:48:40
+Ben Golden: I think we're going to be… and I'm quite confident, actually, I should say, not just think, that we are going to be going through a shift.
+
+15:48:40 --> 15:48:42
+Ben Golden: As a result of the merger.
+
+15:48:42 --> 15:48:46
+Ben Golden: To be like less.
+
+15:48:47 --> 15:48:58
+Ben Golden: like, our success at the company will depend less on the substance of what we do, and more on the optics of what we do. Um, like, in my experience, like, that's just…
+
+15:48:58 --> 15:49:11
+Ben Golden: the bigger the company gets, the more it becomes optical over, like, actual contribution, um, for better or for worse. In my opinion, worse, but, you know, like, it is a reality.
+
+15:49:08 --> 15:49:14
+Zachary Yankiver: Yeah, some part of that is like playing the game, which I hate playing the game. Yeah.
+
+15:49:12 --> 15:49:16
+Ben Golden: Exactly. It fucking sucks, but you have to.
+
+15:49:15 --> 15:49:16
+Zachary Yankiver: Yeah, but…
+
+15:49:16 --> 15:49:17
+Zachary Yankiver: Yeah.
+
+15:49:17 --> 15:49:30
+Ben Golden: And I mean, like, I think in our team, right, like, I think… I expect Bethany's probably pretty good at optics, um, you know, especially since she's, like, sort of run a product.
+
+15:49:30 --> 15:49:46
+Ben Golden: org at a small company, uh, and just generally, it seems like she's probably, you know, just seems… seems like that fits, knowing her and her, you know, seeing her skills and stuff. But apart from that, but apart from her, like, you're the only one on our team that I would say has.
+
+15:49:39 --> 15:49:41
+Zachary Yankiver: Mm-hmm.
+
+15:49:46 --> 15:49:50
+Ben Golden: any aptitude for managing optics. Like…
+
+15:49:50 --> 15:50:02
+Ben Golden: fucking Alex and Steven are… and I think they both would sort of admit to this, are pretty bad at it. Um, and… I don't know, Niko actually is maybe a bit better at it, but, like…
+
+15:50:02 --> 15:50:14
+Ben Golden: he's… he's good at… exactly. He's good in a very, like, casual sort of sense. Like, if you… if you need to be buttoned up, Niko's not your guy. Um…
+
+15:50:03 --> 15:50:07
+Zachary Yankiver: He's a wild carp.
+
+15:50:13 --> 15:50:14
+Zachary Yankiver: Mmhm.
+
+15:50:14 --> 15:50:29
+Ben Golden: So there's, you know, perhaps some opportunity for you to, uh, you know, not only, like, the rest of us, I mean, I could be better at managing optics too, but, like, continue to improve your skill set there, but also, like, take on.
+
+15:50:29 --> 15:50:41
+Ben Golden: Some… a continued amount, or an increased amount of sort of mentorship, or kind of peer supporting of people as they need to grow in those capacities as well.
+
+15:50:42 --> 15:50:45
+Zachary Yankiver: Yeah, yeah, I mean.
+
+15:50:45 --> 15:50:48
+Zachary Yankiver: I've like understand it in theory.
+
+15:50:48 --> 15:50:50
+Zachary Yankiver: But I'm still trying to, like…
+
+15:50:50 --> 15:50:55
+Zachary Yankiver: understand, like, the concrete optics examples. Is it the, like…
+
+15:50:55 --> 15:50:57
+Zachary Yankiver: Is it, like, the…
+
+15:50:59 --> 15:51:01
+Zachary Yankiver: Yeah, I'm… maybe I'm…
+
+15:51:01 --> 15:51:09
+Zachary Yankiver: I need to wrap my head around some of the more clear examples of what you mean by optics. I don't want to make assumptions here.
+
+15:51:08 --> 15:51:15
+Ben Golden: Yeah, sure. I mean, let me see if I can think of one.
+
+15:51:20 --> 15:51:21
+Ben Golden: like…
+
+15:51:24 --> 15:51:31
+Zachary Yankiver: Like, being the face of our group in front of, like, stakeholders, and talking about what we're doing, and things like that.
+
+15:51:31 --> 15:51:36
+Ben Golden: Certainly that, yeah. Um, but I'm also thinking about, sort of, like…
+
+15:51:36 --> 15:51:39
+Ben Golden: You know, like, when we were at Prod Dev Planning Wee.
+
+15:51:39 --> 15:51:46
+Ben Golden: Um, I don't know if it actually would change the work that you did, but it's like…
+
+15:51:46 --> 15:52:00
+Ben Golden: that week was, I would argue, extremely successful optically for our whole, sort of, Denver Prod Dev group, and certainly for you as well. And, like, here's a great example, like.
+
+15:52:00 --> 15:52:11
+Ben Golden: Niko fucked it up a little bit. You know, when we got to those demos, like, he had actually done the work, the substance was 100% there, but like…
+
+15:52:03 --> 15:52:04
+Zachary Yankiver: Okay.
+
+15:52:11 --> 15:52:24
+Ben Golden: he did himself a huge disservice by sort of just, like, very quickly giving the summary and sort of following in the footsteps of the people who went before him and then sitting back down. Whereas you got up there and, you know, really…
+
+15:52:24 --> 15:52:37
+Ben Golden: landed the plane, so to speak, like, illustrated how… how effective you and the team had been throughout the week. And, like, you know, uh… I would almost… I would say, like.
+
+15:52:26 --> 15:52:27
+Zachary Yankiver: Mm-hmm.
+
+15:52:38 --> 15:52:43
+Ben Golden: You, you could, you could land the plane without the substance being there.
+
+15:52:43 --> 15:52:47
+Ben Golden: And you can have the substance without landing the plane.
+
+15:52:47 --> 15:52:52
+Ben Golden: And in Salesforce land, it's the plane that matters the most, you know? And so, like.
+
+15:52:51 --> 15:52:52
+Zachary Yankiver: Thank you.
+
+15:52:52 --> 15:52:54
+Ben Golden: If.
+
+15:52:54 --> 15:53:09
+Ben Golden: like, I would maybe sacrifice some time, if I had to, in terms of, like, making progress on the POC and stuff like that, to sort of prepare for the demo. Um…
+
+15:53:10 --> 15:53:13
+Ben Golden: More so than I would in just Contentful.
+
+15:53:11 --> 15:53:14
+Zachary Yankiver: Make it, like, more buttoned up and, like…
+
+15:53:14 --> 15:53:15
+Zachary Yankiver: Yeah.
+
+15:53:14 --> 15:53:18
+Ben Golden: Yeah, yeah, yeah, exactly, exactly.
+
+15:53:16 --> 15:53:19
+Zachary Yankiver: Got it. Got it.
+
+15:53:19 --> 15:53:21
+Zachary Yankiver: Oh.
+
+15:53:21 --> 15:53:24
+Zachary Yankiver: That's gonna be frustrating. But I…
+
+15:53:22 --> 15:53:24
+Ben Golden: It is frustrating.
+
+15:53:24 --> 15:53:31
+Zachary Yankiver: Yeah, I mean, I almost didn't even do the prototype. I was, like, I was almost like…
+
+15:53:41 --> 15:53:54
+Zachary Yankiver: I don't know, they keep talking about prototypes and how we used AI, I'm like, I gotta… I gotta show them something cool, and then, like, the last day, Morgan and I spun it up, like…
+
+15:53:52 --> 15:53:55
+Ben Golden: Uh-huh, uh-huh. Yeah.
+
+15:53:54 --> 15:54:04
+Zachary Yankiver: So if I had, like, decided that earlier on, I probably could have made it way more buttoned up and, like, really told a story and, like…
+
+15:53:55 --> 15:53:57
+Ben Golden: Which is, like…
+
+15:54:04 --> 15:54:05
+Zachary Yankiver: And Mike.
+
+15:54:05 --> 15:54:10
+Zachary Yankiver: been followed more of those optics requirements.
+
+15:54:09 --> 15:54:24
+Ben Golden: Yeah, yeah, totally, totally. And, like, if you make less progress on the substance in order to accomplish that, that's probably going to be usually the right choice in Salesforce land, I expect, you know.
+
+15:54:22 --> 15:54:24
+Zachary Yankiver: Yeah.
+
+15:54:24 --> 15:54:26
+Zachary Yankiver: That's scary.
+
+15:54:26 --> 15:54:30
+Ben Golden: Yeah, yeah, I'm not looking forward to that part of it, for sure.
+
+15:54:30 --> 15:54:33
+Zachary Yankiver: It's okay. We'll both work on it.
+
+15:54:30 --> 15:54:32
+Ben Golden: But, you know…
+
+15:54:32 --> 15:54:34
+Ben Golden: Yeah, yeah.
+
+15:54:33 --> 15:54:35
+Zachary Yankiver: Figure it out.
+
+15:54:35 --> 15:54:41
+Ben Golden: I mean, and like, I don't know. The thing, the way I kind of have been trying to…
+
+15:54:41 --> 15:54:46
+Ben Golden: Uh, comfort myself about that fear, is like…
+
+15:54:46 --> 15:54:49
+Ben Golden: It, it's like.
+
+15:54:49 --> 15:54:59
+Ben Golden: there's some real positive trade-offs, you know? Like, we're certainly gonna be making more money at Salesforce, because our equity is sellable, right? Like…
+
+15:54:58 --> 15:54:59
+Zachary Yankiver: Okay.
+
+15:54:59 --> 15:55:09
+Ben Golden: and a bunch of other little things, but that's probably the biggest needle mover. Um, but also, like, if we just manage… if we manage optics effectively at Salesforce, like…
+
+15:55:09 --> 15:55:25
+Ben Golden: we could work there for fucking 10 years, you know what I mean? Like, it could provide a significant amount of job security, and, um, you know, good compensation along that… along with the job security, and like…
+
+15:55:13 --> 15:55:15
+Zachary Yankiver: Mm-hmm.
+
+15:55:25 --> 15:55:30
+Ben Golden: You know, that's really nice, even if it sort of is a tough pill to swallow on the…
+
+15:55:29 --> 15:55:37
+Zachary Yankiver: Yeah. I mean, who's to say we can't do both, right? Deliver and optics, right?
+
+15:55:30 --> 15:55:32
+Ben Golden: The other side.
+
+15:55:34 --> 15:55:35
+Ben Golden: Yeah.
+
+15:55:37 --> 15:55:43
+Zachary Yankiver: I think especially in a world of AI, it's possible to do both.
+
+15:55:42 --> 15:55:46
+Ben Golden: Totally. Totally. Yeah. Yeah. It's not either or for sure.
+
+15:55:45 --> 15:55:49
+Zachary Yankiver: Yeah, but like, it's funny you say that because.
+
+15:55:49 --> 15:55:56
+Zachary Yankiver: Where, at the beginning of last week, when we started the whole, like, contextual hackathon.
+
+15:55:56 --> 15:55:58
+Zachary Yankiver: The, um…
+
+15:55:58 --> 15:56:01
+Zachary Yankiver: the SE team pulled up the, like.
+
+15:56:01 --> 15:56:05
+Zachary Yankiver: One of the videos of of like.
+
+15:56:05 --> 15:56:14
+Zachary Yankiver: Uh, uh, a conference that Salesforce, like, did a whole demo on what can, like, what…
+
+15:56:12 --> 15:56:15
+Ben Golden: Oh, yeah, yeah, I…
+
+15:56:14 --> 15:56:18
+Zachary Yankiver: marketing can look like. Did you see the video?
+
+15:56:15 --> 15:56:18
+Ben Golden: Yeah, I saw that. I saw that, yeah.
+
+15:56:18 --> 15:56:33
+Zachary Yankiver: And I was like, well, then what are we doing here? Like, it seems like they got it built, and they're like, yeah, that's all smoke and mirrors, and why would they drop our name at the end if they're not expecting us to be the ones to power that? And I was like, that's pretty cool to me!
+
+15:56:23 --> 15:56:25
+Ben Golden: Yeah.
+
+15:56:28 --> 15:56:30
+Ben Golden: Yeah.
+
+15:56:33 --> 15:56:46
+Zachary Yankiver: I don't know, maybe that's like the ultimate optics right there, like put on the F1 jacket and like talk about like the whole business case and show how cool it could be, but like all powered by nothing.
+
+15:56:35 --> 15:56:37
+Ben Golden: Yeah.
+
+15:56:44 --> 15:56:47
+Ben Golden: Yeah, yeah, I mean…
+
+15:56:47 --> 15:56:48
+Zachary Yankiver: Okay.
+
+15:56:47 --> 15:57:05
+Ben Golden: Yeah, two thoughts. One is, uh, I used… we used to joke back at Twilio, after CenterGrid became Twilio, that we had switched to, uh, EDD, as opposed to, like, TDD, test-driven development, or, uh, you know, whatever, that it's, like, event-driven development, that, like.
+
+15:57:01 --> 15:57:03
+Zachary Yankiver: Yeah.
+
+15:57:05 --> 15:57:11
+Ben Golden: The CEO's like, what are you fucking doing at Signal? And we're like, well, I guess that's all that matters anymore, you know?
+
+15:57:05 --> 15:57:07
+Zachary Yankiver: Yeah.
+
+15:57:11 --> 15:57:14
+Zachary Yankiver: Yeah, yeah, yeah, yeah. It's…
+
+15:57:11 --> 15:57:14
+Ben Golden: um…
+
+15:57:14 --> 15:57:16
+Zachary Yankiver: Like, now these, uh…
+
+15:57:16 --> 15:57:24
+Zachary Yankiver: fall launches and spring launches, like, the Salesforce version of that is gonna be, like, our big targets, I'm assuming.
+
+15:57:23 --> 15:57:38
+Ben Golden: Yeah. Another, another sort of silver lining, um, I think of, of this, like, Salesforce world that I would, like, highly encourage you to, like, actively think about is, and I'm certainly trying to actively transition myself to, is, like.
+
+15:57:38 --> 15:58:00
+Ben Golden: I'm not working 70 hours a week for Salesforce, you know? Like, at Contentful, I was willing to work my ass off because there was a possibility that that was going to translate into career progression, and that I could, like, actually move the needle, you know? That, like, me working that hard would actually matter in some substantive way to Contentful's success.
+
+15:57:43 --> 15:57:44
+Zachary Yankiver: Yeah.
+
+15:58:00 --> 15:58:06
+Ben Golden: But at Salesforce, 80,000 fucking people, like, you and I can work…
+
+15:58:06 --> 15:58:24
+Ben Golden: fucking 80 hours a week, and it would still just not fucking matter. Like, it would just be totally irrelevant. So, like, you know, we gotta… like, we should… we should be reverting back to, like, the normal PM of, like, 45, 50 hours, you know? And, like, we're probably never gonna get to 40, at least not consistently, but…
+
+15:58:22 --> 15:58:23
+Zachary Yankiver: Mmhm.
+
+15:58:24 --> 15:58:36
+Ben Golden: We can get down to, like, the 45, 50, and the way you do that and still maintain good standing with the company, you know, is, like, managing optics.
+
+15:58:37 --> 15:58:38
+Zachary Yankiver: Mm, yeah.
+
+15:58:42 --> 15:58:45
+Zachary Yankiver: Yeah, that's a hard pill to swallow, but…
+
+15:58:43 --> 15:58:46
+Ben Golden: Yeah, yeah, it is.
+
+15:58:48 --> 15:58:49
+Zachary Yankiver: Well…
+
+15:58:49 --> 15:58:55
+Zachary Yankiver: Um, I guess my follow-up to that would be, like, as we…
+
+15:58:55 --> 15:59:02
+Zachary Yankiver: move into this transition, and you see opportunities that I may not see to like.
+
+15:59:03 --> 15:59:11
+Zachary Yankiver: dive into the optics, call them out in the dot in our like one on one tracker and say, Hey, here's a good opportunity for you.
+
+15:59:10 --> 15:59:13
+Ben Golden: Yeah, yeah, I could definitely do that.
+
+15:59:11 --> 15:59:12
+Zachary Yankiver: Um…
+
+15:59:12 --> 15:59:14
+Zachary Yankiver: Oh.
+
+15:59:14 --> 15:59:16
+Zachary Yankiver: But yeah, I think like.
+
+15:59:16 --> 15:59:26
+Zachary Yankiver: already what we're doing, like, demoing what came out of last week to the marketing team, I think that's gonna be a good start, because it's still somewhat smoke and mirrors, although it's.
+
+15:59:22 --> 15:59:23
+Ben Golden: Mmhm.
+
+15:59:26 --> 15:59:29
+Zachary Yankiver: Pretty fucking cool. Um…
+
+15:59:29 --> 15:59:32
+Zachary Yankiver: Not all of it is smoke and mirrors.
+
+15:59:32 --> 15:59:34
+Zachary Yankiver: um…
+
+15:59:34 --> 15:59:41
+Zachary Yankiver: So maybe, you know, that's just the beginning, but I'll keep my eyes open for more opportunities there.
+
+15:59:36 --> 15:59:37
+Ben Golden: Yeah.
+
+15:59:39 --> 15:59:41
+Ben Golden: Yeah, yeah.
+
+15:59:41 --> 15:59:57
+Ben Golden: Yeah, I mean, I guess another… one other thought just, uh, that popped into my head about, like, sort of one of the ways you manage optics is just, like, building relationships, you know? Like, I… I have… like, you know, uh, Mike calls it, um…
+
+15:59:57 --> 16:00:12
+Ben Golden: shaking hands and kissing babies, you know? It's like, showing up to those events, um, following up on, like, hey, we should, we should find some time to talk. Like, sometimes doing one-on-ones that feel kind of pointless, but just sort of are, are maintaining a relationship.
+
+16:00:01 --> 16:00:02
+Zachary Yankiver: Mmhm.
+
+16:00:12 --> 16:00:14
+Ben Golden: I think that covers it.
+
+16:00:13 --> 16:00:20
+Zachary Yankiver: I'm having my weekly calls with the CX team based on that donut thing.
+
+16:00:19 --> 16:00:21
+Ben Golden: Yeah, yeah, exactly.
+
+16:00:21 --> 16:00:28
+Zachary Yankiver: That's been a thing. And then I totally get that.
+
+16:00:28 --> 16:00:30
+Zachary Yankiver: Been involved in…
+
+16:00:31 --> 16:00:36
+Zachary Yankiver: And yeah, I guess winning awards also helps.
+
+16:00:34 --> 16:00:38
+Ben Golden: Yeah, that helps, that helps.
+
+16:00:38 --> 16:00:45
+Zachary Yankiver: Having my face plastered around, thanks to you. And then…
+
+16:00:41 --> 16:00:43
+Ben Golden: Yeah, yeah, I mean…
+
+16:00:43 --> 16:00:48
+Ben Golden: I'm merely a messenger, you're the one who did the work.
+
+16:00:45 --> 16:00:46
+Zachary Yankiver: And then…
+
+16:00:47 --> 16:00:53
+Zachary Yankiver: Yeah, but like it wouldn't — I mean, somebody's got to pull the trigger, right?
+
+16:00:51 --> 16:00:57
+Ben Golden: Yeah, fair, fair. I had my part to play, for sure.
+
+16:00:56 --> 16:01:04
+Zachary Yankiver: Yeah. But also, I guess, winning the other, like, award, like, two of my BRDs won awards at this.
+
+16:01:02 --> 16:01:04
+Ben Golden: Yeah.
+
+16:01:04 --> 16:01:05
+Zachary Yankiver: product.
+
+16:01:05 --> 16:01:09
+Zachary Yankiver: uh… planning thing. I guess… I'm sure that's…
+
+16:01:09 --> 16:01:14
+Zachary Yankiver: Doesn't go out unnoticed and part of playing the game.
+
+16:01:10 --> 16:01:12
+Ben Golden: Yeah, yeah.
+
+16:01:12 --> 16:01:23
+Ben Golden: Totally, totally. And, like, you know, Niko's, like, friend of the field award, you know, we're doing kind of good as a group, so we gotta keep that going into Salesforce land, not just Contentful.
+
+16:01:19 --> 16:01:21
+Zachary Yankiver: Yeah.
+
+16:01:23 --> 16:01:25
+Zachary Yankiver: Yeah, yeah.
+
+16:01:25 --> 16:01:38
+Ben Golden: Alright, well, cool, man. Um, good chat. Uh, yeah, I… I've not looked at, um, your responses to weekly status report comments or anything like that, so I'll check that out.
+
+16:01:27 --> 16:01:28
+Zachary Yankiver: What?
+
+16:01:38 --> 16:01:44
+Zachary Yankiver: Yeah, I mean, we've got our one-on-one tomorrow, so we could dive into those details tomorrow.
+
+16:01:39 --> 16:01:40
+Ben Golden: Yep.
+
+16:01:42 --> 16:01:44
+Ben Golden: Sweet, sweet.
+
+16:01:44 --> 16:01:49
+Ben Golden: I'm not sure if I'll be in the office tomorrow, FYI. I'm still fucking sick.
+
+16:01:47 --> 16:01:50
+Zachary Yankiver: I won't be.
+
+16:01:49 --> 16:01:50
+Ben Golden: Oh, yeah.
+
+16:01:50 --> 16:02:01
+Zachary Yankiver: I won't be in the office. I… my parents are still in town, um, and they leave tomorrow evening, and so they were like, can you… can we have lunch together? And I was like.
+
+16:01:52 --> 16:01:54
+Ben Golden: Oh, nice.
+
+16:01:56 --> 16:01:57
+Ben Golden: Okay.
+
+16:02:00 --> 16:02:02
+Ben Golden: Yep.
+
+16:02:01 --> 16:02:10
+Zachary Yankiver: sure, and they were gonna come to me at the office, and I'm like, it's probably just better if, like, I just stay home, and I can maybe, like, take a little bit of extra… an extended lunch.
+
+16:02:09 --> 16:02:10
+Ben Golden: Yep.
+
+16:02:10 --> 16:02:13
+Zachary Yankiver: It's possible.
+
+16:02:11 --> 16:02:13
+Ben Golden: Makes sense.
+
+16:02:13 --> 16:02:20
+Zachary Yankiver: I figure after a full week of being in the office last week, I deserve at least one extra day at home this week.
+
+16:02:18 --> 16:02:21
+Ben Golden: Yeah, for sure, for sure.
+
+16:02:21 --> 16:02:28
+Ben Golden: Cool. I'll feel less pressured to go in then, since you won't be there, and I think Niko's probably not gonna be there either. He's…
+
+16:02:28 --> 16:02:30
+Ben Golden: Still got whatever it is.
+
+16:02:29 --> 16:02:33
+Zachary Yankiver: Did he go to that event or whatever it was?
+
+16:02:31 --> 16:02:35
+Ben Golden: Yeah, he went to fucking Atlanta Friday, yeah, yeah.
+
+16:02:36 --> 16:02:41
+Zachary Yankiver: He went to like a pre-season football game or something.
+
+16:02:38 --> 16:02:48
+Ben Golden: Uh-huh, yeah, it was, like, the Falcons versus the Broncos, and, like, Broncos stomped, and he was, like, the only Broncos fan in the stadium. He said it was a bl.
+
+16:02:43 --> 16:02:44
+Zachary Yankiver: Yes.
+
+16:02:48 --> 16:02:55
+Zachary Yankiver: Oh my god, yeah, I totally would have taken up that opportunity had my parents not been here.
+
+16:02:54 --> 16:03:02
+Ben Golden: Yeah, honestly, sounds pretty fun. I'm not gonna lie. Though, I felt like shit, man, but, um, yeah, anyway, I digress.
+
+16:02:57 --> 16:02:59
+Zachary Yankiver: Yeah.
+
+16:02:59 --> 16:03:00
+Zachary Yankiver: Yep.
+
+16:03:02 --> 16:03:07
+Zachary Yankiver: So it sounds like you're still trying to shake it, but you're almost back.
+
+16:03:05 --> 16:03:15
+Ben Golden: I'm getting better, for sure. I definitely feel better than last week, but I'm not… I'm not there yet, and Niko and I were chatting today, he's in the same boat.
+
+16:03:16 --> 16:03:26
+Zachary Yankiver: Oh, man. All right. Well, also, we got to talk a little bit about what day works for the dinner plans that you proposed.
+
+16:03:27 --> 16:03:31
+Zachary Yankiver: To bring Leo over and, uh, and Marie.
+
+16:03:28 --> 16:03:32
+Ben Golden: Oh, yeah, yeah, yeah. Sorry, I have, like, space. What are you talking about?
+
+16:03:31 --> 16:03:37
+Zachary Yankiver: I think the next couple weeks don't look too bad for us if you're…
+
+16:03:34 --> 16:03:35
+Ben Golden: Okay.
+
+16:03:37 --> 16:03:42
+Zachary Yankiver: open to it, like, I think, like, a Friday evening would be great. Um…
+
+16:03:38 --> 16:03:40
+Ben Golden: Yeah.
+
+16:03:40 --> 16:03:41
+Ben Golden: Okay.
+
+16:03:42 --> 16:03:46
+Zachary Yankiver: Maybe like next week or something like that, we could talk.
+
+16:03:44 --> 16:03:47
+Ben Golden: Alright. I'll talk to Sarah about it tonight, see if she's…
+
+16:03:46 --> 16:03:47
+Zachary Yankiver: That's…
+
+16:03:47 --> 16:03:55
+Zachary Yankiver: Yeah, let me know what the next couple Fridays look like, and uh… and then I'll relay back to Maria, and we'll figure it out.
+
+16:03:50 --> 16:03:51
+Ben Golden: Cool.
+
+16:03:54 --> 16:03:56
+Ben Golden: Sweet, sweet, sounds great.
+
+16:03:57 --> 16:03:59
+Ben Golden: Alright, thanks, man.
+
+16:03:57 --> 16:03:59
+Zachary Yankiver: Awesome.
+
+16:03:59 --> 16:04:00
+Ben Golden: See ya.

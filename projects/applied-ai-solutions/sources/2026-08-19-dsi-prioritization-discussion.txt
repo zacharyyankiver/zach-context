@@ -1,0 +1,1484 @@
+16:00:45 --> 16:00:49
+Erin Sandoval: Please. It was just Mitch for a second. Say hi.
+
+16:00:48 --> 16:00:49
+Zachary Yankiver: Okay.
+
+16:00:50 --> 16:00:51
+Erin Sandoval: Yes.
+
+16:00:51 --> 16:00:53
+Erin Sandoval: Okay.
+
+16:00:53 --> 16:00:56
+Erin Sandoval: Say goodbye.
+
+16:01:02 --> 16:01:10
+Zachary Yankiver: Alright, I think we're still waiting on Emily as well, and for Ben to come back, and then we can get started.
+
+16:01:56 --> 16:02:00
+Ben Golden: I don't have a meeting until 5, so.
+
+16:02:01 --> 16:02:02
+Ben Golden: Yes.
+
+16:02:02 --> 16:02:04
+Ben Golden: Center down.
+
+16:02:04 --> 16:02:06
+Ben Golden: Thank you.
+
+16:02:06 --> 16:02:08
+Ben Golden: Probably not for that.
+
+16:02:08 --> 16:02:11
+Ben Golden: Not until after our meeting. No.
+
+16:02:17 --> 16:02:24
+Zachary Yankiver: Alright, um, we're still waiting on Emily, but we could probably kick this off, um, without her, and…
+
+16:02:24 --> 16:02:28
+Zachary Yankiver: Aaron, Ben could probably relay.
+
+16:02:28 --> 16:02:31
+Zachary Yankiver: Alright, so… I'll do a quick…
+
+16:02:32 --> 16:02:35
+Zachary Yankiver: Uh, intro into the call, so…
+
+16:02:35 --> 16:02:54
+Zachary Yankiver: I know there's been a lot of ambiguity around the design system import roadmap and prioritization. There's been some back and forth regarding how we want to support upgrade or not support upgrade. Do we want to start building to include the agent platform or agent's API or not?
+
+16:02:54 --> 16:03:11
+Zachary Yankiver: And I know there has been some conversations, you know, within our leadership as well as amongst, you know, folks that are closer to EXO that might be able to give us a little bit more direction here. I'll give you a little bit of background.
+
+16:03:11 --> 16:03:23
+Zachary Yankiver: on, you know, what direction we went in and why, and then we can jump into, like, what we want to do going forward and have the conversation. So, um, originally.
+
+16:03:23 --> 16:03:40
+Zachary Yankiver: Upgrade came in, had some requests around how we are going to handle, like, exchanging information around tokens being… or not tokens, components being created via Upgrade, and then how does DSI recognize them and handle them for, like, future imports?
+
+16:03:40 --> 16:03:55
+Zachary Yankiver: Um, so that, that added some additional scope. And at the same time, uh, we also got some design partner program feedback from, from those customers saying that they were hesitant to leverage.
+
+16:03:55 --> 16:04:06
+Zachary Yankiver: XO based on, like, accepting AI terms of service, and because currently design system import is a bring your own model, bring your own key.
+
+16:04:06 --> 16:04:09
+Zachary Yankiver: So this tool we kind of.
+
+16:04:09 --> 16:04:27
+Zachary Yankiver: go past that, or around that requirement. Um, and so my decision was, let's kind of put the agent's API work on hold while that kind of gets sorted out, and focus on supporting upgrade. And then some new requirements came in from Design Partner Program.
+
+16:04:27 --> 16:04:34
+Zachary Yankiver: as well as, um, from, like, our EXO agent team on supporting, um.
+
+16:04:34 --> 16:04:56
+Zachary Yankiver: passing more than just the unique opaque identifier for the design tokens that's in the pipeline manager haven't been hasn't been prioritized or added on yet. But something I wanted to call out as as Michael has been doing a little bit of an investigation there before it has been prioritized. So Emily, you had your hand raised first, go ahead.
+
+16:04:56 --> 16:05:13
+Emily McCammon: Yeah, just one little point of clarification about customer consternation, about AI in the mix. So I had surfaced this all the way to Karl, all the way to Karthik, and our list of risks that we've figured out from the Design Partner Program. And loud and clear, I was like.
+
+16:05:13 --> 16:05:30
+Emily McCammon: Customers in highly regulated industries have concerns about AI in the mix. And Karthik's direction was very clear, and he said, don't let our customers hold us back when it comes to building features with AI. I have no concern about us building features.
+
+16:05:30 --> 16:05:39
+Emily McCammon: with AI, they'll get on board eventually. So we should follow that direction. Just wanted to clarify that one piece of what you said.
+
+16:05:38 --> 16:05:39
+Zachary Yankiver: Yeah.
+
+16:05:39 --> 16:05:46
+Zachary Yankiver: Thank you for some additional insight there. Had no idea. So that's great to hear.
+
+16:05:46 --> 16:05:47
+Zachary Yankiver: Ben?
+
+16:05:46 --> 16:06:01
+Ben Golden: Yeah, I mean, I'll just say one quick thing, piggybacking on what Emily said, like, this is like a classic innovator's dilemma thing, right? Like, if we let our customers, like, reluctance to use the innovative, like, ingenious shit we're inventing.
+
+16:06:01 --> 16:06:12
+Ben Golden: like, that is to our own detriment. That's how you become Kodak, or Blockbuster, or some shit like that, so we definitely don't want to do that. Uh, the other thing I was gonna say is…
+
+16:06:12 --> 16:06:15
+Ben Golden: like, one…
+
+16:06:15 --> 16:06:31
+Ben Golden: kind of fundamental shift that we all need to be thinking about when it comes to XO, because of Salesforce, is that our strategy for XO before Salesforce was we want to get all of our customers over onto XO as fast as possible.
+
+16:06:31 --> 16:06:51
+Ben Golden: Because the faster we get them onto XO, the easier it is to sell them personalization, which is like, you know, incremental revenue for us. Not to mention, just sort of, they get… more like on the medium term, they get increased value from the platform, and it eventually kind of gives us the ability to do some price uplift, even though we're not immediately going to do any price uplift for XO.
+
+16:06:51 --> 16:06:53
+Ben Golden: That was before.
+
+16:06:53 --> 16:07:07
+Ben Golden: Now we have Salesforce, and our kind of business reality has changed dramatically, in that we have a gigantic fucking install base. Everybody who's ever bought Salesforce, or Marketing Cloud, or any of that, is, like, easy, you know…
+
+16:07:07 --> 16:07:23
+Ben Golden: excuse the metaphor, but fish in a barrel for us, in sales terms, to, like, go sell Contentful 2 in general. And so now, there is much… it's much more appealing for us, commercially, to help new customers get onto XO.
+
+16:07:23 --> 16:07:26
+Ben Golden: than it is to migrate existing customers to AXA.
+
+16:07:26 --> 16:07:32
+Ben Golden: Um, and so, like, we just have to, like, think about, you know, DSI and upgrade in that frame.
+
+16:07:32 --> 16:07:49
+Zachary Yankiver: Yeah, that's really helpful context and didn't really understand or know that shift until you just mentioned it. So thank you. And then one caveat I wanted to make was like the prioritization of supporting upgrade now.
+
+16:07:49 --> 16:08:04
+Zachary Yankiver: Now, based on what you just said, Ben, we'll shift what I was thinking and how we will probably move forward. But the caveat was that, like, it wasn't that we were going to drop the agent's API work altogether. It was that we were just going to.
+
+16:08:04 --> 16:08:06
+Zachary Yankiver: kind of see how…
+
+16:08:06 --> 16:08:22
+Zachary Yankiver: the leadership would handle, and how legal would handle the AI stuff, and then wait for that to shake out while we support upgrade. Now, if we're getting the direction that we need to go… go and support net new, and really hone in on design system import, and, like.
+
+16:08:22 --> 16:08:35
+Zachary Yankiver: powered by the agent's API, then, like, I'm all for that, and we can go that direction. So, this is all really helpful information, and I think, you know, we can talk about what we want to do going forward then.
+
+16:08:39 --> 16:08:42
+Zachary Yankiver: Is there any other questions?
+
+16:08:42 --> 16:08:46
+Zachary Yankiver: Context or anything else anybody wants to bring up?
+
+16:08:48 --> 16:08:53
+Tyler Collins: I'll add one more thing here. So, part of the conversations that we had yesterday is that.
+
+16:08:48 --> 16:08:49
+Zachary Yankiver: Ah.
+
+16:08:53 --> 16:08:57
+Tyler Collins: Uh, with… with regard to supporting upgrade.
+
+16:08:58 --> 16:09:04
+Tyler Collins: That a lot of the complexity that we took on was because.
+
+16:09:04 --> 16:09:09
+Tyler Collins: Upgrade has a fundamentally different way of importing components.
+
+16:09:10 --> 16:09:15
+Tyler Collins: Right. Just correct me if I'm wrong there, before I go any further. Yeah, okay. So…
+
+16:09:15 --> 16:09:20
+Tyler Collins: That, I think, is, like, one of the key issues.
+
+16:09:20 --> 16:09:21
+Tyler Collins: that…
+
+16:09:21 --> 16:09:26
+Tyler Collins: We should solve is… if we're up… if we're importing components.
+
+16:09:26 --> 16:09:34
+Tyler Collins: There should only be one way to do that. There should be exactly one way to do that. Components are components are components are components.
+
+16:09:34 --> 16:09:37
+Tyler Collins: Um, if we need to improve our wave.
+
+16:09:37 --> 16:09:40
+Tyler Collins: Importing components based on how Upgrade does it.
+
+16:09:40 --> 16:09:47
+Tyler Collins: And/or Upgrade needs to improve the way they import components based on the things that we've built.
+
+16:09:47 --> 16:09:52
+Tyler Collins: That, I think, should be the lever that we pull, rather than kind of…
+
+16:09:52 --> 16:09:56
+Tyler Collins: reorganizing our roadmap to.
+
+16:09:56 --> 16:10:00
+Tyler Collins: You know, introduce more complexity because our teams are not aligned.
+
+16:10:00 --> 16:10:06
+Zachary Yankiver: Yeah, this has been, like, a very difficult thing for me to wrap my head around, because on the one hand.
+
+16:10:06 --> 16:10:21
+Zachary Yankiver: I 100% agree, and basically what I've been told is that Upgrade was going to leverage a lot of the work that we've done with Design System Import in order to, like, abstract components from the front-end code and be able to, like.
+
+16:10:21 --> 16:10:39
+Zachary Yankiver: decide that they are components and import them, but on the other hand, I'm being told that they are running it through a completely different process and AI workflow, and so, like, I'm still fuzzy on… like, Michael's done a good job of, like, documenting and documenting the overlap.
+
+16:10:39 --> 16:10:45
+Zachary Yankiver: between the two, but I'm still fuzzy as to why the output of what upgrade.
+
+16:10:45 --> 16:10:55
+Zachary Yankiver: um, is producing is different than what the output of what we're producing is? And we don't need to get into the details there, but maybe that's something we need to, like.
+
+16:10:55 --> 16:11:00
+Zachary Yankiver: Once again, go back to Constantine and Christian and make sure like.
+
+16:11:00 --> 16:11:02
+Zachary Yankiver: We all understand that.
+
+16:11:02 --> 16:11:03
+Zachary Yankiver: Michael?
+
+16:11:04 --> 16:11:11
+Michael Pineiro: Yeah, I'll just throw in a little bit of context here without going too much into the technical detail.
+
+16:11:11 --> 16:11:28
+Michael Pineiro: The fundamental difference between what DSI is doing and what Upgrade is doing is that DSI is looking at the design system or component library, and Upgrade is looking at the.
+
+16:11:28 --> 16:11:39
+Michael Pineiro: actual application of that code in the front end. And they're attempting to create components off of that.
+
+16:11:39 --> 16:11:41
+Michael Pineiro: Which…
+
+16:11:42 --> 16:11:49
+Michael Pineiro: Turns out actually is not very XO compatible, not having a design system.
+
+16:11:49 --> 16:12:01
+Michael Pineiro: at all, uh, or some sort of component library at all defined as code is not, uh, very XO compatible. And so, uh, yeah, we spent some time.
+
+16:12:01 --> 16:12:06
+Michael Pineiro: churning with, uh, the assumption that, um…
+
+16:12:07 --> 16:12:11
+Michael Pineiro: That was the way that.
+
+16:12:11 --> 16:12:13
+Michael Pineiro: It needed…
+
+16:12:14 --> 16:12:20
+Michael Pineiro: To be done partly due to just incorrect assumptions about.
+
+16:12:20 --> 16:12:25
+Michael Pineiro: Um, the user story and everything, um, but…
+
+16:12:25 --> 16:12:26
+Michael Pineiro: Yeah, I think…
+
+16:12:26 --> 16:12:30
+Michael Pineiro: So far, my thoughts are laying, uh…
+
+16:12:30 --> 16:12:38
+Michael Pineiro: towards not restructuring our roadmap to align with Upgrade and letting that be.
+
+16:12:34 --> 16:12:36
+Zachary Yankiver: Yeah.
+
+16:12:38 --> 16:12:41
+Michael Pineiro: A secondary lane to, uh…
+
+16:12:41 --> 16:12:46
+Michael Pineiro: what our original M2 goals were, which was, uh, the…
+
+16:12:46 --> 16:12:52
+Michael Pineiro: agent's API integration and platformatization of the CLI onto Contentful.
+
+16:12:52 --> 16:12:58
+Zachary Yankiver: Yeah. No, that's fair. I think also another key point that was that.
+
+16:12:58 --> 16:13:02
+Zachary Yankiver: was called out when I was going through the documentation, kind of Michael…
+
+16:13:02 --> 16:13:17
+Zachary Yankiver: brought up that I think is worth calling out is that, like, although behind the scenes, I'm just remembering now, behind the scenes, they might be leveraging, like, the same, um, tooling as design system import in order to, like, assume those components, because.
+
+16:13:17 --> 16:13:25
+Zachary Yankiver: It is AI that's powering how we classify the content types.
+
+16:13:25 --> 16:13:39
+Zachary Yankiver: it's non-deterministic, so what they might gather from the front-end application code in order to, like, decide versus what we gather from the design system code in order to decide might come out with two different.
+
+16:13:39 --> 16:13:48
+Zachary Yankiver: results. Is that… is that correct, Michael? And that's why we needed to, like, have some sort of… or we assumed we needed to have some sort of reconciliation there.
+
+16:13:48 --> 16:13:51
+Michael Pineiro: Yeah, that's one…
+
+16:13:51 --> 16:13:56
+Michael Pineiro: Uh, component of… of a couple, but, um…
+
+16:13:56 --> 16:14:01
+Michael Pineiro: Yeah, the crux of the issue, uh, basically comes to, uh…
+
+16:14:04 --> 16:14:19
+Michael Pineiro: Uh, the crux of the issue is just, yeah, two different tools trying to get the same semantic meaning from a conceptual component type that exists on Contentful that might exist across different code bases, or just simply be.
+
+16:14:20 --> 16:14:25
+Michael Pineiro: Parsed differently, because they're two different tools, and they're both non-deterministic, so…
+
+16:14:28 --> 16:14:34
+Ben Golden: Let me put forward a thesis, and anybody here tell me why they think that's wrong.
+
+16:14:34 --> 16:14:40
+Ben Golden: That is, I think upgrade and DSI are an either or situation.
+
+16:14:40 --> 16:14:55
+Ben Golden: Like, if you have a design system, you're gonna use design system to… design system import to import it. And, you know, then you also need to retool content types as a part of that process, but, like, you…
+
+16:14:55 --> 16:15:10
+Ben Golden: you have… you're getting your components out of your design system. If you don't have a design system, then yeah, you're gonna need to, like, leverage upgrade and sort of build a design system out of, uh, you know, what we know about your content model.
+
+16:15:12 --> 16:15:13
+Ben Golden: Tell me why I'm wrong.
+
+16:15:13 --> 16:15:15
+Ben Golden: If anyone thinks so now.
+
+16:15:17 --> 16:15:28
+Michael Pineiro: No, you're not wrong, and that actually gets to part of the point that, uh, I think was confusing when I went over to Berlin and I talked to them for a while, because, uh.
+
+16:15:28 --> 16:15:39
+Michael Pineiro: it was either or, so use DSI when you have a design system, or upgrade when you don't, and you just want to get onboarded onto Contentful. Um, but…
+
+16:15:39 --> 16:15:44
+Michael Pineiro: the issue that I recognized is that, from a higher level.
+
+16:15:44 --> 16:15:47
+Michael Pineiro: DSI serves…
+
+16:15:47 --> 16:15:49
+Michael Pineiro: Also.
+
+16:15:49 --> 16:15:54
+Michael Pineiro: As a… just THE tool to continuously…
+
+16:15:54 --> 16:16:10
+Michael Pineiro: keep the components updated, regardless of where they come from, whether it's in a design system or not. And so, the real answer to that, I think, is that we should be opinionated and say.
+
+16:16:10 --> 16:16:22
+Michael Pineiro: If you want to leverage XO DSI tooling to the best of its ability, you need to provide a structured component library, and that's where you need to keep your components that are going to be synced.
+
+16:16:27 --> 16:16:29
+Ryun Song: Uh, yeah, I guess…
+
+16:16:30 --> 16:16:37
+Ryun Song: Basically what Michael said, I think there's three buckets of context here, right? There's design system.
+
+16:16:37 --> 16:16:44
+Ryun Song: components like application code components. And then contentful contacts like content models. Right?
+
+16:16:44 --> 16:16:50
+Ryun Song: And the problem is, like, we own one third of that, and then upgrade team kinda has two thirds of that.
+
+16:16:50 --> 16:16:51
+Ryun Song: And so there's like.
+
+16:16:51 --> 16:17:02
+Ryun Song: some origin of confusion there, but I think we solved this, basically, what Michael's saying is, like, I view it as, like, there's a single threaded loop, and DSI is the only way you import components into Contentful.
+
+16:17:02 --> 16:17:04
+Ryun Song: So if the upgrade team.
+
+16:17:04 --> 16:17:09
+Ryun Song: Looks at content models and upgrade or look at application code.
+
+16:17:09 --> 16:17:14
+Ryun Song: They're responsible for generating some output that DSI can consume.
+
+16:17:14 --> 16:17:17
+Ryun Song: to generate components from what they have.
+
+16:17:17 --> 16:17:19
+Ryun Song: Do.
+
+16:17:19 --> 16:17:21
+Ryun Song: Alright, so…
+
+16:17:20 --> 16:17:21
+Zachary Yankiver: But I think…
+
+16:17:21 --> 16:17:23
+Ryun Song: But go ahead.
+
+16:17:21 --> 16:17:27
+Zachary Yankiver: Sorry. No, I was just going to say that last piece you just mentioned is the gap, right?
+
+16:17:26 --> 16:17:29
+Ryun Song: Yes. So…
+
+16:17:27 --> 16:17:30
+Zachary Yankiver: Uh… go ahead.
+
+16:17:30 --> 16:17:37
+Ryun Song: Okay, yeah. So basically, my last thought is, yeah, we define DSI as we define.
+
+16:17:37 --> 16:17:50
+Ryun Song: a schema or specific format. It can be flexible however we want, but we define something that says, this is how you interface with us, this is how you get components imported into Condemnple, this is the only route that you can do, so…
+
+16:17:51 --> 16:17:55
+Ryun Song: And that's where the two…
+
+16:17:55 --> 16:17:56
+Ryun Song: parties.
+
+16:17:56 --> 16:18:00
+Ryun Song: bridge together. That's where I think most of the alignment should happen.
+
+16:18:02 --> 16:18:03
+Ryun Song: Yeah, that's all.
+
+16:18:02 --> 16:18:13
+Ben Golden: I mean, a bit of an asterisk on that, Ryan. Correct me if you disagree. It's like, this is the only way to get… to import components into XO.
+
+16:18:13 --> 16:18:21
+Ben Golden: via, like, some sort of source code. Like, you can still, of course, create components via the UI and the API and stuff. Um… Okay.
+
+16:18:19 --> 16:18:21
+Ryun Song: Yes, yes, yeah.
+
+16:18:21 --> 16:18:32
+Ryun Song: And then, yeah, one last thought you reminded me of, it's like also this single threaded loop helps us when components have their, they're in XO, they have components.
+
+16:18:21 --> 16:18:23
+Zachary Yankiver: Yeah.
+
+16:18:32 --> 16:18:41
+Ryun Song: They stitch together an experience in the render SDK, right? And then they can re-export those components. Maybe Upgrade has some tool that allows them to…
+
+16:18:41 --> 16:18:49
+Ryun Song: I don't know export in such a way that it can be reconsumed by Dsi, and they can add it back into as contemporary components.
+
+16:18:48 --> 16:19:04
+Zachary Yankiver: Yeah. So the use case that I understand that this might not fully solve for is the I don't have a design system. I go through the upgrade process. And from my understanding, based on the documentation upgrade.
+
+16:19:04 --> 16:19:14
+Zachary Yankiver: creates its own version of a design system that EXO can read. Um, and then that's what…
+
+16:19:14 --> 16:19:19
+Zachary Yankiver: creates the component library that is leveraged for XO. Now.
+
+16:19:20 --> 16:19:36
+Zachary Yankiver: Going forward, if a customer wants to add more coded components or now they take that and now they have a component, a design system in code and they want to pile on top of that.
+
+16:19:36 --> 16:19:42
+Zachary Yankiver: Is that… is what you're saying, like, upgrade needs to create a mechanism in which that lives in code, and then they can…
+
+16:19:42 --> 16:19:46
+Zachary Yankiver: add to that in, like, their…
+
+16:19:46 --> 16:19:54
+Zachary Yankiver: design system in GitHub, and then continue the import through design system import, or is it just, like.
+
+16:19:54 --> 16:20:08
+Zachary Yankiver: I thought the gap was, like, now what does… how does Design System Import understand what those components are, or if new components want to come… if they want to bring in new components from code? I don't… I don't see how that gets overlaid or matched.
+
+16:20:09 --> 16:20:14
+Michael Pineiro: Yeah, maybe I can try and answer that question for you. So…
+
+16:20:13 --> 16:20:30
+Ben Golden: Can I sneak in one really quick question, just to make sure, because it's going to help me understand everything else everybody's saying? Design system import can import components, obviously, from a standalone design system codebase, but my understanding is that we also have built it such that it can import design.
+
+16:20:30 --> 16:20:36
+Ben Golden: components from, like, just a core application code base that has them in line, right? Okay, alright. Continue, Michael.
+
+16:20:33 --> 16:20:34
+Michael Pineiro: Yep.
+
+16:20:34 --> 16:20:35
+Zachary Yankiver: Correct.
+
+16:20:35 --> 16:20:44
+Michael Pineiro: Yeah. Yeah, yeah, that's true. Just on your point, Ben, part of the reason, and I think Zach was bringing this up a little bit earlier, part of the reason that…
+
+16:20:44 --> 16:20:56
+Michael Pineiro: That crates misalignment is because the fundamental way that we scan and find components through the upgrade tooling and the DSI tooling is just different.
+
+16:20:56 --> 16:20:57
+Michael Pineiro: Um, and so…
+
+16:20:57 --> 16:21:07
+Michael Pineiro: if there's a difference, DSI doesn't know if, uh… if that is because the user updated a component, for example, or if, um…
+
+16:21:07 --> 16:21:11
+Michael Pineiro: Uh, upgrade just missed something.
+
+16:21:11 --> 16:21:23
+Michael Pineiro: At DSI now, um, and that can lead to kind of problematic situations. Um, so I think what Zach was just, um, describing.
+
+16:21:23 --> 16:21:36
+Michael Pineiro: is the handoff, which I don't think they have planned yet. I don't remember what you said about that, Zach. It sounded like you said you've read that somewhere, but…
+
+16:21:36 --> 16:21:38
+Michael Pineiro: Just for…
+
+16:21:37 --> 16:21:38
+Zachary Yankiver: I just…
+
+16:21:38 --> 16:21:53
+Zachary Yankiver: Yeah, I just read a version of that in their PRD and in some of the documentation. But I was assuming that was the scope that we were talking about when it came to supporting upgrade and not much more than that, right?
+
+16:21:54 --> 16:22:00
+Michael Pineiro: Yeah, that is what I think our policy should be going forward. The alternative…
+
+16:22:00 --> 16:22:06
+Michael Pineiro: Um, alignment work that we were going to do was, uh, um…
+
+16:22:07 --> 16:22:09
+Michael Pineiro: uh…
+
+16:22:09 --> 16:22:19
+Michael Pineiro: Uh, yeah, basically, basically a lot different. Uh, and part of the reason this unknown is so bad, by the way, just so everyone understands, is upgrade…
+
+16:22:19 --> 16:22:29
+Michael Pineiro: wants to finish their process by doing some sort of quote-unquote codebase rewrite. Um, and…
+
+16:22:29 --> 16:22:40
+Michael Pineiro: What that is, we don't really know, or really… I personally don't really think customers are going to want to do that.
+
+16:22:40 --> 16:22:47
+Michael Pineiro: Or… and so, between that and how far they have until they get there, um…
+
+16:22:47 --> 16:22:49
+Michael Pineiro: A.
+
+16:22:49 --> 16:23:00
+Michael Pineiro: I don't think it's worth us over-indexing on the alignment strategy, uh, with Upgrade right now until we figure out more about, um…
+
+16:23:01 --> 16:23:10
+Michael Pineiro: what their product vision actually is, uh, for getting things into DSI, or into Excel.
+
+16:23:14 --> 16:23:31
+Emily McCammon: Is it my turn? I have one comment and one question. Okay, my comment is a bit of a double-down comment, so I apologize for the redundancy, but I do think that, like, design system import needs to be the key way that this all happens, and if we identify gaps in design system import, or identify gaps.
+
+16:23:31 --> 16:23:47
+Emily McCammon: in the way that components fundamentally work in Exo. We might identify those by virtue of collaborating with the upgrade team, or by virtue of working with customers. We probably will find gaps. We should address those gaps in the context of design system import.
+
+16:23:47 --> 16:23:57
+Emily McCammon: not address those gaps by saying, or you can do upgrade, or you can do this, or you can do that. So that's my double-down comment. And then my question, which I also put in.
+
+16:23:57 --> 16:24:09
+Emily McCammon: um, the chat, I think I just have, like, a gap, and, like, how… does anyone in this room know, like, how far has the upgrade team gotten on this quest?
+
+16:24:09 --> 16:24:22
+Emily McCammon: to quote-unquote, like, create design system components, and like… like, I don't understand how they would do that, and how it differs from what we're doing. Like, I do understand what we're doing, but I don't understand what they're doing.
+
+16:24:24 --> 16:24:26
+Emily McCammon: Okay.
+
+16:24:24 --> 16:24:28
+Mitch Goudy: I think it's all theoretical right now, I don't think any of it ex.
+
+16:24:28 --> 16:24:34
+Emily McCammon: Okay, okay, that's fine. I was feeling, like, a little dubious about it, but, like, maybe a naive opinion, I don't, I don'.
+
+16:24:37 --> 16:24:51
+Ben Golden: Yeah I mean…maybe I'm triple downing but like…Tyler started it I think we need to make sure that we finish this…in terms of scope that like, if there is…
+
+16:24:51 --> 16:25:05
+Ben Golden: learnings from how they're trying to find components and import them that are, like, where it's, like, better at doing it than what we've done, by all means, we need to collaborate with them and pull that back into Design System Import.
+
+16:25:05 --> 16:25:08
+Ben Golden: But, like, beyond that.
+
+16:25:08 --> 16:25:12
+Ben Golden: like, yeah, we… I don't think we should…
+
+16:25:12 --> 16:25:21
+Ben Golden: support a world in which there are two different ways to import design systems from source code. Uh, period, full stop.
+
+16:25:21 --> 16:25:24
+Ben Golden: Let's shut that shit down as fast as possible.
+
+16:25:26 --> 16:25:33
+Michael Pineiro: Yeah, I just wanted to address what you're saying, Ben, in that we need to take learnings from the way they're doing things.
+
+16:25:35 --> 16:25:47
+Michael Pineiro: Things better. There actually are three or four big things that I learned in my guest sprint in Berlin that we've since committed to.
+
+16:25:47 --> 16:25:54
+Michael Pineiro: Adding to the DSI tooling to make it more consistent and a better tool across the board.
+
+16:25:54 --> 16:25:56
+Ben Golden: Nice.
+
+16:25:59 --> 16:26:01
+Zachary Yankiver: Okay, so…
+
+16:26:01 --> 16:26:03
+Zachary Yankiver: What I'm hearing, then, is, like…
+
+16:26:04 --> 16:26:07
+Zachary Yankiver: Unless we're gonna continue to…
+
+16:26:07 --> 16:26:16
+Zachary Yankiver: learn from them to improve, we just move forward on, like, making design system import better. What I don't know if we got a line on is, like.
+
+16:26:17 --> 16:26:21
+Zachary Yankiver: What Tyler mentioned earlier shouldn't be two different ways.
+
+16:26:21 --> 16:26:25
+Zachary Yankiver: to, like, from behind the scenes to, like, create components.
+
+16:26:25 --> 16:26:31
+Zachary Yankiver: But it is the same way, but the outcome is non-deterministic, so therefore.
+
+16:26:31 --> 16:26:36
+Zachary Yankiver: There might be a disconnect, and do we need to still…
+
+16:26:36 --> 16:26:40
+Zachary Yankiver: solve for the handshake? And… or do we just…
+
+16:26:40 --> 16:26:48
+Zachary Yankiver: put that on the back burner, and once Upgrade has gotten to a point where they've built something that's tangible, then we pick it back up.
+
+16:26:48 --> 16:26:56
+Ben Golden: I mean, if they stop having an independent way to import design systems from source code, then there is no handshake, right?
+
+16:26:57 --> 16:26:59
+Zachary Yankiver: But I don't…
+
+16:27:00 --> 16:27:04
+Zachary Yankiver: They're not importing design systems from source code, but they are…
+
+16:27:04 --> 16:27:09
+Zachary Yankiver: importing components from application code. Is that the same thing in your mind?
+
+16:27:08 --> 16:27:18
+Ben Golden: Design system does that, right? That was my question earlier. Design system import can pull from a design system code base or an application code base.
+
+16:27:18 --> 16:27:22
+Ben Golden: But either way it should be design system import not another tool.
+
+16:27:23 --> 16:27:28
+Ryun Song: Yeah, for what it's worth, Zach, as it stands today, like, you can throw application code at it.
+
+16:27:28 --> 16:27:31
+Ryun Song: Like, even today.
+
+16:27:31 --> 16:27:32
+Ryun Song: And…
+
+16:27:31 --> 16:27:33
+Zachary Yankiver: I know that, yeah.
+
+16:27:32 --> 16:27:33
+Ryun Song: Oh, okay.
+
+16:27:33 --> 16:27:41
+Zachary Yankiver: Yeah, I'm aware of that. I'm just like, then why… like, again, I'm going back to this, like, why didn't they build upgrade…
+
+16:27:41 --> 16:27:48
+Zachary Yankiver: to just always default to design system import, and, like, why… I think there was, like, some reason behind, like…
+
+16:27:48 --> 16:27:56
+Zachary Yankiver: How content models are structured along with, like, how that relates to, let's say, a web page, and then being able to, like.
+
+16:27:57 --> 16:28:08
+Zachary Yankiver: at, like, pull apart components from that, seem… and while looking at, like, the front-end code that represents that page. Um, seemed to be, like.
+
+16:28:08 --> 16:28:13
+Zachary Yankiver: Design system import has a gap there for some reason.
+
+16:28:13 --> 16:28:15
+Zachary Yankiver: Pineiro, do you know?
+
+16:28:13 --> 16:28:14
+Ryun Song: Yeah.
+
+16:28:15 --> 16:28:18
+Michael Pineiro: Yeah, I think…
+
+16:28:18 --> 16:28:22
+Michael Pineiro: Okay, so I guess digging into the issue a little bit more, um…
+
+16:28:23 --> 16:28:35
+Michael Pineiro: The main gap is DSI, yes, can read from the application code, and it can also read from the design system code.
+
+16:28:36 --> 16:28:44
+Michael Pineiro: The upgrade team only uses the application code. Um…
+
+16:28:44 --> 16:28:46
+Michael Pineiro: which…
+
+16:28:46 --> 16:28:47
+Ben Golden: Wait.
+
+16:28:47 --> 16:28:52
+Ben Golden: The upgrade team only uses the application code? Say… say more?
+
+16:28:54 --> 16:28:58
+Michael Pineiro: Uh, yeah, so the…
+
+16:28:56 --> 16:29:05
+Zachary Yankiver: Only in the case that they don't have a design. Like, if the existing customer is using Upgrade and they don't have a design system in place.
+
+16:29:05 --> 16:29:08
+Zachary Yankiver: They will pull from the application code.
+
+16:29:07 --> 16:29:11
+Ben Golden: Sure, but design system import does that too. Right?
+
+16:29:08 --> 16:29:10
+Zachary Yankiver: um…
+
+16:29:12 --> 16:29:21
+Zachary Yankiver: But apparently there was… so that's what, like… I defer to Michael, but apparently there was a gap in what it can do for upgrade, right?
+
+16:29:21 --> 16:29:25
+Michael Pineiro: Oh, uh, oh yeah, okay, so, um…
+
+16:29:26 --> 16:29:34
+Michael Pineiro: Yeah, back when they wrote their own solution to do it, DSI was not able to do everything that they needed it to do.
+
+16:29:36 --> 16:29:39
+Michael Pineiro: One such thing was, uh…
+
+16:29:39 --> 16:29:57
+Michael Pineiro: DSI at the time wasn't able to, uh, do imports, um, one page at a time. You needed an all-or-nothing import. Uh, another example is it didn't pull in the existing content type and entry context to help enrich.
+
+16:29:57 --> 16:30:02
+Michael Pineiro: Um, those components, and assign the, uh…
+
+16:30:03 --> 16:30:09
+Michael Pineiro: uh, the slot properties, uh, according to design or content types. Um…
+
+16:30:09 --> 16:30:13
+Michael Pineiro: So, there were a couple things where DSI at the time.
+
+16:30:13 --> 16:30:19
+Michael Pineiro: was not doing what they specifically needed it to do, and that's part of the things that we…
+
+16:30:19 --> 16:30:23
+Michael Pineiro: have observed needed to be improved by DSI, and we've been adding since.
+
+16:30:22 --> 16:30:42
+Ben Golden: This is the same mistake that we collectively, Contentful, keep making over and over again, which is that, like, oh, this thing over here is close to what I want, but it's not quite what I want, so instead of contributing to it, I'm gonna go make a whole fucking new thing by myself, independently, and now we have two ways of doing this.
+
+16:30:43 --> 16:30:48
+Ben Golden: Let's stop doing that. Or at least let's not contribute to doing that.
+
+16:30:49 --> 16:30:51
+Ben Golden: Which I'm not saying we are, to be clear, but…
+
+16:30:53 --> 16:31:00
+Zachary Yankiver: Yeah, and making decisions based on, like, early-stage versions of that product. Like, I guess…
+
+16:31:00 --> 16:31:10
+Zachary Yankiver: I was under the impression they had done a re-evaluation and we still had gaps. And going back to the PRD, I could quickly share my screen.
+
+16:31:10 --> 16:31:12
+Zachary Yankiver: There's this, like…
+
+16:31:12 --> 16:31:14
+Zachary Yankiver: Tree.
+
+16:31:14 --> 16:31:25
+Zachary Yankiver: here of, like, the specific… like, so most use cases go to the import design system using our tooling. It's like the…
+
+16:31:25 --> 16:31:36
+Zachary Yankiver: Is there existing project in Contentful? Is there existing codebase, um, not starting a new codebase? If there is, and a design system is there, use DesignSafe. If not.
+
+16:31:36 --> 16:31:42
+Zachary Yankiver: This is like this one final layer that has to like hand off to us.
+
+16:31:40 --> 16:31:46
+Ben Golden: But that's… that doesn't exist, right? Like, that's literally not…
+
+16:31:46 --> 16:31:56
+Ben Golden: a valid use case. If there is a project in Contentful, and there is no application codebase, like, that's just not a… that's not real, right?
+
+16:31:56 --> 16:32:02
+Ben Golden: Like no one uses Contentful but doesn't have an application that's consuming the data.
+
+16:31:59 --> 16:32:01
+Zachary Yankiver: Okay.
+
+16:32:02 --> 16:32:12
+Zachary Yankiver: And then there was this — all these need handoffs. So I'm just trying to go through — shape the coded layer using upgrade agent. So they have a design system.
+
+16:32:12 --> 16:32:17
+Zachary Yankiver: But I can't zoom in any further here. Oh, here we go.
+
+16:32:18 --> 16:32:29
+Zachary Yankiver: The design system is an implementation detail. I don't know what that means. I don't know. Do you remember, Michael? If not, we don't need to dwell on this any further if not.
+
+16:32:29 --> 16:32:35
+Michael Pineiro: I don't really know what this means. My guess, I think, is, uh…
+
+16:32:35 --> 16:32:51
+Michael Pineiro: the design system is a secondary code base from the application code, as they usually are, and they're imported in. So, from upgrade's perspective, it's an implementation detail, because they look at the application code.
+
+16:32:51 --> 16:32:56
+Michael Pineiro: code only, and not, um, external packages that are being imported in.
+
+16:32:56 --> 16:32:59
+Michael Pineiro: Which would be the design system in this case.
+
+16:33:01 --> 16:33:02
+Zachary Yankiver: Okay.
+
+16:33:02 --> 16:33:14
+Zachary Yankiver: Yeah, so then I'm still at a loss as to, like, what the use case is that we don't meet. It seems like we just didn't at one point, but now we do. So, I think…
+
+16:33:14 --> 16:33:19
+Zachary Yankiver: I don't know, Ben, maybe me and you can go back to Constantine and push again.
+
+16:33:19 --> 16:33:26
+Zachary Yankiver: But I think that at least helps us as a group define like.
+
+16:33:26 --> 16:33:31
+Zachary Yankiver: All right, we are putting a stop to supporting upgrade in, like.
+
+16:33:31 --> 16:33:36
+Zachary Yankiver: what we are prioritizing right now. Um, and let's move on to…
+
+16:33:37 --> 16:33:48
+Zachary Yankiver: continued work towards Agents API and, like, being able to do the whole design system import via the application as opposed to the CLI. Are we all aligned there?
+
+16:33:48 --> 16:33:51
+Ben Golden: One caveat to what you said, Zach.
+
+16:33:51 --> 16:34:01
+Ben Golden: we are… we should still continue to do the work to incorporate the learnings that Michael mentioned from Upgrade into Design System Report.
+
+16:34:01 --> 16:34:02
+Ben Golden: Right, like.
+
+16:34:01 --> 16:34:06
+Zachary Yankiver: I think, from what I understood, we're, like, there, right? Or…
+
+16:34:06 --> 16:34:14
+Michael Pineiro: Um, no, some of the work still needs to be implemented, but is, uh, um, like, planned and ready, so…
+
+16:34:06 --> 16:34:08
+Zachary Yankiver: Or was —.
+
+16:34:09 --> 16:34:11
+Zachary Yankiver: Okay.
+
+16:34:14 --> 16:34:15
+Zachary Yankiver: Okay.
+
+16:34:16 --> 16:34:22
+Tyler Collins: I'm going to share just so we can all get on the same page. I'm going to share my screen here.
+
+16:34:22 --> 16:34:24
+Tyler Collins: So we can look at…
+
+16:34:24 --> 16:34:27
+Tyler Collins: Constantine's doc where he wrote up.
+
+16:34:27 --> 16:34:30
+Tyler Collins: What was not… apparently not working.
+
+16:34:30 --> 16:34:33
+Tyler Collins: Uh, about DSI. I'll link this.
+
+16:34:33 --> 16:34:39
+Michael Pineiro: And for the record, most of these things were actually true at the time. DSI didn't.
+
+16:34:40 --> 16:34:43
+Michael Pineiro: Do what it was supposed to do, uh, for the upgrade.
+
+16:34:44 --> 16:34:51
+Tyler Collins: Okay, so decision here is here they describe, okay, they're going to do their own thing.
+
+16:34:51 --> 16:34:54
+Tyler Collins: So what led them to that?
+
+16:34:54 --> 16:35:00
+Tyler Collins: It took in too much of the repository. That's an easy fix. I assume we fixed that, right, Michael?
+
+16:35:01 --> 16:35:02
+Michael Pineiro: Yep.
+
+16:35:02 --> 16:35:03
+Tyler Collins: Yep.
+
+16:35:03 --> 16:35:04
+Tyler Collins: Okay.
+
+16:35:04 --> 16:35:09
+Tyler Collins: Uh, needs code-based context, not component inventory.
+
+16:35:13 --> 16:35:16
+Tyler Collins: What do we say about this?
+
+16:35:16 --> 16:35:21
+Michael Pineiro: Yeah, so one of the things I was going to say is.
+
+16:35:21 --> 16:35:22
+Michael Pineiro: One of…
+
+16:35:22 --> 16:35:31
+Michael Pineiro: one of the only things Upgrade does outside of DSI's scope is look at the same codebase, or the application codebase, and look for, um…
+
+16:35:31 --> 16:35:38
+Michael Pineiro: How they can leverage, uh, what they know about the codebase to create templates.
+
+16:35:38 --> 16:35:42
+Michael Pineiro: Um, and in fragments and experiences and such.
+
+16:35:42 --> 16:35:53
+Michael Pineiro: Um, and so they needed more of the code-based context, not DSI's output, which is the component inventory. Um, the thing is, is, uh, I think…
+
+16:35:55 --> 16:36:02
+Michael Pineiro: DSI is actually the perfect tool to be expanded on to be able to.
+
+16:36:02 --> 16:36:07
+Michael Pineiro: Do this if they need it to, because it's already doing the codebase analysis.
+
+16:36:06 --> 16:36:08
+Tyler Collins: Yeah.
+
+16:36:07 --> 16:36:16
+Ben Golden: Yeah, a hundred percent. I mean, that sounds like, I don't know, DSI V2 or something, not something different called upgrade.
+
+16:36:13 --> 16:36:15
+Tyler Collins: Yeah.
+
+16:36:16 --> 16:36:19
+Tyler Collins: So, I think…
+
+16:36:19 --> 16:36:32
+Tyler Collins: I… this is, uh… it's been difficult for me to grasp this perspective in my conversations with Constantine so far, so if anyone else has context here, let me know, or let me know if I'm off base. But I think this…
+
+16:36:32 --> 16:36:34
+Tyler Collins: bit right here.
+
+16:36:34 --> 16:36:43
+Tyler Collins: Is… is kind of where the incompatibility and how our teams are looking at this is coming into play, is like…
+
+16:36:43 --> 16:36:49
+Tyler Collins: There is this idea, an upgrade team of…
+
+16:36:49 --> 16:36:59
+Tyler Collins: of just… of meeting customers exactly where they are, which, like, is a great intention, but I don't think it's realistic if you've built your application around using content types.
+
+16:36:59 --> 16:37:01
+Tyler Collins: Um, or…
+
+16:37:02 --> 16:37:16
+Tyler Collins: perhaps producing a leaner code catalog for them. Both of those two premises, I don't agree with at all. Like, I think we've seen in the Design Partner Program that customers are starting with small, bounded use cases, and.
+
+16:37:16 --> 16:37:22
+Tyler Collins: kinda, sorta starting from scratch. We're not gonna expect every customer to start from scratch necessarily, but…
+
+16:37:22 --> 16:37:31
+Tyler Collins: They're not just gonna say, like, they're not just gonna point a tool at their ten year old code base and just say, like, make it work with XO.
+
+16:37:31 --> 16:37:32
+Tyler Collins: Um, okay.
+
+16:37:32 --> 16:37:37
+Tyler Collins: So maybe this is like where the incongruities are coming from.
+
+16:37:38 --> 16:37:39
+Tyler Collins: Um…
+
+16:37:38 --> 16:37:43
+Michael Pineiro: And for the record, if there was a existing…
+
+16:37:43 --> 16:37:51
+Michael Pineiro: company on Contentful that had that mature of a code base, they would probably already have a design system or a component library as they would.
+
+16:37:51 --> 16:37:53
+Michael Pineiro: Import through.
+
+16:37:53 --> 16:38:04
+Tyler Collins: Yeah, almost certainly. Okay, reviews too abstract to support confident decisions. That is like a UX thing that seems pretty easy to fix, right? If it's still the case.
+
+16:38:05 --> 16:38:08
+Michael Pineiro: Yep, we've worked on the review UX quite a bit.
+
+16:38:05 --> 16:38:07
+Tyler Collins: Let me know if I'm wrong there.
+
+16:38:08 --> 16:38:09
+Tyler Collins: Okay.
+
+16:38:09 --> 16:38:13
+Tyler Collins: Current viability is limited to very small environments.
+
+16:38:14 --> 16:38:23
+Tyler Collins: simplified Greenfield-like cases, which, like, by the way, we've seen customers want to do on their own anyway, but…
+
+16:38:23 --> 16:38:25
+Tyler Collins: Putting that aside…
+
+16:38:25 --> 16:38:26
+Tyler Collins: um…
+
+16:38:29 --> 16:38:39
+Michael Pineiro: Yeah, I think this is, um, also a comment on, uh, the immaturity of the product at the time that they were testing it. We just didn't have, um…
+
+16:38:39 --> 16:38:42
+Michael Pineiro: The capabilities that the tool has now.
+
+16:38:43 --> 16:38:45
+Tyler Collins: Okay, so…
+
+16:38:45 --> 16:38:46
+Tyler Collins: This is…
+
+16:38:47 --> 16:38:50
+Tyler Collins: like, what…
+
+16:38:50 --> 16:38:54
+Tyler Collins: I recall them using to justify the new direction, so…
+
+16:38:56 --> 16:39:05
+Tyler Collins: I don't know. That seems like we need to make some… we could, perhaps, make some more improvements to DSI, but, like.
+
+16:39:05 --> 16:39:13
+Tyler Collins: There's, yeah, kind of coming full circle now. There's just zero reason to have two different ways to do the same thing.
+
+16:39:13 --> 16:39:20
+Zachary Yankiver: And why can't it be, like, a contribution model where, like, if they need DSI to do something that…
+
+16:39:18 --> 16:39:19
+Tyler Collins: It should be.
+
+16:39:20 --> 16:39:29
+Zachary Yankiver: It's specific for upgrade. Why can't they be the ones to build that? And why does it have to be us? I mean, not trying to point fingers back, but like.
+
+16:39:29 --> 16:39:42
+Ben Golden: Well, because, yeah, I mean, not because we're getting out, trying to get out of the work, but because like it would, all the work would get done faster instead of us like bifurcating and doing the work twice as what is.
+
+16:39:29 --> 16:39:32
+Zachary Yankiver: That's what we said.
+
+16:39:42 --> 16:39:46
+Ben Golden: effectively happened now, which is quite, quite a shame.
+
+16:39:46 --> 16:39:54
+Ben Golden: I think that's right. I think that's the direction we should be giving them. I'll follow up with Constantine and Alex a little bit on this, uh, from that perspective.
+
+16:39:54 --> 16:39:57
+Ben Golden: I think, um… yep.
+
+16:39:55 --> 16:39:56
+Michael Kivisto: Mm-hmm.
+
+16:39:56 --> 16:40:04
+Michael Kivisto: Just let me know if you need any… you know, any kind of muscle or something, because every time I can, I'm looking for, uh…
+
+16:40:04 --> 16:40:06
+Michael Kivisto: um…
+
+16:40:06 --> 16:40:08
+Michael Kivisto: opportunities to evangelize this.
+
+16:40:11 --> 16:40:23
+Ben Golden: Yeah, I mean, in my mind, the thing that upgrade can do that DSI can… should not be responsible for is how you go from the content model that you have today.
+
+16:40:24 --> 16:40:27
+Ben Golden: That it, you know, where you've kind of embedded a bunch of…
+
+16:40:27 --> 16:40:39
+Ben Golden: design stuff, design system stuff, presentation stuff, into your content model. To… once all that stuff now exists alongside your content model and components, thanks to design system import.
+
+16:40:40 --> 16:40:44
+Ben Golden: Help me refactor my content model to leverage.
+
+16:40:44 --> 16:40:53
+Ben Golden: uh, and maybe, maybe code-based, but I don't know if that's a really good idea, to leverage the, that, you know, new XO stuff.
+
+16:40:53 --> 16:40:57
+Ben Golden: And kind of get rid of stuff being in your content model.
+
+16:40:57 --> 16:41:01
+Ben Golden: which is just, I don't know, like, feels like… are the… is…
+
+16:41:01 --> 16:41:04
+Ben Golden: Is that even happening? I don't know.
+
+16:41:05 --> 16:41:12
+Ben Golden: I mean, that's that's maybe a topic for for me and Alex and Constantine and stuff, not for this group. But.
+
+16:41:12 --> 16:41:15
+Ben Golden: Feels like the focus is maybe misdirected.
+
+16:41:18 --> 16:41:24
+Zachary Yankiver: All right. Sorry, Tyler, were you about to say something? I feel like I interrupted.
+
+16:41:22 --> 16:41:32
+Tyler Collins: No, I was just going to ask how I can help here. I guess just maybe to close the loop, maybe you were going to say the same thing.
+
+16:41:29 --> 16:41:45
+Zachary Yankiver: Yeah, I think it was more so just, like, next steps here. Like, I think, Ben, if you can, you know, use your leverage and understanding of this to speak to Constantine and Alex and get them aligned. Um, and then, Tyler, if you could be pulled into, like.
+
+16:41:33 --> 16:41:34
+Tyler Collins: Yeah.
+
+16:41:46 --> 16:41:50
+Zachary Yankiver: really push back on Christian, um, and, like.
+
+16:41:50 --> 16:42:01
+Zachary Yankiver: whoever else is leading it from a technical standpoint on the upgrade side, that would be helpful. Um, and then from, like, design system import perspective, we're…
+
+16:42:01 --> 16:42:14
+Zachary Yankiver: pushing forward with our GitHub integration, and then starting to pick up Agents API to, like, power everything in Contentful as opposed to the CLI. Are we aligned on that direction?
+
+16:42:19 --> 16:42:22
+Tyler Collins: Ryan, Michael, does that feel good to you guys?
+
+16:42:24 --> 16:42:27
+Ryun Song: Yeah, the only question I have is…
+
+16:42:27 --> 16:42:34
+Ryun Song: the contribution model like agents. Api is obviously going to be an easy place for both teams to contribute if they need.
+
+16:42:34 --> 16:42:35
+Ryun Song: Certain things.
+
+16:42:35 --> 16:42:38
+Ryun Song: and I think Edsi as well.
+
+16:42:38 --> 16:42:47
+Ryun Song: So that can be something that's suggested. And I just ended up putting some bullet points of the things that ends up being scope for DSI.
+
+16:42:47 --> 16:42:51
+Zachary Yankiver: Yeah, and if there's anything from, like, the…
+
+16:42:47 --> 16:42:49
+Ryun Song: So maybe one or two things.
+
+16:42:51 --> 16:42:53
+Zachary Yankiver: Core.
+
+16:42:53 --> 16:42:56
+Zachary Yankiver: Uh, Core AI team that they need to, like…
+
+16:42:56 --> 16:43:11
+Zachary Yankiver: due to enable us, which I think, in its current state, we should be fine. Uh, but I'm happy to, like, bring those requirements to Steven. We had a conversation today, and he's ready to take those on whenever we're ready to share them. So, um, I don't…
+
+16:43:11 --> 16:43:15
+Zachary Yankiver: think I can identify specific gaps, but I'm sure like.
+
+16:43:15 --> 16:43:21
+Zachary Yankiver: That team should be on standby if, like, we come across something that they just can't support right now.
+
+16:43:23 --> 16:43:28
+Ben Golden: Yeah. And we can also contribute there as well. But you know, it's not necessarily just a dependency.
+
+16:43:25 --> 16:43:26
+Zachary Yankiver: Yeah.
+
+16:43:29 --> 16:43:35
+Mitch Goudy: Yeah, I think, honestly, Google has cleared the pipes for everything we're gonna need to do here.
+
+16:43:37 --> 16:43:39
+Zachary Yankiver: Thank you, Drive Integration.
+
+16:43:40 --> 16:43:47
+Zachary Yankiver: Alright. Well, I appreciate the the time and and the the strong.
+
+16:43:47 --> 16:43:55
+Zachary Yankiver: powers here to, like, have this conversation and talk through it. Um, Mitch, Ben, go ahead before I wrap this up.
+
+16:43:55 --> 16:44:08
+Mitch Goudy: Just want to affirm something I think is obvious, but maybe it's worth saying out loud, that the team is going to pivot as soon as possible to working on Agents API and supporting that as a platform feature for the DSI tool in the app.
+
+16:44:08 --> 16:44:14
+Mitch Goudy: Uh, in lieu of any type of, like, upgrade support. Does that sound like a fair characterization of what we want to do?
+
+16:44:13 --> 16:44:25
+Zachary Yankiver: Yeah, aside from what I've thrown into Pipeline Manager for supporting metadata-related design tokens that came through the Design Partner Program.
+
+16:44:26 --> 16:44:29
+Mitch Goudy: Yeah, should be fair, yeah.
+
+16:44:29 --> 16:44:35
+Ben Golden: Which, I mean, doesn't necessarily have to be the same people, right? But we can figure that out in the pipeline meeting.
+
+16:44:29 --> 16:44:31
+Mitch Goudy: Okay.
+
+16:44:34 --> 16:44:36
+Zachary Yankiver: Yeah, exactly.
+
+16:44:36 --> 16:44:43
+Ben Golden: Um, the one other thing I was gonna ask about is, like, you know, some of our conversations, Zach, about this, uh…
+
+16:44:43 --> 16:44:59
+Ben Golden: upgrade was sort of driving some questions around this, but I think independent of upgrade, there are still some questions of, like, how we handle sort of change management, right? Like, you can run DSI and import your design system.
+
+16:44:59 --> 16:45:03
+Ben Golden: On day one, cool, now you've got most of your design system.
+
+16:45:03 --> 16:45:10
+Ben Golden: A week, a month, or whatever later, you know, you've changed some components, you've added some components, whatever.
+
+16:45:10 --> 16:45:23
+Ben Golden: how much do we want to handle that? Um, I think our original assumption was… environments is your solution, right? Like, you can… you can do your import to a… you clone your environment, do your import.
+
+16:45:23 --> 16:45:34
+Ben Golden: make sure everything lands the way you want it to, and then change your master alias, and that's fine. I think I'm still fine with that, but I, uh, just wanted to make sure that.
+
+16:45:34 --> 16:45:41
+Ben Golden: You know, that subtopic, we are collectively aligned, or if anybody has any disagreements, we start to surface that and talk about it.
+
+16:45:45 --> 16:45:52
+Michael Pineiro: Yeah, so far my understanding of it is that we're going to be using environments for M2 delivery.
+
+16:45:52 --> 16:45:55
+Michael Pineiro: Um, and then…
+
+16:45:55 --> 16:46:02
+Michael Pineiro: post-M2, uh, working with design libraries, uh, and or, um…
+
+16:46:02 --> 16:46:10
+Michael Pineiro: finding some other drafting solution that exists outside of what we understand as.
+
+16:46:11 --> 16:46:18
+Zachary Yankiver: And I think Prashanth was running with, like, Stage and Merge, um, and I haven't seen much…
+
+16:46:11 --> 16:46:13
+Michael Pineiro: be drafted by.
+
+16:46:18 --> 16:46:21
+Zachary Yankiver: come out of that, but maybe there's some…
+
+16:46:21 --> 16:46:24
+Zachary Yankiver: Something that we can leverage there, too.
+
+16:46:24 --> 16:46:32
+Ben Golden: I mean, nothing really happening there, other than, like, Prashanth and team have been working on this sort of publishing, you know…
+
+16:46:32 --> 16:46:48
+Ben Golden: stage and merge-ish concerns, right, of when you go to publish stuff, and dependencies thereof, and all that sort of stuff. And then we also are building, uh, this, like, I forget what it's called, entity something service that, you know, can help you understand the relationships between entities, what's dependent upon stuff.
+
+16:46:48 --> 16:47:02
+Ben Golden: I think post-M2, there is still a big question in my mind that we collectively, all of Contentful Prod Dev, will have to figure out of, like, do we go make design system import smarter about change management stuff?
+
+16:47:02 --> 16:47:13
+Ben Golden: Or do we go improve our environment tooling? Because that is the, like, kind of change management construct we've created, and if it has deficiencies, maybe we just make that thing better, rather than sort of…
+
+16:47:13 --> 16:47:16
+Ben Golden: Doing it in bespoke places across the platform.
+
+16:47:17 --> 16:47:25
+Ben Golden: But it sounds like we're aligned, that's all I wanted to know. We're not… we're not biting off more than we can chew in any sort of DSI change management stuff. Sounds good.
+
+16:47:17 --> 16:47:18
+Zachary Yankiver: Mm-hmm.
+
+16:47:25 --> 16:47:38
+Zachary Yankiver: And just to make sure we are all aligned on M2 timeline, November 1st is the M2 date. I got confirmation from Ben. If anybody else on this call didn't know, that is the date for M2.
+
+16:47:41 --> 16:47:44
+Tyler Collins: That's good to know. I didn't know it got pushed back.
+
+16:47:41 --> 16:47:42
+Ben Golden: So, like…
+
+16:47:46 --> 16:47:48
+Ben Golden: Yeah, I mean…
+
+16:47:47 --> 16:47:51
+Tyler Collins: It was originally October 1st, right?
+
+16:47:50 --> 16:47:53
+Ben Golden: Right, right.
+
+16:47:53 --> 16:48:00
+Ben Golden: Which was, like, I don't know, weird in the first place. But yes, that's true. But I mean, like, you know, we should…
+
+16:48:01 --> 16:48:09
+Ben Golden: we should be… not necessarily, like, building to that date, right? We should be building to the scope, and…
+
+16:48:08 --> 16:48:09
+Tyler Collins: Yeah.
+
+16:48:09 --> 16:48:20
+Ben Golden: if it's gonna be past that date, then that's a good reason to, like, raise an alarm and for us to have conversations and that sort of stuff, but we shouldn't sort of, like, be, you know, making decisions on what we're gonna do based on that date. Um…
+
+16:48:20 --> 16:48:22
+Ben Golden: If that makes sense.
+
+16:48:21 --> 16:48:25
+Michael Kivisto: Raise the alarm much earlier than October 31st, please.
+
+16:48:24 --> 16:48:27
+Ben Golden: Yes, yes.
+
+16:48:27 --> 16:48:43
+Mitch Goudy: Yeah, point well taken and I assume I think I know the answer to this, but just to confirm this with the agent's API work, really looking at Ryan and Michael, we feel good as a team, at least preliminarily about being able to get that done. I assume that's kind of a layup for us.
+
+16:48:45 --> 16:48:49
+Mitch Goudy: Not that it's easy, but just that the timeline is pretty workable.
+
+16:48:50 --> 16:48:55
+Michael Pineiro: I think it looks good. Yeah. How do you feel, Ryan?
+
+16:48:56 --> 16:49:03
+Ryun Song: With the people we have now, I think we have a good amount of engineering support. That part's good.
+
+16:49:03 --> 16:49:05
+Ryun Song: I…
+
+16:49:06 --> 16:49:07
+Ryun Song: I'm trying to…
+
+16:49:07 --> 16:49:13
+Ryun Song: do the steel thread as fast as possible. So I think I feel okay. But.
+
+16:49:14 --> 16:49:20
+Ryun Song: like like what we did last time when we did the meeting where I felt like the Github app was.
+
+16:49:20 --> 16:49:27
+Ryun Song: behind, but then someone suggested, like, we could just build the front end, stitch it together, and build… have the backing catch up along, so I think…
+
+16:49:27 --> 16:49:31
+Ryun Song: Going forward, that's probably the best way forward, I feel.
+
+16:49:31 --> 16:49:32
+Ryun Song: Good about that.
+
+16:49:33 --> 16:49:40
+Michael Kivisto: Uh, one thing I, I think you, uh, skipped while I was on PTO, the, uh…
+
+16:49:40 --> 16:49:45
+Michael Kivisto: Applied AI Projects review on this. I definitely would like this to be in there.
+
+16:49:45 --> 16:49:48
+Michael Kivisto: So we are tracking this.
+
+16:49:49 --> 16:49:55
+Ryun Song: Wait, can you be more specific? I know like there's a document, but what do you mean this to be in there?
+
+16:49:55 --> 16:49:59
+Michael Kivisto: The DSI project.
+
+16:49:58 --> 16:50:00
+Ryun Song: Oh, okay, yeah, makes sense.
+
+16:50:00 --> 16:50:06
+Michael Kivisto: Because that's the whole… that's the entire point of the thing, is for us all to check in on it.
+
+16:50:06 --> 16:50:12
+Michael Kivisto: Every couple of weeks and talk about things we're scared about or.
+
+16:50:12 --> 16:50:21
+Michael Kivisto: uh, blockers, or, you know, and how we can help as a leadership group. So, I just don't want to miss, um, miss that, because…
+
+16:50:21 --> 16:50:25
+Michael Kivisto: It's an important thing to…
+
+16:50:25 --> 16:50:32
+Michael Kivisto: have us all aligned. It's almost like this meeting, in a way, but in a, you know, 20-minute.
+
+16:50:32 --> 16:50:38
+Zachary Yankiver: Yeah, but I would also say, like, if there's something that needs to be called out.
+
+16:50:38 --> 16:50:43
+Zachary Yankiver: Don't wait until that meeting. Let's talk soon.
+
+16:50:40 --> 16:50:50
+Michael Kivisto: No, no, of course not. Not… no, of course not. I'm just saying I would like that check-in every two weeks, because I'm not coming to your power hours.
+
+16:50:50 --> 16:50:51
+Zachary Yankiver: Yep.
+
+16:50:51 --> 16:50:52
+Michael Kivisto: Thank you.
+
+16:50:53 --> 16:50:55
+Zachary Yankiver: Sounds good.
+
+16:50:55 --> 16:50:58
+Zachary Yankiver: Anything else before we wrap up?
+
+16:50:58 --> 16:51:01
+Zachary Yankiver: Do we all, like, have clear direction here?
+
+16:51:02 --> 16:51:07
+Zachary Yankiver: Do we all understand, like, the requirements going into the next phase of this?
+
+16:51:07 --> 16:51:11
+Zachary Yankiver: And what we want to deliver, like, if there's any gaps, let me know.
+
+16:51:11 --> 16:51:13
+Zachary Yankiver: Happy to…
+
+16:51:13 --> 16:51:15
+Zachary Yankiver: Talk through it.
+
+16:51:15 --> 16:51:18
+Zachary Yankiver: But I think we're pretty clear.
+
+16:51:19 --> 16:51:35
+Mitch Goudy: Yeah, Ryan and Michael, I know it's a little bit late in the day, but tomorrow during Power Hour, let's just plan on spending some time reading through the Agents API epic that we already have written and making sure that it's complete and comprehensive. I think it is, but it'll be worth a fresh set of eyes since we kind of haven't looked at it in a while.
+
+16:51:36 --> 16:51:44
+Michael Pineiro: Yeah, I'll be out of office tomorrow through Monday, but I have spent pretty much all day today.
+
+16:51:39 --> 16:51:41
+Mitch Goudy: It's…
+
+16:51:44 --> 16:51:56
+Michael Pineiro: going through and validating all of our assumptions in Agents API, uh, the Agents API integration work, and, uh, so that way we can refine those tickets a little bit better and, uh, get a more…
+
+16:51:56 --> 16:52:01
+Michael Pineiro: basically put together a detailed RFC on the exact solution.
+
+16:52:01 --> 16:52:06
+Michael Pineiro: That won't be done by end of day today, so I'll probably get that out Tuesday.
+
+16:52:06 --> 16:52:11
+Mitch Goudy: Yeah, I mean, it is end of day today, so I figured. Ryan?
+
+16:52:09 --> 16:52:11
+Michael Pineiro: Perfect. Yeah.
+
+16:52:11 --> 16:52:18
+Ryun Song: Yeah, I was just gonna ask Michael, and then you brought up, your idea brought up something in me.
+
+16:52:19 --> 16:52:30
+Ryun Song: just give me some quick notes on your epics, and the tickets you created, and what you want, and then what I want to do… I'll spend time with you, Mitch, is come up with a general plan of how we want all of our epics to be represented.
+
+16:52:30 --> 16:52:40
+Ryun Song: So that's clear for when we do, like, the applied solution AI review projects, and, like, they can just easily look at epics and look at the status of these. I think I'll spend… and I'll spend the whole day tomorrow.
+
+16:52:40 --> 16:52:43
+Ryun Song: Uh, taking what Michael built, and trying to, like…
+
+16:52:44 --> 16:52:50
+Ryun Song: leverage that, and make all the epics clean and easily, like, understood for everyone on the team, so that, at least on Friday, everyone…
+
+16:52:51 --> 16:52:52
+Ryun Song: That's where's what.
+
+16:52:53 --> 16:52:55
+Mitch Goudy: Yep, sounds great, and…
+
+16:52:53 --> 16:52:55
+Ryun Song: And then we can work on it.
+
+16:52:55 --> 16:52:56
+Ryun Song: Yeah, go ahead.
+
+16:52:55 --> 16:53:11
+Mitch Goudy: I was just gonna say, and also just remember to keep in mind, too, that epics have an audience outside of just our team, too, and we want to be able to demonstrate value for one. So making sure that we have really clear chunks of value that we can ship is going to be a huge part of that as well. In addition to the very important things you said.
+
+16:53:12 --> 16:53:29
+Zachary Yankiver: Oh, one gap I just want to call out. I know we've kind of flip-flopped now on this scope for M2, going back to bringing the Agents API workflow in. So, Aaron, apologies for that, since we probably.
+
+16:53:29 --> 16:53:35
+Zachary Yankiver: told… that probably put your design work on hold. Um, how confident are you feeling, like.
+
+16:53:35 --> 16:53:39
+Zachary Yankiver: Do you need to bring anything up here? Like, do you need some support there?
+
+16:53:39 --> 16:53:45
+Erin Sandoval: No, I think I got pretty far along with it before, and I'm not sure.
+
+16:53:45 --> 16:53:47
+Erin Sandoval: Like, I know what we need, so…
+
+16:53:48 --> 16:53:56
+Erin Sandoval: I can get that updated, and we can review it as a team quickly to make sure that it's what we need.
+
+16:53:57 --> 16:53:59
+Zachary Yankiver: Perfect. Appreciate that.
+
+16:54:01 --> 16:54:14
+Zachary Yankiver: Alright, so then, uh, the only final thing is just Ben and Tyler to just come back with an update. If you hear anything from the upgrade team that is different from what we've discussed here, um, and then we can…
+
+16:54:14 --> 16:54:16
+Zachary Yankiver: Move forward.
+
+16:54:16 --> 16:54:20
+Ben Golden: Yep, starting to throw it on that now. Sounds good.
+
+16:54:18 --> 16:54:24
+Zachary Yankiver: Awesome. Thanks, everyone. Really appreciate the conversation and collaborating.
