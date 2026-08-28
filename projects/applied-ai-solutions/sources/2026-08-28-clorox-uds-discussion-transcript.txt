@@ -1,0 +1,1340 @@
+11:01:44 --> 11:01:48
+Zachary Yankiver: Last call went one minute over.
+
+11:01:47 --> 11:01:52
+Charlotte Wagner: All good. Are we still waiting on anyone from the Clorox side as well?
+
+11:01:52 --> 11:01:54
+James de Jesus: Yeah, just one more.
+
+11:01:54 --> 11:01:55
+Charlotte Wagner: Okay.
+
+11:01:59 --> 11:02:01
+Charlotte Wagner: Wait a minute.
+
+11:02:01 --> 11:02:03
+James de Jesus: And Ross, you said you pinged Matt.
+
+11:02:02 --> 11:02:04
+Ross Goodman: Yeah.
+
+11:02:04 --> 11:02:06
+Ross Goodman: For sure.
+
+11:02:06 --> 11:02:22
+Zachary Yankiver: Now, while we're waiting, I just wanted to make sure, uh, the Clorox team… I didn't get a response to my email that I sent maybe a day or two ago, um, so I just want to, like, level set. I wasn't able to bring in any expert specific.
+
+11:02:22 --> 11:02:33
+Zachary Yankiver: the… around, like, content modeling and how it relates to the future experience orchestration, uh, that will live within Contentful, so if there's any gaps there in, uh, like, the…
+
+11:02:33 --> 11:02:48
+Zachary Yankiver: Contentful team that's on this call, in our knowledge, we'll just take it away and either get back to you with some answers from those experts, or we will propose another call with whoever.
+
+11:02:48 --> 11:02:52
+Zachary Yankiver: We feel might be able to answer those questions best.
+
+11:02:54 --> 11:03:05
+Ross Goodman: Sounds good. I think the bar for me is so low, just like I want to see how it works. That's like the intriguing thing about hopefully what we'll cover today because the demo.
+
+11:03:05 --> 11:03:14
+Ross Goodman: It's almost teasing the way it goes from, it doesn't show the meat. So I think that's what we're gonna get into today. So I'm pretty excited.
+
+11:03:15 --> 11:03:18
+Zachary Yankiver: Yeah. Happy…
+
+11:03:18 --> 11:03:24
+Zachary Yankiver: To do that, seems like we've got everyone we need from the Clorox side.
+
+11:03:24 --> 11:03:26
+Zachary Yankiver: Am I?
+
+11:03:26 --> 11:03:31
+Zachary Yankiver: We do have everyone from the Contentful side. We could start with some quick intros if you'd like.
+
+11:03:31 --> 11:03:33
+James de Jesus: Yeah, let's do that.
+
+11:03:33 --> 11:03:50
+Zachary Yankiver: Awesome. So, I'm Zach Yankiver. I am the product manager on our Applied AI Solutions team, and specifically owning our design system import tool that the rest of the folks on this call have been supporting.
+
+11:03:50 --> 11:03:57
+Zachary Yankiver: to help you bring in your components into Contentful in the new world of experience orchestration.
+
+11:03:58 --> 11:04:00
+Zachary Yankiver: Pass it off to Michael.
+
+11:04:01 --> 11:04:12
+Michael Pineiro: Hi y'all, I'm Michael Pineiro, and yeah, I'm on the Applied AI team, and I have been very hands-on with engineering the applied AI.
+
+11:04:12 --> 11:04:16
+Michael Pineiro: Design system import tool to get your components.
+
+11:04:16 --> 11:04:24
+Michael Pineiro: from your source code into Contentful, and yeah, it's a pleasure to meet you, and I'm…
+
+11:04:24 --> 11:04:26
+Michael Pineiro: Happy to answer any questions.
+
+11:04:29 --> 11:04:41
+Charlotte Wagner: I think I've met some of you on the call for sure, but just for those of you I haven't met, I'm the Customer Success Manager for Clorox at Contentful. Um, so, yeah, excited to have more of…
+
+11:04:41 --> 11:04:54
+Charlotte Wagner: our team here today who is, you know, working on, um, you know, design system integrations, learn more about your universal design system that you're working on, and, um, yeah, answer any additional questions that you guys have.
+
+11:04:55 --> 11:04:58
+Charlotte Wagner: And I can pass it over to Tyler.
+
+11:04:57 --> 11:05:01
+Ross Goodman: Sherlock, is that a cow in back of you? What was that?
+
+11:05:00 --> 11:05:03
+Charlotte Wagner: That's my cat.
+
+11:05:00 --> 11:05:02
+Zachary Yankiver: No.
+
+11:05:01 --> 11:05:03
+Ross Goodman: Oh.
+
+11:05:03 --> 11:05:07
+Charlotte Wagner: She does have cow coloring, though.
+
+11:05:04 --> 11:05:06
+Ross Goodman: No offense.
+
+11:05:08 --> 11:05:18
+Tyler Collins: Uh, yeah, I'll go next here. Um, pleasure to meet you all. My name is Tyler. I am one of the technical leads on this, uh, experience orchestration project, so…
+
+11:05:18 --> 11:05:30
+Tyler Collins: A little bit of a higher level, not quite as into the details of this specific project, the design system import part of things, but maybe more general questions I can help answer.
+
+11:05:30 --> 11:05:33
+Tyler Collins: Um, yeah, I'll pass it off to Ryan next.
+
+11:05:34 --> 11:05:43
+Ryun Song: My name is Ryan. Like Michael, I am an engineer on the design system import side of things. And yeah.
+
+11:05:43 --> 11:05:45
+Ryun Song: That's it for me.
+
+11:05:49 --> 11:05:50
+Kerry Stivaletti, Contentful: Yeah, I guess.
+
+11:05:49 --> 11:05:50
+James de Jesus: Are we at it?
+
+11:05:50 --> 11:06:06
+Kerry Stivaletti, Contentful: I guess I'll go next. Um, I'm completely useless on this call today. I'm Kerry Stivolitti, I'm on the sales team. Not enough bravery on a Friday to go on video, um, but I'm here just to learn a little bit about what you're doing. And at the end, Charlotte can tell you about the cat that almost got lost in a moving van.
+
+11:06:06 --> 11:06:16
+Kerry Stivaletti, Contentful: Um, hopefully it wasn't that one, Charlotte. But, uh, anyway, I'm delighted to be here. Uh, thanks everybody on a Friday for kind of taking the time to learn.
+
+11:06:06 --> 11:06:08
+Ross Goodman: Oh, my God.
+
+11:06:11 --> 11:06:12
+Charlotte Wagner: Okay.
+
+11:06:16 --> 11:06:23
+Kerry Stivaletti, Contentful: what we do, but also, more importantly, learn what your data architecture structure and goals are on the Clorox side of the house.
+
+11:06:25 --> 11:06:35
+James de Jesus: Cool. And I'll go next to the Clorox team. James, I run the technology team inside of Electro, which is the internal agency for all the Clorox brands we manage.
+
+11:06:35 --> 11:06:45
+James de Jesus: the websites for… well, pretty soon, all of the consumer-facing websites. Um, and just for… just a little bit of background.
+
+11:06:45 --> 11:07:01
+James de Jesus: We're sort of in this process of migrating and we're pretty like maybe two thirds of the way through the process of migrating a lot of our sort of legacy WordPress sites over to Next.js and most of them on Contentful. And so, it's a…
+
+11:07:01 --> 11:07:07
+James de Jesus: Good opportunity now to sort of see, like, sort of where we're at from a content modeling standpoint.
+
+11:07:08 --> 11:07:13
+James de Jesus: And how that sort of dovetail with the work that we're doing to try and stand up.
+
+11:07:13 --> 11:07:24
+James de Jesus: sort of global components or universal components that can be shared across the sites, because to date, we haven't really been doing a lot of that sort of front-end component sharing, largely because we weren't in React.
+
+11:07:25 --> 11:07:30
+James de Jesus: But the two folks that I have with me on the call are on the front lines of that implementation.
+
+11:07:30 --> 11:07:32
+James de Jesus: I'll pass it off to Ross.
+
+11:07:32 --> 11:07:43
+Ross Goodman: Ross Goodman. I'm, I guess, the lead front-end developer, but for this, I feel like I am the product manager of the design system, so I'm doing a lot of integration with design.
+
+11:07:43 --> 11:07:48
+Ross Goodman: Making sure it's scalable across all the sites that we have, and just managing the…
+
+11:07:48 --> 11:07:53
+Ross Goodman: the code base and working with our devs and our designers on it.
+
+11:07:58 --> 11:08:09
+Matthew Madrone: And hey, I'm Matthew, I'm a Senior Technical Lead, uh, working right now, uh, on, uh, replatforming, um, our e-comm sites and…
+
+11:08:09 --> 11:08:17
+Matthew Madrone: So we've been, folding some of our design universal design system work, into.
+
+11:08:17 --> 11:08:32
+Matthew Madrone: more atomic components as we build out these sites, but yeah, as James touched on, we're really interested in how we might also potentially be applying that towards working more with Contentful and.
+
+11:08:32 --> 11:08:38
+Matthew Madrone: Being able to build flexible pages easily across our different sites.
+
+11:08:39 --> 11:08:58
+Zachary Yankiver: Awesome. Thank you all for the intros. Pleasure to meet you. So, to start off, I heard a little bit of bits and pieces on what you're looking for, it sounds like, and from the email thread that Charlotte included me on, it sounds like you're.
+
+11:08:58 --> 11:09:02
+Zachary Yankiver: Standing up your design system, um, and…
+
+11:09:02 --> 11:09:17
+Zachary Yankiver: Looking to see how it will work to be able to bring in those components into Contentful's experience orchestration. Um, other than that, is there any other topics or specific items you want us to cover so I just make sure we can?
+
+11:09:17 --> 11:09:19
+Zachary Yankiver: before I jump into things.
+
+11:09:20 --> 11:09:32
+James de Jesus: I mean, I think you pretty much have it. I think at, you know, by the end of this, I think we just want to get a sense of, like, the best practice as far as, like, Contentful is concerned, you know, given you probably do this with.
+
+11:09:32 --> 11:09:40
+James de Jesus: with your other clients. As far as you know, we you know, we share design system. And how does that.
+
+11:09:40 --> 11:09:51
+James de Jesus: how does that sort of relate to what we do on the content modeling side? Um, and I know that orchestration is a big part of that. I just know that we're sort of underutilizing that currently.
+
+11:09:51 --> 11:09:55
+Ross Goodman: And I would say another one that is unknown to us is the…
+
+11:09:55 --> 11:10:07
+Ross Goodman: code pipeline workflow, how that would work from GitHub into Contentful, or if that pipeline does exist. It doesn't sound like we have a very unique use case, so I'm hoping that it is…
+
+11:10:08 --> 11:10:09
+Ross Goodman: manageable.
+
+11:10:09 --> 11:10:14
+Zachary Yankiver: Yeah, I think to start, it'd be interesting to know, I don't want to just assume.
+
+11:10:14 --> 11:10:17
+Zachary Yankiver: But I mean but.
+
+11:10:17 --> 11:10:32
+Zachary Yankiver: What it sounds like is your design system and component library lives in its own separate file, at least in the way you're, like, architecting it to, like, be leveraged in the future. It's not, like, a monorepo. Your design system lives in its own GitHub file.
+
+11:10:32 --> 11:10:37
+Zachary Yankiver: Um, with all the components that get referenced on your front-end code, is that correct?
+
+11:10:36 --> 11:10:41
+Ross Goodman: Yeah, and it's a private GitHub package as it's published.
+
+11:10:43 --> 11:10:45
+Zachary Yankiver: Okay.
+
+11:10:45 --> 11:10:49
+Ross Goodman: That might not be relevant to what you just asked, but yeah, that architecture is correct.
+
+11:10:50 --> 11:10:52
+Zachary Yankiver: Great, um…
+
+11:10:52 --> 11:11:00
+Zachary Yankiver: So, I'm gonna quickly share a couple slides. I have this, like, whole deck, but I don't think we need to go through the whole thing. Just to give you a little bit of context on.
+
+11:11:00 --> 11:11:19
+Zachary Yankiver: the direction we're going and what experience orchestration might look like. I think, um, you probably saw some of this, uh, when you… when we did the customer roadmap, um, presentation, but just to reiterate what we're trying to do and what we're trying to solve for, so…
+
+11:11:19 --> 11:11:21
+Zachary Yankiver: Um…
+
+11:11:21 --> 11:11:37
+Zachary Yankiver: We see that, you know, these different personas are struggling. Most mostly we want to be able to service the marketing team and the design team as well as the developers to be able to execute a lot faster and not have to have that.
+
+11:11:37 --> 11:11:49
+Zachary Yankiver: as much of that dependency and, like, waterfall-type pipeline. We want to be able to bring components into Contentful, uh, with.
+
+11:11:49 --> 11:12:05
+Zachary Yankiver: templates and guardrails that will allow marketers to go and build within Contentful without having to request some sort of backlog ticket from the development team once those guardrails and templates are in place.
+
+11:12:05 --> 11:12:09
+Zachary Yankiver: they should have the ability to have that flexibility. So…
+
+11:12:09 --> 11:12:26
+Zachary Yankiver: On this slide, you kind of see what Contentful used to be, or currently is, before we have experience orchestration, which is just what lives on the right hand side here. So we've got our content types, our entries, and then.
+
+11:12:26 --> 11:12:44
+Zachary Yankiver: jumping straight into, like, publishing that in the front end. Where we're going is this new capability of bringing in your design system, having those coded components, those atomic components, and then being able to expand on them within our experience, orchestration, design.
+
+11:12:44 --> 11:12:53
+Zachary Yankiver: library into composed components, and then eventually templates that get put into an experience where a marketer can.
+
+11:12:53 --> 11:13:10
+Zachary Yankiver: build on top of and bind their content, uh, in order to represent what that front end could look like. So, that's the direction we're going. I'm assuming this is stuff you probably saw, or a version of this that, um, that you may have seen. So, any, any questions around that?
+
+11:13:10 --> 11:13:12
+Zachary Yankiver: Before I continue.
+
+11:13:14 --> 11:13:16
+Zachary Yankiver: Um, great, so…
+
+11:13:16 --> 11:13:31
+Zachary Yankiver: I think where we're going to focus on today is this design system import piece, which is a CLI tool that we are really honing in on right now. We have a TUI in place.
+
+11:13:31 --> 11:13:47
+Zachary Yankiver: to allow you to have a local path to your components that you can put into the interface, and then it will extract all your components from that. It will decide what kind of.
+
+11:13:47 --> 11:14:03
+Zachary Yankiver: content types exist, as well as the props and the prop types. For this import, we focus on your prop types that are content and design, as well as slots. Other than that, we leverage AI to, like.
+
+11:14:03 --> 11:14:14
+Zachary Yankiver: decipher what makes sense in the world of our experience orchestration, and what is maybe not critical for your experience and presentation layer.
+
+11:14:14 --> 11:14:19
+Zachary Yankiver: And then, once you go through that import process, you…
+
+11:14:19 --> 11:14:27
+Zachary Yankiver: you get to see your components and your design system within Contentful, and this is what it will look like.
+
+11:14:27 --> 11:14:44
+Zachary Yankiver: If you want to see the CLI run, I'm happy to start it off, but because some of the steps are Agentic, it takes a little bit of time, and I don't want to waste too much time while those steps are thinking before they bring in the components.
+
+11:14:44 --> 11:14:51
+Zachary Yankiver: But if that's something that's very valuable to you, we can probably demo that as well. So I'll ask.
+
+11:14:52 --> 11:14:56
+Ross Goodman: I assume it's text in a CLI that is…
+
+11:14:57 --> 11:14:59
+Ross Goodman: Maybe we don't need to see.
+
+11:14:59 --> 11:15:15
+Zachary Yankiver: Yeah, I mean, it's a little bit beyond that with the TUI, just, like, being able to see what components we are extracting from the code, um, and list them out, confirm which components you want to pull into Contentful.
+
+11:15:15 --> 11:15:18
+Zachary Yankiver: And then parse those out into the, like…
+
+11:15:17 --> 11:15:21
+Ross Goodman: Oh, so it's interactive. It's not just consuming it. Got it. Okay.
+
+11:15:19 --> 11:15:34
+Zachary Yankiver: Yes, it is interactive, and basically, what the tool is doing is converting your components into a JSON format that then Experience Orchestration can leverage to represent that in your visual.
+
+11:15:34 --> 11:15:45
+Zachary Yankiver: layer here. So, um, so what's gonna happen during that import is you're gonna be able to see your components, uh, what props we are defining out of it, and then also, like.
+
+11:15:45 --> 11:15:53
+Zachary Yankiver: be able to see what that JSON will look like, so if something is out of sorts, you can make some edits. Um…
+
+11:15:52 --> 11:15:57
+Ross Goodman: Is there anything you can do to get it ready for pre-flight?
+
+11:15:53 --> 11:15:54
+Zachary Yankiver: And then…
+
+11:15:57 --> 11:16:06
+Ross Goodman: to get… to get the JSON, um… in good shape, so that it wouldn't… Contentful would just be consuming it and not, um…
+
+11:16:06 --> 11:16:10
+Ross Goodman: error checking it. Is that is there anything that can be done ahead of time?
+
+11:16:11 --> 11:16:14
+Zachary Yankiver: I'll default to…
+
+11:16:14 --> 11:16:15
+Zachary Yankiver: But.
+
+11:16:15 --> 11:16:18
+Tyler Collins: Could you could you expand on that question?
+
+11:16:17 --> 11:16:31
+Ross Goodman: I don't want to get too in the weeds, but I was just wondering if we know that it's going to export to Contentful as JSON, is there anything we can get the… the repo in shape to… to do that? So we're not… we're not making…
+
+11:16:31 --> 11:16:38
+Ross Goodman: structural changes to make the JSON consumable by Contentful? Is there like a best practice, I guess, we would need to follow?
+
+11:16:38 --> 11:16:40
+Tyler Collins: Um…
+
+11:16:40 --> 11:16:49
+Tyler Collins: Let me… okay, let me… let me go over high level… uh, high level of… of, like, how it actually works under the hood, and then… and then let me know if any part of this answers your question at all.
+
+11:16:49 --> 11:16:57
+Tyler Collins: So what this tool does is a few different steps where the first step is.
+
+11:16:57 --> 11:17:03
+Tyler Collins: It essentially parses your component code.
+
+11:17:03 --> 11:17:18
+Tyler Collins: And uses an abstract syntax tree, some computer science stuff, not all that important. But what it derives from your actual code is the API of each component.
+
+11:17:18 --> 11:17:24
+Tyler Collins: So, you have, like, a button component, and you have 4 props on it. The API of that component is…
+
+11:17:24 --> 11:17:40
+Tyler Collins: BG color, left aligned, whatever, variant, any other props that you have. So pass this through a parser that says, what are the properties of any given component in your code base?
+
+11:17:40 --> 11:17:46
+Tyler Collins: Then it runs through an Agentic step that says, given these props, what kind of props are there?
+
+11:17:46 --> 11:17:49
+Tyler Collins: in experience orchestration.
+
+11:17:49 --> 11:17:52
+Tyler Collins: How you define components are with.
+
+11:17:52 --> 11:17:58
+Tyler Collins: uh… both content properties and design properties, as… as Zach mentioned earlier, so…
+
+11:17:58 --> 11:18:13
+Tyler Collins: There's what we can do deterministically through this tool is say you have these properties. And then the next step is of the properties that we found, what kind are they? Do they relate to content? Do they relate to design? So that then produces a JSON output, which.
+
+11:18:13 --> 11:18:30
+Tyler Collins: then gets shuttled along to Contentful. So creating the JSON is not something that you would have to do by hand. It's really an exercise for us in this tool of meeting you where you are in your code base.
+
+11:18:30 --> 11:18:41
+Tyler Collins: Really, in an attempt to require as few changes as possible on your end to still make your design system.
+
+11:18:41 --> 11:18:45
+Tyler Collins: valuable and useful within Contentful.
+
+11:18:45 --> 11:18:50
+Tyler Collins: Did any part of that answer your question? If not, I can. Okay.
+
+11:18:48 --> 11:19:02
+Ross Goodman: Yeah, that makes sense. I just, yeah, I just, I'm worst case scenarioing reconfiguring components to get into Contentful, but it sounds like it's, if we're using best practices like defining props at the component level, shouldn't be a problem.
+
+11:18:56 --> 11:18:58
+Tyler Collins: Mm-hmm.
+
+11:19:00 --> 11:19:01
+Tyler Collins: Yep.
+
+11:19:02 --> 11:19:07
+Tyler Collins: Yep. So the one thing, um… the one other bit of context I'll add to this is…
+
+11:19:07 --> 11:19:10
+Tyler Collins: You can, um…
+
+11:19:10 --> 11:19:18
+Tyler Collins: the components that you import to Experience Orchestration will be the ones that you.
+
+11:19:18 --> 11:19:25
+Tyler Collins: Um, you either want to compose into larger, what we call composite components inside the application.
+
+11:19:25 --> 11:19:37
+Tyler Collins: Um, or… and or experiences. Uh, so experiences will ultimately be what your editorial team will be interacting with. They will use templates that your…
+
+11:19:37 --> 11:19:53
+Tyler Collins: perhaps more technical team members create beforehand and say, you know, these are certain layouts that you can assemble as a marketer. These groups of components will always be together, and they have these certain properties.
+
+11:19:53 --> 11:20:11
+Tyler Collins: You can use these. And so really, on a purely technical end inside the code, the one thing that you may just want to pay extra attention to is those APIs of your components and which components you will actually want imported into Contentful.
+
+11:20:11 --> 11:20:21
+Tyler Collins: You don't need to import every single component if it's not gonna be something that you're that you want your editorial team to have.
+
+11:20:21 --> 11:20:25
+Tyler Collins: Flexibility to manipulate themselves, for example.
+
+11:20:25 --> 11:20:40
+Tyler Collins: Um, so you can, you know, you can just import higher order components that have a very simple, small, narrow API, or you can import all of your, uh, components at an atomic level and compose them.
+
+11:20:40 --> 11:20:48
+Tyler Collins: within this Contentful experience editor. The tool really has…
+
+11:20:46 --> 11:20:51
+Ross Goodman: Like, a slideshow is usually a good example where we could import…
+
+11:20:51 --> 11:20:59
+Ross Goodman: the meat of it, but we wouldn't need to give the content editor indicator arrows or dots like that. Okay, I gotcha.
+
+11:20:58 --> 11:21:15
+Tyler Collins: Exactly. Yep, yep, you got it. So yeah, so it's really up to you. So as far as just kind of going back to the code itself, that's the one thing that you want to consider is which of these components are importable? And if they are, what is the API of them that we're going to expose to marketers?
+
+11:21:16 --> 11:21:24
+Ross Goodman: And it's, it's not like you, it's not like you do it once and it's, it's carved in stone. You can re import if you want to. Okay.
+
+11:21:16 --> 11:21:18
+James de Jesus: So let me start.
+
+11:21:21 --> 11:21:22
+James de Jesus: Oh.
+
+11:21:22 --> 11:21:24
+Tyler Collins: Exactly.
+
+11:21:24 --> 11:21:25
+Ross Goodman: Sorry, go ahead.
+
+11:21:24 --> 11:21:25
+Tyler Collins: Yep.
+
+11:21:25 --> 11:21:28
+James de Jesus: So, are you able to…
+
+11:21:28 --> 11:21:38
+James de Jesus: import components at multiple levels? So, like, if you have, like, an accordion component that has a button, which would be more of an atomic component, could you import both of those?
+
+11:21:37 --> 11:21:44
+Tyler Collins: You could. Yep. It's, um… the tool will allow you to do either or, or both.
+
+11:21:44 --> 11:21:47
+Tyler Collins: Uh, it's really how…
+
+11:21:47 --> 11:21:53
+Tyler Collins: Um, it's really how you want your team to interact with the tool.
+
+11:21:53 --> 11:22:06
+Tyler Collins: So, like I said, you could import, for example, you could import all of the atoms in your design system, and compose those into composite components and templates within Contentful, and then say, hey.
+
+11:22:06 --> 11:22:15
+Tyler Collins: Editorial team, these are the templates that you have to work with. And then we have some kind of cool rendering SDKs that will…
+
+11:22:15 --> 11:22:18
+Tyler Collins: Given all of the atoms that you define.
+
+11:22:18 --> 11:22:20
+Tyler Collins: Uh, render them.
+
+11:22:20 --> 11:22:33
+Tyler Collins: you know, uh, like, quote-unquote, magically, but it's, uh, basically just blocks the tree and… and renders them in the ultimate experience on your… on your front-end code. Alternatively, you can just say, hey, I've already…
+
+11:22:33 --> 11:22:48
+Tyler Collins: in my codebase, I've already assembled all of these atoms into the higher order ones, into a page itself, even, like, even a whole section of a page, and you can import just that page, and say, you know, you've done the composition in your code, you don't really want to do it in Contentful, and.
+
+11:22:48 --> 11:22:51
+Tyler Collins: So, hey, editorial team, here's the…
+
+11:22:51 --> 11:22:58
+Tyler Collins: You know, here's the side nav, and you can change the theme of it.
+
+11:22:58 --> 11:22:59
+Tyler Collins: And that's it.
+
+11:22:59 --> 11:23:01
+Tyler Collins: So it's really up to you.
+
+11:23:01 --> 11:23:09
+Ross Goodman: And question for JDJ, but when Contentful says editorial team, that's like a Maya, that's not like a brand person, is it, in your opinion?
+
+11:23:09 --> 11:23:11
+James de Jesus: My and PMs, yeah.
+
+11:23:10 --> 11:23:11
+Ross Goodman: Okay.
+
+11:23:12 --> 11:23:26
+Tyler Collins: Yeah, there's… there's multiple personas that the whole experience, uh, that we envision, as Zach mentioned, using the whole experience orchestration project. There's obviously the developers making sure that the APIs for the components make sense and are importable.
+
+11:23:26 --> 11:23:42
+Tyler Collins: Um, there are… there's lots of tooling inside the UI for what we're calling a designer persona, and so that is, like, if you alternatively decide to import the atoms, it may be a designer persona that is actually assembling.
+
+11:23:42 --> 11:23:55
+Tyler Collins: kind of assembling those atoms into higher order groups within the, you know, within the Contentful app. And then you obviously have, you know, what we refer to as the marketer.
+
+11:23:55 --> 11:24:09
+Tyler Collins: Uh, that says, hey, this is, you know, this is the blog page given this template that I have, and it's gonna have this content, and you know, uh, it's gonna have these… it's gonna use these design tokens in these specific scenarios, or it's gonna be personalized in this way.
+
+11:24:09 --> 11:24:13
+Ross Goodman: Does the Contentful admin set up those personas?
+
+11:24:13 --> 11:24:15
+Ross Goodman: Is that how that would go?
+
+11:24:16 --> 11:24:18
+Zachary Yankiver: I don't think…
+
+11:24:16 --> 11:24:19
+Tyler Collins: Uh, you mean as…
+
+11:24:19 --> 11:24:20
+Tyler Collins: Sorry, go ahead, Zach.
+
+11:24:19 --> 11:24:36
+Zachary Yankiver: Sorry. No, I was gonna say, I don't… I don't think, um, it's, like, set up per admin, I think it's just, uh, per… sorry, per persona, it's just per user, so depending on how the Contentful Admin wants to configure.
+
+11:24:32 --> 11:24:34
+Ross Goodman: Let me.
+
+11:24:36 --> 11:24:37
+Zachary Yankiver: Um…
+
+11:24:37 --> 11:24:54
+Zachary Yankiver: your space and who to give access to. If, like, it is the designer persona that should be setting up your templates and building out your… what we call composite components, your larger version of components, then yeah, you would just assign that designer to it, but it could be whoever.
+
+11:24:54 --> 11:25:12
+Zachary Yankiver: you think needs to wear that hat. But if, for example, you have a marketer that now is putting together their experience, and experience, we have the governance in place where they can't touch those templates and change the guardrails within those templates that, um…
+
+11:24:56 --> 11:24:57
+Ross Goodman: Okay.
+
+11:25:12 --> 11:25:14
+Zachary Yankiver: that would create those experiences.
+
+11:25:14 --> 11:25:26
+Ross Goodman: And I guess I have a question I should have asked at the beginning, and this might reveal my ignorance. Is… you're… we're importing the design system at the enterprise global level, right? It's not per…
+
+11:25:26 --> 11:25:29
+Ross Goodman: site. Is that correct?
+
+11:25:29 --> 11:25:35
+Ross Goodman: Like, where it would be for Electro, it wouldn't be for Burt's Bees, it wouldn't be for Clorox.com. Is that…
+
+11:25:36 --> 11:25:48
+Tyler Collins: How it works today is, um, and we're, you know, if you have feedback on this, uh, we're, we, we, you know, we'd be open to taking that back to the team. But how it works today, how it's, how it's planned to work at launch.
+
+11:25:48 --> 11:25:52
+Tyler Collins: is these imports happen at a space environment level.
+
+11:25:52 --> 11:25:55
+Tyler Collins: the… to… to facilitate.
+
+11:25:55 --> 11:26:04
+Tyler Collins: What you're describing as being able to share a design system across many space environments, I would imagine.
+
+11:26:04 --> 11:26:19
+Tyler Collins: is we have a feature called collections. And so basically that will allow you to take something that you've imported into one space environment and duplicate that across to other ones. So you'd have kind of like a core space and that acts as.
+
+11:26:19 --> 11:26:22
+Tyler Collins: uh, global, um…
+
+11:26:22 --> 11:26:29
+Tyler Collins: you know, kind of like a global layer, but the records themselves are not at the organization level, they're at the Space Env level.
+
+11:26:33 --> 11:26:39
+James de Jesus: Yeah, that's the… that's sort of the… I guess the secret sauce for us, because…
+
+11:26:39 --> 11:26:45
+James de Jesus: I forget how many things, how many spaces we have, like 12 or 13 right now, and that's gonna grow.
+
+11:26:45 --> 11:26:50
+James de Jesus: And the idea with, you know, the design systems that we're doing as much sort of.
+
+11:26:50 --> 11:26:56
+James de Jesus: Sharing of components as possible across all of those spaces, and, you know, by extension.
+
+11:26:55 --> 11:26:56
+Tyler Collins: Right.
+
+11:26:56 --> 11:27:01
+James de Jesus: the content models and drive those components.
+
+11:27:02 --> 11:27:16
+Tyler Collins: Absolutely. Yep. Yeah, UI… I misspoke, actually. It's called UI Libraries. We have another thing called Collections, which allows you to do the same thing for the actual content itself. So, yeah, two kind of complementary features to…
+
+11:27:16 --> 11:27:20
+Tyler Collins: to enable that way of working.
+
+11:27:24 --> 11:27:26
+Matthew Madrone: And I was reading over…
+
+11:27:26 --> 11:27:32
+Matthew Madrone: the docs on this a bit a couple days ago. I might be misremembering this a bit, but…
+
+11:27:32 --> 11:27:46
+Matthew Madrone: Um, is it the case that, okay, you… once you've kind of got all these components and templates defined, um, the, um, content creators are kind of within this interface able to preview.
+
+11:27:46 --> 11:27:50
+Matthew Madrone: what the composed page is going to look like.
+
+11:27:50 --> 11:27:57
+Zachary Yankiver: Yeah, let me share my screen again and demo to you what that looks like.
+
+11:27:57 --> 11:28:05
+Zachary Yankiver: I've been kind of hanging out on this component screen, but eventually, uh, you'll build out a template, let's call it, like, this…
+
+11:28:05 --> 11:28:25
+Zachary Yankiver: blog post. Um, and within the template, this is where, like, whoever owns the constraints of what lives within a blog post and what content needs to be binded to it, this is where it gets managed. So you've got the properties, as well as, like, the bindings, and then you can call out which source.
+
+11:28:25 --> 11:28:34
+Zachary Yankiver: Uh, content type, uh, can be applied there. And then you've got your, like, page structure that you can set up.
+
+11:28:34 --> 11:28:40
+Zachary Yankiver: and how it will look. So once you get into that experience layer, um…
+
+11:28:41 --> 11:28:44
+Zachary Yankiver: And we go to one of my…
+
+11:28:44 --> 11:28:51
+Zachary Yankiver: So blog posts, let's see example blog or my test blog now.
+
+11:28:52 --> 11:28:57
+Zachary Yankiver: I can, yeah, there we go. So now, based on those.
+
+11:28:57 --> 11:29:12
+Zachary Yankiver: um, guardrails that we set up in the template, now only that specific content type material can show up on this page. And so now you've got that visual representation of it, and now within the guardrails that were set, um.
+
+11:29:12 --> 11:29:14
+Zachary Yankiver: There's…
+
+11:29:14 --> 11:29:30
+Zachary Yankiver: only so much the editor of this page can do. So if they wanted to reverse it — so I have the design credentials, so I'm able to reverse some of the structure here.
+
+11:29:30 --> 11:29:42
+Zachary Yankiver: you know, if I were a marketer and this was not enabled, I wouldn't be able to, like, set up the, you know, the way that we want to visualize the page. So that's…
+
+11:29:42 --> 11:29:43
+Zachary Yankiver: some…
+
+11:29:43 --> 11:29:53
+Zachary Yankiver: insights into how that would work and how the content actually gets bound here. And then you can access that blog post content.
+
+11:29:53 --> 11:30:03
+Zachary Yankiver: And if I wanted to change it out, it's only blog posts, and then I could switch it to a different blog post, and then see what that looks like here.
+
+11:30:05 --> 11:30:07
+Zachary Yankiver: Make sense?
+
+11:30:07 --> 11:30:10
+Matthew Madrone: It does, yeah. Thank you.
+
+11:30:10 --> 11:30:12
+Zachary Yankiver: No problem.
+
+11:30:11 --> 11:30:14
+Ross Goodman: And can you go back? Oh, go ahead.
+
+11:30:11 --> 11:30:13
+Matthew Madrone: Edit, edit…
+
+11:30:13 --> 11:30:16
+Matthew Madrone: Go ahead, Ross. Sorry. I'll ask my question.
+
+11:30:14 --> 11:30:18
+Ross Goodman: Can you go back to can you go back to design first? Yeah.
+
+11:30:15 --> 11:30:18
+Zachary Yankiver: Yeah, I'll pull it back up.
+
+11:30:19 --> 11:30:20
+Zachary Yankiver: Sorry.
+
+11:30:20 --> 11:30:22
+Ross Goodman: On the design tab?
+
+11:30:22 --> 11:30:24
+Zachary Yankiver: Mm-hmm.
+
+11:30:24 --> 11:30:29
+Ross Goodman: So, oh, sorry. Yeah, yeah, yeah.
+
+11:30:29 --> 11:30:33
+Ross Goodman: Color ratio reverse, that's all consumed from the component.
+
+11:30:33 --> 11:30:45
+Ross Goodman: the components code that goes into the… that's nothing that Contentful's saying, oh, a brand person wants to be able to reverse it. That's… if that were to happen, you would have to go back into the component, add a, uh, reverse.
+
+11:30:45 --> 11:30:51
+Ross Goodman: uh, prop of some sort. Is that… okay, nothing… nothing is made on the Contentful side, is that…
+
+11:30:46 --> 11:30:47
+Zachary Yankiver: Yep.
+
+11:30:47 --> 11:30:48
+Zachary Yankiver: Yep.
+
+11:30:51 --> 11:30:54
+Ross Goodman: Okay. All right.
+
+11:30:51 --> 11:30:52
+Zachary Yankiver: Correct.
+
+11:30:54 --> 11:30:55
+Ross Goodman: Yes.
+
+11:30:54 --> 11:30:57
+Tyler Collins: Unless… unless, of course…
+
+11:30:54 --> 11:30:57
+Zachary Yankiver: It's just enabled at the…
+
+11:30:57 --> 11:30:58
+Zachary Yankiver: Sorry, go ahead.
+
+11:30:57 --> 11:31:01
+Tyler Collins: Unless, of course, you were making the component records in Contentful.
+
+11:31:00 --> 11:31:02
+Ross Goodman: Oh, gosh.
+
+11:31:01 --> 11:31:03
+Tyler Collins: Um, which is…
+
+11:31:03 --> 11:31:10
+Tyler Collins: You know, you can do that and you can equally do it directly via API calls.
+
+11:31:10 --> 11:31:16
+Tyler Collins: But, you know, obviously we recommend importing it because it matches your code base. Yeah.
+
+11:31:10 --> 11:31:12
+Ross Goodman: That sounds like…
+
+11:31:14 --> 11:31:15
+Ross Goodman: Okay.
+
+11:31:15 --> 11:31:20
+Ross Goodman: Exactly. The code drift would be insane at that point. Okay. Makes sense.
+
+11:31:17 --> 11:31:20
+Tyler Collins: Right. Yep. Yep.
+
+11:31:26 --> 11:31:29
+Zachary Yankiver: Were there any other questions? Oh, go ahead.
+
+11:31:27 --> 11:31:28
+Matthew Madrone: Um…
+
+11:31:29 --> 11:31:33
+Matthew Madrone: Yeah, I was curious, does this have, um…
+
+11:31:33 --> 11:31:43
+Matthew Madrone: any kind of integration with, like, the, personalization or experimentation tools, that exist within Contentful.
+
+11:31:45 --> 11:32:00
+Zachary Yankiver: Yep, it does. Um, I don't have personalization enabled on this space, um, but when you do, you will be able to, like, leverage variance as well within whichever content type you.
+
+11:32:00 --> 11:32:03
+Zachary Yankiver: pick. So you can definitely, um…
+
+11:32:03 --> 11:32:10
+Zachary Yankiver: get that visual experience from whichever variants you want to be able to represent here.
+
+11:32:12 --> 11:32:13
+Matthew Madrone: Nice.
+
+11:32:12 --> 11:32:23
+Tyler Collins: Yeah, and I'll call out one other nicety of what we're doing with experience orchestration, specifically with regards to personalization.
+
+11:32:23 --> 11:32:24
+Tyler Collins: Is that…
+
+11:32:25 --> 11:32:36
+Tyler Collins: you… if… if you've implemented personalization, um, currently or previously, I don't know how familiar you are with it, but, um, it required a lot of…
+
+11:32:36 --> 11:32:41
+Tyler Collins: It required a lot of code on your front end, integration with different SDKs and.
+
+11:32:41 --> 11:32:48
+Tyler Collins: Basically, those decisions happened on the front end. So there are a few problems with that. Number one, the developer experience wasn't all that great.
+
+11:32:48 --> 11:32:59
+Tyler Collins: Uh, but two, it also required your front end to know about all the different variants of that content, essentially at runtime. And, um, and…
+
+11:32:59 --> 11:33:04
+Tyler Collins: You know, there's, you know, all kinds of like.
+
+11:33:04 --> 11:33:09
+Tyler Collins: network optimization, uh, reasons that that's… that's not great. So…
+
+11:33:09 --> 11:33:18
+Tyler Collins: What experience orchestration is doing is all of those personalization decisions actually happen at the API layer now. So we will have an experience.
+
+11:33:18 --> 11:33:33
+Tyler Collins: orchestration SDK that, uh, bakes in, as I mentioned before, rendering capabilities. You'll register your components. Um, but that is basically all that happens on the front end. You'll make requests given, you know, uh, the…
+
+11:33:33 --> 11:33:40
+Tyler Collins: the data for a given user that is viewing a site at a certain time, even things like.
+
+11:33:40 --> 11:33:44
+Tyler Collins: Things like locale, uh… locale-based…
+
+11:33:44 --> 11:33:46
+Tyler Collins: Um…
+
+11:33:46 --> 11:34:01
+Tyler Collins: I'm sorry, I can't find the words. But all that to say is all of the variability in the experiences that ultimately get served from the API will actually be server side. So it's one other optimization that we made here.
+
+11:34:09 --> 11:34:17
+Matthew Madrone: Yeah, that's great. And then I guess that sort of answers the question I had, which we don't have to get too into the weeds about.
+
+11:34:18 --> 11:34:26
+Matthew Madrone: Uh, our architecture is that, like, we pre-render all our pages at build time, um, so that…
+
+11:34:25 --> 11:34:26
+Tyler Collins: Okay.
+
+11:34:26 --> 11:34:34
+Matthew Madrone: stuff gets served up super fast. It sounds like this tool is pretty friendly with.
+
+11:34:34 --> 11:34:37
+Matthew Madrone: that approach. Is that correct?
+
+11:34:38 --> 11:34:43
+Tyler Collins: Yeah, you… you could, um… yeah, you could… you could do that.
+
+11:34:43 --> 11:34:45
+Tyler Collins: In the same way…
+
+11:34:46 --> 11:34:51
+Tyler Collins: You could pre-render sites, you wouldn't be able to benefit from…
+
+11:34:51 --> 11:34:56
+Tyler Collins: from personalized experiences, I think would be the caveat there.
+
+11:34:54 --> 11:35:02
+Matthew Madrone: Right, right. Yeah, right. More and more, I guess, statically composed or stuff that's statically composed. Yeah, that makes sense.
+
+11:34:56 --> 11:34:58
+Tyler Collins: Um, so you…
+
+11:35:01 --> 11:35:04
+Tyler Collins: But, but yeah, for, for, you know, I have…
+
+11:35:04 --> 11:35:09
+Tyler Collins: A blog page, for example, a simple use case like that. Yeah, you could.
+
+11:35:09 --> 11:35:11
+Tyler Collins: You could pre-render.
+
+11:35:12 --> 11:35:13
+Matthew Madrone: Cool.
+
+11:35:17 --> 11:35:36
+Zachary Yankiver: Um, did the team have any other feedback on the components themselves that the Clorox team shared with us? I forwarded them to the team just to make sure the structure looked good. Um, just, I don't know if we want to give them a thumbs up that they're on the right path, or if there was any suggestions we could make on how to.
+
+11:35:36 --> 11:35:41
+Zachary Yankiver: structure their components differently to to have it play better with the import. And.
+
+11:35:42 --> 11:35:47
+Zachary Yankiver: How they would be represented in the component library in experience orchestration.
+
+11:35:47 --> 11:36:00
+Michael Pineiro: Yeah, I took a look through, um, some of the components I got sent over, and all in all, I think it looked really good. I don't think anything would, uh…
+
+11:36:00 --> 11:36:06
+Michael Pineiro: Be difficult with the way that it's laid out. It's a very structured, atomic.
+
+11:36:06 --> 11:36:08
+Michael Pineiro: Uh, design system.
+
+11:36:08 --> 11:36:10
+Michael Pineiro: Um…
+
+11:36:10 --> 11:36:23
+Michael Pineiro: That being said, I wanted to give at least one recommendation on how it could, uh, be improved a little bit, and this goes back to, uh, Tyler Collins's point earlier about, uh.
+
+11:36:24 --> 11:36:32
+Michael Pineiro: Uh, structuring your design system such that you're only importing the high-level renderable components, while, um…
+
+11:36:32 --> 11:36:37
+Michael Pineiro: Kind of keeping some of the more implementation components, uh…
+
+11:36:37 --> 11:36:39
+Michael Pineiro: Uh, abstracted away.
+
+11:36:39 --> 11:36:42
+Michael Pineiro: Um, and…
+
+11:36:42 --> 11:36:43
+Michael Pineiro: Ah.
+
+11:36:44 --> 11:36:49
+Michael Pineiro: I guess one example of the components that were sent over, there was…
+
+11:36:49 --> 11:36:52
+Michael Pineiro: An accordion component with, like.
+
+11:36:52 --> 11:36:56
+Michael Pineiro: A couple other sub-components, but only one of them was getting, um…
+
+11:36:56 --> 11:37:08
+Michael Pineiro: uh, rendered, it looked like. The other ones were more, uh, technical. Uh, so if… if there was one higher-level interface for just the renderable components.
+
+11:37:08 --> 11:37:09
+Michael Pineiro: Um…
+
+11:37:09 --> 11:37:15
+Michael Pineiro: That would make it so during the import flow, there's a lot less…
+
+11:37:15 --> 11:37:22
+Michael Pineiro: human intervention to kind of correct and remove those import dependencies.
+
+11:37:22 --> 11:37:26
+Ross Goodman: That makes sense. We recently retooled it to be…
+
+11:37:26 --> 11:37:33
+Ross Goodman: Atoms are atoms, and now… because I think I just gave you everything is an atom. Now it's like there's molecules, and then I think…
+
+11:37:33 --> 11:37:39
+Ross Goodman: I'll define, like, a molecule as, like, sort of the end render, and then the atoms are sort of the, uh…
+
+11:37:39 --> 11:37:50
+Ross Goodman: that seems to be what you would abstract in a component like that, if I'm following you. But yeah, we recently refactored, and I hope that… Can you send… is there, like, a…
+
+11:37:50 --> 11:37:56
+Ross Goodman: Any documentation would be appreciated on that, just to make sure that we are following it. That would be great.
+
+11:37:55 --> 11:38:03
+Michael Pineiro: Okay. Yeah. I can make sure that that gets sent over to you.
+
+11:38:00 --> 11:38:07
+Ross Goodman: I'm sure it's an atomicdesign.com blog post, but yeah, send it over if you can.
+
+11:38:07 --> 11:38:19
+Michael Pineiro: Okay, cool. Um, yeah, if you want to, I could just share my screen real quick to visualize a little bit of what I was talking about. Um, okay, yeah, I'm pretty sure this was…
+
+11:38:10 --> 11:38:11
+Ross Goodman: Oh.
+
+11:38:13 --> 11:38:14
+Ross Goodman: Yeah, that'd be great.
+
+11:38:19 --> 11:38:22
+Michael Pineiro: Can you guys see my screen? Okay.
+
+11:38:21 --> 11:38:23
+Ross Goodman: You can't tell if that's my screen.
+
+11:38:23 --> 11:38:25
+Zachary Yankiver: Ha ha ha!
+
+11:38:23 --> 11:38:32
+Michael Pineiro: Okay, yeah. Uh, yes, this is what was sent over, and, uh, we have this accordion component, which…
+
+11:38:32 --> 11:38:34
+Michael Pineiro: Um, I think…
+
+11:38:34 --> 11:38:36
+Michael Pineiro: Where is it? Right here.
+
+11:38:36 --> 11:38:41
+Michael Pineiro: Yeah, there's a couple different, uh… I guess, like…
+
+11:38:41 --> 11:38:50
+Michael Pineiro: Compose types here, but it looks like only the content is going to end up being, um…
+
+11:38:50 --> 11:39:00
+Michael Pineiro: actually rendered within the panel. So this is just what I meant by, like, a higher level… in this case, like, it was… I called it a facade. I just built out this little, um…
+
+11:39:01 --> 11:39:06
+Michael Pineiro: Uh, you know, interface for it where, uh…
+
+11:39:06 --> 11:39:11
+Michael Pineiro: Yeah, now it is basically returning the…
+
+11:39:11 --> 11:39:19
+Michael Pineiro: renderable component along with the more technical components as one large one, and then this is what we would actually import into Contentful.
+
+11:39:19 --> 11:39:29
+Michael Pineiro: So we have the props for the renderable component here, but everything else is kind of abstracted away there.
+
+11:39:29 --> 11:39:31
+Michael Pineiro: And then, uh…
+
+11:39:31 --> 11:39:37
+Michael Pineiro: If you were curious about what the JSON looked like earlier, this is kind of what the JSON that we send to.
+
+11:39:37 --> 11:39:39
+Michael Pineiro: Contentful looks like, um…
+
+11:39:39 --> 11:39:44
+Michael Pineiro: Where this up here actually is the, uh, the non…
+
+11:39:44 --> 11:39:56
+Michael Pineiro: abstracted way one. This is just the original design system. And you can see that we find, uh, different properties, um, along with just a basic description, um, and…
+
+11:39:56 --> 11:40:03
+Michael Pineiro: assuming the types and the categories, whether it's required or not. Um, and that is kind of what helps put in place.
+
+11:40:03 --> 11:40:08
+Michael Pineiro: The base structure for what you saw in the, uh…
+
+11:40:08 --> 11:40:21
+Michael Pineiro: template, uh… or sorry, the, uh, experience orchestration rendering, where there's, like, the reverse, uh… the reverse button. It was… it was a prop within here that we got, uh, drilled through to Contentful.
+
+11:40:23 --> 11:40:38
+Ross Goodman: Okay, that's helpful. Yeah, that sort of answers my original question of what can we do to get the components in shape for the JSON import. And that was super helpful to hear. You have that facade layer, which is just the visually rendered.
+
+11:40:38 --> 11:40:40
+Ross Goodman: Okay.
+
+11:40:40 --> 11:40:42
+Ross Goodman: I'll have to think about that.
+
+11:40:47 --> 11:40:56
+Zachary Yankiver: Did this cover most of what you were looking for on this call? Is there anything else we didn't touch on or any other way we can be helpful?
+
+11:40:57 --> 11:41:05
+Matthew Madrone: Um, I… I found this really helpful, yeah, thank you. This is… both from a technical understanding and also just, like.
+
+11:41:05 --> 11:41:14
+Matthew Madrone: I'm I'm finding I found this very helpful to kind of understand the context of, you know, what sort of gap this would be filling.
+
+11:41:14 --> 11:41:23
+Matthew Madrone: Within our ecosystem. I think where we've been struggling is So like, we have highly structured templates.
+
+11:41:23 --> 11:41:31
+Matthew Madrone: I think, like, we've got that pretty well drilled, uh, within our current setup. But then, yeah, to your point, stuff like blog, blog articles.
+
+11:41:31 --> 11:41:38
+Matthew Madrone: Um, or, like, promotional landing pages. That has been sort of a pain point, where…
+
+11:41:38 --> 11:41:41
+Matthew Madrone: You know, like, on my sites right now, I've got these sort of…
+
+11:41:43 --> 11:41:59
+Matthew Madrone: Uh, annoyingly complex, sort of like, uh, you know, sets of code that parse through and try to figure out which component is it that's been added here next in the stack, and that's, you know, it works, but it's kind of a pain to maintain, and um…
+
+11:41:59 --> 11:42:12
+Matthew Madrone: not, you know, super friendly, uh, for the content creator to actually be able to visualize, you know, what they're creating, um, within Contentful. So, yeah. Yeah, this is really… this is compelling stuff. Thank you.
+
+11:42:14 --> 11:42:16
+James de Jesus: And I guess along those lines, like…
+
+11:42:14 --> 11:42:15
+Ross Goodman: And.
+
+11:42:16 --> 11:42:18
+James de Jesus: I guess…
+
+11:42:18 --> 11:42:22
+James de Jesus: Any guidance towards, like, retrofitting.
+
+11:42:23 --> 11:42:25
+James de Jesus: Um, you know, an existing…
+
+11:42:25 --> 11:42:26
+James de Jesus: you know.
+
+11:42:26 --> 11:42:35
+James de Jesus: model like what Matthew was just sort of describing the way that we're currently set up on a sort of page to page basis to start to introduce.
+
+11:42:35 --> 11:42:36
+James de Jesus: um…
+
+11:42:36 --> 11:42:39
+James de Jesus: you know, this new structure.
+
+11:42:39 --> 11:42:41
+James de Jesus: But there's.
+
+11:42:41 --> 11:42:46
+James de Jesus: documentation or any sort of guidance of like what's the…
+
+11:42:46 --> 11:42:49
+James de Jesus: What's the most sort of…
+
+11:42:49 --> 11:42:53
+James de Jesus: the least painless way to sort of introduce.
+
+11:42:53 --> 11:42:58
+James de Jesus: this sort of, this new, or at least new to us way of thinking.
+
+11:42:58 --> 11:43:04
+James de Jesus: of adding these components or at least adding this structure into our existing models.
+
+11:43:07 --> 11:43:19
+Zachary Yankiver: Yeah, I think, like I mentioned early on the call, we're not the content model experts here, but it seems like you said your content model structure is page-to-page, which I think plays really…
+
+11:43:19 --> 11:43:22
+Zachary Yankiver: Nicely, um, in…
+
+11:43:22 --> 11:43:27
+Zachary Yankiver: the new experience orchestration, but I can definitely give Charlotte, um…
+
+11:43:28 --> 11:43:39
+Zachary Yankiver: one of my counterparts who can probably talk you through that a little bit better. He is spearheading the Experience Orchestration Upgrade, uh, program, which will allow you to, like.
+
+11:43:39 --> 11:43:57
+Zachary Yankiver: leverage some skills, like AI skills, to convert your existing content model into a new experience orchestration version that, uh, that will really work well within the new Contentful. Um, so if that's something you want to.
+
+11:43:57 --> 11:44:01
+Zachary Yankiver: get a demo of, or see how it works, I'm sure. Um…
+
+11:44:01 --> 11:44:09
+Zachary Yankiver: Uh, my colleague Constantine would be happy to chat with you. He's over in Europe, though, so there might be a little bit of a…
+
+11:44:09 --> 11:44:14
+Zachary Yankiver: Small window for timing, but happy to help coordinate that.
+
+11:44:15 --> 11:44:17
+Ross Goodman: And…
+
+11:44:15 --> 11:44:29
+Kerry Stivaletti, Contentful: Yeah, Jake, that was like a $10 billion question. So congratulations for doing that on Friday. Charlotte and I will take that offline and kind of come back to you. As you can tell, this, you know, we're still forming kind of.
+
+11:44:29 --> 11:44:36
+Kerry Stivaletti, Contentful: EO and the different approaches that our clients have, and it really depends on what is their data foundation already now.
+
+11:44:36 --> 11:44:40
+Kerry Stivaletti, Contentful: Um, so I think what we'll do with EO is, like.
+
+11:44:40 --> 11:44:55
+Kerry Stivaletti, Contentful: You know, there's probably going to be, like, past tense, current tense, future tense, you know, so, you know, crawl, walk, run about this. So, uh, give us some time to go back to kind of that team, and then also the other adjoining team is going to be our.
+
+11:44:55 --> 11:45:00
+Kerry Stivaletti, Contentful: PS team as well, the different ways. We have another.
+
+11:45:00 --> 11:45:01
+Kerry Stivaletti, Contentful: Um.
+
+11:45:01 --> 11:45:13
+Kerry Stivaletti, Contentful: we have another consumer organization going through EO right now, and luckily Charlotte is on that account also, so I think we have some good knowledge that hopefully we can kind of help guide this approach for you.
+
+11:45:15 --> 11:45:20
+James de Jesus: Okay, yeah, because, like, you know, from my standpoint, I'm just…
+
+11:45:20 --> 11:45:32
+James de Jesus: I'm just trying to consider the amount, like, the level of effort that's going to be necessary to sort of, like, retrofit, um, you know, existing models into this sort of new structure, and how does that fit in our overall.
+
+11:45:25 --> 11:45:27
+Kerry Stivaletti, Contentful: Yeah.
+
+11:45:27 --> 11:45:28
+Kerry Stivaletti, Contentful: Oh.
+
+11:45:32 --> 11:45:34
+Kerry Stivaletti, Contentful: Yeah, totally.
+
+11:45:32 --> 11:45:36
+James de Jesus: Maintenance plan and budgets we put together, all that stuff, which…
+
+11:45:36 --> 11:45:37
+Kerry Stivaletti, Contentful: Okay.
+
+11:45:37 --> 11:45:42
+James de Jesus: Ross and Matthew aren't necessarily thinking of, but I'm thinking about that stuff all the time.
+
+11:45:44 --> 11:45:59
+Ross Goodman: And Zach, obviously the design system would live in the space database, is that right? And then to get on production, you would copy everything. It's just content, right? It doesn't care that it's a design system, is that?
+
+11:45:59 --> 11:46:00
+Ross Goodman: Is that right?
+
+11:46:00 --> 11:46:06
+Zachary Yankiver: I don't know if I fully understand the question.
+
+11:46:05 --> 11:46:12
+Ross Goodman: If I am working in, like, the Burt's Bees Contentful space, and I import a design system.
+
+11:46:12 --> 11:46:14
+Ross Goodman: That lives in the…
+
+11:46:15 --> 11:46:18
+Ross Goodman: active database that I'm in, right? Like, the, uh…
+
+11:46:18 --> 11:46:28
+Ross Goodman: the previewer production database, and then to get that code over, you copy preview to state to production. Is that it lives in the database. It's just my.
+
+11:46:27 --> 11:46:29
+Matthew Madrone: Oh, Ross, you're asking if…
+
+11:46:28 --> 11:46:29
+Tyler Collins: Yes.
+
+11:46:29 --> 11:46:32
+Matthew Madrone: It's environment dependent? Like, is that…
+
+11:46:32 --> 11:46:35
+Ross Goodman: Sorry. Yes, exactly. Thank you, Bethany.
+
+11:46:35 --> 11:46:36
+Matthew Madrone: I getcha.
+
+11:46:35 --> 11:46:47
+Tyler Collins: Yeah, so these are all of the different — I have to be careful because components is a loaded word now. So all of the different pieces of this.
+
+11:46:47 --> 11:46:58
+Tyler Collins: specifically new entities that we're introducing with Experience Orchestration, namely components as entities, uh, we're also introducing design tokens.
+
+11:46:58 --> 11:47:06
+Tyler Collins: Templates and experiences are kind of, like, the main ones. Those all, yes, you're right, live in…
+
+11:47:06 --> 11:47:07
+Tyler Collins: Um, you…
+
+11:47:07 --> 11:47:22
+Tyler Collins: the the same kind of databases as as records and and more or less the same place that your actual content entries do assets as well. And so likewise, they follow the same.
+
+11:47:23 --> 11:47:26
+Tyler Collins: Um, the same publishing…
+
+11:47:26 --> 11:47:40
+Tyler Collins: Lifecycle, for example. So, you know, you can have draft experiences, you can publish them. So when they're in a draft state, they're only accessible through the management API. When you publish them, they're then…
+
+11:47:40 --> 11:47:44
+Tyler Collins: consumable via the delivery read-only API.
+
+11:47:44 --> 11:47:53
+Tyler Collins: Um, and then, yeah, you know, kind of like I was saying earlier, we'll have some, uh, some features that will allow you to, to essentially.
+
+11:47:53 --> 11:48:00
+Tyler Collins: lift some of those records up into a global state that can go across space environments.
+
+11:48:01 --> 11:48:13
+Zachary Yankiver: And then to add on to that, and Tyler or Ryan or Michael, please correct me if I'm wrong, but the JSON version of those components we create still live.
+
+11:48:13 --> 11:48:15
+Zachary Yankiver: where you're…
+
+11:48:15 --> 11:48:18
+Zachary Yankiver: Where your front end code base lives, correct?
+
+11:48:18 --> 11:48:21
+Zachary Yankiver: Or where your design system is located.
+
+11:48:19 --> 11:48:34
+Tyler Collins: Uh, if… if you want to store the JSON, yeah, the JSON is kind of like an intermediary representation, so in the APIs themselves, it actually looks different. Um, so if you go through this, the design system import flow.
+
+11:48:34 --> 11:48:48
+Tyler Collins: we produce a, uh, basically just, like, an AI-friendly JSON format that we're calling a component descriptor format. You'll see, if you kind of dig into the docs, you may see CDF in some places. So that's what that refers to.
+
+11:48:48 --> 11:48:58
+Tyler Collins: It's just like a pared down version of what the actual production, you know, api. Contentful.com uses.
+
+11:49:06 --> 11:49:09
+Zachary Yankiver: All right. Any other questions for us?
+
+11:49:12 --> 11:49:14
+Matthew Madrone: Not on my side. Thank you.
+
+11:49:15 --> 11:49:17
+Zachary Yankiver: Awesome, well…
+
+11:49:16 --> 11:49:18
+Ross Goodman: Yeah, thank you. Thank you for that. That was great.
+
+11:49:18 --> 11:49:34
+Zachary Yankiver: Yeah, of course. Our pleasure, and we'll keep open lines of communication. I'm on that email thread, so if you have any follow-up questions that come to mind that you didn't think of on the call, feel free to shoot over an email.
+
+11:49:34 --> 11:49:46
+Zachary Yankiver: if I don't know the answer, I'll find the right person who does. Um, but appreciate you, you know, being proactive as you saw what our roadmap looked like, and reaching out and making sure you're…
+
+11:49:46 --> 11:50:03
+Zachary Yankiver: best prepared, I think that's gonna just be the recipe for success here for you. So glad we're getting ahead of it and looking forward to getting you all in the new Contentful experience. I think it'll be a big game changer, so excited to see where you go with it.
+
+11:50:05 --> 11:50:12
+James de Jesus: Yeah, thanks. You know, as we're getting Burt's Bees up and running too, I think it's a good opportunity to try and…
+
+11:50:05 --> 11:50:07
+Charlotte Wagner: Yeah, well…
+
+11:50:12 --> 11:50:23
+James de Jesus: put some of these processes and structures in place so that Burt's Bees is, you know, good from the beginning versus all the retrofit that we'll end up having to do on all the other sites.
+
+11:50:24 --> 11:50:26
+Zachary Yankiver: Yeah, makes sense.
+
+11:50:27 --> 11:50:31
+Charlotte Wagner: I was just going to say, James and team, we also…
+
+11:50:31 --> 11:50:47
+Charlotte Wagner: we'll have a beta becoming available in the next few months, um, of experience orchestration, if that's something that you're interested in, you know, trying out earlier. Um, that's something I can definitely sign you all up for and keep you posted.
+
+11:50:47 --> 11:51:05
+Charlotte Wagner: Um, and we'll also… I'll connect with you, Zach, regarding, um, I can't remember whose name you said now, um, but could… who could kind of talk about that process, um, as well as look into some professional services and other ways that we could help, um, move to the new experience orchestration.
+
+11:51:09 --> 11:51:12
+Zachary Yankiver: Perfect. Sounds great.
+
+11:51:13 --> 11:51:14
+Charlotte Wagner: Oh.
+
+11:51:14 --> 11:51:18
+Zachary Yankiver: All right. Well, thank you all. Appreciate it.
+
+11:51:15 --> 11:51:17
+Charlotte Wagner: Thanks, everyone.
+
+11:51:19 --> 11:51:21
+James de Jesus: Thank you.

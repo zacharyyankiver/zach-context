@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "next_id": 97,
+  "next_id": 103,
   "items": [
     {
       "id": "A0002",
@@ -1225,6 +1225,84 @@
       "notes": "Core AI/agent platform team should be on standby to support Agents API-powered DSI work; no specific gaps identified yet.",
       "created_at": "2026-08-21",
       "updated_at": "2026-08-21"
+    },
+    {
+      "id": "A0097",
+      "title": "Keep Stephanie posted on Adobe DAM prioritization/comms plans if next version doesn't get prioritized",
+      "status": "todo",
+      "owner": "Zach",
+      "project": "marketplace-integrations",
+      "category": "comms",
+      "priority": "medium",
+      "source": "/Users/zachary.yankiver/personal-context/projects/marketplace-integrations/summaries/meetings/2026-08-26-adobe-dam-drive-integration-stephanie-sync.md",
+      "notes": "",
+      "created_at": "2026-08-28",
+      "updated_at": "2026-08-28"
+    },
+    {
+      "id": "A0098",
+      "title": "Share Brett Paglieri's Drive Integration success story with the team",
+      "status": "todo",
+      "owner": "Zach",
+      "project": "marketplace-integrations",
+      "category": "comms",
+      "priority": "medium",
+      "source": "/Users/zachary.yankiver/personal-context/projects/marketplace-integrations/summaries/meetings/2026-08-28-drive-integration-brett-paglieri.md",
+      "notes": "",
+      "created_at": "2026-08-28",
+      "updated_at": "2026-08-28"
+    },
+    {
+      "id": "A0099",
+      "title": "Get a copy of Brett Paglieri's full customer-zero 'walking deck' slide for internal reference",
+      "status": "todo",
+      "owner": "Zach",
+      "project": "marketplace-integrations",
+      "category": "comms",
+      "priority": "low",
+      "source": "/Users/zachary.yankiver/personal-context/projects/marketplace-integrations/summaries/meetings/2026-08-28-drive-integration-brett-paglieri.md",
+      "notes": "",
+      "created_at": "2026-08-28",
+      "updated_at": "2026-08-28"
+    },
+    {
+      "id": "A0100",
+      "title": "Connect Charlotte Wagner/Clorox with Constantine (ExO Upgrade program lead) on content-model retrofit approach",
+      "status": "todo",
+      "owner": "Zach",
+      "project": "applied-ai-solutions",
+      "category": "customer",
+      "priority": "medium",
+      "source": "/Users/zachary.yankiver/personal-context/projects/applied-ai-solutions/summaries/customers/2026-08-28-clorox-uds-discussion.md",
+      "notes": "",
+      "created_at": "2026-08-28",
+      "updated_at": "2026-08-28"
+    },
+    {
+      "id": "A0101",
+      "title": "Compile list of Contentful-side people needing access to Salesforce demo/sandbox environments",
+      "status": "todo",
+      "owner": "Zach",
+      "project": "salesforce-integrations",
+      "category": "ops",
+      "priority": "medium",
+      "source": "/Users/zachary.yankiver/personal-context/projects/salesforce-integrations/summaries/meetings/2026-08-28-contentful-demo-for-sf.md",
+      "notes": "",
+      "created_at": "2026-08-28",
+      "updated_at": "2026-08-28"
+    },
+    {
+      "id": "A0102",
+      "title": "Investigate Contentful's own customer signals/requests calling out Salesforce integration needs",
+      "status": "todo",
+      "owner": "Zach",
+      "project": "salesforce-integrations",
+      "category": "research",
+      "priority": "medium",
+      "source": "/Users/zachary.yankiver/personal-context/projects/salesforce-integrations/summaries/meetings/2026-08-28-contentful-demo-for-sf.md",
+      "notes": "",
+      "created_at": "2026-08-28",
+      "updated_at": "2026-08-28"
     }
   ]
 }

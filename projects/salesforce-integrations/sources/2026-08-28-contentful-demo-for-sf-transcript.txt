@@ -1,0 +1,1355 @@
+10:00:38 --> 10:00:39
+Zachary Yankiver: Hello.
+
+10:00:39 --> 10:00:42
+Lauren Burroughs (she/her): Hey, Zach, how's it going?
+
+10:00:42 --> 10:00:45
+Zachary Yankiver: It's Friday, so it's doing great.
+
+10:00:44 --> 10:00:48
+Lauren Burroughs (she/her): Yeah, it is all day long.
+
+10:00:45 --> 10:00:46
+Zachary Yankiver: Have a good one.
+
+10:00:47 --> 10:00:49
+Zachary Yankiver: Okay.
+
+10:00:47 --> 10:00:49
+Jonathan Phillips (JP): Bye.
+
+10:00:49 --> 10:00:51
+Jonathan Phillips (JP): Idaho both.
+
+10:00:50 --> 10:00:51
+Lauren Burroughs (she/her): Weird.
+
+10:00:51 --> 10:01:08
+Lauren Burroughs (she/her): We just hopped over from our retro, um, and we always start out our retros on my team with a mood check, so everybody has, like, a little emo… there's, like, a little emoji spot, and we do dot voting for you to, like, place, like, where your emoji is before we go into our retro, and.
+
+10:01:07 --> 10:01:08
+Jonathan Phillips (JP): Yeah.
+
+10:01:08 --> 10:01:24
+Lauren Burroughs (she/her): JP, before your team meeting during our sync, one of the things that we didn't talk about during your team meeting is Sarah and I met with a couple of the Salesforce leaders yesterday to talk about where my team is, where the individuals on my team are going to sit. And so I was giving them some updates and they were like.
+
+10:01:19 --> 10:01:20
+Jonathan Phillips (JP): Oh, yeah, yeah.
+
+10:01:24 --> 10:01:28
+Lauren Burroughs (she/her): But are you going to still be our manager? And I was like.
+
+10:01:28 --> 10:01:45
+Lauren Burroughs (she/her): Probably not, I don't know. And so, our mood… our mood voting was, like, has been up and down from this meeting's morning… this morning's meeting, talking about, like, what Salesforce transition is gonna be like, and then the exciting stuff coming out of your QBR.
+
+10:01:38 --> 10:01:40
+Jonathan Phillips (JP): Oh.
+
+10:01:45 --> 10:01:48
+Lauren Burroughs (she/her): Updates and everything else.
+
+10:01:46 --> 10:01:53
+Jonathan Phillips (JP): Well, I mean, nothing from… nothing should change for you all until…
+
+10:01:53 --> 10:01:54
+Lauren Burroughs (she/her): December.
+
+10:01:54 --> 10:02:04
+Jonathan Phillips (JP): Yeah, February or December. So, like, and that's everybody. That's not just Demo. Um, we're just… the only reason there's extra attention for Demo is because.
+
+10:01:59 --> 10:02:01
+Lauren Burroughs (she/her): Yeah.
+
+10:02:04 --> 10:02:20
+Jonathan Phillips (JP): There's not a clear, like, Messino and some of the other leaders, they know AEs and SEs, and they just don't know how to categorize stuff. So, like, I try not to unduly get them concerned. There's nothing unique about them versus other roles.
+
+10:02:13 --> 10:02:14
+Lauren Burroughs (she/her): Exactly.
+
+10:02:20 --> 10:02:21
+Jonathan Phillips (JP): Okay.
+
+10:02:21 --> 10:02:25
+Jonathan Phillips (JP): But yeah, well, hopefully they're on an upswing now.
+
+10:02:24 --> 10:02:26
+Lauren Burroughs (she/her): Yeah.
+
+10:02:27 --> 10:02:30
+Jonathan Phillips (JP): Zach, how's your team doing?
+
+10:02:30 --> 10:02:33
+Jonathan Phillips (JP): What's their mood, if you're gonna…
+
+10:02:33 --> 10:02:42
+Zachary Yankiver: Well, after Salesforce stock just blew up yesterday, we were all a little bummed because we want to get in when it's a little lower.
+
+10:02:33 --> 10:02:35
+Jonathan Phillips (JP): Have a mood check.
+
+10:02:42 --> 10:02:43
+Zachary Yankiver: Um…
+
+10:02:43 --> 10:02:50
+Zachary Yankiver: So we were hoping they could have held on that Claude announcement for a couple weeks, that would have been nice.
+
+10:02:47 --> 10:02:51
+Jonathan Phillips (JP): Yeah, yeah, right? Me too.
+
+10:02:50 --> 10:02:52
+Lauren Burroughs (she/her): That would have been nice.
+
+10:02:52 --> 10:02:56
+Zachary Yankiver: Yeah. Um, but other than that…
+
+10:02:53 --> 10:02:58
+Jonathan Phillips (JP): Is it still going up or has it stabilized? Did it keep going up today?
+
+10:02:56 --> 10:03:01
+Zachary Yankiver: I haven't checked today, to be honest. I was just keeping an eye on it yesterday.
+
+10:03:00 --> 10:03:03
+Jonathan Phillips (JP): Yeah, because our stuff won't be…
+
+10:03:01 --> 10:03:16
+Lauren Burroughs (she/her): I just got the notifications after yesterday that it was, like, there was, like, a 10% jump and then, like, another 12% jump after they announced CloudForce, but I haven't seen anything like that drastic since then.
+
+10:03:11 --> 10:03:14
+Jonathan Phillips (JP): Oh yeah, oh boy.
+
+10:03:15 --> 10:03:19
+Jonathan Phillips (JP): No. Well, maybe.
+
+10:03:17 --> 10:03:18
+Zachary Yankiver: Okay.
+
+10:03:20 --> 10:03:28
+Jonathan Phillips (JP): Yeah, it's like up to 260. It's the highest. Oh, come on. It's the highest year to date right now, literally before they issue our shares.
+
+10:03:29 --> 10:03:31
+Zachary Yankiver: Yeah, that's brutal.
+
+10:03:29 --> 10:03:32
+Jonathan Phillips (JP): Never. Yeah, it's brutal.
+
+10:03:32 --> 10:03:38
+Zachary Yankiver: But good to see for job security, I guess.
+
+10:03:36 --> 10:03:39
+Jonathan Phillips (JP): Yes. Yeah, exactly.
+
+10:03:38 --> 10:03:56
+Zachary Yankiver: Um, but other than that, I mean, in the prod dev world, we're just staying the course. I don't think we… we know much about how things are gonna shake up our roadmap, or what we have planned. I'm assuming the reason we're on this call will shake up my roadmap a little bit.
+
+10:03:56 --> 10:03:58
+Zachary Yankiver: But I'm hoping I can…
+
+10:03:58 --> 10:04:04
+Zachary Yankiver: make this a little side project for myself instead of pulling in some engineers.
+
+10:04:04 --> 10:04:13
+Zachary Yankiver: But, yeah, I think we're just kind of waiting it out. No news on, like, organizational shift, at least at, like.
+
+10:04:13 --> 10:04:19
+Zachary Yankiver: the, like, middle management level. I don't know, and then, like, I just…
+
+10:04:16 --> 10:04:18
+Jonathan Phillips (JP): Yeah.
+
+10:04:19 --> 10:04:26
+Zachary Yankiver: I have no idea what happens with upper management. I can only assume, but but haven't heard anything so.
+
+10:04:27 --> 10:04:32
+Lauren Burroughs (she/her): Yep. Que sera sera, right? Whatever will be.
+
+10:04:30 --> 10:04:32
+Zachary Yankiver: Yeah, exactly.
+
+10:04:30 --> 10:04:32
+Jonathan Phillips (JP): Exactly.
+
+10:04:33 --> 10:04:35
+Jonathan Phillips (JP): Exactly.
+
+10:04:35 --> 10:04:45
+Jonathan Phillips (JP): Yeah, I say, I pulled the Salesforce source 14% as CloudForce and Guidance raise into the slump. I'm like, no, I wanted my stock in the slump!
+
+10:04:44 --> 10:04:47
+Zachary Yankiver: Yes, yes.
+
+10:04:47 --> 10:04:48
+Zachary Yankiver: That's rough.
+
+10:04:49 --> 10:05:01
+Lauren Burroughs (she/her): I just went and bought, like, after they announced the plan to acquire, I went and bought, like, I don't know, one. Like, you know, it was like I bought one stock or something.
+
+10:04:56 --> 10:04:58
+Jonathan Phillips (JP): One step…
+
+10:05:03 --> 10:05:06
+Jonathan Phillips (JP): You're like, this is my token of investment.
+
+10:05:03 --> 10:05:09
+Zachary Yankiver: All right, so it's time to retire then, right, Lauren?
+
+10:05:06 --> 10:05:08
+Lauren Burroughs (she/her): Yeah, exactly.
+
+10:05:08 --> 10:05:11
+Jonathan Phillips (JP): You're probably up at least…
+
+10:05:09 --> 10:05:12
+Lauren Burroughs (she/her): Reinvest that 10%.
+
+10:05:12 --> 10:05:16
+Jonathan Phillips (JP): Yeah, you're, let's see, when was the announcement announced?
+
+10:05:16 --> 10:05:19
+Lauren Burroughs (she/her): June. I was gonna say, I can…
+
+10:05:17 --> 10:05:19
+Jonathan Phillips (JP): Beginning or end?
+
+10:05:19 --> 10:05:24
+Lauren Burroughs (she/her): I mean, I can pull up Robin Hood and tell you what it looks like.
+
+10:05:19 --> 10:05:22
+Jonathan Phillips (JP): Theoretically, it's almost up 100%.
+
+10:05:23 --> 10:05:26
+Jonathan Phillips (JP): Yeah.
+
+10:05:23 --> 10:05:25
+Zachary Yankiver: And…
+
+10:05:28 --> 10:05:36
+Jonathan Phillips (JP): Are we sure Vikram can join? It looks like Caleb said he couldn't join. Sara told me she wasn't going to be able to make it.
+
+10:05:35 --> 10:05:38
+Zachary Yankiver: It looks like it's just us.
+
+10:05:36 --> 10:05:41
+Lauren Burroughs (she/her): Vikram picked the time? Okay, his meeting is going over.
+
+10:05:40 --> 10:05:42
+Jonathan Phillips (JP): Oh, did he just message?
+
+10:05:41 --> 10:05:45
+Lauren Burroughs (she/her): Yeah, he just sent me a message. Can we start at 1215?
+
+10:05:45 --> 10:05:47
+Jonathan Phillips (JP): Oh, I see it.
+
+10:05:45 --> 10:05:55
+Zachary Yankiver: Oh, okay. I'm gonna run and use the restroom, then, while we're waiting. I'm assuming that's… 1215 is Eastern time, right? So I'm… I'm… okay.
+
+10:05:47 --> 10:05:50
+Jonathan Phillips (JP): Well, we could chat through stuff.
+
+10:05:50 --> 10:05:52
+Lauren Burroughs (she/her): Yeah.
+
+10:05:51 --> 10:05:53
+Jonathan Phillips (JP): Yeah. Okay.
+
+10:05:53 --> 10:06:00
+Lauren Burroughs (she/her): Yes. I'm going to give us 10 minutes. I'm going to also go get coffee.
+
+10:06:00 --> 10:06:01
+Lauren Burroughs (she/her): So…
+
+10:06:00 --> 10:06:07
+Jonathan Phillips (JP): Sounds like a plan. We'll be back momentarily. I'm just going to keep mine on and turn the cameras and stuff off.
+
+10:06:02 --> 10:06:04
+Lauren Burroughs (she/her): I'll see you guys back.
+
+10:06:04 --> 10:06:05
+Lauren Burroughs (she/her): Then.
+
+10:06:07 --> 10:06:08
+Lauren Burroughs (she/her): Cool.
+
+10:10:53 --> 10:11:00
+Jonathan Phillips (JP): While we're waiting for him to join, is there… have we fleshed out at all, like, scope, like…
+
+10:11:00 --> 10:11:06
+Jonathan Phillips (JP): Integration point… are we just… are we… is the goal… I saw your goal notes, but is our goal…
+
+10:11:06 --> 10:11:18
+Jonathan Phillips (JP): to get Zach to help align on resources, and Vikram to get us access to infrastructure and demo? Is that, like, ultimately what we want to happen? Okay.
+
+10:11:17 --> 10:11:33
+Lauren Burroughs (she/her): Yeah, so last time we had Vikram walk through the MCM platform and kind of how they use it. I want to show him similar stuff with Contentful to talk about, like, kind of where the products overlap. And then, hey, Vikram, we're just talking about kind of our plan.
+
+10:11:33 --> 10:11:47
+Lauren Burroughs (she/her): So, my plan is to walk Vikram through Contentful platform, talk about where the products overlap and what an integration might be like, and we brought in Zach, because I know he's been also discussing this from a product perspective.
+
+10:11:33 --> 10:11:34
+Vikram Chellappa: Yep.
+
+10:11:47 --> 10:11:53
+Jonathan Phillips (JP): Okay. I also, I don't know if this is helpful, but I actually have.
+
+10:11:53 --> 10:12:00
+Jonathan Phillips (JP): So, when we were pitching Salesforce in the acquisition, Jim on our team put together the demo that walked through.
+
+10:12:00 --> 10:12:16
+Jonathan Phillips (JP): um, how the executive's team wanted to see the platforms. I actually can share that, too, and it walks through the three primary pillars of integration, which are Theme 1, Content Infrastructure Layer, Contentful being that new context layer, Theme 2, AI Native.
+
+10:12:01 --> 10:12:03
+Lauren Burroughs (she/her): Yeah.
+
+10:12:16 --> 10:12:38
+Jonathan Phillips (JP): part of the salesforce overall platform with Mcp. And Agentic workflows and theme 3 enterprise grade global scale. So those were the thing. They were not specific to digital to marketing cloud, but it might, depending on where the conversation goes, it might be helpful. There's like a little diagram. This is sort of what we were coached into presenting to, you know, the handful of stakeholders that did the decision for the acquisition at.
+
+10:12:38 --> 10:12:41
+Jonathan Phillips (JP): I see Vikram thinks maybe that would be helpful too, so.
+
+10:12:42 --> 10:12:58
+Vikram Chellappa: Um, hey, um, 100%, I love that, you know what I mean? That's a great idea to kind of take a look at what that demo was, where the integration points are. Um, I think that would be incredibly helpful. And I also will say that I do believe, like, obviously, Marketing Cloud is a big point of integration, like, you know, product-wise.
+
+10:12:58 --> 10:13:09
+Vikram Chellappa: But, like, a Contentful can have even broader impact. Like, it just doesn't stop with Marketing Cloud. I think there's so many other aspects where we can tell a holistic story, so…
+
+10:13:08 --> 10:13:09
+Jonathan Phillips (JP): Yes.
+
+10:13:09 --> 10:13:14
+Vikram Chellappa: Um, service… just pure content area, like…
+
+10:13:14 --> 10:13:20
+Vikram Chellappa: Yeah, yeah, and definitely other areas, I would imagine, for sure.
+
+10:13:19 --> 10:13:30
+Jonathan Phillips (JP): You know, one of the biggest use cases we actually did pre-acquisition was actually e-commerce. So that's… we actually have one of the folks on our team.
+
+10:13:24 --> 10:13:27
+Vikram Chellappa: Yeah. Oh, yeah. There's another one. Yeah.
+
+10:13:30 --> 10:13:46
+Jonathan Phillips (JP): John Graham built, yeah, built a Salesforce e-commerce integration. So that's like when we did our simple addressing marketing cloud was using Braze. We would basically say, hey, you know, Salesforce marketing clouds are like Braze. We can show you that, right?
+
+10:13:31 --> 10:13:32
+Lauren Burroughs (she/her): John.
+
+10:13:45 --> 10:13:46
+Vikram Chellappa: Right.
+
+10:13:46 --> 10:14:01
+Jonathan Phillips (JP): But yeah, I agree. I mean, there's definitely a broader positioning, you know, vision that could be set for the overall solution. We're sort of just… I know, I think for you, just like, and with Zach, like, how can we get the…
+
+10:14:01 --> 10:14:14
+Jonathan Phillips (JP): the overlap and sort of best integration for Marketing Cloud, and then looking at those other areas, too. And we could use your help, Vikram, pointing us in the right direction for other things, too, probably, like, who should we talk to for the Commerce Cloud?
+
+10:14:10 --> 10:14:13
+Vikram Chellappa: 100%, yeah.
+
+10:14:12 --> 10:14:13
+Zachary Yankiver: Chat.
+
+10:14:14 --> 10:14:15
+Vikram Chellappa: Yeah, and what…
+
+10:14:14 --> 10:14:19
+Zachary Yankiver: Can I add one more that was proposed? And actually, I think…
+
+10:14:19 --> 10:14:27
+Zachary Yankiver: Built by your team, JP, but it was a contractor at the time, it was the integration to do Web2Lead.
+
+10:14:27 --> 10:14:30
+Jonathan Phillips (JP): Oh, that was a… well…
+
+10:14:27 --> 10:14:31
+Lauren Burroughs (she/her): Oh, the web to lead form. Yeah.
+
+10:14:30 --> 10:14:33
+Jonathan Phillips (JP): Yeah, that was a while ago.
+
+10:14:33 --> 10:14:45
+Zachary Yankiver: Yeah, so that… I mean, it's still sitting in our backlog because we hadn't gotten a sandbox yet to be able to, like, validate and leverage it, but I think that's something we could also pursue.
+
+10:14:42 --> 10:14:44
+Jonathan Phillips (JP): That's a great call out.
+
+10:14:47 --> 10:15:03
+Vikram Chellappa: Yeah, got it. Yeah. So let's, let's chat about that. Obviously we've got both from marketing cloud standpoint and from a Salesforce CRM standpoint, we've got native web to lead capabilities, but doesn't mean there isn't an, you know what I mean? Like, let's find what those avenues are in terms of.
+
+10:15:03 --> 10:15:19
+Vikram Chellappa: you know, integrations, and then see how we bring it together. Because I think I'll say this, and then we'll jump into the demo. I'm already starting to see, and I don't know if it is your enablement teams, maybe working with Salesforce's enablement teams at this point.
+
+10:15:19 --> 10:15:24
+Vikram Chellappa: So, I have already seen some invites come through.
+
+10:15:24 --> 10:15:39
+Vikram Chellappa: from those enablement teams on what Contentful is, what it does, and I don't know the agenda yet, because it hasn't happened. But I'm seeing invites come through. My thing over there is, and and that those type of enablements. When we have this.
+
+10:15:31 --> 10:15:32
+Jonathan Phillips (JP): Sure.
+
+10:15:33 --> 10:15:36
+Jonathan Phillips (JP): That's cool. That's great.
+
+10:15:39 --> 10:15:58
+Vikram Chellappa: type of thing goes to the broader org, right? It's going to be product folks, it's going to be SCEs, it's going to be AEs, it's going to be everybody, so they're going to make it a little bit of, like, a marketing spin. Like, you know what I mean? Like, there's going to be a little bit of, like… I don't want to say fluff, but you know what I mean. It's a.
+
+10:15:43 --> 10:15:44
+Lauren Burroughs (she/her): Yeah.
+
+10:15:50 --> 10:15:52
+Jonathan Phillips (JP): Sure.
+
+10:15:57 --> 10:15:59
+Lauren Burroughs (she/her): Right.
+
+10:15:58 --> 10:16:04
+Vikram Chellappa: Details that we tend to seek, right, in terms of how much we want to know.
+
+10:16:04 --> 10:16:09
+Vikram Chellappa: But what I want to do is, based on what they deliver.
+
+10:16:09 --> 10:16:11
+Vikram Chellappa: It would be awesome to set up.
+
+10:16:11 --> 10:16:25
+Vikram Chellappa: further calls, where we do a few things. Number one is deep dive into the capabilities for SEs specifically, maybe the SE world, maybe some AEs who are interested, just do a deep dive.
+
+10:16:25 --> 10:16:29
+Vikram Chellappa: And number two, have a solid story.
+
+10:16:29 --> 10:16:32
+Vikram Chellappa: on all the integration points.
+
+10:16:32 --> 10:16:49
+Vikram Chellappa: not just technically. but also go to market strategy, meaning, what is the value of doing this? Why are we saying customers buy this combination or buy this bundle? What are the benefits? Right? So it's the technical integration, but also the value of why we're doing it.
+
+10:16:34 --> 10:16:35
+Jonathan Phillips (JP): Yeah.
+
+10:16:50 --> 10:16:51
+Jonathan Phillips (JP): Yeah. Okay.
+
+10:16:50 --> 10:16:56
+Vikram Chellappa: And then as part of that, hopefully we'll have a sandbox environment, a demo environment where we have.
+
+10:16:56 --> 10:17:11
+Vikram Chellappa: you know, our B2C commerce product and Contentful integrated, our Marketing Cloud product and Contentful integrated, you know what I mean? So that we can actually demo some of this and start showing it, right? So, it's a lot of work, but those are the things that.
+
+10:17:11 --> 10:17:16
+Vikram Chellappa: constantly in the back of my mind. How are we gonna get it to the field is coming.
+
+10:17:14 --> 10:17:31
+Jonathan Phillips (JP): Yeah, agree. And I think like, so, you know, we're not being recorded here, but like, because we've been under strict advisement, like not to do anything that could be vaguely interpreted as co-selling. And so what we've been doing, we have a handful of like innovation projects going, which are sort of like.
+
+10:17:25 --> 10:17:27
+Vikram Chellappa: Right, right.
+
+10:17:31 --> 10:17:37
+Jonathan Phillips (JP): Skunk Works things, basically, for how to position the Better Together story.
+
+10:17:36 --> 10:17:37
+Vikram Chellappa: Down.
+
+10:17:37 --> 10:18:02
+Jonathan Phillips (JP): From a value, business value standpoint. And then from a how do we show the technology together standpoint, like what are the integrations? What do we need access to within Salesforce to show those things well? And then how does that vision come together in Demo loops that tell a solution story, right? So there are things happening. They're just moving very slowly due to access and due to some, you know, so I don't want to give the impression that we haven't started. We're just sort of.
+
+10:17:57 --> 10:17:59
+Vikram Chellappa: Understanding, yeah.
+
+10:18:04 --> 10:18:07
+Jonathan Phillips (JP): You know.
+
+10:18:05 --> 10:18:13
+Vikram Chellappa: I, I, I 100% hear you. No, that, that's, that's, that's awesome that, that it's already underway. Uh, and also Dreamforce is coming up, so I don't know…
+
+10:18:12 --> 10:18:14
+Jonathan Phillips (JP): Yes.
+
+10:18:13 --> 10:18:30
+Vikram Chellappa: There might be right, and there might be keynotes. There might be demos that they're building to kind of tell that story. We can leverage all of that right post dreamforce. See what the messaging is, and then start to build out the assets that Rscs would need to go on field.
+
+10:18:14 --> 10:18:15
+Lauren Burroughs (she/her): Yeah.
+
+10:18:16 --> 10:18:18
+Lauren Burroughs (she/her): Exactly.
+
+10:18:22 --> 10:18:24
+Jonathan Phillips (JP): Awesome.
+
+10:18:30 --> 10:18:31
+Jonathan Phillips (JP): Yep.
+
+10:18:30 --> 10:18:31
+Vikram Chellappa: Right.
+
+10:18:30 --> 10:18:32
+Lauren Burroughs (she/her): Yeah.
+
+10:18:31 --> 10:18:33
+Vikram Chellappa: Um, yeah.
+
+10:18:32 --> 10:18:34
+Lauren Burroughs (she/her): um…
+
+10:18:34 --> 10:18:38
+Lauren Burroughs (she/her): Well, before we jump into the demo.
+
+10:18:38 --> 10:18:42
+Lauren Burroughs (she/her): Vikram, have you met JP and Zach at all?
+
+10:18:41 --> 10:18:51
+Vikram Chellappa: Yeah, JP, I know. So we were on that call the other day. Zach, I don't know if you joined that lead. You weren't, right? Pleasure to meet you, Zach. Yeah, Vikram Chellappa.
+
+10:18:47 --> 10:18:49
+Jonathan Phillips (JP): No.
+
+10:18:48 --> 10:18:49
+Zachary Yankiver: Down.
+
+10:18:49 --> 10:19:01
+Zachary Yankiver: Yeah, nice to meet you, too. I'm happy to do a quick intro. Um, so I'm Zach Yankiver. I am a product manager for our Applied AI Solutions team, uh, but joined and, like.
+
+10:18:52 --> 10:18:54
+Vikram Chellappa: Yeah, go for it.
+
+10:19:01 --> 10:19:17
+Zachary Yankiver: on the side, now continue to own our marketplace and integration apps, so that's why Lauren and JP pulled me in. Um, we… I'm sure you're familiar with our app framework, it really allows for.
+
+10:19:17 --> 10:19:19
+Zachary Yankiver: Um…
+
+10:19:19 --> 10:19:30
+Zachary Yankiver: our extensibility to to be successful and create those guardrails to to really stand up an app that that enables our customers. And and.
+
+10:19:30 --> 10:19:45
+Zachary Yankiver: Uh, now with AI, it's kind of gone through the roof with what's possible and how quickly we could stand these things up, and we've built some skills to enable our customers as well as our internal teams to build apps, so, um…
+
+10:19:45 --> 10:20:03
+Zachary Yankiver: excited to see the momentum there, but yeah, I… early on, I've been with Contentful about a year and a half, and early on, we were telling the marketing tool integration story, and so I was part of building our Braze integration, as well as our.
+
+10:20:03 --> 10:20:05
+Zachary Yankiver: Klaviyo integration?
+
+10:20:05 --> 10:20:16
+Zachary Yankiver: Um, and part of that, kind of, PRD proposal was to include the Marketing Cloud integration as well, but we put that on hold.
+
+10:20:16 --> 10:20:31
+Zachary Yankiver: based on some of our partnership direction, but now, um, you know, we can resurface that and bring that back into play, so I'm definitely familiar with what an integration like that could look like, and what are the customer benefits there. Um, so…
+
+10:20:31 --> 10:20:39
+Zachary Yankiver: So yeah, just a little bit of background on on me and and why I I really value being part of these conversations. So thank you.
+
+10:20:40 --> 10:20:50
+Vikram Chellappa: Of course, yeah, thanks for that intro. Love to hear that. And again, like, you've already gone through, you know what I mean, like, with Braze and Klaviyo, so you know the, you know.
+
+10:20:50 --> 10:21:05
+Vikram Chellappa: what are the types of integrations possible? What is the value like? What is the story? It's really just another tool at this point, right? It's like it's like the tech, not the technical aspects is what we need to figure out whether it's an Api call. What are the endpoints like? Or what is the Ui gonna look like? Things like that.
+
+10:21:05 --> 10:21:11
+Vikram Chellappa: But the overall messaging and the story like, I think you already have a strong handle on which is which is great.
+
+10:21:11 --> 10:21:19
+Vikram Chellappa: Um, yeah, and I'm Vikram Chellappa, so I lead the, uh, we call it digital, but, like, it's the marketing, you know.
+
+10:21:19 --> 10:21:34
+Vikram Chellappa: you know, platform essentially, which obviously is multiple products that salesforce offers. So I lead that in the Smb org for what we call industries and Canada. So I have financial services, health and life sciences, retail consumer goods and.
+
+10:21:34 --> 10:21:55
+Vikram Chellappa: Canada. Canada does not have a sub vertical. It's just everything across the board for them. But that's the patch that I I have. And then Sara and Caleb were obviously working together. And then and then from our side, because I got, you know, looped in to the conversation about a month, month and a half ago. So I've been joining all the conversations and being part of this.
+
+10:21:55 --> 10:22:06
+Vikram Chellappa: but also to drive that integration story and hopefully kind of have like a strong go to market strategy from a from an SE AE selling standpoint. Right? So, yeah.
+
+10:22:06 --> 10:22:09
+Zachary Yankiver: Perfect. Awesome. Well, nice to meet you.
+
+10:22:07 --> 10:22:08
+Vikram Chellappa: Cool.
+
+10:22:09 --> 10:22:21
+Vikram Chellappa: Likewise, likewise. And sorry, I didn't complete. So I've been with Salesforce 11 and a half years based out of Boston. So first number of years SE myself and over the past five in leadership. So yeah.
+
+10:22:23 --> 10:22:47
+Lauren Burroughs (she/her): So I'm going to share my screen and I'll start walking through Contentful. I want this to be a little bit conversational and you guys will all understand I am not the best demoer here at Contentful. Our essays are much better than myself. So please feel free to interrupt me or ask if you want to see anything in particular or especially Jack and JP, if you feel like I'm skipping something that I should be showing, please just.
+
+10:22:47 --> 10:22:49
+Lauren Burroughs (she/her): Help me stay on direction.
+
+10:22:49 --> 10:22:51
+Jonathan Phillips (JP): Yeah, sure, sure thing.
+
+10:22:49 --> 10:22:51
+Lauren Burroughs (she/her): That's my request for you.
+
+10:22:51 --> 10:23:01
+Lauren Burroughs (she/her): Um, so Vikram, uh, this is a Contentful space. What my team maintains is… is really twofold. Um, we fir… go ahead.
+
+10:22:59 --> 10:23:06
+Vikram Chellappa: And Lauren, sorry to interrupt. Is it okay to record like we did this so that we can watch it or is it?
+
+10:23:01 --> 10:23:03
+Lauren Burroughs (she/her): No, please.
+
+10:23:03 --> 10:23:05
+Lauren Burroughs (she/her): Oh!
+
+10:23:05 --> 10:23:08
+Lauren Burroughs (she/her): No, please. Yes.
+
+10:23:06 --> 10:23:12
+Vikram Chellappa: Alright, so if you wanna… I think this is your meeting, so if you wanna…
+
+10:23:08 --> 10:23:09
+Lauren Burroughs (she/her): Okay.
+
+10:23:11 --> 10:23:13
+Jonathan Phillips (JP): I just, I went ahead and…
+
+10:23:13 --> 10:23:14
+Jonathan Phillips (JP): Cryptid.
+
+10:23:13 --> 10:23:22
+Lauren Burroughs (she/her): Oh, you got it? Cool. Awesome. Yes, thank you, Vikram. I am very bad at remembering to record meetings.
+
+10:23:22 --> 10:23:48
+Lauren Burroughs (she/her): So Contentful, our team, our demo team maintains Contentful in sort of two folds. The first is the backend, which we'll spend the majority of our time kind of walking through here. But before I jump into that, the second is the front end. So whenever anybody across the org at Contentful, we have a Slack bot that lets them spin up demos. And this gives them access to create.
+
+10:23:48 --> 10:23:52
+Lauren Burroughs (she/her): a demo environment. And what that does is it clones.
+
+10:23:52 --> 10:24:07
+Lauren Burroughs (she/her): a source space that we maintain on my team that holds all of the content and configuration. This is essentially like, let's lift and shift this over into whatever org you want to put it in. And then the same thing with the front end repository. So there's a front end repository that matches it and creates.
+
+10:24:07 --> 10:24:18
+Lauren Burroughs (she/her): a fake website. In this case, it is, um, running on our Manta brand that was made by Palmata, uh, to be able to essentially sell shoes, is the story that we're telling here.
+
+10:24:18 --> 10:24:41
+Jonathan Phillips (JP): The only thing I'd add is that right now, an SE or an AE can go into Slack, they say Demo Create, it provisions it and does everything that Lauren's showing here as far as standing up the instance. And then we're in the process of building a self-service model so that we can share demo capabilities with partners and external resources to sell on our behalf, which has caused us to look at another way outside of Slack specifically to do that.
+
+10:24:41 --> 10:24:49
+Jonathan Phillips (JP): Which we're not going to get into those two things here, but we've made it very easy for the field technical SEs or others to spin up demos.
+
+10:24:49 --> 10:25:05
+Lauren Burroughs (she/her): Yeah. And Vikram, as you're thinking about like, how do we, what does enablement look like for SEs and stuff? Our L&D team actually just completed an introductory course that walks new hires for Contentful and anybody who is adopting this.
+
+10:25:05 --> 10:25:17
+Lauren Burroughs (she/her): through our demo process, how they get access, um, how they spin up, and how they get support for our docs. So, um, we can share that with you if you… if you want to give it a look, or if you have anybody that you want to run it by.
+
+10:25:17 --> 10:25:19
+Lauren Burroughs (she/her): Um…
+
+10:25:19 --> 10:25:31
+Lauren Burroughs (she/her): Contentful, at its core, is essentially just a digital repository, and so I am not going to zoom in too much on this, but I do just want to give a little bit of an analogy. Contentful…
+
+10:25:31 --> 10:25:52
+Lauren Burroughs (she/her): manages all of these as separate content entities in the same way that, Vikram, as you were walking through, we might think about, like, what is the headline or summary information that you want for a particular newsletter or anything. All of this is completely customizable. So this is what we've set up in order for it to look like a use case for a CPG website.
+
+10:25:52 --> 10:26:03
+Lauren Burroughs (she/her): marketing website. But this could be any sort of content structure that we need it to be, depending on, uh, what sort of content we're serving. So, I know…
+
+10:26:03 --> 10:26:16
+Lauren Burroughs (she/her): Zach, you dealt with this with Braze in a way to send, essentially, content back and forth to Braze. If I look at the way that we are supporting newsletters in Demo right now, we have.
+
+10:26:16 --> 10:26:27
+Lauren Burroughs (she/her): essentially newsletters, which take in banners or calls to action, and then body text. They're very, very simple content, but things can get very simple to things that get very complex.
+
+10:26:27 --> 10:26:37
+Lauren Burroughs (she/her): What this looks like for anybody spinning up Contentful is we don't generally recommend that our SEs spend a whole bunch of time in Content Model, but I'm just kind of walking you through this to give you a little bit of context.
+
+10:26:37 --> 10:27:06
+Lauren Burroughs (she/her): Generally, where our SEs are going to start is looking at something like a landing page and talking about the create process. So by default, Contentful is going to have an editor-based workflow for content creators to come in. Now, the relationship between this and the content model map we were just looking at is this is how all of those smaller content entries relate together. So you can think of them as like slots or fragments, if that makes sense, but very much kind of like this object-oriented approach to content.
+
+10:27:06 --> 10:27:16
+Lauren Burroughs (she/her): content management, where instead of creating all of the nested components, you have those all as their own independent entries that can then be re-shared.
+
+10:27:16 --> 10:27:31
+Jonathan Phillips (JP): And so I think one of the… Yeah, oh, go ahead. Maybe you're going to touch that. I was going to say, one of the things that's really powerful here, right, is so, like, we're showing this in the context of creating a landing page, right? But any of these atomic fragments or components or elements or whatever you want to term those as could be used in…
+
+10:27:17 --> 10:27:18
+Lauren Burroughs (she/her): What's really power.
+
+10:27:18 --> 10:27:20
+Lauren Burroughs (she/her): Go ahead.
+
+10:27:31 --> 10:27:49
+Jonathan Phillips (JP): marketing cloud to power an email campaign. They could be used on a landing page, and we have this idea of source, like, single source of truth, but the, you know, the content that powers multiple channels, so you update it once, it cascades through all the campaigns it might touch, right? So, this is the way that that's done, and we call it structured content, or.
+
+10:27:49 --> 10:27:58
+Jonathan Phillips (JP): atomic content, but that's what she's showing off here from a structure standpoint, and then what she's pulling up now is this is the… this is a typical channel, right? This is where that would live in a landing.
+
+10:27:58 --> 10:28:05
+Lauren Burroughs (she/her): So this is our live preview editor. All I did, the, oopsies.
+
+10:28:05 --> 10:28:21
+Lauren Burroughs (she/her): this is our inspector mode, it just lets you, like, click to edit stuff, but what's really nice about this, like JP was saying, is what our content structure encourages is this ability to reuse. So, if we're thinking about something, like, okay, we have this homepage banner, and I'm gonna say, like.
+
+10:28:22 --> 10:28:35
+Lauren Burroughs (she/her): run really hard. Uh, I'm not a marketer, running headlines is not my area of expertise, but let's just say that I worked really hard on this new campaign that I want to be able to launch, and that might involve a hero here on the landing page.
+
+10:28:35 --> 10:28:45
+Lauren Burroughs (she/her): But it might also be that I then need to go into, and I'm just gonna pull up a newsletter content type, that this is content structure that I want to be able to also send, and so…
+
+10:28:45 --> 10:29:03
+Lauren Burroughs (she/her): I can change… oh, nope, I don't have the live… I don't have the preview set here. I can remove that, and then I can go back to that same hero banner. And so that ability to kind of reuse that same core content in different contexts ultimately is the real power of Contentful.
+
+10:29:03 --> 10:29:19
+Lauren Burroughs (she/her): And so when we're thinking about, like, integration with Marketing Cloud Next or the things that we're doing with Braze, a lot of times it's saying, like, here are the core sort of content pieces that we want to be able to communicate in our system. How do we distribute them to all of the different channels that we need to go? And so it might be…
+
+10:29:19 --> 10:29:35
+Lauren Burroughs (she/her): sharing that content directly, like I'm doing here with the banner. But it might also be just setting the context. One of the things that our team has been discussing as they're preparing for Dreamforce is the idea of having Contentful own a campaign brief as a type of content.
+
+10:29:35 --> 10:29:48
+Lauren Burroughs (she/her): that would hold that marketing structure. So if you're a marketer planning out a campaign, then you might have, like, what's the title of the campaign? What are the dates? What's the core selling? What's the differentiation? All of those sort of positioning notes.
+
+10:29:48 --> 10:29:50
+Lauren Burroughs (she/her): And then that key…
+
+10:29:50 --> 10:29:54
+Lauren Burroughs (she/her): piece of information can then be used either.
+
+10:29:54 --> 10:30:09
+Lauren Burroughs (she/her): as access for agents to be able to draw and to draft better content, or it can be shared messages that then we say, oh, if this is the main hero for this campaign, let's reuse it everywhere that you see that campaign. It's on the primary landing page, it's on the…
+
+10:30:09 --> 10:30:10
+Lauren Burroughs (she/her): SMS, uh…
+
+10:30:10 --> 10:30:15
+Lauren Burroughs (she/her): It's on the ad, it's on the email ad, all of that kind of stuff.
+
+10:30:16 --> 10:30:21
+Jonathan Phillips (JP): Does that all make sense, Vikram, conceptually?
+
+10:30:16 --> 10:30:18
+Lauren Burroughs (she/her): That's…
+
+10:30:17 --> 10:30:19
+Vikram Chellappa: Yep.
+
+10:30:19 --> 10:30:27
+Vikram Chellappa: It… it does, yeah, and I was just gonna say it in my, like, just to kind of summarize and see if I… if I'm completely understanding this, um…
+
+10:30:27 --> 10:30:31
+Vikram Chellappa: So, essentially, there are objects, or containers.
+
+10:30:31 --> 10:30:32
+Lauren Burroughs (she/her): Mm-hmm.
+
+10:30:32 --> 10:30:37
+Vikram Chellappa: Those objects or containers, as an example, could be a landing page.
+
+10:30:36 --> 10:30:38
+Lauren Burroughs (she/her): Mm-hmm.
+
+10:30:37 --> 10:30:40
+Vikram Chellappa: That container, or object.
+
+10:30:40 --> 10:30:53
+Vikram Chellappa: can have sub-objects and sub-containers. That could be, like, a… that could be whatever, like an image, like, whatever it is that actually becomes what a landing page ultimately is that an end user will see.
+
+10:30:44 --> 10:30:45
+Lauren Burroughs (she/her): Exactly.
+
+10:30:53 --> 10:30:55
+Lauren Burroughs (she/her): Mm-hmm.
+
+10:30:53 --> 10:31:00
+Vikram Chellappa: But of those are themselves composable, meaning they are standalone.
+
+10:31:00 --> 10:31:17
+Vikram Chellappa: blocks of content or objects that could be referenced in some other container, like a web page directly, or another campaign, or things like that. So you're essentially making this, like, in a programming terms, like, you know, like, encapsulated framework, where it's.
+
+10:31:07 --> 10:31:08
+Jonathan Phillips (JP): Yep.
+
+10:31:17 --> 10:31:19
+Vikram Chellappa: Where it's like contained.
+
+10:31:17 --> 10:31:19
+Lauren Burroughs (she/her): Precisely.
+
+10:31:19 --> 10:31:33
+Vikram Chellappa: each object, and each one in itself could be referenced in n number of different places. You have all the mappings to where it's referenced, how it's being used, what are the clicks, what are the impressions, what are the metrics, you kind of keep track of all of those.
+
+10:31:33 --> 10:31:48
+Vikram Chellappa: So you know which content is performing the best, which isn't. And now you can. You can then say the one question that I did have is, let's say that mark in braze or marketing. We create a campaign right?
+
+10:31:48 --> 10:32:03
+Vikram Chellappa: and we are reference… we are saying, oh, use this piece of… use this landing page, or say, use this form, or use this image. Is it just a reference? Do you provide a URL, and then we're referencing that, and you're hosting it, or is it actually pulling it down to their own servers?
+
+10:32:03 --> 10:32:16
+Lauren Burroughs (she/her): So generally speaking, we would have it actually pulled down to their servers. So we, since everything on Contentful is really all API driven, we tend to actually move the content from place to place, but you could always just reference it.
+
+10:32:10 --> 10:32:11
+Vikram Chellappa: Okay.
+
+10:32:16 --> 10:32:17
+Lauren Burroughs (she/her): So…
+
+10:32:16 --> 10:32:18
+Vikram Chellappa: Got it. Yeah.
+
+10:32:17 --> 10:32:20
+Lauren Burroughs (she/her): There's a good example.
+
+10:32:18 --> 10:32:25
+Jonathan Phillips (JP): And it… this is the thing with email… this is the thing with email marketing that's been challenging. Some of the systems…
+
+10:32:25 --> 10:32:37
+Jonathan Phillips (JP): require the content to be in a certain templated structure, so they will literally have to take the components, put them in a structure, because it can't render the campaign and send it out to an email without it living in their system. So…
+
+10:32:37 --> 10:32:43
+Jonathan Phillips (JP): A lot of times, it's based off of the limitations of the integrating technology not Contentful.
+
+10:32:43 --> 10:32:52
+Vikram Chellappa: That makes sense. Yeah, you're making it available. You're making it available. Now it's the consumer that needs to decide what is the best way to kind of pull it down.
+
+10:32:51 --> 10:32:52
+Jonathan Phillips (JP): Correct.
+
+10:32:52 --> 10:33:13
+Lauren Burroughs (she/her): Exactly. And so, like, if you, even just a really high example is, like, our DAM integrations with Binder versus Brand Folder. One of them, we share JSON, and we're just querying directly from them. The other one, we're trading assets, and we're pulling it in and out. And so, like, we can do either method. It's really about what is easier on the.
+
+10:32:53 --> 10:32:54
+Vikram Chellappa: Wait.
+
+10:33:13 --> 10:33:28
+Lauren Burroughs (she/her): But to your point, that's sort of the base level value prop of Contentful is this kind of very programmer-centric, object-oriented approach to content management that can then be distributed through anywhere in your channels.
+
+10:33:28 --> 10:33:45
+Lauren Burroughs (she/her): and everything else is built on top of that. And so, when you think about things like our analytics, optimization, and personalization, it is all built on that. And so, each of those smaller components are getting their own analytics. So, I can go into.
+
+10:33:45 --> 10:33:48
+Lauren Burroughs (she/her): Um, that same landing page…
+
+10:33:49 --> 10:34:00
+Lauren Burroughs (she/her): And look at only the analytics for the hero banner, if I want. I can go in and say, this is the piece that I want, of course.
+
+10:34:00 --> 10:34:17
+Lauren Burroughs (she/her): Demo site. I can say this is the piece that I want to be able to personalize or experiment on. And so on. Each of those pieces I can choose at what level I want to be able to gather data, experiment or personalize experiences.
+
+10:34:17 --> 10:34:21
+Vikram Chellappa: Right. So, um…
+
+10:34:21 --> 10:34:32
+Vikram Chellappa: Couple of I'll I have a few questions lingering in my mind. Lauren, have hold it off until you go through, or. Okay, so so the 1st thing I wanted to say was.
+
+10:34:24 --> 10:34:26
+Lauren Burroughs (she/her): Yeah.
+
+10:34:26 --> 10:34:29
+Lauren Burroughs (she/her): No, please. Please.
+
+10:34:33 --> 10:34:52
+Vikram Chellappa: where does the logic, in your opinion, in the integrations you did with Braze or otherwise, lived? And what I mean by that is, let's say there's personalization, right? Obviously, a system like Salesforce or Braze would have a lot of audience information, right? So they would know who the people are, what their interests, like, all of those type of things.
+
+10:34:52 --> 10:35:00
+Vikram Chellappa: So, does the logic live over there, and they're just reaching out to Contentful to say, hey, based on this logic, I'm gonna…
+
+10:35:00 --> 10:35:06
+Vikram Chellappa: You know, ping this endpoint, give me the data that we're gonna render.
+
+10:35:06 --> 10:35:13
+Vikram Chellappa: or is the… or are you saying the logic can actually reside within Contentful itself, or which one's the better approach?
+
+10:35:13 --> 10:35:35
+Lauren Burroughs (she/her): Yeah. So I've seen customers do it both ways. And what I find is a little bit easier is when the information lives in Contentful directly. And so let's take like Home Depot is a really good example. They have their own CDP that manages their own information. And so one of the things that's really complicated for them is they have everything broken down into like exact zip codes of how of.
+
+10:35:35 --> 10:35:51
+Lauren Burroughs (she/her): how they think that you're accessing their stores, and where you're shopping, and what's relevant to you, and so they want to be able to send out promotions and advertisements based on things like weather emergencies in your area. If they know that there's flooding, then, like, they're gonna send you an ad that, like, their shop backs are on sale.
+
+10:35:51 --> 10:36:16
+Lauren Burroughs (she/her): They manage all of that in a CDP. And so with our personalization tool on Contentful, since their website is running on Contentful, we can go ahead and log their information directly into their CDP and integrate it over there and they can manage that. But it's also a lot easier for their editors when they can see in the content directly what is being customized on that. And so I've seen customers do it both ways.
+
+10:36:16 --> 10:36:37
+Lauren Burroughs (she/her): where they have created their audience segments and experiments directly in Contentful, or where they're pulling them from a separate CRM or CDP into Contentful. And I think really, it's about what works best for the business. And so I think for us, there's a lot of flexibility going into the acquisition where we want that ultimately to live. This is just what we're doing today.
+
+10:36:37 --> 10:36:40
+Lauren Burroughs (she/her): Zach, anything you want to add on there?
+
+10:36:40 --> 10:36:55
+Zachary Yankiver: Yeah, I mean, there's definitely a limitation… there's definitely a limitation with, uh, the existing integrations with, like, Raise and Klaviyo. It's mostly one way right now, um, so we do enforce more of the…
+
+10:36:41 --> 10:36:43
+Lauren Burroughs (she/her): Or correct.
+
+10:36:55 --> 10:37:11
+Zachary Yankiver: personalization to live in Contentful, but there is an opportunity to expand that, and maybe an opportunity to, you know, make it a differentiator when it comes to Marketing Cloud, as opposed to the other integrations, if we enable that two-way.
+
+10:37:11 --> 10:37:19
+Zachary Yankiver: Connection, but right now, it's mostly just having, like, a content block, or whatever the, um…
+
+10:37:19 --> 10:37:34
+Zachary Yankiver: whatever they call that piece of content, um, in their own platform live… live there. So it's, like, going in an entry, find… finding the content you want to send over as, like, what's called a content block, and then they can apply that.
+
+10:37:34 --> 10:37:49
+Zachary Yankiver: to a email automation they want to set up in that platform. So that's kind of how it works now. I think, you know, definitely worth exploring the two-way and making it impactful, but we haven't gotten there yet.
+
+10:37:49 --> 10:38:06
+Vikram Chellappa: Yeah. And and that's sort of also how I was thinking. And and this is where I you know I don't know, Lauren, if you remember from previous, I was saying, we need some education honestly, like on the Cms space, right? Because if you, if you traditionally think about how I don't. Maybe it's true for brace, maybe for Klaviyo, maybe for us.
+
+10:38:06 --> 10:38:14
+Vikram Chellappa: we're gonna say, hey, we're agnostic to the CMS platform, right? So you do it, like, we've got all the data, we can reference it, great, move on, right?
+
+10:38:15 --> 10:38:24
+Vikram Chellappa: So, so we would need a little bit of education on the CMS space, everything that it brings, and because of things like this, which is, if it's an email campaign.
+
+10:38:18 --> 10:38:20
+Lauren Burroughs (she/her): Mm-hmm.
+
+10:38:24 --> 10:38:25
+Vikram Chellappa: Right.
+
+10:38:26 --> 10:38:43
+Vikram Chellappa: we've got all of the audience data in there. We're doing a new, you know, whatever sort of campaign. It's simple to say, Oh, yeah, we've got an editor. We've got an email editor that looks nice. And if we were able to say, Oh, yeah, you identify the audience. You have all the personalization logic over here.
+
+10:38:43 --> 10:39:04
+Vikram Chellappa: And then depending on that, we'll just reach out to the CMS to bring the right image, the right banner, the right whatever it is. You don't have to worry about it. Everything is done. That's one way to tell the story. I'm not saying that is the perfect way. I'm just saying that's probably one way we're used to telling the story. So now you can say, oh, no, here's another way to actually approach that and why that may be better.
+
+10:39:04 --> 10:39:24
+Vikram Chellappa: Similarly, website standpoint, we've got obviously B2C commerce, a lot of, you know, sites run on Salesforce's infrastructure, right? Maybe not Contentful. So in that sense, we probably already have tracking. We probably have assets living somewhere. We're probably doing personalization, everything.
+
+10:39:04 --> 10:39:06
+Lauren Burroughs (she/her): Yeah.
+
+10:39:24 --> 10:39:44
+Vikram Chellappa: So how does this story fit into that? I can totally see, Lauren, when you said — I forget the name of the company, but they are built on Contentful. Makes sense in my mind. But what if that's not the case? What's our story? And all that I'm saying is I'm throwing it out there for all of us as a collective group to think about.
+
+10:39:35 --> 10:39:36
+Lauren Burroughs (she/her): Right.
+
+10:39:44 --> 10:39:54
+Vikram Chellappa: to say, what is… what are the options? What is, like, best practice? What should we do? And that's where a lot of the enablement and education comes in. That's all. So…
+
+10:39:53 --> 10:39:55
+Jonathan Phillips (JP): Makes sense.
+
+10:39:54 --> 10:40:08
+Lauren Burroughs (she/her): No, I agree completely, and I think, you know, it's gonna take us a little bit to figure out, like, especially with all of where everything overlaps, where we recommend what approach, and I think it's gonna vary a lot based on customer.
+
+10:39:55 --> 10:39:57
+Vikram Chellappa: You know.
+
+10:40:08 --> 10:40:23
+Jonathan Phillips (JP): Yeah, and I think like if you look at like email, if you look at marketing as a specific, like we look at our use cases and global marketing is one of many use cases we touch. Our big three are global marketing, which is mostly marketing cloud for in your world, e-commerce.
+
+10:40:16 --> 10:40:18
+Vikram Chellappa: Right.
+
+10:40:23 --> 10:40:24
+Vikram Chellappa: Yep.
+
+10:40:23 --> 10:40:46
+Jonathan Phillips (JP): Which is, you know, you guys touch that too for other parts of the Salesforce platform. And then we get into knowledge base and structured content sort of mechanisms, right? So like, when we think about global marketing as a use case, we're typically working with systems that have rich CDP or user data outside of Contentful that we are providing structured content to meet touch points along a journey, right, for a customer.
+
+10:40:26 --> 10:40:27
+Vikram Chellappa: Correct.
+
+10:40:46 --> 10:40:54
+Jonathan Phillips (JP): We are so… we have to be flexible, because the reality is that marketing touchpoint is usually controlled by.
+
+10:40:54 --> 10:41:12
+Jonathan Phillips (JP): a lot of other technologies that are not Contentful, right? And so, like, optimally for us, we would, you know, we're looking at a world where we want to personalize and have all the data to run agnostic channel experiences, right? Not just marketing, but email and.
+
+10:40:57 --> 10:40:59
+Vikram Chellappa: All right.
+
+10:41:11 --> 10:41:13
+Vikram Chellappa: Read.
+
+10:41:12 --> 10:41:22
+Jonathan Phillips (JP): product integration and mobile, you name it, right? Like, Home Depot and IKEA and others, they're looking at kiosk and digital menu board. And so, um, for us, it's…
+
+10:41:22 --> 10:41:32
+Jonathan Phillips (JP): You know, we have a best practice, but the best practice is very focused on working with existing technology, especially in marketing and commerce, right?
+
+10:41:32 --> 10:41:47
+Vikram Chellappa: Yeah, no, I I agree. And that's why it's like, I think your impact could be way more than exactly how, Jp, you you just said. Just not just marketing. There are other aspects which is e-commerce knowledge. You know there, there's far reaching impact. So agreed.
+
+10:41:49 --> 10:42:07
+Lauren Burroughs (she/her): So I think this is really where I wanted to take the conversation today was to spend a little bit of time talking about where we see these overlaps and what opportunities exist. So I'd kind of like to spend a little bit of more time double clicking into this. But before I stop sharing my screen, is there anything else I can show you Vikram to help support the conversation?
+
+10:42:10 --> 10:42:26
+Vikram Chellappa: No, I think… I think I get the crux. Obviously, there's a lot of nuances, details to the… to the platform, but I think I… I get the crux. Um, so that's good. Nothing… nothing more to… from a product demo standpoint, feel free to, like, stop sharing, and we can just have a conversation. Nothing from that front.
+
+10:42:26 --> 10:42:28
+Vikram Chellappa: I just, um…
+
+10:42:30 --> 10:42:34
+Vikram Chellappa: Again, I'm just thinking about how do we…
+
+10:42:34 --> 10:42:38
+Vikram Chellappa: kind of come… what are the action items, right? Could you… is… is the…
+
+10:42:38 --> 10:42:52
+Vikram Chellappa: And I don't know if that's where you want to go, Lauren, but I'll share what's in my mind, and then maybe we parking lot and we come back to it later if there are other topics. But essentially, if your enablement team and our enablement teams are, like, you know, planning and they're rolling it out.
+
+10:42:53 --> 10:43:10
+Vikram Chellappa: like, how do we? How do we fit in? Or do we not? Do we just take it and then run our own stuff afterward? You know what I mean like, how do we help the team understand that there are these big buckets. These are the types of integrations available. This is the value like, how do we get it out to the field is.
+
+10:43:10 --> 10:43:14
+Vikram Chellappa: Probably what's… what's driving a lot of my thought process now, that's all, so…
+
+10:43:13 --> 10:43:16
+Jonathan Phillips (JP): Well, I think one thing…
+
+10:43:16 --> 10:43:18
+Jonathan Phillips (JP): One thing we have learned.
+
+10:43:18 --> 10:43:42
+Jonathan Phillips (JP): Is that when we look at these integrations with, like, let's just be totally honest, like, we did a Salesforce e-commerce integration, we have this one that Zach's got for forms on the back burner, but we are not Salesforce experts, and you all are not, you know, Contentful experts. We have learned historically, like with the Salesforce e-commerce integration, we have to spend some time with the technology with our experts to suss out where, like, where is the boundary? What is the best way for these.
+
+10:43:42 --> 10:43:58
+Jonathan Phillips (JP): technologies to work together. I don't think we're going to get that from product vision standpoint from either of our orgs for some time, right? And so, what Lauren and I have been talking about is, like, can we just get access to infrastructure to try and see what is the best integration path, right? Because.
+
+10:43:58 --> 10:44:18
+Jonathan Phillips (JP): to not… we will get some fluff to use the… you know, in what we see from enablement, right? And what we have found is that we need to really just try and figure out how it works. So we would look to you to say, like, all right, can we get a sandbox stood up? We have a theory of how it would work together. Zach's team wants to try and build… they have some stuff already.
+
+10:44:18 --> 10:44:33
+Jonathan Phillips (JP): that they're trying to work with, but they don't have… they haven't had access to demo sandboxes or infrastructure. And then Lauren's team's got some concepts and things, but they don't know if they are practical or will work or not. I don't know, Lauren, did I miss anything that you're…
+
+10:44:32 --> 10:44:36
+Lauren Burroughs (she/her): Nope. That's you hit the you hit all the high notes.
+
+10:44:35 --> 10:44:59
+Vikram Chellappa: And and and that's a point that Lauren Sara and I discussed the other day also, which is, and and the 1st step was to do a similar demo from our side to to your team like we went through that because of the timeline. I just don't know what the process is to like activate, you know, access to like a demo environment at this point or not. So we're gonna wait until we get the green flag, and then very quickly.
+
+10:44:58 --> 10:44:59
+Jonathan Phillips (JP): Sure.
+
+10:44:59 --> 10:45:16
+Vikram Chellappa: I can get an environment out to you all, uh, where… where you can start playing around. That's all. So that was the plan, instead of… and we chatted about this last week, it's like, hey, there's maybe, like, 10 more days at that point. Let's… let's maybe think about this a little bit, but we'll soon be there where we can actually provision those accounts anyway, so…
+
+10:45:16 --> 10:45:18
+Jonathan Phillips (JP): Awesome.
+
+10:45:16 --> 10:45:23
+Vikram Chellappa: If everything goes next week, right? So, like, I think that's what we're told. So, yeah, exactly. So.
+
+10:45:19 --> 10:45:21
+Jonathan Phillips (JP): Yes.
+
+10:45:24 --> 10:45:28
+Jonathan Phillips (JP): So a little bit of sit tight and wait and, oh, Zach, go ahead.
+
+10:45:25 --> 10:45:26
+Zachary Yankiver: Oh.
+
+10:45:28 --> 10:45:45
+Zachary Yankiver: Yeah, I also see an opportunity outside of Marketing Cloud with Slack. We already have a Slack integration, but it would be interesting to see how we can, like, leverage our MCP in Slack to, like.
+
+10:45:35 --> 10:45:37
+Jonathan Phillips (JP): Oh, for sure.
+
+10:45:45 --> 10:46:02
+Zachary Yankiver: maybe post a message to create content in Contentful via Slack, and, like, that could tell a really cool story as well. I know a lot of the demos I've seen come out of, like, Salesforce, um, events has been… have been, like, Slack being the starting point to execute something for marketing, so.
+
+10:46:02 --> 10:46:11
+Zachary Yankiver: I think we can definitely tell that story as well and continue to expand on what our Slack app does today.
+
+10:46:11 --> 10:46:12
+Vikram Chellappa: 100%.
+
+10:46:11 --> 10:46:12
+Lauren Burroughs (she/her): I would…
+
+10:46:12 --> 10:46:14
+Vikram Chellappa: Go ahead, Laura.
+
+10:46:13 --> 10:46:31
+Lauren Burroughs (she/her): Yeah, I was just gonna double… I was gonna double down on that and say as well, like, that's… that's the number one request that I've been hearing, especially from the SEs that we have slated to help man the booth during Dreamforce, is, like, it would… that, like, they would love to be able to tell a story where they can start in.
+
+10:46:31 --> 10:46:46
+Lauren Burroughs (she/her): Slack, um, using something like CloudForce or Slack apps specifically, and have Contentful MCP be able to create content or optimization agent, report on it, things like that. Um…
+
+10:46:46 --> 10:47:01
+Lauren Burroughs (she/her): before they get it. And I guess, Vikram, you know, I was thinking about this as you were talking earlier about, like, what the overlap is, and how we see people possibly creating content in the future, and I… I think very clearly about, uh, a lot of the more recent demos and announcements I've seen coming out of Salesforce, and it…
+
+10:47:01 --> 10:47:18
+Lauren Burroughs (she/her): you know, I… I very clearly see a future, probably not too distant from now, where it is, like, I'm a marketing leader, I have a campaign, I'm telling Claude and Fla… in, like, our team channel and Slack, we're discussing how… what the draft of the campaign is, and asking Claude to draft it.
+
+10:47:18 --> 10:47:26
+Lauren Burroughs (she/her): Um, and pull content from these various content repositories to start drafting marketing pages and stuff like that. Like, I think…
+
+10:47:26 --> 10:47:29
+Lauren Burroughs (she/her): It's a brave new world, guys.
+
+10:47:28 --> 10:47:30
+Vikram Chellappa: 100%.
+
+10:47:28 --> 10:47:35
+Jonathan Phillips (JP): I just realized I was going to try and stop recording so I can share all something that I think.
+
+10:47:35 --> 10:47:37
+Jonathan Phillips (JP): Um, and…
+
+10:47:37 --> 10:47:48
+Jonathan Phillips (JP): I don't know if I'm supposed to like share and record, but I actually think I think the AI tool in Zoom convinced me it was recording, but it's only taking notes. So I may have.
+
+10:47:40 --> 10:47:41
+Vikram Chellappa: Okay.
+
+10:47:46 --> 10:47:48
+Vikram Chellappa: Hmm.
+
+10:47:47 --> 10:47:51
+Lauren Burroughs (she/her): Oh, I'm record… I am definitely recording. Do you want me to record? Do you want me to pause.
+
+10:47:50 --> 10:47:52
+Jonathan Phillips (JP): Are you? Oh, yeah. Can you pause?
+
+10:47:52 --> 10:47:54
+Lauren Burroughs (she/her): I can.
+
+10:52:30 --> 10:52:42
+Vikram Chellappa: where some of the top layer that you were saying, like Slack or otherwise, driving a lot of the engagement through natural language and being able to get an output.
+
+10:52:39 --> 10:52:41
+Jonathan Phillips (JP): Yep.
+
+10:52:42 --> 10:52:57
+Vikram Chellappa: is… is how it's trending. I couldn't agree more, you know what I mean? And then now it's like, you… you have the… you have the three buckets that you said, the first, and then the governance, and the roles, and permissions, all of that you've already built in, and then the AI layer is how, you know, we're.
+
+10:52:57 --> 10:53:08
+Vikram Chellappa: we're gonna… we're gonna deliver value. So, I 100% agree. I think a big part of the roll… well, I don't want to say rollout, but the big part of enablement and go-to-market strategy should absolutely focus on that, which…
+
+10:53:07 --> 10:53:08
+Jonathan Phillips (JP): Focus on that.
+
+10:53:08 --> 10:53:22
+Vikram Chellappa: I… in fact, even in many of our demos, like today, we're starting to do that a lot, which is, we would start a demo where a marketing manager would be on Slack, and they would be like, hey, tell me what campaigns are actually working.
+
+10:53:14 --> 10:53:16
+Jonathan Phillips (JP): Awesome.
+
+10:53:22 --> 10:53:38
+Vikram Chellappa: Which one's driving the most conversions? Which one's driving the most leads? You know, where am I spending the most money? What's working? What's not? It gives up, and then it's like, oh, okay, like, this campaign seems to be working the best for this type of a demographic, for this type of a campaign. Let's double down on it.
+
+10:53:38 --> 10:53:45
+Vikram Chellappa: let's now create yet another campaign for a very targeted audience. And all of that is happening on Slack. And then.
+
+10:53:43 --> 10:53:44
+Jonathan Phillips (JP): Got it.
+
+10:53:44 --> 10:53:48
+Jonathan Phillips (JP): And that's a natural workflow for them. Like, yeah.
+
+10:53:45 --> 10:54:00
+Vikram Chellappa: Natural workflow. Yeah. How would a marketer work? Right? It's right there. And we could incorporate Contentful's, you know, content strategy and whatever, you know, that's what we need to come up with is, is like, how are we going to like now tell that unified story, right? Right from there.
+
+10:53:55 --> 10:53:57
+Jonathan Phillips (JP): Yeah, yeah.
+
+10:54:00 --> 10:54:04
+Jonathan Phillips (JP): Yeah. And so you can see sort of where we are, which is, you know, like.
+
+10:54:00 --> 10:54:02
+Vikram Chellappa: uh…
+
+10:54:05 --> 10:54:21
+Jonathan Phillips (JP): Trying to reconcile how the pieces fit together, I think, and coming up with a strong position on the value of better together, but still, I guess, inferring product vision and inferring solution overlap and fit, right? And that's where the clarity in the next couple of weeks will.
+
+10:54:21 --> 10:54:28
+Jonathan Phillips (JP): will hopefully be helpful, because one thing we don't want to do is run really far in a direction, and then we're like, oh, well, personalization is going to go here, and this is going to go.
+
+10:54:24 --> 10:54:25
+Vikram Chellappa: Yeah.
+
+10:54:27 --> 10:54:43
+Vikram Chellappa: Exactly, spot on, spot on. And that's where I think it's like the balance also happens, right? Which is, we obviously are more from… I know, Zach, you're a little bit on the product side, right? So you have more visibility into that than maybe, like, NSC team would, right? But what I'm trying to say is.
+
+10:54:43 --> 10:55:11
+Vikram Chellappa: we're going try and finding creative solutions in terms of like, how do we tell the story and all of that, right? But JP, in your presentation, if you, if I think about it, one of those aspects was actually, how does it integrate from a product standpoint? It was you, you push it almost like a layer in the middle that's actually going to drive a lot of the application experience, right? So now, what is product thinking? Is that you see what I'm saying? So at some point it needs to converge, and that might take a little bit, but until then.
+
+10:54:48 --> 10:54:50
+Jonathan Phillips (JP): Yep.
+
+10:54:56 --> 10:54:58
+Jonathan Phillips (JP): Yes.
+
+10:55:07 --> 10:55:08
+Jonathan Phillips (JP): Yep.
+
+10:55:10 --> 10:55:12
+Jonathan Phillips (JP): It might take some time.
+
+10:55:11 --> 10:55:26
+Vikram Chellappa: we navigate this world about telling the story of a unified vision, maybe separate in certain times, uniform in certain times, depending upon the opportunity that we're working on, then how does it converge with the product strategy, right? Because we don't want to be too far away from.
+
+10:55:18 --> 10:55:20
+Jonathan Phillips (JP): Yeah. Okay.
+
+10:55:21 --> 10:55:23
+Jonathan Phillips (JP): Yes.
+
+10:55:26 --> 10:55:44
+Jonathan Phillips (JP): Yes. Because I think we're going to have customers sort of, and to make it overly simplistic, two buckets. People who are all in on Salesforce ecosystem, and they want the thing to work swimmingly well together, and they don't want to worry about anything, right? And we're going to have people who are bought into this.
+
+10:55:26 --> 10:55:28
+Vikram Chellappa: From what product thinking, so…
+
+10:55:41 --> 10:55:43
+Vikram Chellappa: Right.
+
+10:55:44 --> 10:56:01
+Jonathan Phillips (JP): You know, best of breed, composable solution where they have their existing CDP and they have an on-prem LLM and they got… and they want to plug in the things that extend that and level it up, right? And so those, to me, we have to tell two different stories for those two different audiences. Granted, you know, there's industry and region and blah, blah, blah.
+
+10:56:01 --> 10:56:13
+Jonathan Phillips (JP): But those are the two big technology solution buckets that we sort of see, you know, potentially these customers falling into. Does that align with what you all are seeing or thinking?
+
+10:56:08 --> 10:56:10
+Vikram Chellappa: Listen, I know that.
+
+10:56:11 --> 10:56:29
+Vikram Chellappa: Yes, 100%. Yeah, we we always see this like we we work with customers that are wall to wall salesforce. And and you're trying to sell more or like telling them the value and how they can do more on the flip side. You run into, you know, very, you know, organizations that are very niche in the sense that they have.
+
+10:56:29 --> 10:56:45
+Vikram Chellappa: best of breed in, like, each area, and you're like, finding, all right, so how do you know? How do you know? Tell a story that fits into their model without making them look like we're asking them to switch their entire tech stack, right? So, so that's, that's always a conversation that we run into, for sure. So I agree.
+
+10:56:31 --> 10:56:33
+Lauren Burroughs (she/her): Yep.
+
+10:56:37 --> 10:56:38
+Jonathan Phillips (JP): Yes.
+
+10:56:45 --> 10:56:56
+Vikram Chellappa: No, this is great. I know we have 4 minutes, but I was just thinking, from an action item standpoint, we'll wait for the final green light.
+
+10:56:55 --> 10:56:57
+Jonathan Phillips (JP): Sure.
+
+10:56:56 --> 10:57:01
+Vikram Chellappa: Soon after that, we'll try to get you a demo account.
+
+10:57:01 --> 10:57:13
+Vikram Chellappa: Um, that you'll have access to. Um, and for, you know, JP and Zach, I know, Lauren, you've heard this, but with Salesforce, we've got a great way to spin up.
+
+10:57:13 --> 10:57:28
+Vikram Chellappa: just like you said, right, for you, like, spin up demo environments and all that, it's like, you can get… it comes with, like, you know, basic data filled in, it's got all the workflows built in, you can do more with it, but you'll get, like, a really nice shell to start playing around with and things like that, so we'll get access.
+
+10:57:25 --> 10:57:26
+Jonathan Phillips (JP): Awesome.
+
+10:57:28 --> 10:57:36
+Vikram Chellappa: And similarly, once we get the green light, you can give access to us, you know, where we can maybe hop in and create a demo environment and things like that.
+
+10:57:36 --> 10:57:38
+Jonathan Phillips (JP): Great.
+
+10:57:36 --> 10:57:43
+Vikram Chellappa: The second action item that I feel I need, it's on me a little bit, is I want to connect with the product.
+
+10:57:43 --> 10:57:53
+Vikram Chellappa: launch team, or whoever's doing the enablement process, just to see, like, what they're thinking about, what type of content, where we can plug in, how it's going to be helpful. That's number two.
+
+10:57:45 --> 10:57:47
+Jonathan Phillips (JP): Yeah. Okay.
+
+10:57:53 --> 10:58:05
+Vikram Chellappa: And number 3 is Dreamforce content. I'm now very curious on what the messaging is going to be, how they're going to position, are there any assets that they're going to use that we can start leveraging?
+
+10:58:05 --> 10:58:14
+Vikram Chellappa: And four is the final, not the final, but the start of the final piece, which is enablement. Like, how do we help the go-to-market teams?
+
+10:58:13 --> 10:58:15
+Jonathan Phillips (JP): Yeah, like field enablement.
+
+10:58:15 --> 10:58:16
+Jonathan Phillips (JP): Yeah. Okay.
+
+10:58:15 --> 10:58:23
+Vikram Chellappa: to kind of get that deeper. So I think, though, am I missing anything? I know, Zach, you also have your hand raised, so go for it, but any thought?
+
+10:58:22 --> 10:58:34
+Zachary Yankiver: Yeah, 2 things. One quick question would be for those Demo environments. Do I need to provide like a list of folks from my side? I'm sure Jp. And Lauren will have a list on their side.
+
+10:58:33 --> 10:58:49
+Vikram Chellappa: I'm thinking like that. I was suggesting that idea with Lauren and Sara the other day, which is, I'm almost thinking, maybe I can create like a tiger team of sorts, you know what I mean, like a handful of SEs who are like the go-to, you know what I mean, like they're willing to try out, they'll put in, they'll validate it.
+
+10:58:44 --> 10:58:47
+Jonathan Phillips (JP): The first one. Yeah.
+
+10:58:49 --> 10:59:02
+Vikram Chellappa: once we get a good feel for those handful of se's, then we can use them as a vehicle to also help with enablement moving forward, and and all of that. So I I think I suspect that's how it might be, Zach, but I don't. I think so. I don't.
+
+10:58:57 --> 10:58:59
+Jonathan Phillips (JP): Sure, it might, it might be.
+
+10:58:57 --> 10:58:59
+Zachary Yankiver: Got it.
+
+10:59:02 --> 10:59:03
+Zachary Yankiver: Okay.
+
+10:59:03 --> 10:59:17
+Lauren Burroughs (she/her): So, Zach, if you… I've started collecting a list on my team of who… who needs access, but if you have… if you don't already have that, I would say, like, let's… let's work on getting that together in the early days of next week, while, um, we… while the…
+
+10:59:17 --> 10:59:28
+Lauren Burroughs (she/her): hopefully the green lights start turning, and everybody… all the bows and things get tied, and I make really bad metaphors, whatever else happens. Um…
+
+10:59:26 --> 10:59:27
+Zachary Yankiver: That'd be fun.
+
+10:59:28 --> 10:59:30
+Lauren Burroughs (she/her): And then…
+
+10:59:28 --> 10:59:30
+Zachary Yankiver: Yep.
+
+10:59:30 --> 10:59:32
+Lauren Burroughs (she/her): Um…
+
+10:59:32 --> 10:59:37
+Lauren Burroughs (she/her): Vikram, do you know who is leading Enablement from your side? Sorry, go ahead, Zach.
+
+10:59:32 --> 10:59:34
+Zachary Yankiver: I did have…
+
+10:59:36 --> 10:59:51
+Vikram Chellappa: It's been coming from a couple of different. Let me reach out, and then and then I'll see if there's 1 go to person, because, like, like I said, it's been coming from from a couple of different folks I'm seeing, and I'm like, because I know both of them. Let me reach out, Lauren, and then and then I'll share their names with you.
+
+10:59:51 --> 10:59:53
+Lauren Burroughs (she/her): Cool.
+
+10:59:52 --> 10:59:55
+Jonathan Phillips (JP): And on our side, the people that are doing…
+
+10:59:56 --> 11:00:16
+Jonathan Phillips (JP): Most of the enablement are marketing, actually, and I wouldn't call it field enablement, I would call it, like, market positioning. Like, they're the folks prepping for Dreamforce, they're coming up with the positioning, what to talk about, what to stay away from, right? And so, I would categorize what we are seeing internally, not as field enablement, but as marketing readiness.
+
+11:00:05 --> 11:00:06
+Vikram Chellappa: No.
+
+11:00:16 --> 11:00:19
+Vikram Chellappa: Right, right. Makes sense. Okay.
+
+11:00:16 --> 11:00:17
+Jonathan Phillips (JP): Umm.
+
+11:00:18 --> 11:00:20
+Jonathan Phillips (JP): But we're, yeah.
+
+11:00:18 --> 11:00:37
+Zachary Yankiver: Um, I have to run to a customer call, but I did have one more thing to think about, maybe it can be another action item, is, um, we have our own customer signals, uh, to, like, that, like, call out the Salesforce Contentful integration to tell a bit of a story around, like, what those requirements might be.
+
+11:00:37 --> 11:00:54
+Zachary Yankiver: I'm wondering, maybe your product team has something on your side that we could filter down based on, like, Contentful integration requests that may have come up? I'm… I don't know how… how present that is, but if we can… if there's anything I can access once we get the green light for me to, like.
+
+11:00:47 --> 11:00:48
+Jonathan Phillips (JP): It's a great idea.
+
+11:00:54 --> 11:01:05
+Zachary Yankiver: dive deeper into that story, I'm sure that can help us determine what, um, what customers are actually asking for, as opposed to making, uh, assumptions.
+
+11:01:04 --> 11:01:17
+Vikram Chellappa: 100%. Yeah, I'll see if we have any, you know, user stories or, you know, case, you know, customer stories that we can leverage. But I can… I'll definitely ask the internal folks here.
+
+11:01:15 --> 11:01:17
+Zachary Yankiver: Perfect.
+
+11:01:17 --> 11:01:18
+Vikram Chellappa: Cool.
+
+11:01:17 --> 11:01:20
+Zachary Yankiver: Great to meet you. Thanks, everyone. I got to jump.

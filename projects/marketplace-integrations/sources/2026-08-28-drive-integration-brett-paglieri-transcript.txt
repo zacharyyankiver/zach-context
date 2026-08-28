@@ -1,0 +1,494 @@
+08:49:20 --> 08:49:21
+Zachary Yankiver: Lost track of time.
+
+08:49:21 --> 08:49:27
+Brett Paglieri: No worries, I just saw it in your calendar, the cutest event, walking your dog.
+
+08:49:26 --> 08:49:36
+Zachary Yankiver: Yeah, I got it done earlier, but then I was, uh, just getting some work done. Um, that was, like, my backup plan if I didn't get to do it this morning.
+
+08:49:37 --> 08:49:39
+Zachary Yankiver: Um…
+
+08:49:37 --> 08:49:40
+Brett Paglieri: Your dog appreciates it, I'm sure.
+
+08:49:40 --> 08:49:46
+Zachary Yankiver: Oh, for sure, for sure. Got to get them out at least once a day. Try to do twice.
+
+08:49:47 --> 08:49:48
+Brett Paglieri: Yeah.
+
+08:49:47 --> 08:49:51
+Zachary Yankiver: Oh, we got a big backyard, so he's got plenty of room to roam.
+
+08:49:50 --> 08:49:51
+Brett Paglieri: Uh-oh.
+
+08:49:51 --> 08:49:54
+Brett Paglieri: Yeah, you're fine. Do you live over on, like, the west side?
+
+08:49:54 --> 08:49:59
+Zachary Yankiver: Yeah, just south of Sloan's Lake in a neighborhood called Villa Park.
+
+08:49:59 --> 08:50:05
+Brett Paglieri: Okay, yeah, I think we talked about that once. That's a nice area. Big houses, like single families.
+
+08:50:05 --> 08:50:13
+Zachary Yankiver: Yeah, it's, uh… it's decent. It's, like, between Sloan's Lake… uh, Colfax and 6th Ave.
+
+08:50:13 --> 08:50:25
+Zachary Yankiver: Um, and it's a… it's got… it's ups and downs in the neighborhood, I'll be honest, but… but it was an investment property, and it's considered Denver, so…
+
+08:50:19 --> 08:50:20
+Brett Paglieri: I live…
+
+08:50:25 --> 08:50:27
+Zachary Yankiver: I think… I think we'll…
+
+08:50:27 --> 08:50:30
+Zachary Yankiver: We'll do well with it in the coming years.
+
+08:50:30 --> 08:50:38
+Brett Paglieri: Oh, yeah. I live over by, like, Sheridan and Colfax. I know. I know, Maya. I know. I know what it's like.
+
+08:50:35 --> 08:50:36
+Zachary Yankiver: Oh.
+
+08:50:37 --> 08:50:39
+Zachary Yankiver: Oh, yeah.
+
+08:50:39 --> 08:50:47
+Brett Paglieri: I feel like your neighborhood is what Sloan's used… like, the vibe and, like, safety level of your neighborhood is what Sloan's Lake used to be.
+
+08:50:39 --> 08:50:41
+Zachary Yankiver: For sure.
+
+08:50:47 --> 08:50:58
+Brett Paglieri: And then Sloan's, like, gentrified and is now super hella nice, but, like, they have the lake, so your neighborhood will get a lot nicer, too, and you'll have, like, the river, and…
+
+08:50:58 --> 08:51:05
+Zachary Yankiver: Exactly. Yeah. Hope so. Yeah. So you're like on the border of Edgewater.
+
+08:51:05 --> 08:51:08
+Brett Paglieri: I'm technically in Lakewood, yeah.
+
+08:51:05 --> 08:51:06
+Zachary Yankiver: Area, right?
+
+08:51:07 --> 08:51:08
+Zachary Yankiver: Oh.
+
+08:51:08 --> 08:51:11
+Brett Paglieri: But, like, Edgewater, Lakewood.
+
+08:51:10 --> 08:51:13
+Zachary Yankiver: Yeah, Sheridan borders, like…
+
+08:51:13 --> 08:51:17
+Zachary Yankiver: It's like the bordering street between Denver and Lakewood, right?
+
+08:51:16 --> 08:51:18
+Brett Paglieri: Yeah. Okay.
+
+08:51:17 --> 08:51:18
+Zachary Yankiver: Yeah, okay.
+
+08:51:18 --> 08:51:29
+Brett Paglieri: that, like, target is Edgewater, and then there's, like, a bit of Lakewood, and yeah, all the four corners, but I don't got too much time, and I've, um, so…
+
+08:51:24 --> 08:51:25
+Zachary Yankiver: Yes.
+
+08:51:27 --> 08:51:29
+Zachary Yankiver: Yeah, yeah, let's jump into it.
+
+08:51:29 --> 08:51:32
+Brett Paglieri: I wanted to quickly share, kind of…
+
+08:51:32 --> 08:51:37
+Brett Paglieri: I was kind of just proud, I guess, of this.
+
+08:51:37 --> 08:51:39
+Brett Paglieri: New use case…
+
+08:51:40 --> 08:51:48
+Brett Paglieri: So I haven't had a chance to check out the use case for the legal pages again, but basically we have a lot of these.
+
+08:51:48 --> 08:51:57
+Brett Paglieri: pages that are, like, really targeted information to attract SEO and improve our Google rankings, among other things.
+
+08:51:55 --> 08:51:56
+Zachary Yankiver: Mm-hmm.
+
+08:51:57 --> 08:52:12
+Brett Paglieri: All the information, this is all written by humans I think. And there's just a lot of copy and pasting involved in making all these components and images and getting it all right. And each one of these chapters is actually a different page content type. So here's an example of that.
+
+08:52:12 --> 08:52:15
+Brett Paglieri: what it looks like in Contentful.
+
+08:52:15 --> 08:52:19
+Brett Paglieri: We have, you know, like typical stuff.
+
+08:52:19 --> 08:52:21
+Brett Paglieri: The type…
+
+08:52:21 --> 08:52:25
+Brett Paglieri: SEO stuff, authors, all this stuff.
+
+08:52:25 --> 08:52:34
+Brett Paglieri: Um, and Asha, our SEO manager, was doing a lot of this by hand. Josh used to do it by hand, and Neal as well.
+
+08:52:34 --> 08:52:39
+Brett Paglieri: Neal with an I, I don't know if you ever met him, but.
+
+08:52:34 --> 08:52:36
+Zachary Yankiver: Mm-hmm.
+
+08:52:39 --> 08:52:42
+Brett Paglieri: Basically, we tried it out with…
+
+08:52:42 --> 08:52:47
+Brett Paglieri: the content of the integrated Drive app, is that what it's called now?
+
+08:52:46 --> 08:52:48
+Zachary Yankiver: Drive integration, yeah.
+
+08:52:48 --> 08:53:04
+Brett Paglieri: Drive Integration app and it works flawlessly. So I threw this slide together. We have this huge walking slide. This is kind of random information, but if you ever have questions about like what we do as customer zero on the web team, all of us have like worked, made this really nice walking slide.
+
+08:53:04 --> 08:53:19
+Brett Paglieri: There's different sections we can pull from it to present. Neal and Tim and Dev will present to customers directly in the sales process or existing or new customers to either sell to them or tell them how we do things after they've purchased.
+
+08:53:20 --> 08:53:23
+Brett Paglieri: This marketplace one is interesting.
+
+08:53:23 --> 08:53:32
+Brett Paglieri: Um, because, you know, we use Binder, Loudy, DeepClone, and I need to add the Drive Integration app as well, but also Marketo and Salesforce.
+
+08:53:32 --> 08:53:35
+Zachary Yankiver: Are you using the…
+
+08:53:32 --> 08:53:34
+Brett Paglieri: um…
+
+08:53:35 --> 08:53:37
+Zachary Yankiver: Um…
+
+08:53:37 --> 08:53:39
+Zachary Yankiver: Phosphor icon.
+
+08:53:40 --> 08:53:46
+Brett Paglieri: We are not. Neal decided not to, and I don't know why, to be honest.
+
+08:53:44 --> 08:53:46
+Zachary Yankiver: Oh, okay.
+
+08:53:46 --> 08:53:50
+Brett Paglieri: So we should, though, because we use phosphor icons all over the site.
+
+08:53:50 --> 08:53:51
+Zachary Yankiver: Yeah, I think so.
+
+08:53:50 --> 08:54:00
+Brett Paglieri: Um, but yeah, basically, this is a shout-out to your team. You can easily build apps, right, in the marketplace.
+
+08:54:00 --> 08:54:05
+Brett Paglieri: But then this slide kind of, hopefully it's big enough.
+
+08:54:05 --> 08:54:11
+Brett Paglieri: it kind of just shows you that, like, we… we are, like, 8 times faster processing those pages I just showed you, and…
+
+08:54:11 --> 08:54:12
+Zachary Yankiver: Amazing.
+
+08:54:11 --> 08:54:14
+Brett Paglieri: Probably each one is, say, about 20 hours.
+
+08:54:14 --> 08:54:20
+Brett Paglieri: Um, so yeah, and like, you can see, oops, Neal made this nice little image, but…
+
+08:54:20 --> 08:54:25
+Brett Paglieri: we take the Google Doc, and we… it turns it into an entry.
+
+08:54:25 --> 08:54:27
+Brett Paglieri: It's pretty straightforward, so.
+
+08:54:26 --> 08:54:28
+Zachary Yankiver: Yeah.
+
+08:54:29 --> 08:54:34
+Zachary Yankiver: Yeah, so I'd be curious, is the original… is, like, the Google Doc for…
+
+08:54:29 --> 08:54:31
+Brett Paglieri: Uh, but yeah.
+
+08:54:34 --> 08:54:38
+Zachary Yankiver: Something like the page you showed me where it has, like, a bunch of reference…
+
+08:54:38 --> 08:54:43
+Zachary Yankiver: parts to build for as the building blocks. Yeah, this.
+
+08:54:43 --> 08:54:44
+Zachary Yankiver: Um…
+
+08:54:44 --> 08:54:47
+Zachary Yankiver: Is it all… is all of this coming from one doc?
+
+08:54:49 --> 08:55:02
+Brett Paglieri: Um, all of one page, so you can see how chapter 1 is on the root slug, chapter 2 is a different one, so each one of these pages is its own Google Drive document.
+
+08:55:01 --> 08:55:03
+Zachary Yankiver: Oh, okay.
+
+08:55:02 --> 08:55:03
+Brett Paglieri: I believe.
+
+08:55:03 --> 08:55:05
+Brett Paglieri: Let me look.
+
+08:55:07 --> 08:55:10
+Brett Paglieri: Let me share this with you, too.
+
+08:55:22 --> 08:55:35
+Brett Paglieri: So we have, like, the typical, like, descript… like, I don't know what they use this information for, but it can even identify, right? Like, pull out the meta description from here, which is interesting. The slug, too, like, it…
+
+08:55:32 --> 08:55:33
+Zachary Yankiver: Mm-hmm.
+
+08:55:35 --> 08:55:39
+Brett Paglieri: It didn't have none of no matching was required.
+
+08:55:39 --> 08:55:41
+Brett Paglieri: Um…
+
+08:55:41 --> 08:55:44
+Brett Paglieri: Yeah, I guess it's all just in one big document.
+
+08:55:42 --> 08:55:48
+Zachary Yankiver: So it was all in one page, so I'm wondering, did it create all the reference?
+
+08:55:48 --> 08:55:51
+Zachary Yankiver: Entries based on, like, going through…
+
+08:55:51 --> 08:55:53
+Brett Paglieri: Yes.
+
+08:55:51 --> 08:55:55
+Zachary Yankiver: Like all of these as well? Awesome.
+
+08:55:54 --> 08:56:03
+Brett Paglieri: Um, it might have been able to identify that we have other pages which are set up the exact same way, so maybe it used…
+
+08:56:03 --> 08:56:06
+Brett Paglieri: I knew what to look for, but maybe not. I don't know.
+
+08:56:06 --> 08:56:10
+Zachary Yankiver: Did you build… did you build it, or was this done while you were out?
+
+08:56:06 --> 08:56:08
+Brett Paglieri: I don't know how it works.
+
+08:56:10 --> 08:56:17
+Brett Paglieri: Um, this page was done, like, two weeks ago, when I reached out the first time that I went on vacation.
+
+08:56:17 --> 08:56:28
+Zachary Yankiver: Yeah, yeah, yeah, no worries. I'm just curious in the flow if you selected all the content types that this entry would relate to.
+
+08:56:27 --> 08:56:36
+Brett Paglieri: Yes, we did. We made… we looked at the pre-existing page and made sure we had all the same content types, and I showed Asha how to do it as well.
+
+08:56:28 --> 08:56:30
+Zachary Yankiver: Okay.
+
+08:56:35 --> 08:56:37
+Zachary Yankiver: Nice.
+
+08:56:37 --> 08:56:48
+Brett Paglieri: Um, the only issue, the first time I did it, it just didn't finish, never… it just didn't do anything, so I had to restart it, and then it took, like, 2 minutes after waiting, like, 30.
+
+08:56:42 --> 08:56:44
+Zachary Yankiver: Crashed.
+
+08:56:46 --> 08:56:51
+Zachary Yankiver: Yeah, sometimes… I think there was, like, there's some sort of, like…
+
+08:56:51 --> 08:56:53
+Zachary Yankiver: Lambda…
+
+08:56:54 --> 08:56:57
+Zachary Yankiver: Job that happens in the background where like.
+
+08:56:58 --> 08:57:07
+Zachary Yankiver: It just takes a little bit longer, and then it times out, but we don't really show it on the front end. I think we've solved for that in the new experience, though.
+
+08:57:07 --> 08:57:12
+Zachary Yankiver: So now, I don't know if you've seen the app lately.
+
+08:57:12 --> 08:57:14
+Brett Paglieri: I haven't.
+
+08:57:13 --> 08:57:15
+Zachary Yankiver: Yeah, so…
+
+08:57:14 --> 08:57:20
+Brett Paglieri: I know you told me I should look at it. With this Salesforce merger, it's been crazy.
+
+08:57:17 --> 08:57:18
+Zachary Yankiver: Yeah.
+
+08:57:18 --> 08:57:25
+Zachary Yankiver: This new nav is the worst. Just go back and then apps. Yep. And then scroll.
+
+08:57:23 --> 08:57:29
+Brett Paglieri: It is. Thank you for saying I hate it, but I'm trying to… I'm forcing myself.
+
+08:57:26 --> 08:57:28
+Zachary Yankiver: You could… you could…
+
+08:57:28 --> 08:57:36
+Zachary Yankiver: So you scroll here on that, and it should be below if you scroll there. There you go.
+
+08:57:33 --> 08:57:34
+Brett Paglieri: Oh.
+
+08:57:35 --> 08:57:38
+Brett Paglieri: Oh, there we go.
+
+08:57:37 --> 08:57:40
+Zachary Yankiver: Yeah, it's terrible. They just, like, hide them.
+
+08:57:41 --> 08:57:43
+Zachary Yankiver: Yes.
+
+08:57:43 --> 08:57:48
+Brett Paglieri: Okay, yeah, I don't have anything to try it on right now, but…
+
+08:57:44 --> 08:57:51
+Zachary Yankiver: So now, once you do an import, there's going to be a list of…
+
+08:57:51 --> 08:57:56
+Zachary Yankiver: Like, all your imports here, who ran it, when it was run…
+
+08:57:55 --> 08:57:57
+Brett Paglieri: Oh, sweet.
+
+08:57:57 --> 08:58:02
+Zachary Yankiver: Uh, and then, like, the… if it's in prog… like, basically, when you run…
+
+08:58:02 --> 08:58:11
+Zachary Yankiver: There will be, like, a little area next to it with, like, those, like, bubbles that do that thing, and if it's in progress.
+
+08:58:11 --> 08:58:17
+Zachary Yankiver: It'll just sit there until it's done, so you can, like, run multiple at once if you wanted to.
+
+08:58:17 --> 08:58:22
+Zachary Yankiver: If you needed to, like… yeah. So that's the new experience.
+
+08:58:18 --> 08:58:19
+Brett Paglieri: That's awesome.
+
+08:58:23 --> 08:58:30
+Zachary Yankiver: I think I have a screenshot of it. I can share it with you too.
+
+08:58:31 --> 08:58:36
+Zachary Yankiver: But yeah, that should alleviate some of the pain.
+
+08:58:36 --> 08:58:41
+Zachary Yankiver: For, like, it just sitting there, and then you can't really do anything with it. So…
+
+08:58:41 --> 08:58:43
+Zachary Yankiver: Here, uh…
+
+08:58:44 --> 08:58:48
+Zachary Yankiver: Let me send it to you on Slack.
+
+08:58:52 --> 08:58:54
+Zachary Yankiver: Yeah, so…
+
+08:58:54 --> 08:59:07
+Zachary Yankiver: It's just loading. This is what it looks like now. So you could see, like, there's the in progress, the ready to review, where it will, like, give you the review button, and then you can pop up, like, that editor.
+
+08:59:07 --> 08:59:08
+Zachary Yankiver: Umm.
+
+08:59:08 --> 08:59:19
+Zachary Yankiver: Screen, and then, like, it'll show you what you completed, too, with, like, the view that's, like, the modal that shows all the entries that were created that are associated to that.
+
+08:59:19 --> 08:59:21
+Zachary Yankiver: Uh, import.
+
+08:59:20 --> 08:59:23
+Brett Paglieri: That's awesome, that's gonna be super useful.
+
+08:59:23 --> 08:59:24
+Zachary Yankiver: Yep.
+
+08:59:24 --> 08:59:32
+Zachary Yankiver: Yeah, and, like, the, like, it was, like, a happy coincidence that, like, in order to stop the crashing, we had to…
+
+08:59:32 --> 08:59:50
+Zachary Yankiver: to create a way to navigate away. And so this kind of like came alongside with the back end pain points and giving like a better front end experience. So it all worked out well. So yeah, please feel free to go through it again when I mean as you're.
+
+08:59:50 --> 08:59:54
+Zachary Yankiver: Day-to-day aligns with it, and then let me know…
+
+08:59:54 --> 09:00:05
+Zachary Yankiver: What you think, if there's anything different or anything else that you have feedback on. But thanks for sharing that. I will share it with the team. Let them know.
+
+09:00:05 --> 09:00:08
+Zachary Yankiver: Can you send that deck to me too?
+
+09:00:08 --> 09:00:09
+Brett Paglieri: Yeah.
+
+09:00:09 --> 09:00:11
+Zachary Yankiver: Cool.
+
+09:00:11 --> 09:00:14
+Brett Paglieri: Just on Sunday, um…
+
+09:00:16 --> 09:00:19
+Brett Paglieri: All I ask is that they, yeah, don't…
+
+09:00:19 --> 09:00:31
+Brett Paglieri: Feel free to take the slide I made, like, all that in the Marketplace stuff, but they try to, like, share it with context so people aren't, like… I guess it's not gonna be an issue with you, but, like, we don't want, like, BDRs, like, send it out to customers, you know.
+
+09:00:30 --> 09:00:37
+Zachary Yankiver: No, I'm mostly just using it as an opportunity to share with the team and show them.
+
+09:00:31 --> 09:00:33
+Brett Paglieri: Thank you.
+
+09:00:34 --> 09:00:36
+Brett Paglieri: Yes.
+
+09:00:36 --> 09:00:38
+Brett Paglieri: Exactly.
+
+09:00:37 --> 09:00:39
+Zachary Yankiver: The feedback. Yep.
+
+09:00:38 --> 09:00:47
+Brett Paglieri: Yeah, no, thank you so much. Like, kudos to you and the team. Thank you for personally saving me many hours of time.
+
+09:00:39 --> 09:00:40
+Zachary Yankiver: Awesome.
+
+09:00:45 --> 09:00:55
+Zachary Yankiver: Uh, of course. I'm happy to hear it. This is the first time I'm hearing it, too, because I've been trying to get feedback from customers, but haven't heard much yet, so…
+
+09:00:55 --> 09:00:57
+Zachary Yankiver: Appreciate it.
+
+09:00:56 --> 09:01:03
+Brett Paglieri: Yeah, and I met Denise last night. We got some pizza and had some drinks. It was a lot of fun.
+
+09:01:03 --> 09:01:06
+Zachary Yankiver: Oh, nice, nice. Are you in Berlin?
+
+09:01:04 --> 09:01:08
+Brett Paglieri: She was in Berlin. Yeah, I'm in Berlin right now, just…
+
+09:01:08 --> 09:01:13
+Brett Paglieri: Because I wanted to be… no business purpose, but she was here for EXO, so…

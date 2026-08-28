@@ -11,6 +11,8 @@ Tracking partner-facing work for Contentful Marketplace integrations — partner
 - [Adobe DAM / Ralph Lauren Connector Request](summaries/meetings/2026-06-24-adobe-dam-ralph-lauren.md) — Contractual Ralph Lauren / Merkle request for an Adobe Asset Manager Marketplace connector, similar to Cloudinary/Bynder, with Product asked to help build or prioritize.
 - [App Category Field for Product Strategy Dashboard — July 6 2026](summaries/meetings/2026-07-06-app-category-field-product-strategy-dashboard.md) — Ben Golden/Craig Dickson thread on retiring the "Contentful App" dashboard metric in favor of durable app categories (3PI, Utility, Agent); Zach to add a categorization field to app listing entries and populate it.
 - [Bynder / Contentful - Use Cases + Integration Roadmap — July 17 2026](summaries/meetings/2026-07-17-bynder-use-cases-integration-roadmap.md) — New Bynder stakeholders (Toni Aquino, Karl Vassallo); FIFA retrospective; Salesforce/Bynder integration history (DAM Connect vs. Data360); Gen AI image-modification and federated search asks; both companies have live unannounced MCP servers; joint MCP/agentic tech call proposed (Nico + MK).
+- [Adobe DAM & Drive Integration Sync (Stephanie Diaz) — August 26 2026](summaries/meetings/2026-08-26-adobe-dam-drive-integration-stephanie-sync.md) — September partner newsletter bundling (Drive Integration, Adobe DAM V2, Figma); Figma phase-2 held back to avoid EXO-timeline collision; Drive Integration adoption data (21 installs, ~10 active) vs. Content Exporter's faster ramp points to a visibility/awareness gap, not a product issue; PM-to-PM working model to insulate engineering from comms friction.
+- [Drive Integration Success Story & New UX Demo (Brett Paglieri) — August 28 2026](summaries/meetings/2026-08-28-drive-integration-brett-paglieri.md) — Customer-zero web team success story (~8x faster SEO/legal page builds, ~20 hours saved/page); "walking deck" internal reference slide shared; known backend timeout/Lambda bug confirmed fixed; live demo of new import-history/review UX.
 
 ## Decisions
 
@@ -20,6 +22,9 @@ Tracking partner-facing work for Contentful Marketplace integrations — partner
 - Prefer a category/type field on each app's Contentful App Entry over a hardcoded app-ID list for classifying apps as 3PI, Utility, or Agent in the Product Strategy Dashboard.
 - Contentful will not share XO (Experience Orchestration) details externally with Bynder until closer to its November launch.
 - Plan a dedicated technical follow-up call with Bynder on MCP/agentic integration, bringing in Nico (Contentful) and MK (Bynder solutions architect).
+- Bundle Drive Integration, Adobe DAM V2, and Figma integration into the September partner newsletter; Marketplace gets a recurring monthly newsletter slot going forward.
+- Do not separately announce Figma integration "phase 2" (bidirectional sync); only announce the existing widget, since phase 2 overlaps with the EXO launch timeline.
+- Explore resurfacing/re-announcing Drive Integration alongside the September release cycle, using the new import-history/review UX and stability fixes as the hook.
 
 ## Requirements
 
@@ -43,6 +48,9 @@ Tracking partner-facing work for Contentful Marketplace integrations — partner
 - Can Craig's Tableau dashboard depend directly on the Contentful space, or does it need an exported list?
 - How will the Salesforce acquisition of Contentful (targeted close first week of September 2026) reshape Bynder's Data360/Headless360 vs. direct-API/agent integration strategy?
 - Should Contentful pursue a fully native "Contentful app" rebuild of the Bynder UCV, similar to Bynder's Adobe GenStudio precedent?
+- Is Drive Integration's low active-install rate (~10 of 21) driven by visibility, real usability gaps, or something the upcoming CSV import feature would fix?
+- Should the Marketing Cloud integration be a customer-installable marketplace app or an invisible, out-of-the-box capability shipped with every new space?
+- Would a designated off-cycle re-release/re-announcement of Drive Integration meaningfully move install/usage numbers (pending Stephanie/Avery conversation)?
 
 ## Partners
 

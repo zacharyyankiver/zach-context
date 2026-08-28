@@ -1,0 +1,938 @@
+11:33:44 --> 11:33:49
+Stephanie Diaz: No worries. One second. I'm just finishing a Slack message.
+
+11:33:48 --> 11:33:49
+Zachary Yankiver: Go for it.
+
+11:33:49 --> 11:33:54
+Stephanie Diaz: Are we still having a September meeting?
+
+11:33:54 --> 11:33:57
+Stephanie Diaz: field enablement.
+
+11:33:57 --> 11:34:00
+Stephanie Diaz: Or… what was that?
+
+11:34:04 --> 11:34:05
+Stephanie Diaz: Huh.
+
+11:34:08 --> 11:34:11
+Stephanie Diaz: All right, I'm officially back.
+
+11:34:12 --> 11:34:15
+Stephanie Diaz: How was your week so far?
+
+11:34:15 --> 11:34:22
+Zachary Yankiver: I mean, it's just Tuesday. Or no, it's Wednesday. That's how my week is. I don't even know what day it is.
+
+11:34:22 --> 11:34:30
+Stephanie Diaz: I was like, you made me question. I was like, for a second, I was like, wait, does it actually say?
+
+11:34:22 --> 11:34:24
+Zachary Yankiver: Uh…
+
+11:34:29 --> 11:34:36
+Zachary Yankiver: Uh, man, yeah, that's how my week is. No, it's been okay, um…
+
+11:34:36 --> 11:34:41
+Zachary Yankiver: Not super busy, uh, but, you know, still a lot going on, and…
+
+11:34:41 --> 11:34:43
+Stephanie Diaz: Yeah.
+
+11:34:41 --> 11:34:43
+Zachary Yankiver: Prepared for…
+
+11:34:44 --> 11:34:47
+Zachary Yankiver: the big change.
+
+11:34:47 --> 11:34:57
+Stephanie Diaz: Well, I'm very excited. I'm like, I need bureaucracy ASAP. I'm like, I can't anymore.
+
+11:34:55 --> 11:34:59
+Zachary Yankiver: And a bureaucracy you understand, which is great.
+
+11:34:58 --> 11:35:06
+Stephanie Diaz: I know I'm like, please. So yeah, so I'm like counting down the days. I cannot come fast enough.
+
+11:35:06 --> 11:35:12
+Zachary Yankiver: Nice, nice. So even if you were regretting your decision to come over to Contentful now, it doesn't matter.
+
+11:35:06 --> 11:35:07
+Stephanie Diaz: Oh.
+
+11:35:12 --> 11:35:20
+Stephanie Diaz: You know, I never really regretted it, but to be honest, I've been, like, perpetually onboarding. Well, did you know… did I tell you that I'm officially, like…
+
+11:35:20 --> 11:35:36
+Stephanie Diaz: I'm still ecosystem in the sense that, like, I'm still covering it because there's no one else to cover it, but I've been told, like, my remit is basically to keep the lights on as it relates to ecosystem, but I'm platform foundations now, so basically all the things underpinning the platform, so nothing that's, like.
+
+11:35:36 --> 11:35:41
+Stephanie Diaz: that the users actually can see and interact with.
+
+11:35:41 --> 11:35:58
+Stephanie Diaz: All the unsexy things, basically. That's my R&R now. But that obviously has overlap with different groups. For example, things with AI, if I'm working on something regarding interoperability, like integrations.
+
+11:35:58 --> 11:36:09
+Stephanie Diaz: or, like, MCP is a go-to one, like, I would still work with, like, Rafa, for example. Um, so I'm kind of, like, stretched all over the place, but my role has, like, changed, and so I'm, like.
+
+11:36:09 --> 11:36:21
+Stephanie Diaz: Marcos trans… like, there's a transition period right now, so I'm basically re-onboarding to this role, but then I'm… we're all onboarding to Salesforce, so I'm like, I've just been perpetually onboarding.
+
+11:36:21 --> 11:36:26
+Stephanie Diaz: Since the beginning. But that's only, but that's been the only, like, con, really.
+
+11:36:25 --> 11:36:27
+Zachary Yankiver: the…
+
+11:36:26 --> 11:36:28
+Stephanie Diaz: Yeah, so.
+
+11:36:27 --> 11:36:28
+Zachary Yankiver: Yeah, that's fair.
+
+11:36:28 --> 11:36:35
+Zachary Yankiver: I think it'll all settle, and then you'll have a good head start since you know the Salesforce way already.
+
+11:36:35 --> 11:36:41
+Stephanie Diaz: Yeah, that's the pro. I've been asked to do something for Dreamforce.
+
+11:36:41 --> 11:36:53
+Stephanie Diaz: Peter was like, oh, like… because I got… we have theater sessions and roundtables, uh, which, like, I've already done before. I did the ones last year for Dreamforce, so I was like, yeah, I can do this in, like, 2 seconds.
+
+11:36:53 --> 11:37:02
+Stephanie Diaz: I know the way. So I'm doing stuff there. But that being said, like, as it relates to ecosystem.
+
+11:36:55 --> 11:36:56
+Zachary Yankiver: Mm-hmm.
+
+11:37:02 --> 11:37:12
+Stephanie Diaz: for the newsletter. So confirmation that yeah, like developer, it was included in the developer newsletter drive integration.
+
+11:37:12 --> 11:37:30
+Stephanie Diaz: um, it was not included in the partner newsletter, but I talked to, um, our partner, our partner marketing team, and it's gonna go out along with, sort of, Drive Integration, Adobe DAM, um, and the Figma one, which I know you're not, like, super connected to, like, we're bundling them all and announcing them on the newsletter.
+
+11:37:30 --> 11:37:41
+Stephanie Diaz: in September. Um… so that'll be all… we'll… we'll be holding real estate moving forward for Marketplace on the Partner Newsletter, so it'll just be, like, a default.
+
+11:37:32 --> 11:37:33
+Zachary Yankiver: Okay.
+
+11:37:41 --> 11:37:46
+Stephanie Diaz: like, plug-in every month. Uh, developer just depends on, like.
+
+11:37:46 --> 11:37:58
+Stephanie Diaz: what's going out. I'd like to include them, just in case, like, this person is, like, again, like, owning and managing the Contentful, like, instance, and maybe, like, a marketer, like, maybe for some organizations, a marketer is not, like.
+
+11:37:59 --> 11:38:14
+Stephanie Diaz: like installing an app. So that's the case for drive integration for adobe DAM. We didn't. They were included. Adobe DAM was included in the release motion, so it went out in the what's new page. It went out in the.
+
+11:38:14 --> 11:38:29
+Stephanie Diaz: like, uh, the social media posts, so it has our, like, standard, uh, BOM for releases, um, but we can take… use the V2 as an opportunity to do it again, essentially, and resurface it. Um…
+
+11:38:28 --> 11:38:29
+Zachary Yankiver: Yeah.
+
+11:38:31 --> 11:38:32
+Stephanie Diaz: And then…
+
+11:38:31 --> 11:38:38
+Zachary Yankiver: Well, that's good. I'm just pulling up my latest Tableau numbers on both those.
+
+11:38:40 --> 11:38:42
+Zachary Yankiver: Sorry, go ahead.
+
+11:38:41 --> 11:38:45
+Stephanie Diaz: Oh, no, I was wondering, too, like…
+
+11:38:45 --> 11:38:58
+Stephanie Diaz: in regards to, like, apps and out-of-the-box integrations, like, through the marketplace, like, are we… have you gotten, like, any prioritization context there? Like, given… I know we, like.
+
+11:38:58 --> 11:39:04
+Stephanie Diaz: we're kind of just all idling until Salesforce comes into the picture, but any insights there would be helpful too.
+
+11:39:03 --> 11:39:10
+Zachary Yankiver: I mean, I would assume like when you say that you're talking about like integrations with existing salesforce.
+
+11:39:10 --> 11:39:25
+Stephanie Diaz: No. So I mean that in regards to the way that we've been operating currently with Marketplace. So Contentful building integrations into other systems, not necessarily just Salesforce, but just in general.
+
+11:39:10 --> 11:39:12
+Zachary Yankiver: products, right?
+
+11:39:25 --> 11:39:32
+Stephanie Diaz: really anything that we're building for the marketplace? Like, have you gotten any, like, prioritization guidance there right now?
+
+11:39:31 --> 11:39:38
+Zachary Yankiver: No, so from an integration standpoint, no. I know Adam has been, like…
+
+11:39:40 --> 11:39:52
+Zachary Yankiver: positioning things as is, like, just, like, on hold until we… until things shake out with Salesforce, but has a few things in mind, but that would be more, like, partner-built, not…
+
+11:39:52 --> 11:39:55
+Zachary Yankiver: Us built, and then we don't really have…
+
+11:39:55 --> 11:40:09
+Zachary Yankiver: The only big one I can think of is Asana that, like, I built as a side project, and now we're just trying to get it to close enough to, like, where it's good enough to put on the marketplace.
+
+11:40:09 --> 11:40:13
+Zachary Yankiver: So that's the only one I think that comes to mind.
+
+11:40:13 --> 11:40:19
+Zachary Yankiver: And then, other than that, like, yeah, it would be focused on, like.
+
+11:40:13 --> 11:40:15
+Stephanie Diaz: Okay.
+
+11:40:19 --> 11:40:28
+Zachary Yankiver: internal contributions, which aren't… are not usually… and not that I've seen any of them being integration apps. Um, and then…
+
+11:40:28 --> 11:40:32
+Zachary Yankiver: like, getting integration set up for, like.
+
+11:40:33 --> 11:40:46
+Zachary Yankiver: connection with, like, Marketing Cloud, for example, I think, like, that's gonna probably be, like, our first one, which is, like, gonna be, like, at least get it to the level of, like, Braze and Klaviyo, where…
+
+11:40:46 --> 11:40:52
+Stephanie Diaz: Would that be an integration that you would have to install through the marketplace?
+
+11:40:52 --> 11:40:58
+Zachary Yankiver: I think to… we're gonna build it as a marketplace app, I think we're just… I don't know…
+
+11:40:53 --> 11:40:55
+Stephanie Diaz: Like a deeper inner grief.
+
+11:40:58 --> 11:41:14
+Zachary Yankiver: I don't know what the direction we're gonna get is, um, like, is it gonna be available versus, like, via marketplace, or is it just, like, every net new space created, it gets it out of the box, like, and it's, like, under the hood, it's an app, but it's not really an app, I don't know.
+
+11:41:14 --> 11:41:28
+Stephanie Diaz: That's good to know because I also wanted to figure out how much because again, I'm involved in marketplace or not marketplace ecosystem overall.
+
+11:41:28 --> 11:41:31
+Stephanie Diaz: Unless it's something that we're building.
+
+11:41:31 --> 11:41:37
+Stephanie Diaz: I'm not super involved in ecosystem at this point. OK, so that's good to know.
+
+11:41:36 --> 11:41:51
+Zachary Yankiver: Yeah, I mean, I would assume until, like, January at least, um, if we build these things, it'll still… we're still, like, functioning as separate entities, so we would just, like, put them up on the marketplace, like, if we built the…
+
+11:41:46 --> 11:41:47
+Stephanie Diaz: Yeah, okay.
+
+11:41:51 --> 11:41:55
+Zachary Yankiver: Marketing Cloud Integration, and we just… we just put it up on the…
+
+11:41:55 --> 11:42:03
+Zachary Yankiver: Um, marketplace, and then, like, there's probably gonna be some sort of direction on, like, do we keep it like that, or do we, like…
+
+11:42:03 --> 11:42:04
+Zachary Yankiver: have it.
+
+11:42:04 --> 11:42:07
+Zachary Yankiver: be, you know, living.
+
+11:42:07 --> 11:42:16
+Zachary Yankiver: as like an app behind the scenes and and just come out of the box with every space you create. I have no idea.
+
+11:42:15 --> 11:42:22
+Stephanie Diaz: Okay. We'll stay connected on that.
+
+11:42:22 --> 11:42:30
+Stephanie Diaz: And then as it relates to app or integrations as well, I am now starting to work. Now that we're…
+
+11:42:30 --> 11:42:37
+Stephanie Diaz: Figma app has been drive or the Figma integration has been actually driving me insane. But now that we're done with this, like.
+
+11:42:37 --> 11:42:52
+Stephanie Diaz: the actual, the Figma app that lives in the Figma store. I'm setting up a biweekly with Dinesh to see how we're tracking toward the more robust integration that is launching with Exo.
+
+11:42:52 --> 11:43:04
+Stephanie Diaz: I'm gonna add you as optional, like, feel free to attend, because it sounds like you're both collabing in some ways on this, but it'll just primarily be Denise, so just as a heads up, you'll see that on your calendar. Um…
+
+11:43:04 --> 11:43:09
+Stephanie Diaz: the… I just spoke to her this morning, and just so that you know, like, I was basically, like.
+
+11:43:09 --> 11:43:24
+Stephanie Diaz: If phase two of this current integration, because there is a phase two plan for that integration, it sounds like it, from my perspective, they're not even going to have an engineering resource. Well, that's what Dinesh said. Dinesh said that they won't have an engineering resource dedicated to this.
+
+11:43:24 --> 11:43:38
+Stephanie Diaz: most likely until October, and from my perspective, and Dinesh agreed. If that is the case, we're probably looking at like a late October, like an October launch, and at that point we might as well just hold off.
+
+11:43:38 --> 11:43:54
+Stephanie Diaz: on announcing whatever this phase 2 is, and just announce the Figma integration. Because it's… I don't know about you, but everyone internally is so confused. Like, the amount of times, like, people ask me if this is, like, the integration, and I have to be like, no.
+
+11:43:54 --> 11:44:02
+Stephanie Diaz: Uh, and I'm like, if people internally are confused, like, we are gonna, like, really screw ourselves if, like, we're doing all this buzz.
+
+11:44:00 --> 11:44:01
+Zachary Yankiver: I mean…
+
+11:44:02 --> 11:44:19
+Zachary Yankiver: It is the integration, though. Like, it is, like, in the current state of Contentful, it's the best integration we have. Like, XO's not launched, right? But, like, once XO is launched, then there's this new version of what this integration looks like, which…
+
+11:44:19 --> 11:44:27
+Zachary Yankiver: enables XO, but no customer would really recognize or understand that until they're, like, working in XO.
+
+11:44:27 --> 11:44:29
+Stephanie Diaz: Yeah, well, so I'm like…
+
+11:44:30 --> 11:44:35
+Stephanie Diaz: To not create confusion.
+
+11:44:35 --> 11:44:43
+Stephanie Diaz: I'm just like, let's just hold off. This literally wasn't even ever supposed to be a thing.
+
+11:44:43 --> 11:44:52
+Stephanie Diaz: I'm, like, actually so done with this integration, actually. Like, I'm like, why can't we wait until, like, literally… and I don't know if I told you, but Scott literally yell.
+
+11:44:46 --> 11:44:48
+Zachary Yankiver: Oh!
+
+11:44:53 --> 11:44:57
+Stephanie Diaz: And it had to get escalated. And Jeff made him apologize to me.
+
+11:44:55 --> 11:44:56
+Zachary Yankiver: Bye.
+
+11:44:57 --> 11:45:00
+Zachary Yankiver: I'm not surprised. He's yelled at me too.
+
+11:45:00 --> 11:45:02
+Stephanie Diaz: I was just like…
+
+11:45:02 --> 11:45:09
+Stephanie Diaz: you're actually a problem. On the meeting, like, I just didn't even, like, react, and Denise was like.
+
+11:45:10 --> 11:45:25
+Stephanie Diaz: Because I thought I was like, I didn't even know what to do in the moment. But apparently Dinesh said that she couldn't tell that I was phased. I'm like, thank God, because I was like, actually, I was actually disturbed to my core. But I had a good enough on a poker face to not show it on the call.
+
+11:45:25 --> 11:45:33
+Stephanie Diaz: But it was crazy. He yelled at me. So I'm, like, actually really done with this integration. Like, I'm just like, dude, like.
+
+11:45:33 --> 11:45:41
+Stephanie Diaz: I don't really see the point of this. Like, everyone that I've talked to, like, at least customer zero, so us, that has used this, is, like, not happy with it.
+
+11:45:41 --> 11:45:43
+Stephanie Diaz: It's not what they want.
+
+11:45:42 --> 11:45:48
+Zachary Yankiver: What's their — what's their qualms with it? They wanted to, like, port the copy.
+
+11:45:45 --> 11:45:52
+Stephanie Diaz: Robust. Yeah, like they wanted a more robust experience and not just this like one way.
+
+11:45:53 --> 11:46:03
+Stephanie Diaz: Like, it just doesn't do… from when I talked to Webb, they were just like, we thought there was gonna be this, like, bi-directional experience, and it's just like…
+
+11:46:03 --> 11:46:11
+Stephanie Diaz: it's very finite. It's just like… which, understood, because if you remember, I don't know if you were involved at, like, the fruition of this, like, project.
+
+11:46:11 --> 11:46:28
+Stephanie Diaz: The SE org requested not even something functional. They requested something visionary. They were like, they could even be something in a demo environment. They just wanted to show, this was back in December, that we had some sort of connection with Figma or we're actually thinking through.
+
+11:46:28 --> 11:46:47
+Stephanie Diaz: through this in the long term, and that just got pushed further and further along to the point where now it's, like, brushing up against this real integration, which is the one that everyone is wanting and yearning for, and is thinking that that's what's launching, and I have to be like, no, no, no, this is the… I had to, like, message it and be like, this is the foundational building block to, like.
+
+11:46:47 --> 11:46:52
+Stephanie Diaz: What we're going to eventually launch.
+
+11:46:50 --> 11:47:02
+Zachary Yankiver: What is the… what is that expectation? I'm just curious from your perspective, without, like, giving anything away, I'm curious, like, what… what's the expectation of, like, the real integration?
+
+11:47:02 --> 11:47:08
+Stephanie Diaz: From my understanding, they wanted to be able to, like, model content in Figma, and also, like, push…
+
+11:47:08 --> 11:47:28
+Stephanie Diaz: I didn't get too much from web marketing, but they wanted that bidirectional component. I don't know what they wanted to push back into contendable. They wanted the 2 systems to. And that was planned for this integration in phase 2. But Dinesh had just told me that they're not. They're holding off on that because it's brushing up against Exo. So it doesn't make sense to resource that.
+
+11:47:28 --> 11:47:37
+Stephanie Diaz: Um, but that's what they were hoping for. Uh, the web marketing team was, like, pretty… I forgot, they had, like, some pretty strong feedback.
+
+11:47:37 --> 11:47:43
+Stephanie Diaz: where they were basically like… I don't remember the exact words they used, but they used really strong words, and I was like…
+
+11:47:43 --> 11:47:51
+Stephanie Diaz: Guys, it's a foundational building block. We actually have this planned. It's OK. And they're like, oh, OK. They're like, it's not what we asked for. And I was like.
+
+11:47:51 --> 11:47:56
+Stephanie Diaz: Well…
+
+11:47:54 --> 11:48:00
+Zachary Yankiver: Why don't you stomp your feet and have a tantrum about it? Jeez.
+
+11:47:57 --> 11:48:01
+Stephanie Diaz: Yeah, but I get it. I get it because.
+
+11:48:02 --> 11:48:18
+Stephanie Diaz: Again, this was they just wanted something to show like when customers on the car like, oh, do you integrate with Figma? We didn't really have an answer for that at all. We didn't have a vision, it sounded like. So it was a big request from the SE org to have something.
+
+11:48:18 --> 11:48:21
+Stephanie Diaz: Even if it wasn't actually real.
+
+11:48:19 --> 11:48:24
+Zachary Yankiver: Does the current widget satisfy that need?
+
+11:48:22 --> 11:48:24
+Stephanie Diaz: Yeah.
+
+11:48:24 --> 11:48:28
+Stephanie Diaz: Yeah, um, yeah, and…
+
+11:48:24 --> 11:48:26
+Zachary Yankiver: I just think so, yeah.
+
+11:48:28 --> 11:48:29
+Stephanie Diaz: So…
+
+11:48:29 --> 11:48:40
+Stephanie Diaz: to me, I'm like, okay, we got this out the door, and this is a check the box, and it's fine. I'm like, the real, like, the real bread and butter right now is that, like, bigger integration, not to this, like.
+
+11:48:40 --> 11:48:46
+Stephanie Diaz: not Phase 2, or whatever. I almost, again, my… I'm predicting, and Dinesh agreed, is that this brushes up against.
+
+11:48:46 --> 11:48:57
+Stephanie Diaz: EXO launch, like Phase 2, um, and so there's really no point of announcing them separately. Might as well just announce the integration. Um, so…
+
+11:48:57 --> 11:48:59
+Zachary Yankiver: So.
+
+11:48:57 --> 11:49:00
+Stephanie Diaz: That's that. Oh, go ahead.
+
+11:48:59 --> 11:49:08
+Zachary Yankiver: Just to give you a little bit of behind the curtains in case Dinesh didn't give you that.
+
+11:49:08 --> 11:49:22
+Zachary Yankiver: we deprioritized the two-way sync, uh, of, like, bringing content from Figma and being able to, like, put that into content in Contentful, like, bring, like, binding it and then moving it.
+
+11:49:22 --> 11:49:28
+Zachary Yankiver: from Figma to Codemo, so basically doing what the Drive integration does, but with Figma instead.
+
+11:49:28 --> 11:49:30
+Zachary Yankiver: I think…
+
+11:49:30 --> 11:49:49
+Zachary Yankiver: our marketing team is, like, an edge case customer when it comes to that. I don't think a lot of customers are actually putting the content that they're trying to approve and get ready in Figma before bringing it into Contentful. It's living in Drive, it's living in spreadsheets, it's living in, like, everything that we're focusing on in our.
+
+11:49:49 --> 11:49:51
+Zachary Yankiver: In our, like…
+
+11:49:51 --> 11:49:55
+Zachary Yankiver: content import, um, and, like, collaboration.
+
+11:49:53 --> 11:49:54
+Stephanie Diaz: I see it.
+
+11:49:55 --> 11:49:58
+Zachary Yankiver: path. So.
+
+11:49:58 --> 11:50:08
+Zachary Yankiver: we've deprioritized that, given that we need to focus on the XO use case. And the XO use case, I think, is, like, the true value.
+
+11:50:08 --> 11:50:17
+Zachary Yankiver: It doesn't… also doesn't meet the… maybe the, like, a piece of the marketing team's needs that they don't know they need yet, or maybe they have…
+
+11:50:17 --> 11:50:21
+Zachary Yankiver: figured that out given that they're already in EXO a little bit.
+
+11:50:21 --> 11:50:31
+Zachary Yankiver: But it's the, like, how do I design a template for XO in Figma, and then not have to recreate that.
+
+11:50:31 --> 11:50:36
+Zachary Yankiver: and piece that together with my components in the EXO world.
+
+11:50:34 --> 11:50:36
+Stephanie Diaz: Hmm.
+
+11:50:36 --> 11:50:44
+Zachary Yankiver: now I've done my design system import, I have my components, I've integrated with Figma, I know what the template looks like.
+
+11:50:44 --> 11:50:52
+Zachary Yankiver: magic exa… magic wand between the two creates the template for you out of the box, right? So, like…
+
+11:50:52 --> 11:51:14
+Zachary Yankiver: That's what the vision of the first phase of this integration looks like from my perspective, unless anything's changed since the last time I spoke to Denise, but I don't think so. And so I think there's like a big value in like matching what lives in Figma from a design perspective to what lives in EXO from a design perspective. And I think that's.
+
+11:50:57 --> 11:50:58
+Stephanie Diaz: Okay.
+
+11:51:14 --> 11:51:19
+Zachary Yankiver: that's the direction we want to go in. Um, and then, like, a future phase.
+
+11:51:19 --> 11:51:29
+Zachary Yankiver: whenever that may be, is like, then, okay, if there's content there, let's bring that in as well. So I don't know if that is new news to you, or if that's what you understood as well.
+
+11:51:29 --> 11:51:39
+Stephanie Diaz: That's — I think I understood that from the go-to-market brief because I had asked them to — it sounded like the original scope.
+
+11:51:39 --> 11:51:55
+Stephanie Diaz: from my understanding, when we all talked, I don't know if you remember that call like back in the spring that it changed, and it wasn't reflected in the go to market brief. So I asked them to update it. And so from what I read, that's what I understood it as. And then I compared it to the I don't know if it was a Brd document, but it was one that you had with Dines.
+
+11:51:55 --> 11:52:01
+Stephanie Diaz: to that one, to see, like, what were the… because I was… had the same confusion. I was like, how is this different from…
+
+11:52:01 --> 11:52:03
+Stephanie Diaz: Because I remember one time Peter was like.
+
+11:52:03 --> 11:52:06
+Stephanie Diaz: Is this the same as XO? I'm like.
+
+11:52:06 --> 11:52:07
+Stephanie Diaz: Is it?
+
+11:52:07 --> 11:52:23
+Stephanie Diaz: Like, I don't think it is. I think they're two distinct things. So that tracks. But okay, I'll I'm gonna again, I'll I'm gonna have, like, a biweekly with her, to keep track of how this is progressing. And I'll invite you, but feel free to join, like, as needed.
+
+11:52:23 --> 11:52:35
+Stephanie Diaz: Um, and then I was like… I pretty much was like, I don't need to meet with Scott. Like, I'll just meet with the PM. Like, I don't know! I'm like… I'm like, I truly don't know.
+
+11:52:33 --> 11:52:40
+Zachary Yankiver: Uh, yeah, I… I've been in your position, I don't know if you know, him and I had a little falling out.
+
+11:52:39 --> 11:52:44
+Stephanie Diaz: Was it before or was it back after that?
+
+11:52:44 --> 11:52:49
+Zachary Yankiver: It was like maybe a few weeks after CKO.
+
+11:52:49 --> 11:52:51
+Zachary Yankiver: Um…
+
+11:52:49 --> 11:52:51
+Stephanie Diaz: Wow.
+
+11:52:51 --> 11:52:52
+Zachary Yankiver: where…
+
+11:52:53 --> 11:52:59
+Zachary Yankiver: He just didn't feel supported and then like reamed me out and told me he doesn't want to work with me anymore.
+
+11:52:59 --> 11:53:01
+Zachary Yankiver: And then I…
+
+11:53:00 --> 11:53:02
+Stephanie Diaz: But that's just like a bizarre way to.
+
+11:53:04 --> 11:53:08
+Zachary Yankiver: Yeah, and then I bit the bullet and apologized and said, like.
+
+11:53:08 --> 11:53:13
+Zachary Yankiver: We need to collaborate and work together for the success of the company.
+
+11:53:13 --> 11:53:24
+Zachary Yankiver: let's make that happen, and I will make sure that you feel heard. Uh, but, like, it was, like, a strongly worded Slack message.
+
+11:53:22 --> 11:53:32
+Stephanie Diaz: That's crazy. Well, I kind of figured because I heard that he had changed teams like six times is what I've heard. So I don't know. I was like.
+
+11:53:32 --> 11:53:36
+Stephanie Diaz: Yeah, I don't know. I had the same perspective. I was just like.
+
+11:53:37 --> 11:53:56
+Stephanie Diaz: we have to work… because it sounds like he… because he was… he's an SME for this integration, and it sounds like he's going to continue serving as an SME for the one associated with EXO. And so I was like, in my head, I'm like, that means we're going to be working together in some capacity, and it just… I'm like, it doesn't… I don't really feel like yelling at each other is, like.
+
+11:53:56 --> 11:54:09
+Stephanie Diaz: the best way to do that. I'm like, if we have to work together, like, we have to figure out a productive way to talk to each other. Like, we could disagree, but there's, like, a way to do that where it doesn't, like, burn the bridge, you know? Um…
+
+11:54:08 --> 11:54:14
+Zachary Yankiver: There's no other person at this company that I've heard any of this type of stuff about.
+
+11:54:14 --> 11:54:16
+Stephanie Diaz: No.
+
+11:54:15 --> 11:54:25
+Zachary Yankiver: It's just interesting to me, but either way, um, between Denise and I, we will make sure you have the information you need, um, and, like.
+
+11:54:25 --> 11:54:40
+Zachary Yankiver: Hopefully, we can let Scott, like, be in the weeds with the building and not so much the rest of it, but he likes to be involved with a lot of other stuff, too, so we'll just see how that shakes out, and happy to be a buffer if I need to.
+
+11:54:32 --> 11:54:34
+Stephanie Diaz: Yeah.
+
+11:54:40 --> 11:54:55
+Stephanie Diaz: Yeah, I did tell Dinesh that, like, I prefer this to follow the same working model. So I just talked to her this morning. I was like, let's move to the usual working model, which is where PM and PM collaborate, and, like, the dev.
+
+11:54:41 --> 11:54:42
+Zachary Yankiver: And…
+
+11:54:55 --> 11:55:11
+Stephanie Diaz: like engineering sort of like build part is like a little like that's removed from that that step of the process. Because I normally don't interact like I don't normally like it would be like me like talking to Mitch or something like that's not typically.
+
+11:55:11 --> 11:55:26
+Zachary Yankiver: Yeah, which, like, but he's not a true engineer, and he's, like, part of, like, his role is part of the storytelling as well, which I, which is why there's some overlap, but, like, I think in this case, specifically, like.
+
+11:55:11 --> 11:55:13
+Stephanie Diaz: That competition doesn't happen.
+
+11:55:15 --> 11:55:16
+Stephanie Diaz: No.
+
+11:55:26 --> 11:55:29
+Zachary Yankiver: We can make and we can make some sort of.
+
+11:55:30 --> 11:55:41
+Zachary Yankiver: exception and, like, call it, like, hey, if you have input, let Dinesh and I know, and then we'll, like, we'll be the ones that are, like, we'll even call it from, like, a…
+
+11:55:41 --> 11:55:51
+Zachary Yankiver: you don't need to handle, like, the documentation of the stuff that Stephanie's gonna leverage, like, we'll put that together, and then, like, you focus on, like, the functionality. Um…
+
+11:55:48 --> 11:55:50
+Stephanie Diaz: Yeah.
+
+11:55:51 --> 11:55:57
+Zachary Yankiver: and then, like, share anything with us. So I think that's the approach we can take.
+
+11:55:51 --> 11:55:53
+Stephanie Diaz: That sounds good.
+
+11:55:57 --> 11:56:00
+Zachary Yankiver: But yeah, it's, like, unfortunate because…
+
+11:56:00 --> 11:56:11
+Zachary Yankiver: this was prioritized, um, but it's only Q4, Q1 priority, so, like, we're not resourcing it quite yet, and Scott's, like, pretty much.
+
+11:56:11 --> 11:56:15
+Zachary Yankiver: fully on this thing. So, like…
+
+11:56:13 --> 11:56:14
+Stephanie Diaz: Yeah.
+
+11:56:15 --> 11:56:25
+Zachary Yankiver: he's not gonna just sit and wait, so he's gonna build some… something. Um… but, like, I can't, like, I'm fighting to at least get, like, an engineer to, like…
+
+11:56:26 --> 11:56:41
+Zachary Yankiver: architect it, and, like, look at, like, what the solution and, like, the RFC will look like, and how it will all work, and dig into, like, Figma's API documentation, and, like, what do we need to do on our side from an infrastructure standpoint to make it work, all that stuff.
+
+11:56:39 --> 11:56:40
+Stephanie Diaz: Okay.
+
+11:56:41 --> 11:56:45
+Zachary Yankiver: But it's gonna probably be, like Denise told you, it'll probably be like…
+
+11:56:46 --> 11:56:50
+Zachary Yankiver: September, October time before we even get there.
+
+11:56:49 --> 11:57:04
+Stephanie Diaz: Okay, okay, that makes sense. I'll again. I'll have that. I'll set up that weekly or bi-weekly for us to pulse check to make sure we have everything ready to go, and then we'll stay. I know I was out. So I missed the AI Pm. Pmm.
+
+11:57:04 --> 11:57:23
+Stephanie Diaz: um, or Applied AI, like, session that we have bi-weekly, but we can also use that time to keep a pulse check on how we're progressing with, like, the apps, so, like, the Adobe DAM V2, um, and if Asana comes through, like, anything that's coming down the pipeline, we'll use that.
+
+11:57:23 --> 11:57:24
+Stephanie Diaz: time.
+
+11:57:23 --> 11:57:25
+Zachary Yankiver: Yeah, I'm just like.
+
+11:57:26 --> 11:57:40
+Zachary Yankiver: I'm… the… that all sounds good, but, like, with the communications we've already sent out, like, do we get any sort of, like, impression numbers, or, like, any analytics behind it? Because, like, what I'm looking at right now…
+
+11:57:40 --> 11:57:46
+Zachary Yankiver: For drive integration, like, what day did the latest…
+
+11:57:46 --> 11:57:47
+Zachary Yankiver: What was it that…
+
+11:57:46 --> 11:57:47
+Stephanie Diaz: So that…
+
+11:57:47 --> 11:57:51
+Stephanie Diaz: Dev newsletter was July 21.
+
+11:57:50 --> 11:57:52
+Zachary Yankiver: Okay, so…
+
+11:57:52 --> 11:57:55
+Zachary Yankiver: After July 21st.
+
+11:57:55 --> 11:57:57
+Zachary Yankiver: We got…
+
+11:57:57 --> 11:58:02
+Zachary Yankiver: First installs on the 23rd, the 24th, the 27th, the 29th.
+
+11:58:02 --> 11:58:04
+Zachary Yankiver: And then, like…
+
+11:58:04 --> 11:58:13
+Zachary Yankiver: we got a big group of, like, first installs of, like, 4 different customers on August 12th. Did something happen on August 12th?
+
+11:58:09 --> 11:58:11
+Stephanie Diaz: Thank you.
+
+11:58:13 --> 11:58:17
+Stephanie Diaz: Let me see. Hold on.
+
+11:58:20 --> 11:58:27
+Stephanie Diaz: I don't think so, because our I was gonna say, maybe our release comes. But that happened on the 18.th.
+
+11:58:27 --> 11:58:35
+Stephanie Diaz: Um, I don't know that anything happened, from my knowledge, like, publicly on Drive Integration. Um…
+
+11:58:33 --> 11:58:36
+Zachary Yankiver: Okay. Yeah, so like…
+
+11:58:35 --> 11:58:36
+Stephanie Diaz: We could…
+
+11:58:36 --> 11:58:45
+Zachary Yankiver: I'm just like, are we doing the right things to make noise? But like the signals were like very clear. People really wanted this.
+
+11:58:36 --> 11:58:38
+Stephanie Diaz: Bye.
+
+11:58:45 --> 11:58:56
+Zachary Yankiver: And, like, it was a very large group of customers that wanted… I know, like, you're doing everything that's, like, within your release cycle power to, like, make noise, but, like.
+
+11:58:56 --> 11:59:13
+Zachary Yankiver: what else do we need to do to, like, let customers know that this exists, besides, like, me going directly to CSMs and, like, calling it out? Like, I've, like, reached out to some of, like, the managers in that, you know, in that part of the org, and I'm like.
+
+11:59:13 --> 11:59:19
+Zachary Yankiver: hey, did you know this exists? And they're like, oh yeah, I think I heard something about it. I'm like, well then, like…
+
+11:59:19 --> 11:59:28
+Zachary Yankiver: Why aren't your customers using it? It seems like they were, like, a big signal for it. So, like, I'm just trying to make sure, like, at the moment.
+
+11:59:29 --> 11:59:30
+Zachary Yankiver: We've got…
+
+11:59:30 --> 11:59:34
+Zachary Yankiver: What is it? 21 installs?
+
+11:59:34 --> 11:59:38
+Zachary Yankiver: But, like, only about…
+
+11:59:39 --> 11:59:41
+Zachary Yankiver: Let's see.
+
+11:59:41 --> 11:59:45
+Zachary Yankiver: Last used within the month of August.
+
+11:59:45 --> 11:59:49
+Zachary Yankiver: I think we've only got out of those 21.
+
+11:59:49 --> 11:59:51
+Zachary Yankiver: We've got…
+
+11:59:52 --> 11:59:57
+Zachary Yankiver: 10. So half of them have been using it this month, so I'm like…
+
+11:59:57 --> 12:00:02
+Zachary Yankiver: I expected bigger numbers than this, and, like, maybe… and, like…
+
+12:00:02 --> 12:00:16
+Zachary Yankiver: I would, uh… I would blame the app, but I would assume then there would be, like, more installs, and then they would just drop on usage, but I'm not… I'm seeing some of that, like, half of them doing that, but not all of them, right?
+
+12:00:15 --> 12:00:26
+Stephanie Diaz: Yeah, I think it could definitely be a visibility issue. I have to think through like ways we can get this like in front of customers. It's hard, because when we're doing.
+
+12:00:26 --> 12:00:41
+Stephanie Diaz: When we're doing release activity, it's not a one-to-one. It's very contingent on someone coming across the blog or coming across the social media. Same with the newsletter. It's contingent on them opening the newsletter.
+
+12:00:36 --> 12:00:37
+Zachary Yankiver: Yeah.
+
+12:00:40 --> 12:00:42
+Zachary Yankiver: Yeah.
+
+12:00:41 --> 12:00:43
+Stephanie Diaz: Um…
+
+12:00:42 --> 12:00:58
+Zachary Yankiver: Yeah, and then, like, how many of our customers are, like, Microsoft, not Google, you know, shops, and then, like, how many of them, even though they're Google shops, they, like, don't want to integrate with Google Drive because they believe there's some risk there. Like, I think there's, like.
+
+12:00:43 --> 12:00:44
+Stephanie Diaz: What would we…
+
+12:00:59 --> 12:01:07
+Zachary Yankiver: a few, like, a good chunk that, like, probably diminishes this number even further, maybe when we do, like, the CSV import.
+
+12:01:07 --> 12:01:18
+Zachary Yankiver: piece, this number will, like, really jump. But if it doesn't, then that's a good signal to know, like, maybe people are just not being made aware.
+
+12:01:18 --> 12:01:29
+Stephanie Diaz: Yeah, I think that that's probably what it is. And I have to think through ways we can get directly to the customer through more direct channels in product.
+
+12:01:29 --> 12:01:41
+Stephanie Diaz: I know we don't do that here. I don't know that we… I mean, we have user flow, but it just doesn't sound like it's, like, super managed. While that could be a way, we could figure out… there's something I have to look into, um…
+
+12:01:40 --> 12:01:41
+Zachary Yankiver: Okay.
+
+12:01:41 --> 12:01:49
+Zachary Yankiver: It would be really cool if we, like, could recognize that somebody's just, like, pasting a bunch of content in entries.
+
+12:01:41 --> 12:01:42
+Stephanie Diaz: The, uh…
+
+12:01:49 --> 12:02:06
+Stephanie Diaz: I was looking at… like, when I first joined, I was looking at the triggers, and they don't seem, like, to be super sophisticated. That's… yeah, so that's the only con. Um, we could do, like, I've done… in past roles, I've done, like, custom triggers, but that involves, like, a lot, kind of, like, engineering.
+
+12:01:49 --> 12:01:50
+Zachary Yankiver: And be like…
+
+12:01:55 --> 12:01:57
+Zachary Yankiver: I don't think so either.
+
+12:02:07 --> 12:02:10
+Stephanie Diaz: Work from what I remember and then like.
+
+12:02:11 --> 12:02:17
+Stephanie Diaz: I have to think through it a bit more. The CSMs, they were on an enablement session. I think we ran.
+
+12:02:17 --> 12:02:34
+Stephanie Diaz: actual field enablement. And then there was a technical enablement. So there was a lot of enablement done. But maybe we could plug this into a future enablement, although I don't think there is one for September because of the acquisition. And the field team is just not really paying attention to anything at the moment.
+
+12:02:34 --> 12:02:39
+Stephanie Diaz: Um, I don't know if you also know that, but there's, like… I heard from GoToMarket.
+
+12:02:39 --> 12:02:41
+Stephanie Diaz: The field team is just kind of like.
+
+12:02:43 --> 12:02:56
+Stephanie Diaz: not really focused on anything but, like, the acquisition going through, and, like, that. So that could also be part of the problem. Uh, because they're trying to get them to focus on, like, takeout campaigns, and they're just, like, not paying attention.
+
+12:02:47 --> 12:02:49
+Zachary Yankiver: Get out of here.
+
+12:02:50 --> 12:02:52
+Zachary Yankiver: Yeah, but like for.
+
+12:02:55 --> 12:03:02
+Zachary Yankiver: For example, we just launched the Content Exporter app in the August release.
+
+12:03:02 --> 12:03:05
+Zachary Yankiver: 20 customers installed.
+
+12:03:06 --> 12:03:09
+Zachary Yankiver: So now I might think… now I'm thinking, like.
+
+12:03:09 --> 12:03:11
+Zachary Yankiver: In the span of…
+
+12:03:13 --> 12:03:15
+Zachary Yankiver: Like.
+
+12:03:15 --> 12:03:20
+Zachary Yankiver: Not even a full month. Content exporter matched the numbers.
+
+12:03:20 --> 12:03:22
+Zachary Yankiver: of Drive Integration that…
+
+12:03:22 --> 12:03:24
+Zachary Yankiver: we released.
+
+12:03:24 --> 12:03:31
+Zachary Yankiver: In June, like end of June, I believe, or it was the June release.
+
+12:03:31 --> 12:03:41
+Zachary Yankiver: So then I'm like, maybe this is a product thing, and, like, we don't have… there wasn't enough signals. If, like, if the content exporter got enough information.
+
+12:03:42 --> 12:03:46
+Zachary Yankiver: out there for people to use it and install it.
+
+12:03:46 --> 12:03:51
+Zachary Yankiver: in half the amount of time, but the same amount of installs. Maybe it is a…
+
+12:03:51 --> 12:03:55
+Zachary Yankiver: We're not really matching the customer needs.
+
+12:03:55 --> 12:04:13
+Stephanie Diaz: We could try. Let me talk to Avery about this. We could try re-releasing on a designated release date. I don't know. I don't have data on hand. I would have to do some sort of analysis to see the differences. We don't normally announce off cycle.
+
+12:04:13 --> 12:04:19
+Stephanie Diaz: I think this is one of the few cases where we announced because of the fact we had issues with the, um…
+
+12:04:19 --> 12:04:29
+Stephanie Diaz: we had issues with the app, um, where we announced outside of the cycle. Um, like, we went live with the actual app, but we didn't announce it till, like, a month later. Um…
+
+12:04:30 --> 12:04:44
+Stephanie Diaz: And it wasn't… not even a month… I think we did it outside of even the… I think we did it off-cycle, so it was, like, usual release days, like, June 15th, and we did it, like, 2 weeks before or something. I don't know if that had something to do with it. I don't know if, like, people know that, like…
+
+12:04:44 --> 12:04:57
+Stephanie Diaz: Do you know what I'm… I'm warning that. Yeah, yeah, I don't know. It could be worth exploring plugging it into the September release date, but let me have that conversation with Avery.
+
+12:04:45 --> 12:04:48
+Zachary Yankiver: come out at a certain day.
+
+12:04:48 --> 12:04:49
+Zachary Yankiver: Yeah, I know.
+
+12:04:55 --> 12:05:03
+Zachary Yankiver: Yeah, we also released new features recently that maybe we can just, like, use that as an opportunity.
+
+12:05:00 --> 12:05:04
+Stephanie Diaz: Like, tie it. Yeah, yeah.
+
+12:05:03 --> 12:05:12
+Zachary Yankiver: Because, like, now… I don't know if you've seen it recently or anything, but just to give you a heads up.
+
+12:05:12 --> 12:05:34
+Zachary Yankiver: Now, when you go and import a document, before, you just had to go through the whole import flow and then sit and wait, and then it showed up. Now, you go through the import flow, you select the content types, you select if you want to include images or tabs, and then once you've done all that.
+
+12:05:24 --> 12:05:25
+Stephanie Diaz: Yeah. Okay.
+
+12:05:34 --> 12:05:40
+Zachary Yankiver: It just sits in, like, a listed history. And then…
+
+12:05:40 --> 12:05:52
+Zachary Yankiver: it's like, we'll show in progress, and then once it's ready, you can, like, click into it. So, like, it's a little bit of a nicer user experience, instead of having to, like, have the page just sit there. And then behind the scenes.
+
+12:05:52 --> 12:05:57
+Zachary Yankiver: This was all part of, like, just making the app more robust and, like, less…
+
+12:05:57 --> 12:06:06
+Zachary Yankiver: Um, we did a lot of other work, too, to, like, just make it more stable and not crash as often. So, like.
+
+12:06:04 --> 12:06:06
+Stephanie Diaz: Yeah. Okay.
+
+12:06:06 --> 12:06:19
+Zachary Yankiver: like, maybe some of our customers that, like, tried it in the beginning, and it didn't do what we wanted, they gave up on it, and now, like, I think if they tried it again, they'd have a different experience, so maybe it's worth…
+
+12:06:19 --> 12:06:21
+Stephanie Diaz: Yeah…
+
+12:06:19 --> 12:06:22
+Zachary Yankiver: Making some more buzz about it.
+
+12:06:21 --> 12:06:39
+Stephanie Diaz: So let me meet with Avery, kind of chat through this, and get back to you most likely next week. But I have to hop for another call. I'm meeting with Amin now. Um, so… oh, wait, am I… can you still hear me? I don't think I'm… I think I'm lagging. Okay, um, so let me actually follow up.
+
+12:06:34 --> 12:06:36
+Zachary Yankiver: Yep.
+
+12:06:39 --> 12:06:51
+Stephanie Diaz: Uh, I know we have our call next week, too, so I'll follow up with you next week on some ideas. I'm gonna think through this one a little bit more, um, but it's very likely that we'll plug into the next release cycle and just resurface this as, like, a…
+
+12:06:46 --> 12:06:47
+Zachary Yankiver: Okay.
+
+12:06:51 --> 12:06:55
+Stephanie Diaz: in case you missed it like sort of part of this release.
+
+12:06:54 --> 12:06:55
+Zachary Yankiver: Okay.
+
+12:06:55 --> 12:06:57
+Zachary Yankiver: Yeah.
+
+12:06:55 --> 12:06:57
+Stephanie Diaz: All right.
+
+12:06:57 --> 12:07:04
+Zachary Yankiver: Sounds good, thank you, appreciate it, and then I'll keep you posted on the Adobe stuff. If we don't end up, like, prioritizing…
+
+12:06:58 --> 12:07:01
+Stephanie Diaz: I don't feel worse.
+
+12:07:04 --> 12:07:12
+Zachary Yankiver: The next version of it, maybe we got to talk about some communication anyways, so I'll keep you posted.
+
+12:07:11 --> 12:07:12
+Stephanie Diaz: Yeah. Okay.
+
+12:07:13 --> 12:07:15
+Zachary Yankiver: All right, bye.
