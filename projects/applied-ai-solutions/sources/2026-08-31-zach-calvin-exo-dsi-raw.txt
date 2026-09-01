@@ -1,0 +1,2198 @@
+16:04:28 --> 16:04:30
+Calvin Kodian: Hey, Zach.
+
+16:04:30 --> 16:04:32
+Zachary Yankiver: Hey, Calvin, how's it going?
+
+16:04:32 --> 16:04:34
+Calvin Kodian: Good, good, how are you doing?
+
+16:04:34 --> 16:04:36
+Zachary Yankiver: Good!
+
+16:04:34 --> 16:04:38
+Calvin Kodian: Good afternoon. Good evening for you, I think.
+
+16:04:38 --> 16:04:42
+Zachary Yankiver: 4:00 PM for me. Good morning to you.
+
+16:04:41 --> 16:04:44
+Calvin Kodian: Yeah, good morning, good morning.
+
+16:04:42 --> 16:04:47
+Zachary Yankiver: How is it in the future? You're one day ahead of me.
+
+16:04:47 --> 16:04:51
+Calvin Kodian: Future looks awesome. Yeah.
+
+16:04:50 --> 16:05:00
+Zachary Yankiver: Uh, well, I appreciate you, uh, making the time to chat. I… I don't mean to be, like…
+
+16:04:52 --> 16:04:54
+Calvin Kodian: Definitely.
+
+16:05:00 --> 16:05:15
+Zachary Yankiver: come off as, like, trying to protect anything that we've built so far. This is more just a learning opportunity, and trying to understand how you use the design system import, and uh… just based on the recording I watched, you know.
+
+16:05:00 --> 16:05:01
+Calvin Kodian: Yes.
+
+16:05:08 --> 16:05:10
+Calvin Kodian: Yeah. Yeah.
+
+16:05:15 --> 16:05:32
+Zachary Yankiver: It looked like you were recommending the upgrade tool as a enhancement, uh, to the, to the, um, design system import, uh, CLI tool, but, um, maybe it wasn't clear in our documentation or communication that, like, it solves two separate.
+
+16:05:32 --> 16:05:36
+Zachary Yankiver: Use cases, but in the end.
+
+16:05:34 --> 16:05:36
+Calvin Kodian: We don't.
+
+16:05:36 --> 16:05:47
+Zachary Yankiver: could potentially look like it does the same thing, and we're aware of that confusion. So, just wanted to get a little bit of your background… the background on what you were doing, what you ran into, and…
+
+16:05:44 --> 16:05:46
+Calvin Kodian: Yeah, yeah.
+
+16:05:47 --> 16:05:51
+Zachary Yankiver: So why recommend the upgrade was was more useful?
+
+16:05:47 --> 16:05:49
+Calvin Kodian: Yeah, you…
+
+16:05:51 --> 16:06:04
+Calvin Kodian: I mean, look, I think I didn't know they kind of do the same thing, right? I've only used it a couple of times. I used the design system import once.
+
+16:06:04 --> 16:06:10
+Calvin Kodian: I think when we started off at the beginning of the design partner program.
+
+16:06:09 --> 16:06:11
+Zachary Yankiver: Mm-hmm.
+
+16:06:10 --> 16:06:25
+Calvin Kodian: And the DSI did not work for me. Like, you know, I was using the colorful demo, right? And it ended up importing like something like 140 something components or something like that. And then half of.
+
+16:06:14 --> 16:06:15
+Zachary Yankiver: Okay.
+
+16:06:25 --> 16:06:41
+Calvin Kodian: So it showed like 250 and then it imported 140 and the remaining kind of failed, right? I did try it a couple of times. I was actually, I think, working with another developer who was building this DSI.
+
+16:06:37 --> 16:06:38
+Zachary Yankiver: Okay.
+
+16:06:41 --> 16:06:46
+Calvin Kodian: And then she fixed a few, and then it did import a few more, right?
+
+16:06:46 --> 16:06:57
+Calvin Kodian: Uh, and then I went on leave, right? And I came back, and there's this, uh, new upgrade tool. The new upgrade tool has this ETL, right?
+
+16:06:49 --> 16:06:51
+Zachary Yankiver: Okay.
+
+16:06:57 --> 16:07:07
+Calvin Kodian: Um, it recompiles a bunch of skills, and it's got a mini ETL, which kind of goes through the code and then imports the components.
+
+16:07:07 --> 16:07:10
+Calvin Kodian: So that one actually worked well for me.
+
+16:07:10 --> 16:07:19
+Calvin Kodian: I mean, I guess being in this region, 'cause I'm not part of any of the enablement sessions that you guys are having between EMEA and America, so I…
+
+16:07:16 --> 16:07:18
+Zachary Yankiver: Hmm.
+
+16:07:19 --> 16:07:34
+Calvin Kodian: I probably severely lack all of this information maybe, right? And I think all of that Slack channels are a little bit overwhelming. I think there's like 10 plus Slack channels. I don't know where to find the information.
+
+16:07:31 --> 16:07:34
+Zachary Yankiver: Yeah, I…
+
+16:07:34 --> 16:07:35
+Calvin Kodian: Right.
+
+16:07:34 --> 16:07:42
+Zachary Yankiver: Yeah, yeah, no, that's totally fair, and I can see where… I mean, I'm supposed to be, you know.
+
+16:07:35 --> 16:07:37
+Calvin Kodian: I don't know.
+
+16:07:40 --> 16:07:41
+Calvin Kodian: Yeah.
+
+16:07:42 --> 16:07:58
+Zachary Yankiver: heavily involved in building to support Exo, and I still get very, very lost in all the Slack channels and all the communications, and we're still learning, and um… that's, that's why, you know, it's, it's been great to see the feedback from MYOB and make sure that we can.
+
+16:07:50 --> 16:07:52
+Calvin Kodian: Yeah, yeah.
+
+16:07:58 --> 16:08:13
+Zachary Yankiver: you know, account for it and update. Like, also, this is the whole point of the Design Partner Program, right, is to learn and get feedback and improve the tooling. So, uh, just a point of clarification on, like.
+
+16:08:05 --> 16:08:06
+Calvin Kodian: Yep.
+
+16:08:10 --> 16:08:11
+Calvin Kodian: Yeah.
+
+16:08:13 --> 16:08:18
+Zachary Yankiver: the use cases for the separate tools. Right? So the the upgrade.
+
+16:08:18 --> 16:08:24
+Zachary Yankiver: The upgrade tool seems, from my perspective, is, like, the best use case.
+
+16:08:25 --> 16:08:26
+Zachary Yankiver: is…
+
+16:08:26 --> 16:08:29
+Zachary Yankiver: For, um…
+
+16:08:30 --> 16:08:34
+Zachary Yankiver: For… for customers who…
+
+16:08:34 --> 16:08:41
+Zachary Yankiver: Um, let me… let me… let me see if I remember it correctly, but basically, if they are…
+
+16:08:39 --> 16:08:40
+Calvin Kodian: But…
+
+16:08:41 --> 16:08:58
+Zachary Yankiver: don't have their components structured in in their design system. And they only have, you know, a monolith application code. And this is talking about like, right now, we're gonna work towards make improving it. So there's that. But there's also the.
+
+16:08:58 --> 16:09:00
+Zachary Yankiver: Um, uh…
+
+16:09:00 --> 16:09:08
+Zachary Yankiver: you know, being able to… like, Upgrade's main focus is being able to take your existing content model, and then…
+
+16:09:08 --> 16:09:17
+Zachary Yankiver: make it fit within the new world of Exo and with the new Exo entities, right? And that can come with.
+
+16:09:17 --> 16:09:32
+Zachary Yankiver: building out some components for you as well. But the goal is, if there is a part of the upgrade flow that you go through, where you can bring in your components from your repo.
+
+16:09:32 --> 16:09:47
+Zachary Yankiver: Um, that in the back end will probably use the design system import, um, going forward. Um, so I think it's more of, like, when things are a bit more ambiguous, um, as well as really focusing in on, like, restructuring your content model.
+
+16:09:47 --> 16:10:03
+Zachary Yankiver: Um, so we're trying to improve the design system import now to fit more of that, like, monolith, monorepo, um, use case. Actually, it should be able to work quite successfully with a monorepo, um, the difference being, like.
+
+16:09:56 --> 16:09:57
+Calvin Kodian: Bye.
+
+16:10:01 --> 16:10:02
+Calvin Kodian: Mm-hmm.
+
+16:10:03 --> 16:10:19
+Zachary Yankiver: In a monorepo, in the repo itself, there could be a design system folder, and then there could be the front-end application code, and it could read through both, given the local path to that file.
+
+16:10:17 --> 16:10:18
+Calvin Kodian: Here.
+
+16:10:19 --> 16:10:37
+Zachary Yankiver: but the way we built it, just because we didn't have, like, really great access to customers' GitHub repos, like, nobody wants to share their front-end code, obviously, and that's not gonna happen. Um, so the only thing we really had access to were, like, public.
+
+16:10:31 --> 16:10:32
+Calvin Kodian: Okay.
+
+16:10:33 --> 16:10:35
+Calvin Kodian: Here.
+
+16:10:37 --> 16:10:54
+Zachary Yankiver: design systems, which are structured more of, like, here's a repo with the design system in it. So that was, you know, our first approach at it. Now, before M2, our goal is… and I think the feedback that came from MYOB really helped drive this, and.
+
+16:10:41 --> 16:10:42
+Calvin Kodian: But…
+
+16:10:44 --> 16:10:46
+Calvin Kodian: Yeah, yeah.
+
+16:10:54 --> 16:11:11
+Zachary Yankiver: And push the discussion further is to like have the CLI tool work for a monolith or monorepo in a successful way as well. So I guess, you know, I think it's helpful to understand, you know.
+
+16:11:12 --> 16:11:25
+Zachary Yankiver: you tried to use the CLI tool, it pulled in a bunch of components, and then some of them didn't work, some of them worked. Um, we have made some updates to it that I should… I think should be live now, which is, like.
+
+16:11:20 --> 16:11:21
+Calvin Kodian: Here.
+
+16:11:26 --> 16:11:43
+Zachary Yankiver: was a big thing that the upgrade team also shared with us that they couldn't leverage our CLI for, which was, um, being able to, like, go through the CLI and only select the specific components you want to bring in. And also, we've made some enhancements, um.
+
+16:11:41 --> 16:11:42
+Calvin Kodian: Right.
+
+16:11:43 --> 16:11:58
+Zachary Yankiver: to be able to, like, see the component structure of, like, nested components as well, and how they're associated. So if there's, like, a parent component, and then components that relate to it, we can see which ones, and then pick which ones you want to bring in to Exo as well.
+
+16:11:51 --> 16:11:53
+Calvin Kodian: You do it.
+
+16:11:55 --> 16:11:57
+Calvin Kodian: Yeah.
+
+16:11:57 --> 16:11:59
+Calvin Kodian: Hello.
+
+16:11:59 --> 16:12:14
+Calvin Kodian: Right, right, right, right. Okay, so let me summarize what you said. So the design system input is more for like, if you got like a monorepo, like a monolithic platform, you plug into this monolithic platform, like the front end.
+
+16:12:14 --> 16:12:24
+Calvin Kodian: And then you're able to kind of import that into Excel components, Excel templates. I think it would still… does not create a template, I believe. So you have to…
+
+16:12:22 --> 16:12:36
+Zachary Yankiver: Not yet, no. And I don't think the design system import product specifically will ever create a template. It's not going to get there. We do have some work prioritized for…
+
+16:12:25 --> 16:12:26
+Calvin Kodian: Okay.
+
+16:12:30 --> 16:12:31
+Calvin Kodian: Right, okay.
+
+16:12:32 --> 16:12:33
+Calvin Kodian: Yep.
+
+16:12:36 --> 16:12:41
+Zachary Yankiver: Q4, Q1 to do a Figma integration, that will help with that.
+
+16:12:39 --> 16:12:46
+Calvin Kodian: Right, right, right, right. Okay, got it, okay. And the upgrade is that for starting out?
+
+16:12:46 --> 16:12:50
+Calvin Kodian: Fresh, or the upgrade engine?
+
+16:12:48 --> 16:13:03
+Zachary Yankiver: Yeah, so it's very much starting out fresh, and a lot of the time, it's like, if they do not have a design system in place, or… and they're looking to…
+
+16:12:59 --> 16:13:01
+Calvin Kodian: Yep.
+
+16:13:03 --> 16:13:07
+Zachary Yankiver: Mark S. map their existing content model to the new.
+
+16:13:07 --> 16:13:22
+Zachary Yankiver: Exo entities right? And how do you restructure? What you know? How do you restructure your content model to make your content types and fields shift into what will be like.
+
+16:13:09 --> 16:13:11
+Calvin Kodian: Right.
+
+16:13:22 --> 16:13:23
+Zachary Yankiver: Umm.
+
+16:13:23 --> 16:13:30
+Zachary Yankiver: uh, fragments and, and, and those other new, new pieces of Exo.
+
+16:13:28 --> 16:13:34
+Calvin Kodian: Yeah. The component coded like in the fragments and templates and whatnot, is it? Yeah.
+
+16:13:33 --> 16:13:35
+Zachary Yankiver: Exactly. Yeah.
+
+16:13:34 --> 16:13:38
+Calvin Kodian: Yeah, yeah, cool, cool, cool. Got it, got it.
+
+16:13:38 --> 16:13:47
+Calvin Kodian: Just wondering, I mean, I know there's, like, a ton of documentation in Wiki and whatnot. Right? Do you know if.
+
+16:13:45 --> 16:13:46
+Zachary Yankiver: Mm-hmm.
+
+16:13:48 --> 16:13:57
+Calvin Kodian: Uh, if I can find this in the wiki, maybe this is not shared with the customers just yet, isn't it? Because things are being built and whatnot.
+
+16:13:57 --> 16:14:02
+Zachary Yankiver: Yeah, I'm not sure. Honestly, I'm not even sure what got shared.
+
+16:14:02 --> 16:14:05
+Zachary Yankiver: The customers, to be honest.
+
+16:14:03 --> 16:14:05
+Calvin Kodian: Yeah.
+
+16:14:05 --> 16:14:06
+Zachary Yankiver: Um…
+
+16:14:05 --> 16:14:14
+Calvin Kodian: I think some of these documentations are like, I think, hidden. You can't navigate to it unless you know the URL, I think. Yeah.
+
+16:14:11 --> 16:14:21
+Zachary Yankiver: Yeah, yeah, so, yeah, yeah, I know ours are, unless you have the actual URL, and then you can access it, the design system input.
+
+16:14:18 --> 16:14:20
+Calvin Kodian: Yep.
+
+16:14:20 --> 16:14:26
+Calvin Kodian: Is there a way I can, like, find those? Is there, like, a table or something like that? Like.
+
+16:14:27 --> 16:14:29
+Zachary Yankiver: I mean…
+
+16:14:29 --> 16:14:35
+Zachary Yankiver: Yeah, that's a good question. I'm not sure. I could take that back and see, um, if there was any, like.
+
+16:14:33 --> 16:14:34
+Calvin Kodian: Yeah.
+
+16:14:36 --> 16:14:43
+Zachary Yankiver: One stop shop for all the Exo documentation to be able to list it all and access it.
+
+16:14:40 --> 16:14:42
+Calvin Kodian: Yeah.
+
+16:14:42 --> 16:14:54
+Calvin Kodian: Because when I search in the wiki, there's, like, a lot of documentation about Exo, and I think some of them are tagged as obsolete already. So I'm not sure where to get this info, to be honest. I'm kind of…
+
+16:14:52 --> 16:15:00
+Zachary Yankiver: Can you send me what you have so I can compare and make sure I'm not sending you the same thing back if somebody does share that with me?
+
+16:15:00 --> 16:15:06
+Calvin Kodian: Yeah, I'm simply searching in the wiki, like the Atlassian Confluent. Yeah.
+
+16:15:03 --> 16:15:08
+Zachary Yankiver: Oh, just in Atlassian Confluence. Okay, yeah, that's…
+
+16:15:06 --> 16:15:08
+Calvin Kodian: Yeah.
+
+16:15:08 --> 16:15:11
+Zachary Yankiver: Okay, um…
+
+16:15:09 --> 16:15:11
+Calvin Kodian: So I'm not…
+
+16:15:12 --> 16:15:19
+Calvin Kodian: Because I'm not sure if I should trust Glean yet, because, you know, like if…
+
+16:15:18 --> 16:15:33
+Zachary Yankiver: Yeah, it also pulls from like some outdated documents. I, I wonder if there is a list of like specifically a, a specific documentation for the design partner program that we're trying to direct them to. I'm not sure.
+
+16:15:33 --> 16:15:40
+Zachary Yankiver: I'll find out from the team and see if that type of thing exists, and I'm happy to share it with you.
+
+16:15:39 --> 16:15:51
+Calvin Kodian: Okay, cool, cool. That'll be awesome. Can I show you something? I don't know, because I'm trying to still play around with Exo. Maybe you're able to answer some of my questions, right?
+
+16:15:42 --> 16:15:43
+Zachary Yankiver: Yep.
+
+16:15:47 --> 16:15:49
+Zachary Yankiver: Yes?
+
+16:15:50 --> 16:15:57
+Zachary Yankiver: Sure, I'll do my best. I'm still playing around with it too. But yeah, happy to dive in.
+
+16:15:51 --> 16:15:52
+Calvin Kodian: And.
+
+16:15:54 --> 16:15:55
+Calvin Kodian: Okay.
+
+16:15:55 --> 16:15:58
+Calvin Kodian: That's okay. So I'll share my screen.
+
+16:15:58 --> 16:16:04
+Calvin Kodian: be awesome, whatever answer I can get. So I'm sure you are.
+
+16:16:04 --> 16:16:10
+Calvin Kodian: And, you know, compared to me, I think, you know, definitely better than me.
+
+16:16:09 --> 16:16:13
+Zachary Yankiver: I hope so.
+
+16:16:10 --> 16:16:18
+Calvin Kodian: Let me try to explain the scenario I'm trying to do, right?
+
+16:16:18 --> 16:16:28
+Calvin Kodian: I again used the colorful demo 2.0 and imported these components in and I've been trying to play around.
+
+16:16:28 --> 16:16:41
+Calvin Kodian: Now, I've kind of created a template, like, you know, this blog post template, you know, the demo template and whatnot, right? Now, this demo template.
+
+16:16:41 --> 16:16:55
+Calvin Kodian: I just want to add, like, a banner and then a blog post, basically. I mean, ignore these things, okay? I mean, I'm just playing around, right? What I'm trying to do is I'm just gonna add a banner and then a blog article, right?
+
+16:16:55 --> 16:16:56
+Zachary Yankiver: Mm-hmm.
+
+16:16:55 --> 16:17:02
+Calvin Kodian: Now, so that's my requirement. If I go into content.
+
+16:17:04 --> 16:17:06
+Calvin Kodian: Enter blog post.
+
+16:17:06 --> 16:17:08
+Calvin Kodian: this blog post.
+
+16:17:09 --> 16:17:13
+Calvin Kodian: Uh, it's sort of like an assembly, right?
+
+16:17:13 --> 16:17:19
+Calvin Kodian: But it's got the entire body, and it has links to the author.
+
+16:17:16 --> 16:17:17
+Zachary Yankiver: Mm-hmm.
+
+16:17:19 --> 16:17:22
+Calvin Kodian: the CTA and whatever, right?
+
+16:17:22 --> 16:17:23
+Zachary Yankiver: Mm-hmm.
+
+16:17:23 --> 16:17:25
+Calvin Kodian: Now.
+
+16:17:25 --> 16:17:31
+Calvin Kodian: If I go into, let's say, the template.
+
+16:17:32 --> 16:17:37
+Calvin Kodian: Oh, let me go in here first. Go into the components.
+
+16:17:37 --> 16:17:40
+Calvin Kodian: I go into blog article.
+
+16:17:37 --> 16:17:38
+Zachary Yankiver: That's the planner, yeah.
+
+16:17:39 --> 16:17:42
+Zachary Yankiver: Close vertical. Uh-huh.
+
+16:17:42 --> 16:17:51
+Calvin Kodian: Yeah, can I create a component where I can kind of reference the author directly here, or do I have to have…
+
+16:17:51 --> 16:17:55
+Calvin Kodian: like scalar properties, like an author name.
+
+16:17:54 --> 16:17:58
+Zachary Yankiver: No, so you have the slot for author below.
+
+16:17:58 --> 16:18:08
+Calvin Kodian: Yeah, so I got the slot for author below. Yeah, that's right. It was created by the import system, right? Now what I'm…
+
+16:18:06 --> 16:18:09
+Zachary Yankiver: Yeah, so if you click on the author slot.
+
+16:18:09 --> 16:18:10
+Calvin Kodian: Yep.
+
+16:18:09 --> 16:18:12
+Zachary Yankiver: Or sorry. Close.
+
+16:18:12 --> 16:18:15
+Calvin Kodian: So, I'll close it. Yeah.
+
+16:18:13 --> 16:18:14
+Zachary Yankiver: Yes.
+
+16:18:14 --> 16:18:17
+Zachary Yankiver: Close it. Go to your bindings.
+
+16:18:17 --> 16:18:18
+Calvin Kodian: Yeah.
+
+16:18:19 --> 16:18:22
+Zachary Yankiver: So you have blog posts.
+
+16:18:19 --> 16:18:22
+Calvin Kodian: So, I got the…
+
+16:18:22 --> 16:18:25
+Calvin Kodian: Yeah, I can bind the title and the body.
+
+16:18:22 --> 16:18:24
+Zachary Yankiver: Title and body…
+
+16:18:25 --> 16:18:43
+Calvin Kodian: Right? The title and the body. So this body was imported as a required field, but the body is not a required field in the blog for some reason. So I had to make this, delete this, I'm gonna make it unrequired.
+
+16:18:43 --> 16:18:47
+Calvin Kodian: And then also change it to, like, a rich text.
+
+16:18:47 --> 16:18:52
+Calvin Kodian: Because I think it imported as a string instead of like a rich text.
+
+16:18:50 --> 16:18:52
+Zachary Yankiver: Good.
+
+16:18:52 --> 16:18:54
+Zachary Yankiver: Yeah, but…
+
+16:18:52 --> 16:18:57
+Calvin Kodian: Maybe because I think in the component it might be just a string or something, right?
+
+16:18:57 --> 16:18:59
+Calvin Kodian: Like in the code base.
+
+16:18:59 --> 16:19:00
+Zachary Yankiver: Yep.
+
+16:19:00 --> 16:19:01
+Calvin Kodian: Yeah.
+
+16:19:00 --> 16:19:05
+Zachary Yankiver: So are you trying for the author to be able to…
+
+16:19:05 --> 16:19:10
+Zachary Yankiver: populate it with the content from the person, so it's…
+
+16:19:08 --> 16:19:10
+Calvin Kodian: The blog.
+
+16:19:10 --> 16:19:12
+Calvin Kodian: Yeah, okay.
+
+16:19:11 --> 16:19:14
+Zachary Yankiver: So you have this person card.
+
+16:19:12 --> 16:19:14
+Calvin Kodian: Like, I was kind of thinking…
+
+16:19:14 --> 16:19:27
+Calvin Kodian: can I, like, you know, tie… like, I got this author, is there a way I can use a blog to bind the data in the author?
+
+16:19:21 --> 16:19:23
+Zachary Yankiver: Assume.
+
+16:19:27 --> 16:19:34
+Zachary Yankiver: So it should work. So when you go back to — where were you just before?
+
+16:19:27 --> 16:19:29
+Calvin Kodian: All right.
+
+16:19:35 --> 16:19:38
+Zachary Yankiver: Did you select the author again?
+
+16:19:38 --> 16:19:40
+Calvin Kodian: Yeah, author.
+
+16:19:40 --> 16:19:45
+Zachary Yankiver: And so there's a person card here, accepts only specific components.
+
+16:19:45 --> 16:19:46
+Calvin Kodian: Yes.
+
+16:19:45 --> 16:19:51
+Zachary Yankiver: Search for each component, and so it's the person card. So if you go back to the components.
+
+16:19:50 --> 16:19:52
+Calvin Kodian: Yep.
+
+16:19:52 --> 16:19:54
+Zachary Yankiver: If you go back…
+
+16:19:52 --> 16:19:55
+Calvin Kodian: So I'll go back in here.
+
+16:19:55 --> 16:19:59
+Calvin Kodian: and then design system. Cool. And then.
+
+16:19:55 --> 16:20:00
+Zachary Yankiver: Go back to your, and then go to your person card.
+
+16:20:01 --> 16:20:09
+Calvin Kodian: Person. So there's a couple of them. If I go into person card, the first name, last name role.
+
+16:20:03 --> 16:20:06
+Zachary Yankiver: Person card. Yeah.
+
+16:20:07 --> 16:20:12
+Zachary Yankiver: And now, if you're… if you buy… if you go to your bindings here…
+
+16:20:09 --> 16:20:10
+Calvin Kodian: Yep.
+
+16:20:12 --> 16:20:14
+Calvin Kodian: Here.
+
+16:20:14 --> 16:20:23
+Calvin Kodian: So this was like, you know, I think it used a slightly different format for importing the binding.
+
+16:20:23 --> 16:20:30
+Calvin Kodian: Like, it used, uh, some GraphQL query to bind the company collection and whatnot. So if you take a look at this one.
+
+16:20:29 --> 16:20:40
+Zachary Yankiver: Yeah, so this seems… this seems what might have come up with from the… did you run the upgrade tool? That's why, yeah. So… so…
+
+16:20:30 --> 16:20:32
+Calvin Kodian: For the company…
+
+16:20:32 --> 16:20:33
+Calvin Kodian: Yep.
+
+16:20:35 --> 16:20:36
+Calvin Kodian: Upgrade.
+
+16:20:37 --> 16:20:38
+Calvin Kodian: Yeah.
+
+16:20:38 --> 16:20:41
+Calvin Kodian: Yeah, yeah. I ran the upgrade tool.
+
+16:20:40 --> 16:20:54
+Zachary Yankiver: so if I'm… so I haven't seen this before, um, so this is a little bit… I haven't seen this result of the upgrade tool, I haven't used it yet, so I… this is new to me. Um…
+
+16:20:51 --> 16:20:53
+Calvin Kodian: Right, okay.
+
+16:20:54 --> 16:20:55
+Zachary Yankiver: But…
+
+16:20:56 --> 16:20:59
+Zachary Yankiver: Uh…
+
+16:20:58 --> 16:21:06
+Calvin Kodian: But this binds. So, I mean, it actually works. So regardless of how it is binding, right?
+
+16:21:05 --> 16:21:10
+Zachary Yankiver: Yeah, so, so it is, so it does pull in the content from your…
+
+16:21:10 --> 16:21:16
+Zachary Yankiver: From your entry, like from your content type or for author?
+
+16:21:11 --> 16:21:12
+Calvin Kodian: the…
+
+16:21:13 --> 16:21:14
+Calvin Kodian: From the…
+
+16:21:15 --> 16:21:24
+Calvin Kodian: Yeah. So it pulls the content type from the person. Now I'll tell you the the issue.
+
+16:21:20 --> 16:21:21
+Zachary Yankiver: Mmhm.
+
+16:21:24 --> 16:21:31
+Calvin Kodian: Right? So I'll go back into… Okay, I'll leave that in here. So blog article. So I'll go back in here.
+
+16:21:31 --> 16:21:37
+Calvin Kodian: Go to my template. So demo template. Right? Now here.
+
+16:21:37 --> 16:21:40
+Calvin Kodian: Let's see, I go to the demo too.
+
+16:21:40 --> 16:21:42
+Calvin Kodian: So here I got the banner.
+
+16:21:42 --> 16:21:55
+Calvin Kodian: And I got the blog article, but if I want to add the author, I have to explicitly add them in here, like, you know, okay, this is my person by line, person card.
+
+16:21:55 --> 16:21:58
+Calvin Kodian: Now, when I create the experience.
+
+16:21:58 --> 16:21:59
+Zachary Yankiver: Mm-hmm.
+
+16:21:59 --> 16:22:02
+Calvin Kodian: Create the experience for a demo template too.
+
+16:22:02 --> 16:22:08
+Calvin Kodian: I come in and add my banner, and then add my blog, right?
+
+16:22:07 --> 16:22:09
+Zachary Yankiver: Mm-hmm.
+
+16:22:08 --> 16:22:10
+Calvin Kodian: And.
+
+16:22:11 --> 16:22:14
+Calvin Kodian: I mean, uh… and then it doesn't populate the…
+
+16:22:14 --> 16:22:16
+Calvin Kodian: Author yet.
+
+16:22:15 --> 16:22:16
+Zachary Yankiver: I don't know.
+
+16:22:16 --> 16:22:23
+Calvin Kodian: Because I have to explicitly add the author. Once you when once I do that.
+
+16:22:23 --> 16:22:25
+Calvin Kodian: And then the author is now populated.
+
+16:22:25 --> 16:22:31
+Zachary Yankiver: Yeah, that seems like it's as expected.
+
+16:22:31 --> 16:22:46
+Zachary Yankiver: So you… because it's two different personas, right? So, like, the… when you… when you were building out the template, think about that as, like, the designer persona that is setting the guardrails of what can be done.
+
+16:22:31 --> 16:22:33
+Calvin Kodian: Okay.
+
+16:22:46 --> 16:22:50
+Zachary Yankiver: Uh, by a marketer in the experience.
+
+16:22:46 --> 16:22:48
+Calvin Kodian: Right.
+
+16:22:50 --> 16:22:51
+Calvin Kodian: Okay.
+
+16:22:50 --> 16:23:00
+Zachary Yankiver: orchestration piece, right? So that's mostly just saying only these content types can be applied to that component. And then…
+
+16:22:58 --> 16:23:00
+Calvin Kodian: Yeah.
+
+16:23:00 --> 16:23:11
+Zachary Yankiver: And that… once they've set that template, now a marketer comes in, and now they want to see what that experience looks like. Now they would have to be able to select.
+
+16:23:08 --> 16:23:09
+Calvin Kodian: Yeah.
+
+16:23:11 --> 16:23:13
+Zachary Yankiver: Which, um…
+
+16:23:13 --> 16:23:14
+Calvin Kodian: Author.
+
+16:23:13 --> 16:23:14
+Zachary Yankiver: which…
+
+16:23:14 --> 16:23:18
+Zachary Yankiver: author would live in that section of the page.
+
+16:23:18 --> 16:23:26
+Calvin Kodian: Right, right, right. So that composition has to be done outside. So if I…
+
+16:23:18 --> 16:23:21
+Zachary Yankiver: So that they can visualize it.
+
+16:23:26 --> 16:23:34
+Calvin Kodian: summarize it. So the blog by itself would be an entry like a topic.
+
+16:23:33 --> 16:23:35
+Zachary Yankiver: Mmhm.
+
+16:23:34 --> 16:23:37
+Calvin Kodian: And then you're combining the blog…
+
+16:23:37 --> 16:23:41
+Calvin Kodian: With the author in the…
+
+16:23:38 --> 16:23:41
+Zachary Yankiver: So, yeah, so…
+
+16:23:41 --> 16:23:51
+Zachary Yankiver: So what you're saying is you selected an entry that already had an author applied to it, and it didn't populate with that author.
+
+16:23:46 --> 16:23:48
+Calvin Kodian: Arthur, yeah.
+
+16:23:48 --> 16:23:49
+Calvin Kodian: Yeah, yeah, yeah.
+
+16:23:49 --> 16:23:59
+Calvin Kodian: Yeah, yeah, because I think I know why, because I was not able to add the binding. So if you take a look at this binding in here, right?
+
+16:23:59 --> 16:24:01
+Calvin Kodian: I could only bind…
+
+16:24:01 --> 16:24:07
+Calvin Kodian: the title and the body, so there's nothing that I can use to bind on the author.
+
+16:24:07 --> 16:24:11
+Calvin Kodian: So, in the author, because this is a slot, right?
+
+16:24:11 --> 16:24:15
+Calvin Kodian: Like if I create like an author name, for example, right?
+
+16:24:15 --> 16:24:18
+Calvin Kodian: Uh, like this.
+
+16:24:16 --> 16:24:17
+Zachary Yankiver: Yeah.
+
+16:24:18 --> 16:24:22
+Calvin Kodian: And then it'll let me update…
+
+16:24:22 --> 16:24:28
+Calvin Kodian: Go back in here and then maybe map to field.
+
+16:24:28 --> 16:24:29
+Calvin Kodian: Oh.
+
+16:24:28 --> 16:24:30
+Zachary Yankiver: So, um.
+
+16:24:29 --> 16:24:30
+Calvin Kodian: Yep.
+
+16:24:31 --> 16:24:32
+Calvin Kodian: Um…
+
+16:24:31 --> 16:24:35
+Zachary Yankiver: Maybe you have to bind the…
+
+16:24:35 --> 16:24:45
+Zachary Yankiver: maybe you have to bind the content, because the author is a reference, right? So you need to be… you have to bind that as a parameter as well, I believe, so…
+
+16:24:35 --> 16:24:37
+Calvin Kodian: This is the.
+
+16:24:40 --> 16:24:41
+Calvin Kodian: Yeah.
+
+16:24:45 --> 16:24:49
+Zachary Yankiver: Maybe that maybe that will help you get there. So if you close this.
+
+16:24:47 --> 16:24:48
+Calvin Kodian: Wow.
+
+16:24:49 --> 16:24:50
+Calvin Kodian: Yep.
+
+16:24:51 --> 16:24:57
+Zachary Yankiver: Yeah, don't add another parameter. Delete that and add another parameter.
+
+16:24:56 --> 16:24:58
+Calvin Kodian: Yep.
+
+16:24:58 --> 16:25:00
+Zachary Yankiver: Um…
+
+16:25:00 --> 16:25:01
+Zachary Yankiver: like, close.
+
+16:25:01 --> 16:25:03
+Zachary Yankiver: Close it.
+
+16:25:02 --> 16:25:03
+Calvin Kodian: Sush.
+
+16:25:03 --> 16:25:05
+Zachary Yankiver: Close it.
+
+16:25:03 --> 16:25:06
+Calvin Kodian: Uh, yeah, close it. Yeah, yeah.
+
+16:25:06 --> 16:25:09
+Zachary Yankiver: See, it says add content property.
+
+16:25:09 --> 16:25:11
+Calvin Kodian: Ah, yeah, yeah.
+
+16:25:12 --> 16:25:15
+Zachary Yankiver: Oh, never mind. Yeah.
+
+16:25:14 --> 16:25:16
+Calvin Kodian: I think it's the same, yeah.
+
+16:25:16 --> 16:25:24
+Zachary Yankiver: Yeah, sorry, close that again. I'm still playing around with the binding piece too. It's kind of a pain. Go to bindings.
+
+16:25:21 --> 16:25:22
+Calvin Kodian: Okay.
+
+16:25:23 --> 16:25:25
+Calvin Kodian: Yep.
+
+16:25:24 --> 16:25:27
+Zachary Yankiver: Add parameter.
+
+16:25:26 --> 16:25:28
+Calvin Kodian: Yep.
+
+16:25:27 --> 16:25:29
+Zachary Yankiver: Add source.
+
+16:25:30 --> 16:25:35
+Zachary Yankiver: And then author, or whatever that…
+
+16:25:31 --> 16:25:32
+Calvin Kodian: Yep.
+
+16:25:35 --> 16:25:39
+Calvin Kodian: I think it was the first person or something. Yeah.
+
+16:25:35 --> 16:25:38
+Zachary Yankiver: What's that content type?
+
+16:25:38 --> 16:25:40
+Zachary Yankiver: Person. There we go.
+
+16:25:39 --> 16:25:41
+Calvin Kodian: Yep.
+
+16:25:40 --> 16:25:44
+Zachary Yankiver: Add that. Done. Um…
+
+16:25:44 --> 16:25:46
+Calvin Kodian: Then…
+
+16:25:46 --> 16:25:51
+Calvin Kodian: I think you need to have, like, a content property to bind to something, I think.
+
+16:25:52 --> 16:25:55
+Zachary Yankiver: Yeah, that could be the case. Um.
+
+16:25:56 --> 16:25:59
+Zachary Yankiver: And then press done. What if you?
+
+16:26:00 --> 16:26:02
+Zachary Yankiver: Alright.
+
+16:26:00 --> 16:26:04
+Calvin Kodian: I didn't do anything yet, so…
+
+16:26:02 --> 16:26:04
+Zachary Yankiver: Okay.
+
+16:26:07 --> 16:26:15
+Zachary Yankiver: Yeah, because it will still have to be to the content, but see what happens. Let's play around with it. Um, add the person again.
+
+16:26:16 --> 16:26:18
+Calvin Kodian: Yeah.
+
+16:26:18 --> 16:26:25
+Calvin Kodian: And then here, the mapping, I can kind of map to something like this.
+
+16:26:19 --> 16:26:20
+Zachary Yankiver: Done.
+
+16:26:26 --> 16:26:29
+Calvin Kodian: It's, let's see, one left.
+
+16:26:26 --> 16:26:34
+Zachary Yankiver: Yeah, because it would have to either go to title or body, yeah, so you would… you're right, you'll have to create a content property.
+
+16:26:30 --> 16:26:31
+Calvin Kodian: Yeah, right.
+
+16:26:32 --> 16:26:33
+Calvin Kodian: Yeah.
+
+16:26:34 --> 16:26:36
+Calvin Kodian: Yeah.
+
+16:26:36 --> 16:26:41
+Calvin Kodian: So maybe I should create, like, a content property, let's say, I don't know, I'll mark this as…
+
+16:26:39 --> 16:26:44
+Zachary Yankiver: Call it author. Just call it author.
+
+16:26:41 --> 16:26:43
+Calvin Kodian: You know.
+
+16:26:43 --> 16:26:45
+Calvin Kodian: Here.
+
+16:26:44 --> 16:26:46
+Zachary Yankiver: Um…
+
+16:26:47 --> 16:26:50
+Zachary Yankiver: No, it would be a string.
+
+16:26:50 --> 16:26:54
+Calvin Kodian: string, and then I would go in.
+
+16:26:53 --> 16:26:55
+Zachary Yankiver: Go to bindings.
+
+16:26:55 --> 16:26:57
+Calvin Kodian: Yep.
+
+16:26:57 --> 16:26:59
+Calvin Kodian: Have to fill.
+
+16:26:58 --> 16:27:04
+Zachary Yankiver: No, no, and then create the… Sorry, let me use my…
+
+16:27:04 --> 16:27:07
+Zachary Yankiver: pencil here. So close it.
+
+16:27:04 --> 16:27:05
+Calvin Kodian: Yep.
+
+16:27:07 --> 16:27:09
+Calvin Kodian: Oh, yeah, yeah.
+
+16:27:09 --> 16:27:13
+Zachary Yankiver: Go to. So add parameter.
+
+16:27:13 --> 16:27:14
+Calvin Kodian: Yep.
+
+16:27:14 --> 16:27:18
+Zachary Yankiver: And then add person again here.
+
+16:27:18 --> 16:27:20
+Calvin Kodian: Yep.
+
+16:27:20 --> 16:27:22
+Zachary Yankiver: And then…
+
+16:27:20 --> 16:27:22
+Calvin Kodian: Okay.
+
+16:27:23 --> 16:27:25
+Calvin Kodian: Map to fill.
+
+16:27:23 --> 16:27:26
+Zachary Yankiver: Map, map to field.
+
+16:27:26 --> 16:27:27
+Zachary Yankiver: And then.
+
+16:27:26 --> 16:27:28
+Calvin Kodian: I mean…
+
+16:27:27 --> 16:27:29
+Zachary Yankiver: could be.
+
+16:27:28 --> 16:27:30
+Calvin Kodian: Let's see, maybe first name or something.
+
+16:27:29 --> 16:27:30
+Zachary Yankiver: First name.
+
+16:27:30 --> 16:27:32
+Calvin Kodian: Okay.
+
+16:27:31 --> 16:27:32
+Zachary Yankiver: Yeah, I…
+
+16:27:34 --> 16:27:36
+Zachary Yankiver: But then…
+
+16:27:34 --> 16:27:36
+Calvin Kodian: All right.
+
+16:27:36 --> 16:27:42
+Calvin Kodian: But then how do I get the author from the blog? Do you know? Is it…
+
+16:27:42 --> 16:27:48
+Calvin Kodian: Because I thought you could do you could dig into the references, right? Go in.
+
+16:27:48 --> 16:27:50
+Zachary Yankiver: I thought so, too.
+
+16:27:51 --> 16:27:52
+Zachary Yankiver: And.
+
+16:27:51 --> 16:27:59
+Calvin Kodian: I know you released something like a collection. Like, I didn't see this before.
+
+16:27:59 --> 16:28:05
+Calvin Kodian: And I saw a message from Denise, I think, Denise Stokowski.
+
+16:28:05 --> 16:28:09
+Zachary Yankiver: Yeah, I haven't seen that. Yeah.
+
+16:28:06 --> 16:28:08
+Calvin Kodian: This morning.
+
+16:28:08 --> 16:28:13
+Calvin Kodian: Yeah, so I'm not sure what this does. I've never, never played around with this one.
+
+16:28:13 --> 16:28:15
+Zachary Yankiver: What happens when you…
+
+16:28:13 --> 16:28:15
+Calvin Kodian: And…
+
+16:28:15 --> 16:28:20
+Calvin Kodian: So let's say author collection, maybe I call it.
+
+16:28:20 --> 16:28:23
+Calvin Kodian: I don't know what happens. I'll try.
+
+16:28:23 --> 16:28:25
+Zachary Yankiver: I'm curious too.
+
+16:28:23 --> 16:28:24
+Calvin Kodian: Oh.
+
+16:28:25 --> 16:28:30
+Calvin Kodian: I'll make it not required as well, and then do done.
+
+16:28:30 --> 16:28:33
+Calvin Kodian: and then bindings.
+
+16:28:33 --> 16:28:34
+Calvin Kodian: Oh.
+
+16:28:34 --> 16:28:41
+Calvin Kodian: Doing map to field. Oh, now I can select. Okay, because this is references to many.
+
+16:28:37 --> 16:28:39
+Zachary Yankiver: There we go.
+
+16:28:41 --> 16:28:43
+Calvin Kodian: Right, okay.
+
+16:28:45 --> 16:28:50
+Calvin Kodian: And then it selects the person, like Arthur.
+
+16:28:50 --> 16:28:52
+Calvin Kodian: references one.
+
+16:28:52 --> 16:28:57
+Zachary Yankiver: to one — one of one content type must be mapped to this field.
+
+16:28:53 --> 16:28:55
+Calvin Kodian: I still have to…
+
+16:28:57 --> 16:28:59
+Zachary Yankiver: Uh…
+
+16:28:57 --> 16:28:59
+Calvin Kodian: So…
+
+16:29:00 --> 16:29:03
+Zachary Yankiver: Didn't you add it?
+
+16:29:02 --> 16:29:05
+Calvin Kodian: I did add it.
+
+16:29:03 --> 16:29:08
+Zachary Yankiver: Oh, maybe, so authors mapped up there.
+
+16:29:08 --> 16:29:14
+Zachary Yankiver: Reference. Oh, it's only one to one. It's not a one to many. What if you?
+
+16:29:14 --> 16:29:19
+Zachary Yankiver: Maybe there's a way to edit it to make it a one to many.
+
+16:29:20 --> 16:29:22
+Calvin Kodian: This person…
+
+16:29:22 --> 16:29:23
+Zachary Yankiver: Select.
+
+16:29:22 --> 16:29:25
+Calvin Kodian: Should have something now, right?
+
+16:29:25 --> 16:29:28
+Zachary Yankiver: Yeah, it should have, like, a list.
+
+16:29:28 --> 16:29:31
+Calvin Kodian: I don't have a social intent.
+
+16:29:34 --> 16:29:38
+Calvin Kodian: So there is like few properties for sure.
+
+16:29:37 --> 16:29:40
+Zachary Yankiver: But do you have… and how many…
+
+16:29:40 --> 16:29:48
+Zachary Yankiver: Yeah, you've got the con — and then you've got the entries already created for that, but one-to-one content type must be mapped.
+
+16:29:48 --> 16:29:55
+Zachary Yankiver: I feel like the messaging is just not very helpful sometimes. I struggle with it too.
+
+16:29:55 --> 16:29:57
+Zachary Yankiver: 0 to 0 mapped.
+
+16:29:55 --> 16:29:57
+Calvin Kodian: Let me see what happened.
+
+16:29:59 --> 16:30:01
+Calvin Kodian: Too many.
+
+16:29:59 --> 16:30:04
+Zachary Yankiver: Maybe you have to remove the other author, see if that…
+
+16:30:06 --> 16:30:08
+Calvin Kodian: Yeah, let me just.
+
+16:30:06 --> 16:30:08
+Zachary Yankiver: Like here.
+
+16:30:12 --> 16:30:13
+Calvin Kodian: No, this.
+
+16:30:14 --> 16:30:18
+Calvin Kodian: and the bindings. Maybe I'll do this one too.
+
+16:30:18 --> 16:30:20
+Calvin Kodian: I'll go here.
+
+16:30:18 --> 16:30:19
+Zachary Yankiver: Mm-hmm.
+
+16:30:21 --> 16:30:22
+Calvin Kodian: And then…
+
+16:30:22 --> 16:30:24
+Calvin Kodian: bindings.
+
+16:30:24 --> 16:30:27
+Calvin Kodian: Yeah, collection of the.
+
+16:30:28 --> 16:30:32
+Calvin Kodian: So now I don't know what to do. So this collection.
+
+16:30:33 --> 16:30:38
+Zachary Yankiver: Oh, add collection? Add to collection.
+
+16:30:36 --> 16:30:41
+Calvin Kodian: Oh, within a collection, then you need to have, like, let's say, first name.
+
+16:30:41 --> 16:30:43
+Calvin Kodian: Okay…
+
+16:30:44 --> 16:30:46
+Calvin Kodian: Right…
+
+16:30:45 --> 16:30:47
+Zachary Yankiver: That seems painful.
+
+16:30:46 --> 16:30:51
+Calvin Kodian: Right, okay, got it. I think now, inside this…
+
+16:30:52 --> 16:30:56
+Calvin Kodian: No first name maps to the first name. Okay, got it.
+
+16:30:55 --> 16:30:56
+Zachary Yankiver: First name.
+
+16:30:56 --> 16:31:04
+Calvin Kodian: So you create the names… Right, okay, got it, got it, got it, okay. So if you had like a…
+
+16:30:56 --> 16:30:58
+Zachary Yankiver: No.
+
+16:31:05 --> 16:31:08
+Calvin Kodian: Say if I had like last name.
+
+16:31:09 --> 16:31:11
+Calvin Kodian: For example…
+
+16:31:11 --> 16:31:15
+Calvin Kodian: Mark it as not required of the collection.
+
+16:31:16 --> 16:31:19
+Calvin Kodian: Sorry, bindings.
+
+16:31:20 --> 16:31:21
+Calvin Kodian: And then…
+
+16:31:21 --> 16:31:23
+Calvin Kodian: Maybe there's the last name.
+
+16:31:22 --> 16:31:24
+Zachary Yankiver: Last name.
+
+16:31:23 --> 16:31:25
+Calvin Kodian: Okay.
+
+16:31:25 --> 16:31:27
+Calvin Kodian: Right, right, right, okay.
+
+16:31:27 --> 16:31:29
+Calvin Kodian: which should save.
+
+16:31:30 --> 16:31:31
+Calvin Kodian: Oh.
+
+16:31:31 --> 16:31:35
+Calvin Kodian: Is it now? So default, after collection, I go through the first name.
+
+16:31:32 --> 16:31:34
+Zachary Yankiver: You're trying.
+
+16:31:37 --> 16:31:39
+Zachary Yankiver: Got optional string.
+
+16:31:37 --> 16:31:38
+Calvin Kodian: Basically, expert in.
+
+16:31:40 --> 16:31:45
+Calvin Kodian: Ah, yeah, okay, cool. So the… this is…
+
+16:31:43 --> 16:31:49
+Zachary Yankiver: I think you might have to include the required, which is the internal name.
+
+16:31:49 --> 16:31:53
+Calvin Kodian: Yeah, yeah, so the first…
+
+16:31:54 --> 16:31:56
+Calvin Kodian: List name.
+
+16:31:55 --> 16:31:59
+Zachary Yankiver: Just put it as the internal name for now.
+
+16:31:58 --> 16:32:01
+Calvin Kodian: For the last name, right? For the first name.
+
+16:32:01 --> 16:32:03
+Zachary Yankiver: Yeah…
+
+16:32:03 --> 16:32:06
+Calvin Kodian: Yeah, yeah, I'll just put it as internal here.
+
+16:32:06 --> 16:32:07
+Zachary Yankiver: Oh.
+
+16:32:10 --> 16:32:12
+Calvin Kodian: Yep.
+
+16:32:13 --> 16:32:15
+Calvin Kodian: I mean, at least to test it for sure.
+
+16:32:13 --> 16:32:14
+Zachary Yankiver: Now I'll try this.
+
+16:32:15 --> 16:32:16
+Zachary Yankiver: Yeah.
+
+16:32:17 --> 16:32:19
+Zachary Yankiver: Okay, that worked.
+
+16:32:18 --> 16:32:19
+Calvin Kodian: Right, okay.
+
+16:32:19 --> 16:32:21
+Calvin Kodian: Okay, that's good.
+
+16:32:19 --> 16:32:22
+Zachary Yankiver: So now go back to your.
+
+16:32:23 --> 16:32:27
+Zachary Yankiver: experiences that did anything.
+
+16:32:23 --> 16:32:25
+Calvin Kodian: Yeah, okay.
+
+16:32:26 --> 16:32:30
+Calvin Kodian: So, I got that, um…
+
+16:32:30 --> 16:32:34
+Calvin Kodian: Let me see. So now I got the author collection now.
+
+16:32:34 --> 16:32:40
+Calvin Kodian: This author collection would go back to the experience.
+
+16:32:40 --> 16:32:45
+Calvin Kodian: the template. Sorry.
+
+16:32:45 --> 16:32:48
+Calvin Kodian: design system and template.
+
+16:32:48 --> 16:32:50
+Calvin Kodian: And then here.
+
+16:32:52 --> 16:32:54
+Zachary Yankiver: Author, person.
+
+16:32:52 --> 16:32:54
+Calvin Kodian: There's a blog…
+
+16:32:55 --> 16:33:01
+Calvin Kodian: Do I need to bind? We don't need to bind it, right? So, the…
+
+16:32:59 --> 16:33:04
+Zachary Yankiver: No, I think you already did that. I think you could jump straight to the…
+
+16:33:04 --> 16:33:05
+Calvin Kodian: The UI?
+
+16:33:05 --> 16:33:13
+Zachary Yankiver: Let me double… yeah, I think just jump straight to the experience and see if you can pull that information now.
+
+16:33:13 --> 16:33:15
+Calvin Kodian: So, uh…
+
+16:33:13 --> 16:33:16
+Zachary Yankiver: So remove Lorenzo.
+
+16:33:17 --> 16:33:21
+Calvin Kodian: I'll just copy the ID, and then I'll remove this.
+
+16:33:21 --> 16:33:25
+Calvin Kodian: But I guess I'll probably need to.
+
+16:33:25 --> 16:33:35
+Calvin Kodian: map that in the Ui, I guess. Maybe like, let me see. So if I go back into my experience.
+
+16:33:40 --> 16:33:42
+Calvin Kodian: So expedience.
+
+16:33:41 --> 16:33:45
+Zachary Yankiver: Glad you're bringing this up because I'm learning something new here too.
+
+16:33:45 --> 16:33:52
+Calvin Kodian: Because I've been playing around, like, just trying to find, okay, what's the best way, because I can't, um…
+
+16:33:52 --> 16:33:59
+Calvin Kodian: I know there's, like, a lot of knowledge gap for me, but I'm just trying to figure out what… what is it that I have to…
+
+16:33:59 --> 16:34:02
+Calvin Kodian: Do to do these things.
+
+16:34:03 --> 16:34:10
+Calvin Kodian: Now I got these nodes now, so I think this is a banner conference, so I'm just gonna collapse it.
+
+16:34:10 --> 16:34:15
+Calvin Kodian: Now this is like a blog post body. Now here…
+
+16:34:14 --> 16:34:15
+Zachary Yankiver: I don't…
+
+16:34:15 --> 16:34:21
+Calvin Kodian: I have the text, which is the blog body, so I'll collapse this.
+
+16:34:21 --> 16:34:25
+Zachary Yankiver: Yeah, I don't see the auth. Oh, there's the author.
+
+16:34:21 --> 16:34:23
+Calvin Kodian: Oh.
+
+16:34:25 --> 16:34:27
+Calvin Kodian: It came back empty.
+
+16:34:27 --> 16:34:29
+Zachary Yankiver: Came back empty.
+
+16:34:31 --> 16:34:35
+Calvin Kodian: Oh, let me check, maybe…
+
+16:34:35 --> 16:34:38
+Calvin Kodian: So this blog is called.
+
+16:34:41 --> 16:34:46
+Calvin Kodian: Oh, this is empty. So that's why. Okay.
+
+16:34:46 --> 16:34:49
+Calvin Kodian: Okay, now I'll add Lorenzo again.
+
+16:34:49 --> 16:34:52
+Calvin Kodian: So it should be there.
+
+16:34:50 --> 16:34:55
+Zachary Yankiver: I'm wondering if that was the missing piece beforehand and you didn't have to do that.
+
+16:34:55 --> 16:34:57
+Calvin Kodian: Oh, possible.
+
+16:34:57 --> 16:35:03
+Calvin Kodian: Uh, let me see. So, updated, because this is preview, right? So…
+
+16:35:04 --> 16:35:07
+Calvin Kodian: Does it do anything or no?
+
+16:35:11 --> 16:35:14
+Calvin Kodian: So it will come back for sure.
+
+16:35:14 --> 16:35:17
+Calvin Kodian: Actually, what had happened…
+
+16:35:17 --> 16:35:18
+Calvin Kodian: was…
+
+16:35:18 --> 16:35:30
+Calvin Kodian: Now the author collection came back, right? That's good. But I think previously the author was coming as another node here, right?
+
+16:35:30 --> 16:35:31
+Zachary Yankiver: Huh-huh.
+
+16:35:30 --> 16:35:36
+Calvin Kodian: like a separate node here, right? Let me see. If I were to…
+
+16:35:38 --> 16:35:42
+Calvin Kodian: add let's say not Lorenzo maybe another person here.
+
+16:35:42 --> 16:35:46
+Calvin Kodian: And then I do the get experience.
+
+16:35:47 --> 16:35:50
+Calvin Kodian: So I'll hopefully have.
+
+16:35:50 --> 16:35:52
+Calvin Kodian: Three nodes.
+
+16:36:02 --> 16:36:04
+Calvin Kodian: shouldn't I have.
+
+16:36:04 --> 16:36:07
+Calvin Kodian: Three notes already.
+
+16:36:07 --> 16:36:09
+Calvin Kodian: This is a banner.
+
+16:36:10 --> 16:36:12
+Calvin Kodian: So this is.
+
+16:36:12 --> 16:36:17
+Calvin Kodian: Another person. This is the blog, and this is the banner.
+
+16:36:17 --> 16:36:20
+Zachary Yankiver: All right, I'm looking at…
+
+16:36:20 --> 16:36:22
+Zachary Yankiver: My configuration, it might be helpful.
+
+16:36:22 --> 16:36:24
+Calvin Kodian: Yep.
+
+16:36:23 --> 16:36:24
+Zachary Yankiver: Oh.
+
+16:36:24 --> 16:36:26
+Calvin Kodian: Do you want me to stop?
+
+16:36:26 --> 16:36:28
+Calvin Kodian: Oh. Sharing?
+
+16:36:26 --> 16:36:34
+Zachary Yankiver: Let me just, let me pull up what I need. Oh, I saw it pop up. Did you select it? Is that why?
+
+16:36:32 --> 16:36:40
+Calvin Kodian: Yeah, yeah, because I added this, that's a separate property that's in the slot, yeah.
+
+16:36:36 --> 16:36:38
+Zachary Yankiver: Uh-huh.
+
+16:36:39 --> 16:36:43
+Zachary Yankiver: Okay, so let me go back to my…
+
+16:36:44 --> 16:36:48
+Zachary Yankiver: Components, all components.
+
+16:36:48 --> 16:36:51
+Zachary Yankiver: Person card.
+
+16:36:51 --> 16:36:54
+Zachary Yankiver: Findings. Okay.
+
+16:36:55 --> 16:37:03
+Zachary Yankiver: All right, let me share my screen and show you how I'm configured. Maybe it had something to do with the merge. OK, hold on.
+
+16:36:59 --> 16:37:00
+Calvin Kodian: Yep.
+
+16:37:04 --> 16:37:06
+Zachary Yankiver: What's the problem?
+
+16:37:06 --> 16:37:10
+Zachary Yankiver: All right, so I have the person card here.
+
+16:37:10 --> 16:37:11
+Calvin Kodian: Thank you.
+
+16:37:10 --> 16:37:12
+Zachary Yankiver: Um, that…
+
+16:37:12 --> 16:37:16
+Zachary Yankiver: This person card component has…
+
+16:37:16 --> 16:37:21
+Zachary Yankiver: the information that comes from the blog post, right?
+
+16:37:21 --> 16:37:22
+Calvin Kodian: Okay.
+
+16:37:21 --> 16:37:33
+Zachary Yankiver: And then in my blog post template, I've got the hero, the section, and then the person card in here. When I select the person card, the parameters are rich text.
+
+16:37:33 --> 16:37:38
+Zachary Yankiver: Hero flexible person car. So for this whole thing, these are the different.
+
+16:37:36 --> 16:37:37
+Calvin Kodian: Sorry.
+
+16:37:38 --> 16:37:40
+Zachary Yankiver: um…
+
+16:37:39 --> 16:37:41
+Calvin Kodian: Components.
+
+16:37:40 --> 16:37:44
+Zachary Yankiver: The different bindings.
+
+16:37:44 --> 16:37:46
+Calvin Kodian: Right, okay.
+
+16:37:44 --> 16:37:47
+Zachary Yankiver: That I can take from. And then…
+
+16:37:48 --> 16:37:53
+Zachary Yankiver: What I noticed when I went to my experience.
+
+16:37:57 --> 16:38:03
+Zachary Yankiver: is that I just selected the blog post, and…
+
+16:38:03 --> 16:38:04
+Calvin Kodian: Right.
+
+16:38:03 --> 16:38:06
+Zachary Yankiver: The person showed up there.
+
+16:38:05 --> 16:38:06
+Calvin Kodian: Thumbs up.
+
+16:38:06 --> 16:38:08
+Calvin Kodian: Yes.
+
+16:38:07 --> 16:38:11
+Zachary Yankiver: So I believe it could potentially be…
+
+16:38:12 --> 16:38:14
+Zachary Yankiver: Um…
+
+16:38:14 --> 16:38:16
+Zachary Yankiver: how you…
+
+16:38:16 --> 16:38:19
+Zachary Yankiver: In the template.
+
+16:38:19 --> 16:38:21
+Zachary Yankiver: Um…
+
+16:38:20 --> 16:38:24
+Calvin Kodian: So you have a hero flexible.
+
+16:38:21 --> 16:38:24
+Zachary Yankiver: So, I had these properties…
+
+16:38:24 --> 16:38:27
+Zachary Yankiver: I bring in person card.
+
+16:38:24 --> 16:38:26
+Calvin Kodian: Yeah.
+
+16:38:30 --> 16:38:33
+Zachary Yankiver: And the parameters here. So I believe…
+
+16:38:34 --> 16:38:39
+Zachary Yankiver: I'm just wondering if there's anything else in here that.
+
+16:38:39 --> 16:38:41
+Zachary Yankiver: would help.
+
+16:38:44 --> 16:38:49
+Zachary Yankiver: Yeah, because it's just content. Were they content properties?
+
+16:38:49 --> 16:38:51
+Zachary Yankiver: We go back to the…
+
+16:38:52 --> 16:38:54
+Zachary Yankiver: components.
+
+16:38:54 --> 16:38:56
+Calvin Kodian: Yep.
+
+16:38:55 --> 16:38:59
+Zachary Yankiver: Design system components.
+
+16:38:59 --> 16:39:01
+Zachary Yankiver: And then it was…
+
+16:39:02 --> 16:39:06
+Zachary Yankiver: Was it the person card?
+
+16:39:06 --> 16:39:09
+Zachary Yankiver: So yeah, these are…
+
+16:39:10 --> 16:39:14
+Zachary Yankiver: Maybe it's because I personally…
+
+16:39:14 --> 16:39:20
+Zachary Yankiver: These were composed components, not coded components. That could be why.
+
+16:39:20 --> 16:39:22
+Calvin Kodian: Yeah.
+
+16:39:22 --> 16:39:25
+Zachary Yankiver: And you did it directly from?
+
+16:39:22 --> 16:39:24
+Calvin Kodian: And with…
+
+16:39:25 --> 16:39:27
+Zachary Yankiver: Coded components.
+
+16:39:25 --> 16:39:29
+Calvin Kodian: The code itself. Yeah, yeah, that's what I did, yeah.
+
+16:39:29 --> 16:39:34
+Calvin Kodian: So they composed, components here.
+
+16:39:34 --> 16:39:38
+Calvin Kodian: For the person car to the.
+
+16:39:38 --> 16:39:40
+Calvin Kodian: Can you go into the person car?
+
+16:39:40 --> 16:39:41
+Zachary Yankiver: Mm-hmm.
+
+16:39:41 --> 16:39:47
+Calvin Kodian: Here you have a component called a section.
+
+16:39:47 --> 16:39:51
+Calvin Kodian: And there's a slot called.
+
+16:39:51 --> 16:39:58
+Calvin Kodian: Oh, so it's inside. So you got one component called a section.
+
+16:39:53 --> 16:39:54
+Zachary Yankiver: Yeah.
+
+16:39:58 --> 16:40:06
+Calvin Kodian: That has a slot inside it which accepts image and which has got another section.
+
+16:40:02 --> 16:40:03
+Zachary Yankiver: Yep.
+
+16:40:04 --> 16:40:07
+Zachary Yankiver: And then a subsection with.
+
+16:40:07 --> 16:40:12
+Calvin Kodian: Oh, so is that like a self referencing kind of a thing or?
+
+16:40:11 --> 16:40:18
+Zachary Yankiver: It's just nested. It's not self-referencing, I guess.
+
+16:40:14 --> 16:40:15
+Calvin Kodian: Nestor.
+
+16:40:18 --> 16:40:21
+Zachary Yankiver: this section here.
+
+16:40:21 --> 16:40:23
+Zachary Yankiver: I'd probably…
+
+16:40:25 --> 16:40:35
+Zachary Yankiver: Probably this could be just a duplicate, to be honest. It's probably just the first name, last name, and role that needs to be in here. I don't know if this is actually required.
+
+16:40:36 --> 16:40:40
+Calvin Kodian: Right. And then when you bind it.
+
+16:40:40 --> 16:40:49
+Calvin Kodian: So you're selecting, you go to the, can you go to the blog post? The one here, no, the binding inside the binding.
+
+16:40:50 --> 16:40:52
+Zachary Yankiver: Oh, um…
+
+16:40:52 --> 16:40:54
+Calvin Kodian: I mean, I mean here.
+
+16:40:54 --> 16:40:55
+Zachary Yankiver: This.
+
+16:40:55 --> 16:40:57
+Calvin Kodian: Let me take a pen.
+
+16:40:55 --> 16:40:57
+Zachary Yankiver: Oh, in here?
+
+16:40:57 --> 16:40:59
+Calvin Kodian: Yeah, yeah, yeah, that's on, yeah.
+
+16:40:59 --> 16:41:04
+Calvin Kodian: So now you have the first name, last name.
+
+16:41:04 --> 16:41:06
+Calvin Kodian: And then the role.
+
+16:41:08 --> 16:41:11
+Calvin Kodian: and then image.
+
+16:41:14 --> 16:41:19
+Calvin Kodian: tied to the blocker. So it's called the image.
+
+16:41:20 --> 16:41:23
+Calvin Kodian: And that image is…
+
+16:41:24 --> 16:41:32
+Calvin Kodian: So it all mapped to that section, is it? The entire thing is mapped to the section.
+
+16:41:32 --> 16:41:36
+Zachary Yankiver: Yeah, so if I went to the section.
+
+16:41:38 --> 16:41:40
+Zachary Yankiver: Oh, wait.
+
+16:41:42 --> 16:41:45
+Zachary Yankiver: What was I doing?
+
+16:41:45 --> 16:41:47
+Zachary Yankiver: Person card.
+
+16:41:48 --> 16:41:50
+Zachary Yankiver: Yeah, thanks.
+
+16:41:50 --> 16:41:52
+Zachary Yankiver: I don't know.
+
+16:41:54 --> 16:41:58
+Zachary Yankiver: I don't know if section is actually relevant. I think it…
+
+16:41:59 --> 16:42:01
+Zachary Yankiver: It's the slot.
+
+16:42:01 --> 16:42:04
+Calvin Kodian: Yeah, that's a slot for sure.
+
+16:42:03 --> 16:42:05
+Zachary Yankiver: Really the slot.
+
+16:42:05 --> 16:42:06
+Zachary Yankiver: And then…
+
+16:42:06 --> 16:42:08
+Zachary Yankiver: Oh, here.
+
+16:42:08 --> 16:42:09
+Zachary Yankiver: Yeah.
+
+16:42:11 --> 16:42:15
+Zachary Yankiver: Section is not relevant here. Maybe.
+
+16:42:16 --> 16:42:18
+Zachary Yankiver: Oh, here's section.
+
+16:42:18 --> 16:42:21
+Zachary Yankiver: So there is a section here.
+
+16:42:18 --> 16:42:19
+Calvin Kodian: Yeah.
+
+16:42:21 --> 16:42:24
+Calvin Kodian: Which is a component, yeah.
+
+16:42:22 --> 16:42:23
+Zachary Yankiver: Okay.
+
+16:42:23 --> 16:42:28
+Zachary Yankiver: Yeah. But then I just looked at my component. Oh, here. Here's the section.
+
+16:42:26 --> 16:42:29
+Calvin Kodian: I think, yeah, there. There, yeah.
+
+16:42:28 --> 16:42:31
+Zachary Yankiver: There we go.
+
+16:42:29 --> 16:42:30
+Calvin Kodian: Let's see.
+
+16:42:31 --> 16:42:34
+Calvin Kodian: So your children, which is a slot.
+
+16:42:35 --> 16:42:37
+Calvin Kodian: And then the background.
+
+16:42:40 --> 16:42:41
+Zachary Yankiver: Yeah.
+
+16:42:40 --> 16:42:47
+Calvin Kodian: So these are all design properties. And then sixth section has got another slot.
+
+16:42:47 --> 16:42:49
+Calvin Kodian: And, uh…
+
+16:42:49 --> 16:42:52
+Zachary Yankiver: Yeah, and with children.
+
+16:42:50 --> 16:42:52
+Calvin Kodian: Can I accept anything, right?
+
+16:42:52 --> 16:42:54
+Zachary Yankiver: And then…
+
+16:42:56 --> 16:42:58
+Zachary Yankiver: Sorry.
+
+16:43:02 --> 16:43:05
+Zachary Yankiver: with the children's lot in the background.
+
+16:43:08 --> 16:43:19
+Calvin Kodian: So it's neither required nor specifically validating what type it accepts. So you can essentially put anything in there, I think.
+
+16:43:19 --> 16:43:23
+Zachary Yankiver: Yes. Yes, exactly.
+
+16:43:19 --> 16:43:21
+Calvin Kodian: Under the section.
+
+16:43:28 --> 16:43:30
+Calvin Kodian: Okay.
+
+16:43:29 --> 16:43:35
+Zachary Yankiver: So it's more of a design component to, like, say, put any content in it.
+
+16:43:36 --> 16:43:46
+Calvin Kodian: Right. So how do you bind it then? Does it depend on the type that goes under the section?
+
+16:43:46 --> 16:43:48
+Calvin Kodian: Like, uh…
+
+16:43:50 --> 16:43:54
+Calvin Kodian: I think the blog. So here you have no binding.
+
+16:43:52 --> 16:43:55
+Zachary Yankiver: I didn't add any bindings here.
+
+16:43:54 --> 16:43:56
+Calvin Kodian: Yeah, okay.
+
+16:43:55 --> 16:43:56
+Zachary Yankiver: No.
+
+16:43:56 --> 16:43:58
+Calvin Kodian: So I'm assuming…
+
+16:43:59 --> 16:44:02
+Calvin Kodian: Like, in the, um…
+
+16:44:02 --> 16:44:08
+Calvin Kodian: What was it? I think it was the blog, right? So you're just adding a person or the blog.
+
+16:44:08 --> 16:44:13
+Calvin Kodian: And then that lets you bind it in the template itself or?
+
+16:44:12 --> 16:44:14
+Zachary Yankiver: Yeah, so…
+
+16:44:13 --> 16:44:15
+Calvin Kodian: Yeah, so here the person.
+
+16:44:15 --> 16:44:16
+Calvin Kodian: Yes.
+
+16:44:15 --> 16:44:17
+Zachary Yankiver: So here in the.
+
+16:44:18 --> 16:44:24
+Zachary Yankiver: In the section, added children for first name and last name.
+
+16:44:24 --> 16:44:29
+Zachary Yankiver: And this is binding to the blog post.
+
+16:44:29 --> 16:44:31
+Calvin Kodian: Yeah, right.
+
+16:44:35 --> 16:44:38
+Zachary Yankiver: And then to the first name.
+
+16:44:40 --> 16:44:44
+Zachary Yankiver: Is this helpful at all? Or did I make it more confusing?
+
+16:44:43 --> 16:44:54
+Calvin Kodian: Can I… do you mind if you add me to the space? Maybe if I can, you know, play around a little bit, have a look. I won't change anything.
+
+16:44:54 --> 16:45:02
+Zachary Yankiver: Yeah, yeah, I can add you to my environment only, right? I… because this is Aubrey's demo space, I don't want to…
+
+16:44:54 --> 16:44:56
+Calvin Kodian: Uh, in years.
+
+16:44:59 --> 16:45:01
+Calvin Kodian: Yes.
+
+16:45:02 --> 16:45:09
+Zachary Yankiver: I don't want to overstep, but I could definitely, I'll add you to my environment and you could play around and do whatever you want.
+
+16:45:02 --> 16:45:04
+Calvin Kodian: Yep.
+
+16:45:07 --> 16:45:12
+Calvin Kodian: Yeah, I won't change anything. I just want to see how that binds basically.
+
+16:45:12 --> 16:45:13
+Zachary Yankiver: Mm-hmm.
+
+16:45:12 --> 16:45:15
+Calvin Kodian: If you can add me, that'll be great.
+
+16:45:15 --> 16:45:17
+Zachary Yankiver: Yes.
+
+16:45:15 --> 16:45:25
+Calvin Kodian: And then you are using the preview. I think it's just from scratch. You built like one simple page.
+
+16:45:25 --> 16:45:28
+Calvin Kodian: looks at these fields and responds, is it?
+
+16:45:28 --> 16:45:34
+Zachary Yankiver: Um, so I think the preview that Aubrey enabled here was…
+
+16:45:28 --> 16:45:30
+Calvin Kodian: The preview.
+
+16:45:34 --> 16:45:38
+Zachary Yankiver: Um, via Vercel.
+
+16:45:38 --> 16:45:40
+Calvin Kodian: Right.
+
+16:45:40 --> 16:45:41
+Zachary Yankiver: Yep.
+
+16:45:42 --> 16:45:44
+Calvin Kodian: And, uh…
+
+16:45:42 --> 16:45:46
+Zachary Yankiver: It's just one response.
+
+16:45:44 --> 16:45:51
+Calvin Kodian: Because you got a banner inside the blog and then you got like a CTA and whatnot.
+
+16:45:52 --> 16:45:53
+Zachary Yankiver: Mm-hmm.
+
+16:45:52 --> 16:45:58
+Calvin Kodian: So CTA is added. I think that book demo is somewhere there. Yeah, yeah.
+
+16:45:55 --> 16:45:57
+Zachary Yankiver: Scott's here.
+
+16:45:57 --> 16:45:59
+Zachary Yankiver: Yep.
+
+16:45:58 --> 16:46:02
+Calvin Kodian: But anything on the blog is kind of rendered already.
+
+16:46:02 --> 16:46:05
+Zachary Yankiver: Yep, based on the template.
+
+16:46:03 --> 16:46:04
+Calvin Kodian: Yep.
+
+16:46:05 --> 16:46:07
+Calvin Kodian: Yeah, yeah, okay, cool.
+
+16:46:07 --> 16:46:09
+Zachary Yankiver: Alright, I'll, uh…
+
+16:46:07 --> 16:46:09
+Calvin Kodian: Okay.
+
+16:46:09 --> 16:46:12
+Zachary Yankiver: I'll share — I'll get — here, let me —.
+
+16:46:13 --> 16:46:20
+Calvin Kodian: Yeah, if you can add me to that environment, I mean, I won't change anything for sure. I just want to see the bindings, how that works.
+
+16:46:13 --> 16:46:14
+Zachary Yankiver: Uh…
+
+16:46:19 --> 16:46:22
+Zachary Yankiver: Uh, users…
+
+16:46:24 --> 16:46:28
+Zachary Yankiver: Right. Zoom. Right.
+
+16:46:28 --> 16:46:30
+Zachary Yankiver: Here we go.
+
+16:46:30 --> 16:46:33
+Zachary Yankiver: What is it, Calvin?
+
+16:46:31 --> 16:46:33
+Calvin Kodian: I think you…
+
+16:46:33 --> 16:46:35
+Calvin Kodian: My email, yeah.
+
+16:46:35 --> 16:46:37
+Zachary Yankiver: Calvin, ooh.
+
+16:46:37 --> 16:46:39
+Calvin Kodian: of Kodian.
+
+16:46:37 --> 16:46:39
+Zachary Yankiver: dot…
+
+16:46:43 --> 16:46:44
+Calvin Kodian: But, yeah.
+
+16:46:46 --> 16:46:47
+Zachary Yankiver: um…
+
+16:46:46 --> 16:46:47
+Calvin Kodian: Yep.
+
+16:46:48 --> 16:46:50
+Calvin Kodian: But it's a sad news now.
+
+16:46:48 --> 16:46:53
+Zachary Yankiver: I'll give you admin. I don't mind to… Oh, no.
+
+16:46:53 --> 16:46:55
+Zachary Yankiver: So, okay.
+
+16:46:54 --> 16:46:56
+Calvin Kodian: The text example. Okay.
+
+16:46:58 --> 16:47:03
+Zachary Yankiver: Oh, but how do I give you just the space?
+
+16:47:03 --> 16:47:06
+Zachary Yankiver: Or just the environment.
+
+16:47:03 --> 16:47:10
+Calvin Kodian: I think that is a space. Exo example is a space. I don't know if you can do it.
+
+16:47:09 --> 16:47:11
+Zachary Yankiver: Just a thing.
+
+16:47:10 --> 16:47:12
+Calvin Kodian: For the… yeah.
+
+16:47:12 --> 16:47:13
+Calvin Kodian: Yah.
+
+16:47:13 --> 16:47:15
+Zachary Yankiver: So I'll just give you member.
+
+16:47:14 --> 16:47:16
+Calvin Kodian: So maybe Memphis, yeah.
+
+16:47:20 --> 16:47:22
+Calvin Kodian: To that specific, yeah.
+
+16:47:23 --> 16:47:25
+Zachary Yankiver: Okay.
+
+16:47:27 --> 16:47:34
+Zachary Yankiver: Alright. Well, if Aubrey gets mad at me, I'll just point her your way.
+
+16:47:28 --> 16:47:30
+Calvin Kodian: Yeah.
+
+16:47:32 --> 16:47:39
+Calvin Kodian: Yeah. I won't remove anything. I won't edit anything. So don't worry. I just want to see.
+
+16:47:37 --> 16:47:42
+Zachary Yankiver: Yeah, and just play around in my environment.
+
+16:47:40 --> 16:47:42
+Calvin Kodian: Yeah, yeah.
+
+16:47:44 --> 16:47:46
+Calvin Kodian: Cool, cool, cool.
+
+16:47:44 --> 16:47:47
+Zachary Yankiver: All right. Best of luck.
+
+16:47:46 --> 16:47:47
+Calvin Kodian: Alright.
+
+16:47:47 --> 16:47:50
+Calvin Kodian: Oh, thanks, Zach.
+
+16:47:49 --> 16:47:54
+Zachary Yankiver: Hopefully this was helpful and I didn't complicate things even further for you.
+
+16:47:54 --> 16:48:05
+Calvin Kodian: Yeah, I need to, I think I need to kind of find out a bit more, I think, for sure. Because I think that binding is a little bit confusing for me. Like, I don't know if there's like…
+
+16:48:04 --> 16:48:09
+Zachary Yankiver: You're not the only one. Trust me, a lot of people are struggling with it.
+
+16:48:06 --> 16:48:08
+Calvin Kodian: Bye.
+
+16:48:09 --> 16:48:11
+Calvin Kodian: Okay, okay, cool.
+
+16:48:09 --> 16:48:20
+Zachary Yankiver: Uh, but… but I'll see if I can at least take an action to get you, like, access to whatever documentation, if there's, like, one source link for all the DP…
+
+16:48:15 --> 16:48:16
+Calvin Kodian: Yep.
+
+16:48:24 --> 16:48:26
+Zachary Yankiver: Okay.

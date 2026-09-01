@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "next_id": 103,
+  "next_id": 110,
   "items": [
     {
       "id": "A0002",
@@ -1303,6 +1303,97 @@
       "notes": "",
       "created_at": "2026-08-28",
       "updated_at": "2026-08-28"
+    },
+    {
+      "id": "A0103",
+      "title": "Reach out to the upgrade team for internal monolith examples DSI can test against",
+      "status": "todo",
+      "owner": "Zachary Yankiver",
+      "project": "applied-ai-solutions",
+      "category": "DSI",
+      "priority": "high",
+      "source": "/Users/zachary.yankiver/summaries/meetings/2026-08-31-dsi-dpp-feedback-realignment-planning.md",
+      "notes": "",
+      "created_at": "2026-09-01",
+      "updated_at": "2026-09-01"
+    },
+    {
+      "id": "A0104",
+      "title": "Work with Ben/Emily to identify true monolith DPP customers and get access to example repos or telemetry",
+      "status": "todo",
+      "owner": "Zachary Yankiver",
+      "project": "applied-ai-solutions",
+      "category": "DSI",
+      "priority": "high",
+      "source": "/Users/zachary.yankiver/summaries/meetings/2026-08-31-dsi-dpp-feedback-realignment-planning.md",
+      "notes": "",
+      "created_at": "2026-09-01",
+      "updated_at": "2026-09-01"
+    },
+    {
+      "id": "A0105",
+      "title": "Proactively flag any M2 timeline risk/concern immediately and transparently",
+      "status": "todo",
+      "owner": "Zachary Yankiver",
+      "project": "applied-ai-solutions",
+      "category": "DSI",
+      "priority": "medium",
+      "source": "/Users/zachary.yankiver/summaries/meetings/2026-08-31-dsi-dpp-feedback-realignment-planning.md",
+      "notes": "",
+      "created_at": "2026-09-01",
+      "updated_at": "2026-09-01"
+    },
+    {
+      "id": "A0106",
+      "title": "Think through steady-state (post-initial-import) DSI support gaps with Erin Sandoval",
+      "status": "todo",
+      "owner": "Zachary Yankiver",
+      "project": "applied-ai-solutions",
+      "category": "DSI",
+      "priority": "low",
+      "source": "/Users/zachary.yankiver/summaries/meetings/2026-08-31-dsi-dpp-feedback-realignment-planning.md",
+      "notes": "",
+      "created_at": "2026-09-01",
+      "updated_at": "2026-09-01"
+    },
+    {
+      "id": "A0107",
+      "title": "Find/compile a single-source index of DPP documentation and share with Calvin",
+      "status": "todo",
+      "owner": "Zachary Yankiver",
+      "project": "applied-ai-solutions",
+      "category": "DSI",
+      "priority": "medium",
+      "source": "/Users/zachary.yankiver/summaries/customers/2026-08-31-zach-calvin-exo-dsi-troubleshooting.md",
+      "notes": "",
+      "created_at": "2026-09-01",
+      "updated_at": "2026-09-01"
+    },
+    {
+      "id": "A0108",
+      "title": "Compare Calvin's existing documentation against internal docs to avoid duplication and identify gaps",
+      "status": "todo",
+      "owner": "Zachary Yankiver",
+      "project": "applied-ai-solutions",
+      "category": "DSI",
+      "priority": "medium",
+      "source": "/Users/zachary.yankiver/summaries/customers/2026-08-31-zach-calvin-exo-dsi-troubleshooting.md",
+      "notes": "",
+      "created_at": "2026-09-01",
+      "updated_at": "2026-09-01"
+    },
+    {
+      "id": "A0109",
+      "title": "Confirm Calvin's member access to Zach's personal ExO environment is working",
+      "status": "todo",
+      "owner": "Zachary Yankiver",
+      "project": "applied-ai-solutions",
+      "category": "DSI",
+      "priority": "low",
+      "source": "/Users/zachary.yankiver/summaries/customers/2026-08-31-zach-calvin-exo-dsi-troubleshooting.md",
+      "notes": "",
+      "created_at": "2026-09-01",
+      "updated_at": "2026-09-01"
     }
   ]
 }

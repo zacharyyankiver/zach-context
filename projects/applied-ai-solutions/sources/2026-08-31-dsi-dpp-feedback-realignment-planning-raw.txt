@@ -1,0 +1,1499 @@
+13:34:24 --> 13:34:26
+Zachary Yankiver: I was like…
+
+13:34:24 --> 13:34:26
+Mitch Goudy: No worries.
+
+13:34:26 --> 13:34:32
+Zachary Yankiver: Waiting for this call all day, excited about it, and then I'm four minutes late, so apologies.
+
+13:34:32 --> 13:34:35
+Mitch Goudy: Okay, classic power move.
+
+13:34:35 --> 13:34:53
+Mitch Goudy: Um, okay, cool. So, I think everybody knows the rough agenda, or maybe the outcome that I think we want to get to, which is not that we've, like, written all of the new roadmap and stories and all that good stuff for what our DSIM2 roadmap is going to look like, but I think that, like, just everyone being on the same page, and maybe.
+
+13:34:53 --> 13:35:06
+Mitch Goudy: being able to converse about, like, what high-level epics look like, and I can definitely take the outcome that we get out of this to turn the roadmap into something that looks a little bit more real, and something that everybody here is comfortable with. So, um…
+
+13:35:06 --> 13:35:22
+Mitch Goudy: unless that sounds like something you weren't expecting, I think that maybe what I would start with is asking our two, um, generous design partner program experts in Emily and Ben to maybe speak a little bit to some of the high-level specifics. I think a lot of us are familiar with.
+
+13:35:22 --> 13:35:33
+Mitch Goudy: some of the documentation you've shared, but um… I think that the characterization that you all have done in the last few weeks for us has been really helpful, and it might be useful to hear out loud, maybe one more time, what you're thinking, if that sounds good.
+
+13:35:33 --> 13:35:37
+Emily McCammon: Yeah. Do you all want me to talk through the doc I put together?
+
+13:35:37 --> 13:35:39
+Mitch Goudy: Um…
+
+13:35:39 --> 13:35:44
+Mitch Goudy: Yeah. I think most people have seen the doc, but I think that that might be useful still to to talk through it anyway just because how important it is.
+
+13:35:44 --> 13:36:00
+Emily McCammon: Okay, and then Ben, maybe you can fill in the gaps. One little positive antidote, a couple hours ago, I was on a call with Apply, who has been our most enthusiastic design partner, and they took me through all the stuff they're having a hard time with, and then I asked them follow-up questions.
+
+13:36:00 --> 13:36:19
+Emily McCammon: And I asked them specifically about Design Partner Program, and I asked them specifically about the CLI tool and import, and they said it was easy. That part was easy for them. So, while we have feedback on it, and customers want more from it, they aren't stuck by it. And, you know, they aren't stuck by what we've delivered in this private preview.
+
+13:36:19 --> 13:36:22
+Emily McCammon: Kind of format. Umm.
+
+13:36:22 --> 13:36:24
+Emily McCammon: So.
+
+13:36:24 --> 13:36:32
+Emily McCammon: Maybe just to spend one second contextualizing this information, I kind of summarize this information based.
+
+13:36:33 --> 13:36:50
+Emily McCammon: Cool. Based on like feedback from approximately 10 customers, these are the 10 customers. So that's where it's coming from. And then kind of folded in some additional learnings from the partner event that recently happened in Berlin.
+
+13:36:50 --> 13:36:51
+Emily McCammon: So…
+
+13:36:51 --> 13:37:01
+Emily McCammon: In terms of learnings, let's talk about this part. I would say about 3 of those 10 customers very explicitly were like.
+
+13:37:01 --> 13:37:07
+Emily McCammon: our component code lives alongside application code. And then I would say other customers.
+
+13:37:07 --> 13:37:24
+Emily McCammon: said something similar, but a little bit less explicitly. Apply has their design system in a separate repo from their main.com site, which is what they're doing for their XO POC, but they also have a ton of customers because their job is to build Contentful sites for customers.
+
+13:37:24 --> 13:37:44
+Emily McCammon: And those customers have design systems in a monorepo or all over the place. And then Cigna has, like, implementation-specific repositories per channel per website. They are looking to move towards something that's, like, more reusable in terms of both content and presentation, but that is what it is.
+
+13:37:44 --> 13:37:47
+Emily McCammon: Today, um.
+
+13:37:47 --> 13:37:48
+Emily McCammon: Zach.
+
+13:37:48 --> 13:38:06
+Zachary Yankiver: Yeah, sorry. I don't mean to shift from some of the meat here, but I do want to make sure — I don't think I saw anything in this document, and maybe it does exist. I just hadn't looked at it since Friday. But there was conversations about accepting AI terms.
+
+13:38:06 --> 13:38:20
+Zachary Yankiver: um… some of the pushback on that from, like, General Exo, and, like, the good thing is, because DSI lives in the CLI and it's bring your own key, we've kind of avoided that to this point. The assumption is that.
+
+13:38:20 --> 13:38:35
+Zachary Yankiver: we want to continue down that path and not force anything via the Agents API early, but I just wanted to confirm that and make sure nothing has shifted since that conversation originally popped up.
+
+13:38:38 --> 13:38:41
+Ben Golden: Emily, did you want to say something?
+
+13:38:40 --> 13:38:42
+Emily McCammon: No, go ahead if you have a remark.
+
+13:38:41 --> 13:38:49
+Ben Golden: I I mean, I I don't. I don't think we should worry too much about that one way or the other. To be honest.
+
+13:38:49 --> 13:38:52
+Ben Golden: Like, we definitely don't want to be in any sort of, like.
+
+13:38:53 --> 13:39:05
+Ben Golden: situation where we're letting the tail wag the dog with customers who are reluctant to use AI features, limiting us from building stuff in an AI-forward manner. I think the big question in my mind is…
+
+13:39:05 --> 13:39:24
+Ben Golden: uh, just, like, how much it matters, whether, you know, to the efficacy of design system import, whether it is something… the AI steps are something that is just done by, you know, like, the customer's cloud code or whatever, or whether it's done by us on Agents API. Like, if we're seeing.
+
+13:39:24 --> 13:39:39
+Ben Golden: challenges in that… in those steps, and we think we can make them much better by doing it on Agents API, then, like, that investment's well worth it. But if, like, those steps seem to work fine, even… even, you know, just with our current implementation, where we sort of spawn this Claude sub-agent and stuff.
+
+13:39:39 --> 13:39:57
+Ben Golden: then, like, you know, the motivation becomes less. The other thing to think about is, like, part of the motivation for having the Agents API and the GitHub app stuff built out is that it becomes less the domain of a developer to import components.
+
+13:39:57 --> 13:40:14
+Ben Golden: And more the domain of, uh, designer, or at least potentially. First of all, that doesn't really matter at first. Um, it only matters once you get into more, like, maintenance state. From everything we've seen so far, and I expect this to continue nearly 100% of the time, the developers are the ones who are setting up the design system and the platform to start with.
+
+13:40:15 --> 13:40:23
+Ben Golden: It maybe gets more interesting, you know, like, 6 months in or whatever, when, like, a design system update happens.
+
+13:40:23 --> 13:40:32
+Ben Golden: And so, in that case, you know, yes, maybe it's more interesting to have it in our platform via the GitHub's app and Agents API and all that sort of stuff.
+
+13:40:33 --> 13:40:43
+Ben Golden: But, like, you know, I'm not even necessarily, like, wildly sold that that is a critical thing. I have, like, a whole little novel about that in our one-on-one note stack to talk about.
+
+13:40:44 --> 13:40:46
+Zachary Yankiver: I saw that, yeah.
+
+13:40:47 --> 13:41:00
+Zachary Yankiver: Okay, yeah, no, that's helpful context. I think it's just, as we start layering on prioritization and, like, the future state of this product, I want to make sure that, one, if we are.
+
+13:41:00 --> 13:41:12
+Zachary Yankiver: pushing for leveraging the Agents API, because we think it's going to be more successful, like, what does that look like? Is the juice really worth the squeeze on, like, that effort? And then…
+
+13:41:12 --> 13:41:23
+Zachary Yankiver: Um, if so, then definitely worth the conversation, but my original reaction to following that path is, like, it's not…
+
+13:41:23 --> 13:41:29
+Zachary Yankiver: necessary for that, uh, that developer persona. Um, and then…
+
+13:41:29 --> 13:41:36
+Zachary Yankiver: Will be a nice-to-have after launch, but again, if the, like, architecture really states that it's gonna give a much…
+
+13:41:36 --> 13:41:40
+Zachary Yankiver: better result, then definitely want to consider it.
+
+13:41:41 --> 13:41:46
+Zachary Yankiver: Sorry, I didn't mean to interrupt your flow, Emily. I just wanted to…
+
+13:41:43 --> 13:41:59
+Emily McCammon: No, that's fine. And like, I don't want to take up a ton of time with like going over every line item a customer has talked about because they don't all directly connect to priority concerns that you're like actively grappling with. So I'd rather, I'd actually rather.
+
+13:41:59 --> 13:42:07
+Emily McCammon: talk about priority concerns that you're grappling with, and then connect it back to what we know about customers might be a better use of our time.
+
+13:42:07 --> 13:42:20
+Zachary Yankiver: Yeah, I'll… I'll talk through, like, my very high-level priority list. Ben, I've already shared it with you, um, conceptually, and I… I think, generally, have mentioned it to the team, but want to make sure we're all aligned, so…
+
+13:42:20 --> 13:42:27
+Zachary Yankiver: Number one top priority is improve the CLI to handle monorepo successfully.
+
+13:42:27 --> 13:42:38
+Zachary Yankiver: that's, like, the one… the major gap we have right now, and the one piece that seems to be, like, the biggest ask. Then, following that is our design token grouping, and…
+
+13:42:38 --> 13:42:57
+Zachary Yankiver: After that, the design token metadata, and we know that came out of the design partner program as well, so if you want to, like, touch on that a little bit more, dive deeper into those two, I think it might be worth it for this group. And then following that is our GitHub integration, and then the agents API.
+
+13:42:57 --> 13:43:05
+Zachary Yankiver: import from the Contentful web app. So those are the, like, five bullets I have, or five priorities I have in that order.
+
+13:43:05 --> 13:43:07
+Mitch Goudy: Okay, in that order, great.
+
+13:43:07 --> 13:43:09
+Mitch Goudy: It's gonna be my follow up question.
+
+13:43:08 --> 13:43:09
+Zachary Yankiver: Yeah.
+
+13:43:10 --> 13:43:15
+Mitch Goudy: Uh, okay, no disagreement, Emily-Ben, on that ordering, that sounds exactly what you would have.
+
+13:43:15 --> 13:43:20
+Emily McCammon: Yeah, I just didn't memorize what was just said. The first one is design token metadata.
+
+13:43:21 --> 13:43:23
+Zachary Yankiver: I'll paste it in the chat.
+
+13:43:23 --> 13:43:24
+Emily McCammon: Okay.
+
+13:43:24 --> 13:43:25
+Mitch Goudy: Sounds good.
+
+13:43:26 --> 13:43:30
+Ben Golden: Yeah, I mean, I think the only thing I'd add is…
+
+13:43:30 --> 13:43:49
+Ben Golden: Um, I… basically, I agree with what you said in chat, Ryan. Um, like, I don't… the Agents API and import on Contentful Web App, it's not clear to me right now how necessary that is. Like, if we… if we see, sort of, customer feedback or our own testing that starts to suggest that either the pruning out.
+
+13:43:49 --> 13:44:05
+Ben Golden: of unnecessary components that AI does, or the assigning of design or content properties seem to suck, right? Then maybe there is a world in which we want to do that Agents API work to make that better, but so far, I haven't heard or seen anything that makes me think that those are inadequate, um, today.
+
+13:44:05 --> 13:44:13
+Ben Golden: And so, like, you know, it's correct to be in the last position, and I also wonder if we even end up doing that work.
+
+13:44:14 --> 13:44:18
+Ben Golden: I don't see strong evidence for it right now at the moment.
+
+13:44:18 --> 13:44:19
+Ben Golden: Um, yeah.
+
+13:44:20 --> 13:44:21
+Mitch Goudy: Cool.
+
+13:44:21 --> 13:44:26
+Mitch Goudy: Um, Tyler, maybe sort of side…
+
+13:44:26 --> 13:44:37
+Mitch Goudy: directed at Ryan. Curious… I mean, I think we're probably all thinking that item number one, the monorepo import, probably represents kind of a massive amount of technical scope. Be curious if you have…
+
+13:44:37 --> 13:44:38
+Mitch Goudy: a…
+
+13:44:38 --> 13:44:53
+Mitch Goudy: breakdown that you see that you would maybe advocate for for this group that represents, like, how we might handle that, or do you think that it actually is sufficient for something like improved CLI to just work with monorepos to exist as something like epic level, for example, on our roadmap?
+
+13:44:54 --> 13:45:01
+Ryun Song: I think we should cut out maybe one or two epics out of this. I think one side of the coin is… so the…
+
+13:45:01 --> 13:45:19
+Ryun Song: like, last Friday or Thursday, um, I got the group team together, discussed, like, okay, how do we make this work for monorepos? And their number one concern was, how do we get good monorepos to test on? So, what we came up with is our own apps repo to start out with, like, the things we can control.
+
+13:45:19 --> 13:45:25
+Ryun Song: So we'll try to look for, um, our own apps repo, try to run it through that, and…
+
+13:45:25 --> 13:45:31
+Ryun Song: for, like, mega complex use cases, even try user interface. Those are the two things that we start as landing points.
+
+13:45:31 --> 13:45:33
+Ryun Song: And then hopefully…
+
+13:45:33 --> 13:45:36
+Ryun Song: As things progress, maybe we can get actual…
+
+13:45:36 --> 13:45:39
+Ryun Song: You want… yeah, okay, you guys go. Tyler?
+
+13:45:41 --> 13:45:46
+Tyler Collins: Maybe a good place to start would be what doesn't work?
+
+13:45:46 --> 13:45:50
+Tyler Collins: about it today with monorepos.
+
+13:45:53 --> 13:45:55
+Ben Golden: Which maybe did.
+
+13:45:53 --> 13:45:58
+Tyler Collins: I don't know the answer to that question, but, like, that should inform.
+
+13:45:57 --> 13:45:59
+Ben Golden: Yeah.
+
+13:45:58 --> 13:46:01
+Tyler Collins: I would think, what, what, like, the…
+
+13:46:02 --> 13:46:08
+Tyler Collins: the personnel that we're allocating towards this, and the work that we actually need to do. Like, that's probably where it should start.
+
+13:46:10 --> 13:46:25
+Ben Golden: Yeah. I mean, and maybe you're saying, Ryan, that, like, we don't we don't really super know because we don't have great examples to test with and see, which makes sense. Contentful.com is probably another one that we could use in addition to the apps repo, I believe.
+
+13:46:25 --> 13:46:28
+Ben Golden: Um, and we can also think about…
+
+13:46:28 --> 13:46:33
+Ben Golden: What, uh… like, what we would need…
+
+13:46:33 --> 13:46:46
+Ben Golden: like, if there's a path other than… than, uh, design partner program customers just straight up sharing their mono repos with us to test, if there's some other sort of instrumentation-y way, we could have them run it, and then sort of…
+
+13:46:46 --> 13:46:50
+Ben Golden: Give us some telemetry that helps us to understand where…
+
+13:46:50 --> 13:47:01
+Ben Golden: it did or didn't succeed. I think there's probably at least some of the design partner program customers who would happily agree to, like, yes, you can collect some additional anonymized test data to.
+
+13:47:01 --> 13:47:03
+Ben Golden: to improve the DSI tool.
+
+13:47:05 --> 13:47:06
+Mitch Goudy: Cool.
+
+13:47:05 --> 13:47:13
+Ryun Song: Okay. And when people hear Contentful.com from Ben, I'm thinking user interface. Is that…
+
+13:47:13 --> 13:47:14
+Ryun Song: A good translation.
+
+13:47:13 --> 13:47:18
+Ben Golden: No, I mean, like, the public, like, if you just go to Contentful.com. Yeah.
+
+13:47:15 --> 13:47:18
+Ryun Song: Oh, like the mark, okay.
+
+13:47:18 --> 13:47:20
+Ryun Song: Got it, got it, okay.
+
+13:47:20 --> 13:47:22
+Ryun Song: Web marketing. Yep. Got it.
+
+13:47:24 --> 13:47:26
+Mitch Goudy: Um…
+
+13:47:26 --> 13:47:43
+Mitch Goudy: I think your plan makes sense, man. I'm a little bit concerned about our viability for an M. 2 deadline. If we're like, okay, let's start implementing that telemetry. Now start to collect that feedback. Do you think? Can we actually like collect enough good information in time for us to pivot and implement what that.
+
+13:47:43 --> 13:47:45
+Mitch Goudy: information tells us.
+
+13:47:46 --> 13:48:01
+Ben Golden: Yeah, I mean, sorry, this is maybe like not quite, I'll get back to your point in a second, Mitch, but like one thing that comes to mind is like Qlik and MYOB and the others that Emily listed.
+
+13:48:01 --> 13:48:20
+Ben Golden: have used Design Partner Program with at least some success. Like, that thread that we had where MYOB brought up the, like, enum mapping stuff was failing, like, that was them using Design System Import, and, like, I've seen their space, like, they imported, like, a shitload of components, like, I don't know, 100 or something.
+
+13:48:20 --> 13:48:27
+Ben Golden: So it must work on some level with monorepos. Um, anyway, so that's a bit of an aside, but back to your point, Mitch.
+
+13:48:27 --> 13:48:46
+Ben Golden: I mean, I guess, like, I think the turnaround time's pretty fast, right? Like, it depends how much it takes us to, like, implement the instrumentation. I would assume, though, that that's not, like, weeks, it's, like, days or something. And then it's an issue of us just sort of going to them and being like, hey, would you mind, like, if you agree to let us collect this data, would you mind just running the design system import again?
+
+13:48:46 --> 13:48:53
+Ben Golden: And, like, you know, a day or two or three, they probably do that and then give us some data, so I would think we could turn that around pretty quick.
+
+13:48:54 --> 13:49:04
+Mitch Goudy: Okay, and you think that that data is going to be more useful than anything that they're going to tell us in terms of, like, what they thought the results should have been for working with their monorepo?
+
+13:49:04 --> 13:49:11
+Ben Golden: Well, I mean, certainly what they tell us is extremely useful, too, but I mean, I'm just worried about, like, you know, um…
+
+13:49:07 --> 13:49:09
+Mitch Goudy: Yeah.
+
+13:49:11 --> 13:49:26
+Ben Golden: what's the opposite of the squeaky wheel gets the grease? You know, like, maybe… maybe it worked fine, and they're just, like, not saying much, and then we don't really have much to go on to improve how well it's working with monorepos, even though maybe there were some subtle things that didn't work out so well, and they just didn't.
+
+13:49:14 --> 13:49:15
+Mitch Goudy: Yeah.
+
+13:49:26 --> 13:49:28
+Mitch Goudy: Yep.
+
+13:49:28 --> 13:49:39
+Mitch Goudy: Yeah. For sure. And, I mean, like, I think we all know that, like, the whole core conceit of experience orchestration is that we don't necessarily think that our customers exactly know what it is that they want, and that we think that we can probably.
+
+13:49:39 --> 13:49:43
+Mitch Goudy: Find that out better than they can tell us, which is always ultimately true.
+
+13:49:43 --> 13:49:45
+Mitch Goudy: Um…
+
+13:49:44 --> 13:49:47
+Tyler Collins: Can I… can I do a cli… uh…
+
+13:49:47 --> 13:49:50
+Tyler Collins: Ask for a clarification here.
+
+13:49:49 --> 13:49:50
+Mitch Goudy: Oh.
+
+13:49:50 --> 13:49:58
+Tyler Collins: So we I I actually do specifically recall testing on mark marketing website Monorepo or on dot com.
+
+13:49:58 --> 13:50:00
+Tyler Collins: And…
+
+13:50:00 --> 13:50:01
+Tyler Collins: it…
+
+13:50:01 --> 13:50:11
+Tyler Collins: you know, this was months ago, but, like, for basic use cases, it worked fine, as you mentioned, like, customers have been able to use it to some degree. So are we…
+
+13:50:11 --> 13:50:15
+Tyler Collins: Are we talking about monorepos here or monoliths?
+
+13:50:15 --> 13:50:19
+Tyler Collins: Because those are two different things. A monolith is where…
+
+13:50:19 --> 13:50:26
+Tyler Collins: The application code and the design system are, like, smushed into one thing.
+
+13:50:26 --> 13:50:38
+Tyler Collins: Um, in one repo, and a monorepo is, you have an application, and you have a design system, and they're separate packages, but they're in the same repository. So you can analyze one, you can analyze the design system part of it.
+
+13:50:38 --> 13:50:42
+Tyler Collins: By itself, without looking at application code at all.
+
+13:50:42 --> 13:50:44
+Tyler Collins: Does anyone know?
+
+13:50:44 --> 13:50:59
+Ben Golden: Yeah, I mean, we're talking about monoliths then, and, like, honestly, unclear how correct our understanding of each of these customers is, since we've probably been using the phrase monorepo, which doesn't necessarily mean that they have what we're worried about.
+
+13:50:47 --> 13:50:48
+Tyler Collins: Okay.
+
+13:50:59 --> 13:51:01
+Tyler Collins: Okay.
+
+13:51:02 --> 13:51:12
+Mitch Goudy: I'm also curious if maybe we need to be doing both, honestly. Like, do we have customers that maybe fit the actual monorepo pattern that we'd need to support?
+
+13:51:14 --> 13:51:19
+Ben Golden: When you, when you run the CLI, do you, like, give it the path to crawl, or like, okay.
+
+13:51:19 --> 13:51:20
+Mitch Goudy: Yep.
+
+13:51:19 --> 13:51:20
+Tyler Collins: Mm-hmm.
+
+13:51:19 --> 13:51:30
+Ben Golden: So then, yeah, I mean, I think, like, I would assume that monorepos kind of doesn't matter, right? Because they'll just give it the path to wherever the design system is inside of the folder structure.
+
+13:51:21 --> 13:51:22
+Tyler Collins: Yep.
+
+13:51:29 --> 13:51:34
+Tyler Collins: Right. It's, like, functionally the same thing as having an entirely separate repo.
+
+13:51:30 --> 13:51:31
+Ben Golden: um…
+
+13:51:34 --> 13:51:36
+Ben Golden: Yeah, yeah.
+
+13:51:37 --> 13:51:52
+Ben Golden: So we really need to be asking design parsing programs customers if they're if they're, like, a monolith, not a monorepo, and, like, the ones that have monoliths are the ones that are interesting for us to test against or, you know, gather some telemetry on.
+
+13:51:37 --> 13:51:38
+Mitch Goudy: Okay.
+
+13:51:50 --> 13:51:51
+Tyler Collins: Right.
+
+13:51:52 --> 13:51:53
+Tyler Collins: Yep.
+
+13:51:54 --> 13:51:55
+Zachary Yankiver: So then…
+
+13:51:54 --> 13:51:55
+Mitch Goudy: Oh.
+
+13:51:55 --> 13:52:06
+Zachary Yankiver: We don't have an internal repo to check on a monolith use case, since the marketing website is actually a monorepo and not a monolith.
+
+13:52:06 --> 13:52:14
+Tyler Collins: The closest would be user interface, like the actual Contentful web application. So that is a monolith.
+
+13:52:14 --> 13:52:16
+Tyler Collins: It does have, like, some…
+
+13:52:16 --> 13:52:27
+Tyler Collins: monorepo things in it, but, like, most of the components… like, Forma is in its own repo. We could analyze Forma on its own if we wanted to.
+
+13:52:27 --> 13:52:29
+Tyler Collins: Um, but there's…
+
+13:52:29 --> 13:52:40
+Tyler Collins: inside the application itself. They kind of build, they collect forma components, form them into larger ones, and then those form pages and the like.
+
+13:52:43 --> 13:52:46
+Ben Golden: I mean, I wonder if… Oh, sorry, go ahead, Tyler.
+
+13:52:43 --> 13:52:45
+Tyler Collins: So…
+
+13:52:46 --> 13:52:52
+Tyler Collins: The last point is, like, what we're talking about now, analyzing monoliths, is what.
+
+13:52:52 --> 13:53:02
+Tyler Collins: the upgrade team has been doing in their own way. So this is where us and the upgrade team, I think, need to start, uh, getting closer together.
+
+13:53:04 --> 13:53:16
+Ben Golden: I wonder how instructive it is to just, like, vibe code something, and then run DSI against it. Because, intrinsically, you end up with some components anytime you vibe code some shit.
+
+13:53:16 --> 13:53:32
+Ben Golden: you're certainly not separating them out cleanly into some design token, or sorry, design system separate from the application code. And, you know, granted, there's not the same complexity with some little vibe-coded thing that there probably is in some of our customers' codebases, but it's at least.
+
+13:53:33 --> 13:53:36
+Ben Golden: Maybe it's the least useful? I don't know.
+
+13:53:36 --> 13:53:51
+Emily McCammon: We don't even have to like. Come up with an idea and and give instructions on vibe coding it. We can just use a live marketing website like, take a case study page from one of our customers and then tell an Llm, go recreate this case study page and like, put it in a get repo.
+
+13:53:52 --> 13:53:53
+Ben Golden: Yeah, true.
+
+13:53:55 --> 13:54:06
+Mitch Goudy: I'm actually a little bit worried. I feel like modern Claude or AI builds too clean of apps these days. Like, we need to, like, tell it, like, you're, like, a junior engineer in 2018.
+
+13:54:07 --> 13:54:12
+Mitch Goudy: You read some hyper blog post about something, like, I don't know.
+
+13:54:10 --> 13:54:13
+Ben Golden: Use the cheapest model they have.
+
+13:54:12 --> 13:54:16
+Mitch Goudy: Yeah, yeah, yeah, yeah. Um…
+
+13:54:16 --> 13:54:18
+Mitch Goudy: Okay, cool.
+
+13:54:17 --> 13:54:30
+Zachary Yankiver: So just to kind of take a step back, sorry, Mitch, before we jump to the next topic. So we are this.
+
+13:54:18 --> 13:54:19
+Mitch Goudy: So then…
+
+13:54:30 --> 13:54:46
+Zachary Yankiver: I mean, we got the information from partner design partner program customers that they run on mono repos, but we also like are making the assumption since we built our design system import tool to best service like.
+
+13:54:46 --> 13:55:01
+Zachary Yankiver: the specific use case of just pulling in the design system from its own repo that it's gonna have some gaps. But we don't know for sure. Right? So like, we still need to figure out what those gaps are. And that's what we're talking about. I just wanna.
+
+13:55:01 --> 13:55:04
+Zachary Yankiver: confirm we're all on the same page there that like.
+
+13:55:05 --> 13:55:11
+Zachary Yankiver: We are making this purely based on assumption, but we don't know for a fact that it's going to miss completely.
+
+13:55:11 --> 13:55:17
+Zachary Yankiver: And if we do know for a fact it will miss completely, what are the telltale signs that it would?
+
+13:55:23 --> 13:55:30
+Tyler Collins: Yeah, I don't… I don't think there is… I don't think anyone has, like, a concrete answer to that, but yeah, that's… I think that is kind of…
+
+13:55:23 --> 13:55:24
+Zachary Yankiver: I don't know.
+
+13:55:31 --> 13:55:33
+Tyler Collins: What we're trying to figure out here.
+
+13:55:33 --> 13:55:39
+Tyler Collins: There are probably some issues to figure out with analyzing a monolith.
+
+13:55:40 --> 13:55:45
+Tyler Collins: Or what we've been referring to in other contexts as application code. So.
+
+13:55:45 --> 13:55:48
+Tyler Collins: Whatever one we want to choose, I think that's fine.
+
+13:55:48 --> 13:55:55
+Tyler Collins: Analyzing application code, deriving component definitions and design token definitions from them, seeing how they bind together.
+
+13:55:55 --> 13:56:04
+Tyler Collins: Any other complexities, like whether or not we want to import templates, how to handle slots when things are composed.
+
+13:56:04 --> 13:56:06
+Tyler Collins: Uh, on top of each other.
+
+13:56:06 --> 13:56:13
+Tyler Collins: it will probably work in some situations, it will probably utterly fail in others, if I had to guess.
+
+13:56:14 --> 13:56:22
+Ryun Song: Uh, is… is there any benefit to… so the way it's set up now is that as we make updates, we don't have to, like.
+
+13:56:22 --> 13:56:36
+Ryun Song: have the customer wait for M2 to… for them to get the updates. We can… as we merge stuff in, everything's iterative, so, like, is there any value to… from that, where we can answer those kind of questions, or…
+
+13:56:36 --> 13:56:48
+Ryun Song: Maybe that springs up some ideas for you, but that's just something to note that the updates we make in code can be shipped out live on a regular basis whenever we complete, you know, X feature or whatever.
+
+13:56:51 --> 13:56:52
+Zachary Yankiver: Yeah, I think that…
+
+13:56:51 --> 13:56:53
+Mitch Goudy: Zach, I'll let you respond.
+
+13:56:52 --> 13:56:54
+Zachary Yankiver: It weren't.
+
+13:56:54 --> 13:57:01
+Zachary Yankiver: to continue down that process and, like, don't ship it when it's ready. I don't think, like, the impact.
+
+13:57:01 --> 13:57:14
+Zachary Yankiver: is… I don't know, Emily or Ben, correct me if I'm wrong, but the impact is minimal, since we only have the design partner program working on it. If anything, it'll just continue to add benefit to them, as opposed to hurting their experience, right? Because we're not gonna, like…
+
+13:57:15 --> 13:57:20
+Zachary Yankiver: Roll back or remove any of the things we've done for the, like, separate design system.
+
+13:57:20 --> 13:57:22
+Zachary Yankiver: Repo, right?
+
+13:57:21 --> 13:57:40
+Emily McCammon: Yeah. And for for design partners, we have this concept of monthly drops. So at the end of August, end of September, end of October, we tell them what's been delivered in the official document. However, we have done that with incremental stuff as well. Like we deliver direct asset binding outside of one of those drops and we're like, this is actually pretty useful for people. We'll just tell them about it.
+
+13:57:40 --> 13:57:43
+Ben Golden: Yeah. I think we're trying to do every two weeks now.
+
+13:57:42 --> 13:57:43
+Zachary Yankiver: Okay.
+
+13:57:43 --> 13:57:44
+Emily McCammon: Okay.
+
+13:57:45 --> 13:57:49
+Zachary Yankiver: Okay, so we'll want to follow up.
+
+13:57:46 --> 13:57:51
+Ben Golden: Um, but yeah, it's absolutely critical that we release stuff.
+
+13:57:51 --> 13:57:57
+Ben Golden: as we make progress, so that design partners can use it, and thus we can give feedback. So, 100%.
+
+13:57:58 --> 13:58:07
+Zachary Yankiver: Okay, and then there we have to follow that, like, communication process that I've seen in Slack somewhere, right?
+
+13:58:07 --> 13:58:09
+Ben Golden: You just have to post a…
+
+13:58:07 --> 13:58:09
+Zachary Yankiver: Until I…
+
+13:58:09 --> 13:58:16
+Ben Golden: to XO release, or XO announce, just like you would in PRD releases, just, like, announce what you released.
+
+13:58:12 --> 13:58:13
+Zachary Yankiver: Okay.
+
+13:58:17 --> 13:58:23
+Zachary Yankiver: Okay. Sounds good. And then my other follow-up that I thought of, like, as.
+
+13:58:23 --> 13:58:36
+Zachary Yankiver: Tyler, you were mentioning that, you know, it will do well in some cases, but then fail miserably in others. Like, originally, when we built DSI, it was with the intention to be able to handle.
+
+13:58:36 --> 13:58:37
+Zachary Yankiver: like.
+
+13:58:37 --> 13:58:39
+Zachary Yankiver: Application code, right? So, like…
+
+13:58:40 --> 13:58:50
+Zachary Yankiver: I don't know, it's just… it's not deterministic enough, or we haven't, like, built it to, like, cover most use cases, or, like, what… I'm just curious, like, what makes you say that?
+
+13:58:50 --> 13:58:57
+Tyler Collins: I think there's just a lot more within an application code base that can confuse the AI parts of it.
+
+13:58:59 --> 13:59:00
+Zachary Yankiver: Okay.
+
+13:58:59 --> 13:59:10
+Tyler Collins: So, like, we will still… the deterministic parser is exactly that. It's deterministic. It will find every component in there, and it will…
+
+13:59:10 --> 13:59:25
+Tyler Collins: Find their properties. When it comes to then feeding that into the AI steps where we say, does this component belong in EXO period? Like, is this something that a marketing team would use to assemble an experience?
+
+13:59:25 --> 13:59:30
+Tyler Collins: Yes or no? And if yes, what are the…
+
+13:59:30 --> 13:59:38
+Tyler Collins: what is the kind of property, whether content or design. I just think there's more in there in an application codebase that might confuse it.
+
+13:59:38 --> 13:59:44
+Tyler Collins: So I I don't know exactly what that is, but but you're right. That is.
+
+13:59:44 --> 13:59:51
+Tyler Collins: how… how we built it from the start. We did think… we did think that eventually.
+
+13:59:51 --> 13:59:54
+Tyler Collins: people would use it for this scenario. So…
+
+13:59:54 --> 14:00:01
+Tyler Collins: So that deterministic part should mostly work exactly how we expect it to.
+
+14:00:04 --> 14:00:07
+Zachary Yankiver: All right. Thank you.
+
+14:00:05 --> 14:00:06
+Tyler Collins: Does that make sense?
+
+14:00:07 --> 14:00:08
+Zachary Yankiver: Yep.
+
+14:00:12 --> 14:00:14
+Mitch Goudy: You all done, Zach?
+
+14:00:15 --> 14:00:18
+Zachary Yankiver: Yep, sorry, let me lower my hand. Go for it.
+
+14:00:16 --> 14:00:17
+Mitch Goudy: Okay.
+
+14:00:17 --> 14:00:23
+Mitch Goudy: Oh, no problem. Um, okay, because it kind of leads into one other question I had. Um, I think it was…
+
+14:00:23 --> 14:00:38
+Mitch Goudy: maybe, that had a kind of comment or concern around, um, component, what I would think of as, like, lifestyle, basically, or life cycle, the idea of, like, re-importing and updating components. I'm curious if that.
+
+14:00:38 --> 14:00:54
+Mitch Goudy: sort of makes it into our focus at all, too. And the reason I'm bringing it up is just that, like, if we're thinking about doing pretty continuous releases as we are doing those releases, we need to like be thinking about how we interact with our existing environment at all. So yeah, Emily.
+
+14:00:54 --> 14:01:04
+Emily McCammon: Yeah, the GitHub app is required for that, right? Like, we don't really get the ability to easily re-import without the GitHub app, or would that… is…
+
+14:01:05 --> 14:01:12
+Zachary Yankiver: No, we could re-import without it. It's still just via the CLI, but it would just be like…
+
+14:01:10 --> 14:01:16
+Emily McCammon: Okay, it just kind of limits the number of people that might do it, theoretically.
+
+14:01:15 --> 14:01:36
+Ben Golden: Well, how how does it work today like if I run an import against a code base and it finds 60 components and I import them, and then I turn around immediately after and do it again. Is it just going to like ignore those 60 components because it already sees them on the platform with the exact same names and shit? Or do I just get a.
+
+14:01:36 --> 14:01:42
+Ben Golden: A second 60 components, and they all have, like, a dot 1 at the end, or something like that.
+
+14:01:42 --> 14:01:57
+Zachary Yankiver: Yeah, correct me if I'm wrong, Ryan or Tyler, but from what I've seen and understand, it will recognize that the components are the same and then ask you if you want to overwrite and replace or not.
+
+14:01:57 --> 14:02:07
+Zachary Yankiver: So basically, it will throw a warning, but then if you bring them in, it will overwrite the existing ones that are named the same.
+
+14:02:07 --> 14:02:20
+Ryun Song: Yep, that's correct. A little more specifically, Michael implemented some caching system on the CLI tool, so, like, when you're doing the flow, it'll recognize it, but when you actually push to Contentful, um…
+
+14:02:20 --> 14:02:25
+Ryun Song: Whatever you pick, those are new additive pushes, they're not…
+
+14:02:25 --> 14:02:35
+Ryun Song: editive, like when you push the condensable. But in the import CLI tool, you can recognize which ones are quote unquote re-import duplicates.
+
+14:02:40 --> 14:02:44
+Tyler Collins: And by the way, like, one one thing that I've.
+
+14:02:45 --> 14:03:01
+Tyler Collins: as far as continuous imports, that I think is, like, maybe one… one thing that we could lean into is, if we do want to support this ability to have a continuous import, and we don't want it to just be on one person's computer.
+
+14:03:01 --> 14:03:16
+Tyler Collins: This caching mechanism that Ryan just mentioned and some other data that we store throughout the import process is stored in a SQLite file. It's just a mini in-process database within the tool.
+
+14:03:16 --> 14:03:18
+Tyler Collins: That file…
+
+14:03:18 --> 14:03:22
+Tyler Collins: can be cached across, for example, CI runs in a repo.
+
+14:03:22 --> 14:03:31
+Tyler Collins: So you could, in theory, you could have your DSI CLI and, like, a GitHub Actions step that you fully control.
+
+14:03:31 --> 14:03:37
+Tyler Collins: It talks to your own. You could hook it up to your own AI provider, Anthropic, OpenAI, whatever.
+
+14:03:37 --> 14:03:39
+Tyler Collins: It could run the thing.
+
+14:03:39 --> 14:03:49
+Tyler Collins: It would have to do it all on its own, so you wouldn't be able to do human in the loop, but say that was fine for you. You could do it all on its own. Store this cache.
+
+14:03:49 --> 14:04:02
+Tyler Collins: in a file, and then the next VI run, it could consume that same file, and then, like, pick it up from there. So that it, like, you can conceivably have a continuous loop for this.
+
+14:04:05 --> 14:04:12
+Mitch Goudy: Do we need to, like, pull that into the forefront in terms of, like, the product? Like, that's obviously something that, like, a really…
+
+14:04:12 --> 14:04:18
+Mitch Goudy: fancy developer… maybe not that fancy, but a pretty motivated developer could do. But, like, certainly that's not…
+
+14:04:18 --> 14:04:21
+Mitch Goudy: Uh, first and foremost, part of the product direction.
+
+14:04:23 --> 14:04:25
+Tyler Collins: Yeah, I think if we…
+
+14:04:25 --> 14:04:32
+Tyler Collins: I think continuous, uh, or, you know, some version of continuous, uh, updates.
+
+14:04:32 --> 14:04:44
+Tyler Collins: will… will eventually be important. I don't know, y'all can correct me if I'm wrong there, but… um, this is… this would be, like, an alternative, for ex… for example, than… than doing the whole…
+
+14:04:44 --> 14:04:54
+Tyler Collins: Agents API version of things. It would be a much quicker path to some realizable customer value in a continuous.
+
+14:04:54 --> 14:04:56
+Tyler Collins: um, upload sequence.
+
+14:04:56 --> 14:05:06
+Tyler Collins: Uh, so… so to that end, like, I think, yeah, it's… a couple weeks of someone time… of someone's time creating a recipe for this that…
+
+14:05:06 --> 14:05:14
+Tyler Collins: open source, you know, that developers can piggyback off of, like, here's how you set up a GitHub Action to download and cache your.
+
+14:05:14 --> 14:05:19
+Tyler Collins: you know, your DSI SQLite DB file, and reuse it on the next run, kind of thing.
+
+14:05:20 --> 14:05:35
+Emily McCammon: Maybe just a semantic point, but I want to not use the word continuous because I think what customers want is the ability to re-import on a very regular basis or import new stuff on a pretty regular basis, but they definitely want to explicitly do that.
+
+14:05:35 --> 14:05:38
+Emily McCammon: it to automatically do that.
+
+14:05:37 --> 14:05:40
+Tyler Collins: Okay. Yeah. That's…
+
+14:05:40 --> 14:05:42
+Ben Golden: Yeah, 'cause you might have like…
+
+14:05:40 --> 14:05:43
+Tyler Collins: That's a good point, then. So maybe that's not even necessary.
+
+14:05:43 --> 14:05:45
+Ben Golden: Yeah, like…
+
+14:05:45 --> 14:06:03
+Ben Golden: you know, in in the the least dangerous case, you may like important new components, and it kind of like just doesn't matter until you actually like, put them in a template or something like that. But in the more dangerous case, right? You might have like governance stuff set up. Maybe you're using tag based permissions and stuff to like keep people from being able to.
+
+14:06:03 --> 14:06:13
+Ben Golden: you know, access new components or access certain components. And so if they get imported automatically, and you get don't get a chance to do that stuff. It could could be a operational problem.
+
+14:06:17 --> 14:06:21
+Zachary Yankiver: But if we're thinking about like just the most common…
+
+14:06:21 --> 14:06:25
+Zachary Yankiver: Flow of, like, continuous usage of design system import, it's like…
+
+14:06:25 --> 14:06:27
+Zachary Yankiver: I've got…
+
+14:06:27 --> 14:06:36
+Zachary Yankiver: I've already done my initial import, maybe either, let's say, from my monolith or from my design system repo.
+
+14:06:36 --> 14:06:51
+Zachary Yankiver: Um, now I have all my components in Contentful, and… and then I add a new component to my code, I want to bring it in, this… the tool recognizes this is a net new component, and then you can bring it in. Like, that… that… and…
+
+14:06:51 --> 14:06:53
+Zachary Yankiver: Through and through, it's like…
+
+14:06:53 --> 14:06:56
+Zachary Yankiver: solved for and and we and and we.
+
+14:06:56 --> 14:07:01
+Zachary Yankiver: We give a good user experience when it comes to that.
+
+14:07:01 --> 14:07:07
+Zachary Yankiver: Correct? That's what I've noticed, but I don't know if I might be speaking out of turn.
+
+14:07:06 --> 14:07:21
+Ryun Song: Yeah, it'll do that. There's like some caveats or edge cases which is kind of, I guess, user error type of thing. But one case is like, if a user deletes 3 components in contemple, we don't have a way to.
+
+14:07:21 --> 14:07:30
+Ryun Song: do a diff between, I believe, what's in Contentful and what's, like, the DB file that Tyler Collins was talking about, like.
+
+14:07:30 --> 14:07:34
+Ryun Song: it'll recognize within its own local file. So if people mess around.
+
+14:07:34 --> 14:07:37
+Ryun Song: in Contentful, they kind of have to…
+
+14:07:37 --> 14:07:41
+Ryun Song: manage that diff themselves for now.
+
+14:07:41 --> 14:07:45
+Emily McCammon: Yeah, and that strikes me as a gap we can live with, you know, like.
+
+14:07:45 --> 14:07:52
+Ben Golden: Wait. Is the is the caching the source source of truth, or is the platformer the source of truth?
+
+14:07:52 --> 14:08:09
+Ben Golden: like, in that case you were describing, Ryan, where, you know, they go in and delete 3 components in our platform, and then they run DSI again, is there gonna be some caching that… that thinks those components still exist, and thus doesn't import them, or will it be using the platform itself as the source of truth?
+
+14:08:09 --> 14:08:14
+Ryun Song: No, it'll use what the local…
+
+14:08:14 --> 14:08:20
+Ryun Song: whatever is in the local file is, that's what's the source of truth relative for the import. So it won't.
+
+14:08:20 --> 14:08:26
+Ben Golden: But, like, if you deleted 3 things, it'll attempt to import them now.
+
+14:08:20 --> 14:08:21
+Ryun Song: Yep.
+
+14:08:27 --> 14:08:44
+Ryun Song: No, I think the user will have to recognize that, oh, I purposely deleted these three elements or components in Contentful, and then when I re-run the re-import, the caption will be like, oh, you've already imported these before, right, not knowing that it was deleted in Contentful, and so the user will have to be like.
+
+14:08:45 --> 14:08:50
+Ryun Song: Oh, I deleted these 3 3 things, so I have to flag them on pushing it.
+
+14:08:50 --> 14:08:52
+Ryun Song: That's what I'm saying.
+
+14:08:51 --> 14:09:06
+Ben Golden: Yeah, I mean, I guess that doesn't make a ton of sense to me. Like, if they get deleted in their space, and they run import again, then surely you want to import them. I don't… what are we getting from that, like, local caching? Like, why is that there?
+
+14:09:07 --> 14:09:10
+Ryun Song: That's just, uh, like…
+
+14:09:10 --> 14:09:25
+Ryun Song: if the user, like on, like, there's a new push in the model repo, or whatever, whatever repo they're on, and then they pull it down locally again, and then when they run their DSI import, we'll recognize the differences in that.
+
+14:09:26 --> 14:09:35
+Ryun Song: versus the last time the repo was updated. Like, that's what we'll recognize. But we also have, um, an Epic and some work.
+
+14:09:35 --> 14:09:39
+Ryun Song: in the epic to take a user's like.
+
+14:09:39 --> 14:09:44
+Ryun Song: Other inputs that we can do to improve the import process, like…
+
+14:09:44 --> 14:09:54
+Ryun Song: content models and content entries and things like that. So that's where we can probably fold in some of that work and do like a restorative.
+
+14:09:54 --> 14:09:57
+Ryun Song: Diff, but, uh…
+
+14:09:57 --> 14:10:02
+Ryun Song: Anyways, that's, like, the one edge… that's a… that's an edge case I thought of that, uh, isn'.
+
+14:10:02 --> 14:10:07
+Ben Golden: Why did we put the local caching in again? Sorry. I didn't totally follow.
+
+14:10:08 --> 14:10:11
+Ryun Song: When there are changes.
+
+14:10:11 --> 14:10:14
+Ryun Song: locally, right? Um…
+
+14:10:13 --> 14:10:14
+Ben Golden: Yes.
+
+14:10:14 --> 14:10:27
+Ryun Song: then, you know, the user can add, like, 3 new components locally. Then that's when we realize, oh, there are 3 new components here, and that's where the caching helps, because, like, we realize, like, all the other stuff are already there.
+
+14:10:18 --> 14:10:20
+Ben Golden: Sure.
+
+14:10:27 --> 14:10:43
+Ben Golden: Yeah, I mean, I guess I just I don't see why that's valuable like cause. I think what like in my mind, what makes sense is you've got it. You've got some code locally. It's got 20 components. You you just do design, support, design, Dsi, and and and upload them.
+
+14:10:43 --> 14:10:48
+Ben Golden: Then something happens, you decide to delete some of them from the UI.
+
+14:10:48 --> 14:11:05
+Ben Golden: I also make some changes to the source code, now there's 21. I run DSI again. For sure, I want to pick up that new one, but also, like, any of the things that I deleted from the platform that are now, like, in the source code but not on the platform, I should just push those up… push up… push those up again if I don't find.
+
+14:11:05 --> 14:11:07
+Ben Golden: that they already exist.
+
+14:11:08 --> 14:11:09
+Ryun Song: Right.
+
+14:11:08 --> 14:11:13
+Ben Golden: Catching seems like counter counterintuitive to me.
+
+14:11:13 --> 14:11:17
+Ryun Song: Yeah, that you're saying it kind of works against us in that situation rather than.
+
+14:11:15 --> 14:11:18
+Ben Golden: Yeah, exactly. Exactly.
+
+14:11:18 --> 14:11:24
+Ryun Song: That makes sense. Yeah, that's something we'll have to update and think about.
+
+14:11:23 --> 14:11:25
+Ben Golden: Okay.
+
+14:11:24 --> 14:11:34
+Ryun Song: Uh, also, is my understanding of the loop… I just want to extend on Zach's, like, loop. My understanding is, like, is there's one more step, right? Uh, where…
+
+14:11:34 --> 14:11:37
+Ryun Song: The user goes into XO.
+
+14:11:37 --> 14:11:44
+Ryun Song: builds components from those, whether it's molecules or experiences, whatever, templates, and then they can use those potentially to re…
+
+14:11:45 --> 14:11:49
+Ryun Song: Like, to put back into the repo, and then we would import those again.
+
+14:11:50 --> 14:11:53
+Ryun Song: Like, they're not, like, manually…
+
+14:11:53 --> 14:11:55
+Ryun Song: Rewriting.
+
+14:11:55 --> 14:12:01
+Ryun Song: the component again, right? Like, what's the ideal full loop for re-import, I guess, is what I'm asking.
+
+14:12:04 --> 14:12:15
+Ben Golden: Um… yeah, I mean, I… basically, like, the… the happy path, right, is that you run your… the DSI against your codebase, it imports a whole bunch of components.
+
+14:12:15 --> 14:12:24
+Ben Golden: And then, like, you know, the easiest one is just you have… you create a new component, and, you know.
+
+14:12:24 --> 14:12:35
+Ben Golden: in source code, and then you run DSI again, and it should import that, add that to your system, but it shouldn't, like, change any of the stuff that's already there, unless you want to.
+
+14:12:35 --> 14:12:44
+Ben Golden: One thing that I don't know very well is, like, where does the sort of approval stuff happen? Is that all in the TUI, or have we built some UI…
+
+14:12:44 --> 14:12:47
+Ben Golden: That manages the reconciliation.
+
+14:12:45 --> 14:13:02
+Zachary Yankiver: It's in the TUI, but there also is like a import the file via the UI as well. So if you've like ran the import via the CLI and then you have that file, you can then like import it there instead of pushing it from the TUI.
+
+14:13:02 --> 14:13:14
+Ben Golden: Okay, so the end result of the 2E could just be the JSON file instead of actually making changes in the platform, and then you can take that JSON file and go import it in the UI somewhere?
+
+14:13:16 --> 14:13:19
+Ben Golden: Sorry, let's pause on that and address.
+
+14:13:17 --> 14:13:18
+Zachary Yankiver: Yep.
+
+14:13:19 --> 14:13:22
+Ben Golden: Mitch's thing before Emily leaves.
+
+14:13:20 --> 14:13:21
+Tyler Collins: That is correct.
+
+14:13:25 --> 14:13:26
+Ben Golden: Or did.
+
+14:13:25 --> 14:13:48
+Mitch Goudy: Yeah, sorry, I just wanted a parting shot for Emily. So I think though, I'm still feeling a little bit at sea around like what it is we're trying to do to improve our monolithic experience. And so, okay, DoorDash, great, maybe. But it really just is tying back to like the thing that Tyler proposed last week, which is this idea that we need to like focus on like slices of experience that actually represent.
+
+14:13:48 --> 14:13:57
+Mitch Goudy: core users and customers, and I don't think that we've really identified those yet. So, um, is there anything… anyone else, if not DoorDash, if we consider them to be inactive?
+
+14:13:57 --> 14:14:02
+Emily McCammon: I mean, Ben, do you think MYOB could be a good partner for this topic?
+
+14:14:01 --> 14:14:11
+Ben Golden: Well, I think we need to go figure out who… who of our design partner program customers are monoliths, because right now, I don't think we know, because we've been using the wrong…
+
+14:14:07 --> 14:14:09
+Emily McCammon: Yep.
+
+14:14:11 --> 14:14:12
+Ben Golden: term.
+
+14:14:12 --> 14:14:14
+Emily McCammon: Yeah, that's a good point.
+
+14:14:16 --> 14:14:24
+Emily McCammon: Um, and then we'll have a pretty big opportunity on September 22nd to test this with a wider audience.
+
+14:14:25 --> 14:14:27
+Ben Golden: Yep.
+
+14:14:29 --> 14:14:45
+Mitch Goudy: Okay. Cool. Because I think I'm, you know, looking back on Zach's list, which I think makes a lot of sense. The only change that I'm really seeing, I think, is that our tentative cut line is really the third point, design token metadata. I think we understand that pretty well in addition to design token grouping. I think that those are not really something we need discussion right now.
+
+14:14:45 --> 14:15:02
+Mitch Goudy: I think the monorepo slash monolith discussion, whatever, I made my point about that is fine, and then everything below that, hopefully, I'm hearing from you all, you're saying that, yes, those are very important, but they don't necessarily represent need to have for M2. And so I think that, like, if we were able to get to a point, I don't think that it's gonna happen today.
+
+14:15:02 --> 14:15:17
+Mitch Goudy: But sometime very soon, get to an idea of, like, feature set, as rough as it might be, or a list of grievances that that represent things that don't work for monorepos right now. That's what I think we need to really actually, get this team to.
+
+14:15:17 --> 14:15:25
+Mitch Goudy: you know, kind of pivot a little bit and get working on the right things. Does anybody disagree with that first of all, or does that kind of what everybody's landing?
+
+14:15:25 --> 14:15:27
+Mitch Goudy: Okay.
+
+14:15:27 --> 14:15:28
+Mitch Goudy: Sick.
+
+14:15:29 --> 14:15:30
+Mitch Goudy: Um…
+
+14:15:30 --> 14:15:31
+Ben Golden: Yeah.
+
+14:15:30 --> 14:15:46
+Mitch Goudy: Okay, is that something that I… is, like, reasonable to sort of ask of, like, the product crew on the call, or maybe, like, product crew in addition to technical users, if we're talking about, like, understanding monolithic? I know that's, like, kind of branching into a developer topic, but I'm just trying to figure out, like, ownership and next steps of how we.
+
+14:15:46 --> 14:15:48
+Mitch Goudy: can understand that.
+
+14:15:49 --> 14:16:05
+Ben Golden: Yeah. I mean, seems to me like it's go go, you know, full steam ahead on sort of the metadata and the design token grouping stuff. And then meanwhile, I think, Zach, the task for you and Emily and I are, of course, here to support is for us to.
+
+14:16:05 --> 14:16:20
+Ben Golden: accumulate as many actual monolith, not monorepo, examples that… either in terms of a DPinoPP customer that we just know is a good example, even if we don't have their source code, or, like, actual examples we can just test against.
+
+14:16:23 --> 14:16:26
+Ben Golden: And yeah, good call, Tyler. Maybe the upgrade team has some.
+
+14:16:26 --> 14:16:44
+Zachary Yankiver: Yeah, I could take it, I could go back to the upgrade team and see if they've got any good examples we can leverage. But as for like direct lines of communication to the DP>P, I haven't been one to like field out a general question to all of them.
+
+14:16:44 --> 14:16:52
+Zachary Yankiver: talked to some CSMs to get some example repos and never got great response there. Ben, could you or Emily at least, like.
+
+14:16:52 --> 14:17:02
+Zachary Yankiver: help figure out which ones are… use monoliths, and… and, like, maybe at least point me to the… to the right direction, and then I can kind of chase it down from there, or…
+
+14:17:02 --> 14:17:05
+Zachary Yankiver: Or at least narrow down the list for me.
+
+14:17:02 --> 14:17:04
+Ben Golden: Yeah, yeah, yeah, we should…
+
+14:17:04 --> 14:17:10
+Ben Golden: We should continue that conversation, I think, in a Slack thread, uh, after this call, like…
+
+14:17:10 --> 14:17:20
+Ben Golden: We can help you help add you the channels to ask or, you know, figure that out together. But, yeah, there's there's some logistics to sort through.
+
+14:17:16 --> 14:17:18
+Zachary Yankiver: Okay.
+
+14:17:20 --> 14:17:23
+Zachary Yankiver: Okay, sounds good. I'll…
+
+14:17:22 --> 14:17:23
+Mitch Goudy: And…
+
+14:17:24 --> 14:17:26
+Zachary Yankiver: No, go ahead.
+
+14:17:26 --> 14:17:43
+Mitch Goudy: I was just going to say, too, and I kind of imagine that Tyler, Ryan, or myself would also be kind of interested, maybe, if there was ever a time where we could, like, peek at what they're talking about, and we could give you a definite answer one way or another, if we're talking about a monolith or a monorepo, all that kind of good stuff, and just know for a fact the scope of what we.
+
+14:17:43 --> 14:17:48
+Mitch Goudy: If that's ever useful. Don't need to insert ourselves if that's not necessary for what you're doing.
+
+14:17:49 --> 14:17:51
+Zachary Yankiver: Mm-hmm.
+
+14:17:52 --> 14:17:53
+Mitch Goudy: Oh.
+
+14:17:52 --> 14:17:54
+Zachary Yankiver: Um…
+
+14:17:55 --> 14:18:01
+Zachary Yankiver: There was also another question that popped up in the thread from earlier.
+
+14:18:01 --> 14:18:13
+Zachary Yankiver: today, when we were just talking about, uh, what Ryan had, uh… had started planning out, and… and basically, it came down to some… some, like, questions around…
+
+14:18:13 --> 14:18:15
+Zachary Yankiver: Um…
+
+14:18:15 --> 14:18:27
+Zachary Yankiver: the… the different, like, personas we're trying to serve… like, service here. Did… Ryan and Tyler, did… did you get more clarity there, or do we need to, like, double-click further into it? It seems like…
+
+14:18:27 --> 14:18:43
+Zachary Yankiver: Like, from a prioritization order, we understand, like, the features or functionality we're trying to deliver, but the personas we're trying to service, uh, service, does that… did you catch that as well, or are there any gaps? Like, how can I help clarify some of that for you?
+
+14:18:44 --> 14:18:48
+Ryun Song: There's two for me off the bat is…
+
+14:18:50 --> 14:18:54
+Ryun Song: One is… I mean, I guess it's kind of…
+
+14:18:54 --> 14:19:04
+Ryun Song: yeah, in the weeds. How do we know that we prioritize between monorepos, customers that use monorepos, design systems, and general app codebases?
+
+14:19:04 --> 14:19:10
+Ryun Song: Like, I know we're trying to, like, to me, like, we're gonna serve all three by the end of M2.
+
+14:19:10 --> 14:19:11
+Zachary Yankiver: Mm-hmm.
+
+14:19:12 --> 14:19:14
+Ryun Song: But, like…
+
+14:19:15 --> 14:19:16
+Ryun Song: Does it…
+
+14:19:16 --> 14:19:18
+Ryun Song: I mean…
+
+14:19:18 --> 14:19:43
+Ryun Song: Yeah, well, like, what if, like, there's difference in qualities between the three, like, do we care about, like, do we have an order of those, or there's just, like, a certain bar that we just want to clear for all three, or, like, do we have a certain order that we want to do them in, and, like, how do we determine that order, like, what kind of metrics should we try to collect on the technical side to, like, help us inform that decision? These are kind of, like, the smaller question, but the, like, the big direction makes sense to me, but, yeah, these smaller things are.
+
+14:19:43 --> 14:19:44
+Ryun Song: Less clear.
+
+14:19:43 --> 14:19:55
+Ben Golden: It is it 3? I thought it was just 2. Like, a monorepo is ultimately just the same as having your design system in a separate repo, and then it's a separate package, and thus a separate folder.
+
+14:19:56 --> 14:19:58
+Ben Golden: Am I wrong about that?
+
+14:19:56 --> 14:20:04
+Ryun Song: Yeah, it actually might not matter, because, like, you just pointed out a directory, and it just — that's just how it works.
+
+14:20:03 --> 14:20:17
+Ben Golden: Yeah, okay. So it's really just the the prioritizing between application code and and like a standalone design system. I mean, I I suspect that. There's actually a larger market of customers who.
+
+14:20:04 --> 14:20:05
+Ryun Song: But…
+
+14:20:17 --> 14:20:32
+Ben Golden: have shit just shoved into application code, so to speak, as opposed to a clean design system separation. I don't really know, but just, like, I kind of assume so, since, like, you know, the design system thing is, like.
+
+14:20:32 --> 14:20:33
+Ben Golden: when you have…
+
+14:20:33 --> 14:20:49
+Ben Golden: like, when you make software for a living, right, you kind of care about that separation of concerns. But when you're, you know, like, a Nike, or an RH, or a, like, countless other customers of ours who do not make software for a living, and oftentimes are just hiring agencies.
+
+14:20:49 --> 14:20:52
+Ben Golden: The name of the game is like, you know.
+
+14:20:52 --> 14:21:00
+Ben Golden: Fast and cheap, and so it probably just gets shoved all together and isn't worth the effort to separate.
+
+14:21:00 --> 14:21:13
+Ryun Song: So, what can we track, like, quantitatively to, um, to help, you know, you or Zach, or, you know, anyone you're trying to, like, help you inform the next set of decisions? Like, what should we…
+
+14:21:13 --> 14:21:15
+Ryun Song: But to track.
+
+14:21:17 --> 14:21:19
+Ben Golden: Yeah, I mean, I think one…
+
+14:21:18 --> 14:21:19
+Tyler Collins: They're like…
+
+14:21:19 --> 14:21:21
+Tyler Collins: Go ahead, Ben, sorry. No, that's all.
+
+14:21:19 --> 14:21:20
+Ben Golden: Oh, go ahead.
+
+14:21:20 --> 14:21:32
+Ben Golden: Okay, I'll go first. One thing that I think would be useful for us is, you know, like, an exploration, spike, whatever you want to call it, to think about…
+
+14:21:32 --> 14:21:47
+Ben Golden: How… what it would mean, or how we could go about instrumenting someone using the design system import tool for us to understand whether it was, you know, kind of cleanly pointing at, like, a package or a code base, or…
+
+14:21:47 --> 14:22:01
+Ben Golden: has the commingled situation. Because if we could just if we had that sort of in the repo, then that would give us a huge leg up in sort of understanding what the mix is and potentially what the problems people run into and where to follow-up with which customers and stuff.
+
+14:22:04 --> 14:22:06
+Mitch Goudy: Uh, I think that was…
+
+14:22:04 --> 14:22:07
+Tyler Collins: Yep, I was gonna say…
+
+14:22:07 --> 14:22:10
+Tyler Collins: Did. Oh, did he just do that on the back end for the.
+
+14:22:10 --> 14:22:13
+Tyler Collins: The apply APIs, is that what you're going to say, Mitch?
+
+14:22:12 --> 14:22:25
+Mitch Goudy: Yeah, I think it was really just, like, for the XO Analytics. I don't know if it has, like, the deep type of usage in telemetry insights that we'd want to be able to make, like, a product decision about it. I think it's just, like, really rough usage.
+
+14:22:23 --> 14:22:25
+Tyler Collins: But the infrastructure…
+
+14:22:25 --> 14:22:28
+Mitch Goudy: The infrastructure's in place, yeah, for, um…
+
+14:22:27 --> 14:22:28
+Tyler Collins: Yeah, okay.
+
+14:22:28 --> 14:22:30
+Mitch Goudy: Yep.
+
+14:22:29 --> 14:22:33
+Tyler Collins: For collecting some kinds of metrics.
+
+14:22:30 --> 14:22:31
+Ben Golden: Yeah, I mean, it seems like…
+
+14:22:32 --> 14:22:37
+Ben Golden: Yeah, it seems like the harder part to me is like.
+
+14:22:37 --> 14:22:51
+Ben Golden: you know, when you build the deterministic code that does the AST tree stuff, like, can… from that, can you tell whether it's, you know, like, a design system in a folder, or, like, just components.
+
+14:22:51 --> 14:22:54
+Ben Golden: strewn haphazardly across code.
+
+14:22:54 --> 14:23:02
+Tyler Collins: Or… it could be… there could be, like, even if it functionally does the same thing underneath the hood.
+
+14:23:02 --> 14:23:05
+Tyler Collins: There could be, like, a flag that…
+
+14:23:05 --> 14:23:20
+Tyler Collins: the users say, like, this is a… this is an application repo rather than a design system repo, and we track the usage of that. In… in a lot of the same ways, uh, like, I… how I'm thinking about this in terms of prioritization is how we think about.
+
+14:23:12 --> 14:23:13
+Ben Golden: Yep.
+
+14:23:21 --> 14:23:37
+Tyler Collins: Over the last couple of years, investments into the CMA legacy waterfall client versus the newer, what we call plain client, which is like a stupid name, but the flat version of it, we would always pull up graphs like.
+
+14:23:37 --> 14:23:48
+Tyler Collins: or even, like, the SDKs generally, like, we still have these conversations, what customers use the Java version of the SDK, or which of them use the.
+
+14:23:48 --> 14:23:54
+Tyler Collins: JavaScript waterfall version versus the JavaScript flat plain client version.
+
+14:23:54 --> 14:23:59
+Tyler Collins: And we can use that as justification to prioritize investments. It's like, okay.
+
+14:23:59 --> 14:24:07
+Tyler Collins: Uh… RH uses… or, you know, whatever. Atlassian uses the Java version, so…
+
+14:24:07 --> 14:24:13
+Tyler Collins: We're gonna have to support the Java version, unfortunately. Um, but if it's just, like, a bunch of…
+
+14:24:13 --> 14:24:17
+Tyler Collins: free tier people…
+
+14:24:17 --> 14:24:25
+Tyler Collins: you know, migrating from their WordPress thing that are using the PHP version, then, like, who gives a shit? We don't need to do that right now.
+
+14:24:26 --> 14:24:29
+Tyler Collins: Similar idea here, at least in my mind.
+
+14:24:31 --> 14:24:36
+Zachary Yankiver: This might be a dumb question and just out of curiosity, how do we…
+
+14:24:36 --> 14:24:41
+Zachary Yankiver: How do we track this stuff via CLI if it's all on a local machine?
+
+14:24:43 --> 14:24:48
+Ben Golden: Well, I mean, the end action of the CLI is to push them shit up to our API, right? So…
+
+14:24:48 --> 14:24:50
+Tyler Collins: Yeah.
+
+14:24:48 --> 14:24:51
+Ben Golden: Same by the same token.
+
+14:24:51 --> 14:24:52
+Zachary Yankiver: Okay.
+
+14:24:52 --> 14:25:04
+Mitch Goudy: You hit on an interesting point, though, Zach, which is probably… and I might be speaking out of my ass about how this works, but let's follow that to its assumed conclusion, which is that, like, an unsuccessful run may not result in an analytics.
+
+14:25:04 --> 14:25:07
+Mitch Goudy: Uh, payload. Is that…
+
+14:25:07 --> 14:25:08
+Mitch Goudy: Possible.
+
+14:25:09 --> 14:25:24
+Ryun Song: I think we can still do it. Like, for example, let's say the user makes 50 components, goes to the parser, and now they're editing it, and they're like, holy crap, they've edited 30 components, and they're just so sick of it that, like, they just start quitting, right?
+
+14:25:24 --> 14:25:39
+Ryun Song: But before they just kill the process, maybe we can… like, we'll… like, we'll track it, right? Like, do a counter, and then we… before they just cancel the whole operation, we just do a push to Contentful, and then we get that, and say, like… like, we can even track, did they complete or not, or how many times did they…
+
+14:25:39 --> 14:25:42
+Ryun Song: edit a component, like, things like that.
+
+14:25:41 --> 14:25:42
+Tyler Collins: Yep.
+
+14:25:42 --> 14:25:43
+Mitch Goudy: Yep.
+
+14:25:44 --> 14:25:57
+Ben Golden: Earlier, somebody said that there is this way to just, like, go into the UI and import the JSON file, and then sort of, like, do some review there. Where is that? I can't find it.
+
+14:25:44 --> 14:25:45
+Mitch Goudy: Okay.
+
+14:26:01 --> 14:26:04
+Zachary Yankiver: I don't know if that's like, I don't know.
+
+14:26:02 --> 14:26:04
+Ryun Song: Or do you mean like.
+
+14:26:04 --> 14:26:07
+Ryun Song: In the web app, or do you mean like designs, or…
+
+14:26:05 --> 14:26:11
+Ben Golden: That that's what I was understanding is that it was like implemented in the web app. But maybe I misunderstood.
+
+14:26:12 --> 14:26:15
+Ryun Song: It is, uh…
+
+14:26:15 --> 14:26:19
+Ryun Song: I'll try to find the space and environment for you.
+
+14:26:22 --> 14:26:29
+Ben Golden: Is is it not part of the Dsi like as we've released it.
+
+14:26:30 --> 14:26:35
+Ben Golden: like, can just a random customer take advantage of this functionality.
+
+14:26:34 --> 14:26:39
+Ryun Song: Yeah, so there's two parts, I believe, that brings us up.
+
+14:26:40 --> 14:26:48
+Ryun Song: One, you need to be, like, have the entitlements or whatever, but you need an empty design system.
+
+14:26:48 --> 14:26:52
+Ryun Song: in the space, and so it needs to be empty.
+
+14:26:49 --> 14:26:50
+Ben Golden: Ah.
+
+14:26:52 --> 14:26:56
+Ben Golden: So you can only do it on the first time. There's no way to do it for repeat.
+
+14:26:56 --> 14:26:59
+Ryun Song: For now, yeah. I mean, we can…
+
+14:26:57 --> 14:26:59
+Erin Sandoval: Yeah, that's not…
+
+14:26:59 --> 14:27:01
+Ryun Song: Oh, go ahead. Yeah.
+
+14:27:00 --> 14:27:04
+Erin Sandoval: Not intentional. I mean, not long term.
+
+14:27:04 --> 14:27:06
+Ben Golden: So, I mean, that…
+
+14:27:04 --> 14:27:06
+Erin Sandoval: You would be able to do.
+
+14:27:06 --> 14:27:11
+Ben Golden: that strikes me as one bit of work that would be good to capture and prioritize relatively.
+
+14:27:11 --> 14:27:13
+Ben Golden: immediately. Um.
+
+14:27:13 --> 14:27:19
+Ben Golden: Just so that, you know, customers, DBP customers, can get the full suite of what we…
+
+14:27:19 --> 14:27:22
+Ben Golden: Have built and thus can give us feedback on it.
+
+14:27:23 --> 14:27:39
+Mitch Goudy: Okay. Are folks okay if I maybe start to summarize where we're at, maybe the next steps that I see? Because I think we're probably out of time for extended discussion around what we're doing beyond that. Okay, great. So here's what I'm planning to do, and let's talk about what disagreements you have.
+
+14:27:39 --> 14:27:53
+Mitch Goudy: Um, ASAP, I think let's make sure that our two design token items are fully staffed and ready to be worked on. If somebody's working on something, agent's API, whatever below that cut line, that will reassign them, make sure that we're focused on the right thing.
+
+14:27:53 --> 14:28:07
+Mitch Goudy: Um, we're gonna do a little bit of a spike to see what we can build on with what Jared had in terms of our analytics and telemetry sort of story, to make sure that we understand what we need to about the monolith slash monorepo, uh, feature gap. Um…
+
+14:28:07 --> 14:28:33
+Mitch Goudy: Zach, with the support of Ben and Emily on the side, is also going to be doing a little bit of understanding to see if we can just get direct under, you know, ideas of maybe who specifically we care to target and what it is that we're missing from them to make that happen. So that first, you know, the most important thing that we're working on, I think we just don't have the definition to create like a roadmap today, and that's okay. I can leave that as a placeholder, but everything else we can, and I can kind of start to represent and manifest that otherwise.
+
+14:28:33 --> 14:28:38
+Mitch Goudy: As a plan for how we leave here today, how does that land for folks?
+
+14:28:38 --> 14:28:39
+Mitch Goudy: Did I miss anything?
+
+14:28:39 --> 14:28:41
+Zachary Yankiver: Um…
+
+14:28:41 --> 14:28:57
+Zachary Yankiver: I I guess this might go without saying, but as we start to unravel some of this like flagging any risk or concern as it comes to like timing for M. 2. I would just, you know, we we all know we're pushing to get there, and and that's.
+
+14:28:57 --> 14:29:04
+Zachary Yankiver: the ultimate goal, but if anything, like, really stands out, let's, like, be transparent about it and call it out immediately.
+
+14:29:05 --> 14:29:18
+Mitch Goudy: Yep. I think not knowing our scope for that first thing of, like, what we absolutely have to have to have a sufficient monolith experience, it's hard to really answer that question, but I agree. That's kind of what I'm driving towards, is being able to answer that.
+
+14:29:17 --> 14:29:19
+Zachary Yankiver: Yep.
+
+14:29:18 --> 14:29:19
+Mitch Goudy: that…
+
+14:29:21 --> 14:29:37
+Tyler Collins: The only other thing that comes to mind for me is what, uh, this is more of, like, something that I think we should think about over the coming weeks, so not necessarily, like, a to-do right this moment, but what does a successful launch of this.
+
+14:29:37 --> 14:29:40
+Tyler Collins: To the public look like in terms of.
+
+14:29:40 --> 14:29:51
+Tyler Collins: Both qualitative and quantitative metrics, building upon the previous thing of not only how do we prioritize, like, different features now versus later, but.
+
+14:29:51 --> 14:29:52
+Tyler Collins: what is…
+
+14:29:52 --> 14:29:59
+Tyler Collins: Yeah, like, what is it like? How can we plant the flag on this like 3 months after launch and say, yes, this was successful.
+
+14:30:02 --> 14:30:04
+Mitch Goudy: Thank you.
+
+14:30:04 --> 14:30:05
+Mitch Goudy: Then.
+
+14:30:05 --> 14:30:20
+Ben Golden: Similar to Tyler, it's not, like, an immediate action thing, but, like, I do think we need to probably put a little bit more intellectual rigor, if you will, behind the, like, non-initial setup, but rather sort of steady state.
+
+14:30:20 --> 14:30:37
+Ben Golden: new design system updates happen for a customer? How does… have we built effectively for that use case, in addition to the, you know, just initial import use case, which is the only thing we're getting feedback about so far, just given where DPβ customers are?
+
+14:30:38 --> 14:30:40
+Mitch Goudy: Cool.
+
+14:30:40 --> 14:30:48
+Mitch Goudy: Um, yeah, Zach and Aaron, I'll sort of leave that to you to think amongst yourself around what that looks like and what we're missing there, if there's any gaps.

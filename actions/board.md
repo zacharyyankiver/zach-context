@@ -41,12 +41,19 @@
 | <strong>A0100</strong> Connect Charlotte Wagner/Clorox with Constantine (ExO Upgrade program lead) on content-model retrofit approach<br><small>customer</small><br><small>medium priority</small><br><small><a href="/Users/zachary.yankiver/personal-context/projects/applied-ai-solutions/summaries/customers/2026-08-28-clorox-uds-discussion.md">2026-08-28-clorox-uds-discussion.md</a></small> |  |  |  |  |
 | <strong>A0101</strong> Compile list of Contentful-side people needing access to Salesforce demo/sandbox environments<br><small>ops</small><br><small>medium priority</small><br><small><a href="/Users/zachary.yankiver/personal-context/projects/salesforce-integrations/summaries/meetings/2026-08-28-contentful-demo-for-sf.md">2026-08-28-contentful-demo-for-sf.md</a></small> |  |  |  |  |
 | <strong>A0102</strong> Investigate Contentful's own customer signals/requests calling out Salesforce integration needs<br><small>research</small><br><small>medium priority</small><br><small><a href="/Users/zachary.yankiver/personal-context/projects/salesforce-integrations/summaries/meetings/2026-08-28-contentful-demo-for-sf.md">2026-08-28-contentful-demo-for-sf.md</a></small> |  |  |  |  |
+| <strong>A0103</strong> Reach out to the upgrade team for internal monolith examples DSI can test against<br><small>DSI</small><br><small>high priority</small><br><small><a href="/Users/zachary.yankiver/summaries/meetings/2026-08-31-dsi-dpp-feedback-realignment-planning.md">2026-08-31-dsi-dpp-feedback-realignment-planning.md</a></small> |  |  |  |  |
+| <strong>A0104</strong> Work with Ben/Emily to identify true monolith DPP customers and get access to example repos or telemetry<br><small>DSI</small><br><small>high priority</small><br><small><a href="/Users/zachary.yankiver/summaries/meetings/2026-08-31-dsi-dpp-feedback-realignment-planning.md">2026-08-31-dsi-dpp-feedback-realignment-planning.md</a></small> |  |  |  |  |
+| <strong>A0105</strong> Proactively flag any M2 timeline risk/concern immediately and transparently<br><small>DSI</small><br><small>medium priority</small><br><small><a href="/Users/zachary.yankiver/summaries/meetings/2026-08-31-dsi-dpp-feedback-realignment-planning.md">2026-08-31-dsi-dpp-feedback-realignment-planning.md</a></small> |  |  |  |  |
+| <strong>A0106</strong> Think through steady-state (post-initial-import) DSI support gaps with Erin Sandoval<br><small>DSI</small><br><small>low priority</small><br><small><a href="/Users/zachary.yankiver/summaries/meetings/2026-08-31-dsi-dpp-feedback-realignment-planning.md">2026-08-31-dsi-dpp-feedback-realignment-planning.md</a></small> |  |  |  |  |
+| <strong>A0107</strong> Find/compile a single-source index of DPP documentation and share with Calvin<br><small>DSI</small><br><small>medium priority</small><br><small><a href="/Users/zachary.yankiver/summaries/customers/2026-08-31-zach-calvin-exo-dsi-troubleshooting.md">2026-08-31-zach-calvin-exo-dsi-troubleshooting.md</a></small> |  |  |  |  |
+| <strong>A0108</strong> Compare Calvin's existing documentation against internal docs to avoid duplication and identify gaps<br><small>DSI</small><br><small>medium priority</small><br><small><a href="/Users/zachary.yankiver/summaries/customers/2026-08-31-zach-calvin-exo-dsi-troubleshooting.md">2026-08-31-zach-calvin-exo-dsi-troubleshooting.md</a></small> |  |  |  |  |
+| <strong>A0109</strong> Confirm Calvin's member access to Zach's personal ExO environment is working<br><small>DSI</small><br><small>low priority</small><br><small><a href="/Users/zachary.yankiver/summaries/customers/2026-08-31-zach-calvin-exo-dsi-troubleshooting.md">2026-08-31-zach-calvin-exo-dsi-troubleshooting.md</a></small> |  |  |  |  |
 
 ## Status Flow
 
 ```mermaid
 flowchart LR
-  todo["To Do: 37"]
+  todo["To Do: 44"]
   in_progress["In Progress: 6"]
   on_hold["On Hold: 2"]
   done["Done: 34"]
@@ -119,6 +126,13 @@ flowchart LR
 | A0100 | customer | medium | applied-ai-solutions | Connect Charlotte Wagner/Clorox with Constantine (ExO Upgrade program lead) on content-model retrofit approach | [2026-08-28-clorox-uds-discussion.md](/Users/zachary.yankiver/personal-context/projects/applied-ai-solutions/summaries/customers/2026-08-28-clorox-uds-discussion.md) |
 | A0101 | ops | medium | salesforce-integrations | Compile list of Contentful-side people needing access to Salesforce demo/sandbox environments | [2026-08-28-contentful-demo-for-sf.md](/Users/zachary.yankiver/personal-context/projects/salesforce-integrations/summaries/meetings/2026-08-28-contentful-demo-for-sf.md) |
 | A0102 | research | medium | salesforce-integrations | Investigate Contentful's own customer signals/requests calling out Salesforce integration needs | [2026-08-28-contentful-demo-for-sf.md](/Users/zachary.yankiver/personal-context/projects/salesforce-integrations/summaries/meetings/2026-08-28-contentful-demo-for-sf.md) |
+| A0103 | DSI | high | applied-ai-solutions | Reach out to the upgrade team for internal monolith examples DSI can test against | [2026-08-31-dsi-dpp-feedback-realignment-planning.md](/Users/zachary.yankiver/summaries/meetings/2026-08-31-dsi-dpp-feedback-realignment-planning.md) |
+| A0104 | DSI | high | applied-ai-solutions | Work with Ben/Emily to identify true monolith DPP customers and get access to example repos or telemetry | [2026-08-31-dsi-dpp-feedback-realignment-planning.md](/Users/zachary.yankiver/summaries/meetings/2026-08-31-dsi-dpp-feedback-realignment-planning.md) |
+| A0105 | DSI | medium | applied-ai-solutions | Proactively flag any M2 timeline risk/concern immediately and transparently | [2026-08-31-dsi-dpp-feedback-realignment-planning.md](/Users/zachary.yankiver/summaries/meetings/2026-08-31-dsi-dpp-feedback-realignment-planning.md) |
+| A0106 | DSI | low | applied-ai-solutions | Think through steady-state (post-initial-import) DSI support gaps with Erin Sandoval | [2026-08-31-dsi-dpp-feedback-realignment-planning.md](/Users/zachary.yankiver/summaries/meetings/2026-08-31-dsi-dpp-feedback-realignment-planning.md) |
+| A0107 | DSI | medium | applied-ai-solutions | Find/compile a single-source index of DPP documentation and share with Calvin | [2026-08-31-zach-calvin-exo-dsi-troubleshooting.md](/Users/zachary.yankiver/summaries/customers/2026-08-31-zach-calvin-exo-dsi-troubleshooting.md) |
+| A0108 | DSI | medium | applied-ai-solutions | Compare Calvin's existing documentation against internal docs to avoid duplication and identify gaps | [2026-08-31-zach-calvin-exo-dsi-troubleshooting.md](/Users/zachary.yankiver/summaries/customers/2026-08-31-zach-calvin-exo-dsi-troubleshooting.md) |
+| A0109 | DSI | low | applied-ai-solutions | Confirm Calvin's member access to Zach's personal ExO environment is working | [2026-08-31-zach-calvin-exo-dsi-troubleshooting.md](/Users/zachary.yankiver/summaries/customers/2026-08-31-zach-calvin-exo-dsi-troubleshooting.md) |
 
 ## In Progress
 
