@@ -1,0 +1,1052 @@
+15:30:39 --> 15:30:40
+Erin Sandoval: Hello again.
+
+15:30:41 --> 15:30:43
+Zachary Yankiver: Hello.
+
+15:30:44 --> 15:30:51
+Zachary Yankiver: Already, just to confirm, I ran everything by Emily, and she's on the same page, so we're going in the right direction.
+
+15:30:51 --> 15:30:53
+Erin Sandoval: Cool.
+
+15:30:56 --> 15:30:58
+Erin Sandoval: Good.
+
+15:30:58 --> 15:30:59
+Zachary Yankiver: Yes.
+
+15:31:00 --> 15:31:07
+Zachary Yankiver: Although she couldn't help me determine where the original requirements came from, so that's fun.
+
+15:31:09 --> 15:31:12
+Erin Sandoval: Like if they came from a…
+
+15:31:12 --> 15:31:15
+Erin Sandoval: Design partner, program person, or…
+
+15:31:15 --> 15:31:17
+Erin Sandoval: Oh.
+
+15:31:16 --> 15:31:18
+Zachary Yankiver: Exactly.
+
+15:31:17 --> 15:31:18
+Erin Sandoval: Thank you.
+
+15:31:20 --> 15:31:22
+Zachary Yankiver: Hello, hello!
+
+15:31:22 --> 15:31:23
+Bill Timpe: Hello.
+
+15:31:23 --> 15:31:25
+Jessie Xu: Hi, everyone.
+
+15:31:24 --> 15:31:26
+Erin Sandoval: Hello.
+
+15:31:26 --> 15:31:28
+Bill Timpe: Hi, Contentful team.
+
+15:31:29 --> 15:31:31
+Jessie Xu: Hi, Bill. Good to see you.
+
+15:31:31 --> 15:31:41
+Bill Timpe: Good to see you, too. I think Rachel should be joining us. She's in office while I am a bum and I'm at home. So maybe we can give her a few minutes.
+
+15:31:38 --> 15:31:39
+Zachary Yankiver: Okay.
+
+15:31:41 --> 15:31:45
+Zachary Yankiver: Yeah, we can give her a minute, and then we can jump into some intros.
+
+15:31:45 --> 15:31:47
+Bill Timpe: Cool, that sounds great.
+
+15:31:48 --> 15:31:51
+Jessie Xu: One more meeting closer to the long weekend.
+
+15:31:52 --> 15:31:56
+Bill Timpe: Yeah, does anyone do anything exciting this weekend?
+
+15:31:57 --> 15:32:04
+Jessie Xu: Um, we're heading down to San Diego to see some friends. We just bought a house, so we're excited to…
+
+15:32:03 --> 15:32:06
+Bill Timpe: Great. What part are you going to be in?
+
+15:32:04 --> 15:32:05
+Jessie Xu: Okay.
+
+15:32:06 --> 15:32:08
+Jessie Xu: Um…
+
+15:32:08 --> 15:32:15
+Jessie Xu: Well, I actually don't know. I haven't asked them for their address. I should.
+
+15:32:10 --> 15:32:12
+Bill Timpe: Okay.
+
+15:32:11 --> 15:32:17
+Zachary Yankiver: Step one.
+
+15:32:12 --> 15:32:16
+Bill Timpe: I highly recommend doing that before leaving.
+
+15:32:15 --> 15:32:18
+Jessie Xu: Yeah.
+
+15:32:18 --> 15:32:28
+Jessie Xu: They used to live in, um, the Hillcrest area, but since they moved out and purchased their home, they're, like, a little bit further into the suburbs, I forget which one.
+
+15:32:28 --> 15:32:38
+Bill Timpe: Yeah, it's amazing down there. I used to live there for, like, 12 years, but, uh, that city has sprawled out in the last, like, 10 years.
+
+15:32:36 --> 15:32:41
+Zachary Yankiver: Oh, yeah. Please have a fish taco in my honor.
+
+15:32:39 --> 15:32:40
+Bill Timpe: Okay.
+
+15:32:43 --> 15:32:46
+Bill Timpe: Ooh, that sounds good. Now you have to have two, one for me too.
+
+15:32:48 --> 15:32:51
+Jessie Xu: Those are great ideas. I will definitely do that.
+
+15:32:51 --> 15:32:52
+Zachary Yankiver: uh…
+
+15:32:53 --> 15:32:55
+Zachary Yankiver: Yeah.
+
+15:32:55 --> 15:33:02
+Jessie Xu: Let me just make sure… I know, Zach, I told you that it should automatically record, because it's tied to…
+
+15:33:02 --> 15:33:08
+Jessie Xu: the account, but I don't see a recording, so let me just manually add Chorus. Give me a second.
+
+15:33:06 --> 15:33:09
+Zachary Yankiver: That'd be great. Thank you.
+
+15:33:10 --> 15:33:14
+Zachary Yankiver: I mean, I've got my little AI note taker working, but…
+
+15:33:15 --> 15:33:18
+Zachary Yankiver: Recording would be helpful, too.
+
+15:33:23 --> 15:33:25
+Zachary Yankiver: Okay.
+
+15:33:25 --> 15:33:27
+Jessie Xu: There you go.
+
+15:33:26 --> 15:33:32
+Zachary Yankiver: Sweet. While we're waiting for Rachel, Bill, I also…
+
+15:33:32 --> 15:33:47
+Zachary Yankiver: I'm gonna shamelessly plug, I've been building an Asana app for Contemple to, like, integrate and, like, associate content entries with tasks. Um, so if that's something you might be able to, like.
+
+15:33:48 --> 15:34:00
+Zachary Yankiver: help out with and, like, give some, um, opinions on, or what might be helpful or might not be. We could set up some other time, and I'd love to run it by you and demo it for you.
+
+15:34:02 --> 15:34:14
+Bill Timpe: Yeah, um, that sounds awesome. I know we've internally tried to do some similar stuff, and, like, through third-party connectors, or just, like.
+
+15:34:14 --> 15:34:19
+Bill Timpe: spinning up in, like, apps with third-party partners.
+
+15:34:19 --> 15:34:35
+Bill Timpe: It is an interesting procedure, and I'd be happy to lend some, like, color or background to some of what we've done, and also, like, give you some real-world application on how Asana has been trying to do it.
+
+15:34:35 --> 15:34:44
+Bill Timpe: I will say that's kind of how I'm using the Drive integration, is trying to fulfill that gap between, like.
+
+15:34:44 --> 15:34:59
+Bill Timpe: an inputted request from Asana, um, and then, like, that can be turned into a Drive doc, and then the Drive doc can be loaded into Contentful. But if there is a way to do, like, ideally, I think we've.
+
+15:34:59 --> 15:35:10
+Bill Timpe: gotten to a spot where if we could do, like, a form that's captured through Asana and brought into Asana, like, reviewed, and then an app could export, like.
+
+15:35:10 --> 15:35:16
+Bill Timpe: The description, fields, attributes, things like that into some sort of.
+
+15:35:16 --> 15:35:19
+Bill Timpe: instance of Contentful, that would be, like, a dream.
+
+15:35:17 --> 15:35:26
+Zachary Yankiver: Yeah, I think I've got it working the opposite way right now, where Fields and Contentful, um…
+
+15:35:26 --> 15:35:42
+Zachary Yankiver: not even fields, I think it's just the… right, at the moment, it's just, like, the title and the description get turned into an Asana task, and then you can, like, comment on it in Contentful, and that shows up in Asana. But we digress, because, uh…
+
+15:35:42 --> 15:35:53
+Zachary Yankiver: I definitely would prefer to just give you a demo of the thing when we have some time, so I'll definitely set up some other time with you, if that works.
+
+15:35:54 --> 15:35:55
+Bill Timpe: Yeah, let's do that.
+
+15:35:54 --> 15:36:02
+Zachary Yankiver: I know we only have 25 minutes left. Do you… can we jump in, or are we… are we still waiting?
+
+15:36:02 --> 15:36:05
+Zachary Yankiver: Okay. Cool, well…
+
+15:36:02 --> 15:36:05
+Bill Timpe: Let's jump in. Yeah.
+
+15:36:05 --> 15:36:12
+Zachary Yankiver: I guess you gave us a little bit of a preview into how you're using the Drive Integration app. I mean, the goal is, um…
+
+15:36:12 --> 15:36:35
+Zachary Yankiver: I, you know, at the moment, we don't have a lot of insight into how folks are using it, how well it's performing, any potential, like, enhancements or improvements we can provide to make the app better. Um, I know early days there was some stability issues that I think we had solved for, and I want to make sure that you're not seeing any, like.
+
+15:36:35 --> 15:36:51
+Zachary Yankiver: failures, or crashing, or anything like that. But, um, ideally, it would be great to just, like, if you could share your screen and just show us a little bit about, like, what you've been doing with it, and what type of documents you're importing, and how successful it is, and if you've had to do any manual.
+
+15:36:51 --> 15:37:03
+Zachary Yankiver: editing in, like, the preview state to correctly map? What, like, how painful or how easy has that been? And if that, you know, have you had to, like…
+
+15:37:03 --> 15:37:10
+Zachary Yankiver: do it a lot, or… or has mapping been quite successful out the gate? So that… that's… that's, uh…
+
+15:37:10 --> 15:37:14
+Zachary Yankiver: Those are kind of the major points I wanted to hit.
+
+15:37:15 --> 15:37:28
+Bill Timpe: Okay. Yeah, that sounds great. So my background, I am the digital platform manager for our digital services, which is like Asana.com and Academy Forum.
+
+15:37:28 --> 15:37:30
+Bill Timpe: Some of our, like.
+
+15:37:30 --> 15:37:45
+Bill Timpe: secondary services, too. But in my role I'm trying to onboard the team to new programs and enablement tools. So I definitely see the drive integration as being a piece that can help us quickly.
+
+15:37:45 --> 15:37:54
+Bill Timpe: turn, uh, like, stakeholder or, um, department-delivered copy from other teams into, like.
+
+15:37:54 --> 15:37:56
+Bill Timpe: Ideally, like…
+
+15:37:56 --> 15:38:10
+Bill Timpe: quick form-filled, um, Contentful entries, where we can, like, sort of jump past the point of having to duplicate a bunch of entries, create new entries, or just do the copy and paste rigmarole that comes with it.
+
+15:38:11 --> 15:38:15
+Bill Timpe: Um, let me share my screen. What I originally…
+
+15:38:12 --> 15:38:29
+Zachary Yankiver: Yeah, I realized we also didn't do our quick intros and you're probably like, why are these people asking us questions so quickly? Sorry about that. Uh, yeah, so, uh, I'm Zach. I am the product manager for our applied AI solutions team, but also.
+
+15:38:20 --> 15:38:22
+Bill Timpe: Okay, let's do it.
+
+15:38:22 --> 15:38:24
+Bill Timpe: No worries.
+
+15:38:29 --> 15:38:41
+Zachary Yankiver: I own our Contentful Marketplace, and Aaron and I were big drivers and executors when it came to the Drive Integration app. No pun intended there.
+
+15:38:41 --> 15:38:45
+Zachary Yankiver: Aaron, do you want to quickly give an intro?
+
+15:38:48 --> 15:38:57
+Erin Sandoval: Yeah. Hi, Bill. Nice to meet you. I worked with Zach on bringing this to life. So looking forward to your feedback.
+
+15:38:58 --> 15:39:00
+Bill Timpe: Great. Nice to meet you both.
+
+15:39:00 --> 15:39:03
+Bill Timpe: Thanks for taking the time out.
+
+15:39:01 --> 15:39:03
+Zachary Yankiver: Thank you.
+
+15:39:03 --> 15:39:18
+Bill Timpe: I think. Yeah, of course. This will also like, help me understand better, too, where everything's at with the drive. I think it's merge mutual here. So starting off.
+
+15:39:08 --> 15:39:09
+Zachary Yankiver: Mm-hmm.
+
+15:39:10 --> 15:39:12
+Zachary Yankiver: Perfect.
+
+15:39:18 --> 15:39:21
+Bill Timpe: I tried to…
+
+15:39:21 --> 15:39:29
+Bill Timpe: give my initial test as being a large document test. So what I have here is essentially a…
+
+15:39:30 --> 15:39:33
+Bill Timpe: Multi-layered…
+
+15:39:33 --> 15:39:36
+Bill Timpe: Component that uses a…
+
+15:39:36 --> 15:39:39
+Bill Timpe: Page template.
+
+15:39:39 --> 15:39:53
+Bill Timpe: and has structured components within it. Um, so my test here was definitely asking for the… kinda like the dream scenario, where I can take a loosely…
+
+15:39:53 --> 15:39:57
+Bill Timpe: written, loosely organized document.
+
+15:39:57 --> 15:40:13
+Bill Timpe: And just stress test the AI portion of the drive integration or the association between a like slightly structured document and what the assumptions might be for creating components.
+
+15:40:13 --> 15:40:19
+Bill Timpe: In Contentful from it. So I ran this test and…
+
+15:40:19 --> 15:40:21
+Bill Timpe: Um…
+
+15:40:22 --> 15:40:30
+Bill Timpe: It did fail to create the components, but it did the preview.
+
+15:40:30 --> 15:40:38
+Bill Timpe: view of the components. So I found that with the document, um…
+
+15:40:38 --> 15:40:40
+Bill Timpe: I had to select…
+
+15:40:41 --> 15:40:43
+Bill Timpe: Somewhere around…
+
+15:40:44 --> 15:40:55
+Bill Timpe: like, 13 different components that would need to be built by it. Um, it seemed like that selection of having that many components and not having clear…
+
+15:40:55 --> 15:41:07
+Bill Timpe: Okay. Actually, do you want me to try and run this document with you, or… I'm trying to figure out which, like, what's a valuable piece of feedback here.
+
+15:41:06 --> 15:41:19
+Zachary Yankiver: Yeah, I think, um, that you could walk through the steps of importing it, um, that's helpful, and then… seems like some were successful, but maybe it was a different document.
+
+15:41:15 --> 15:41:16
+Bill Timpe: Okay.
+
+15:41:20 --> 15:41:23
+Bill Timpe: Yeah, that was the second test I did with…
+
+15:41:21 --> 15:41:22
+Zachary Yankiver: Okay.
+
+15:41:24 --> 15:41:26
+Bill Timpe: So let me.
+
+15:41:26 --> 15:41:32
+Bill Timpe: First, doing this initial test I did, which was the dream test.
+
+15:41:32 --> 15:41:36
+Bill Timpe: Um, it is a use page, is what we call it.
+
+15:41:36 --> 15:41:39
+Bill Timpe: Um, but I went through and I did select…
+
+15:41:39 --> 15:41:41
+Bill Timpe: The different.
+
+15:41:42 --> 15:41:48
+Bill Timpe: Component types, this template use case is our main page template.
+
+15:41:48 --> 15:41:53
+Bill Timpe: Then I'll go select some of the other ones that have to be developed for it.
+
+15:41:51 --> 15:41:55
+Zachary Yankiver: So you're saying selecting 13 of these were difficult, right?
+
+15:41:55 --> 15:41:58
+Zachary Yankiver: Or just painful.
+
+15:41:57 --> 15:41:59
+Bill Timpe: Um…
+
+15:41:59 --> 15:42:02
+Bill Timpe: I would say just painful.
+
+15:42:02 --> 15:42:07
+Bill Timpe: I think what I did in the documents was list. What.
+
+15:42:07 --> 15:42:10
+Bill Timpe: components they should be for some of them.
+
+15:42:10 --> 15:42:12
+Bill Timpe: So, like, if…
+
+15:42:12 --> 15:42:20
+Bill Timpe: I'm having to also select them here. I'm not sure I'm gonna capture all of them, since 13's kind of a…
+
+15:42:20 --> 15:42:23
+Bill Timpe: I have a lot to go one by one and enter.
+
+15:42:21 --> 15:42:39
+Zachary Yankiver: Yeah, yeah, we have… we are looking into an enhancement to predetermine what those content types are based on the document. I think, um, I think that would remove a lot of pain, maybe just, like, a.
+
+15:42:39 --> 15:42:41
+Zachary Yankiver: At this step…
+
+15:42:41 --> 15:42:48
+Zachary Yankiver: Potentially saying, these are the ones we think they are, and, like, a confirm, or…
+
+15:42:48 --> 15:42:53
+Zachary Yankiver: or remove or add from there. That… would you say that would be helpful?
+
+15:42:52 --> 15:42:53
+Bill Timpe: Okay.
+
+15:42:54 --> 15:42:59
+Bill Timpe: I would say that would be. I also envision, like, the…
+
+15:42:59 --> 15:43:13
+Bill Timpe: Google Doc side of the things to be a situation where, like, it could be very templatized for other users within my marketing group, and so they aren't necessarily.
+
+15:43:14 --> 15:43:27
+Bill Timpe: In our workflow, they could, like, select the type of component they want to use. But that information of, like, what the component actually is within Contentful could be, like, carried through with their documents.
+
+15:43:25 --> 15:43:27
+Zachary Yankiver: Mm-hmm.
+
+15:43:27 --> 15:43:38
+Bill Timpe: So, um, I'm definitely thinking of, like, an ideal use case, since we have a lot of distributed teams, would be to have, like, a very form-type document.
+
+15:43:38 --> 15:43:41
+Bill Timpe: Um, that originates with…
+
+15:43:41 --> 15:43:43
+Bill Timpe: The Google.
+
+15:43:43 --> 15:43:45
+Bill Timpe: From Google.
+
+15:43:44 --> 15:43:46
+Zachary Yankiver: So you're saying, like…
+
+15:43:46 --> 15:43:50
+Zachary Yankiver: We would provide a template that would best fit.
+
+15:43:50 --> 15:44:00
+Zachary Yankiver: in and like map to your content and and fields, and and then you would have your team fill it out based on that.
+
+15:44:01 --> 15:44:16
+Bill Timpe: I think more so the… a templatized Google Doc on my end that has, like, the information pre-populated of the component information. Um, so that way, like, when doing the…
+
+15:44:11 --> 15:44:12
+Zachary Yankiver: Mmm.
+
+15:44:17 --> 15:44:19
+Bill Timpe: Like this portion.
+
+15:44:19 --> 15:44:23
+Bill Timpe: of the, um, upload process. Like, that…
+
+15:44:23 --> 15:44:30
+Bill Timpe: information be blatantly built into the Google Doc. So, like, if it's, like, hyperlinks to…
+
+15:44:31 --> 15:44:42
+Bill Timpe: content model entries, or things like that, then it could be, like, already existing in the Doc itself, um, to provide, like, additional information or guidance to the integration.
+
+15:44:40 --> 15:44:54
+Zachary Yankiver: Yeah, yeah, that's good to know. I mean, our goal is to not have to make you do that heavy lifting and, like, move too far away from the document structure you already have, like, but…
+
+15:44:54 --> 15:45:10
+Zachary Yankiver: But if it, if that's gonna be less painful than having to go through this process and like select all these different con content types and then do, do these extra steps, then what you're saying is it's.
+
+15:44:54 --> 15:44:56
+Bill Timpe: Yeah.
+
+15:45:10 --> 15:45:20
+Zachary Yankiver: you'd rather structure the template to make sure it's more accurate. I'm thinking there's a way we can meet in the middle there. I think, like.
+
+15:45:20 --> 15:45:40
+Zachary Yankiver: Um, the way that AI is working behind the scenes and parsing out the document should definitely inform the prompt, like the prompt to structure the content and map it. Um, so I think including the context in your document will always make it work better. Um.
+
+15:45:41 --> 15:45:51
+Zachary Yankiver: I think we just haven't gotten to the point where we're ready to build the feature to, um, assume those content types, but, uh…
+
+15:45:51 --> 15:45:58
+Zachary Yankiver: But I think, you know, that was a next step for us. We're also…
+
+15:45:58 --> 15:46:02
+Zachary Yankiver: Currently in the process of building in memory so that.
+
+15:46:02 --> 15:46:07
+Zachary Yankiver: If we notice that the document that you imported.
+
+15:46:07 --> 15:46:22
+Zachary Yankiver: is similar, or titled similarly, or structured similarly to previous import, then we can make assumptions about where… what content types it's going to be mapped to, and what fields it will be mapped to, and, like, leverage.
+
+15:46:22 --> 15:46:38
+Zachary Yankiver: previous imports to make those assumptions. So I think the combination of that plus enhancing the the prompt behind the scenes will will enable you to surpass some of these steps. So hopefully, we can get us there.
+
+15:46:38 --> 15:46:40
+Zachary Yankiver: Pretty soon.
+
+15:46:40 --> 15:46:45
+Bill Timpe: Yeah. Yeah, that's that makes sense to me. We do a lot of like.
+
+15:46:45 --> 15:47:02
+Bill Timpe: page types. So we have a few different page types, but usually the information within and the components used within are the same. So like if there was that learning model to continue to like just build on the information and be able to associate it quicker or better.
+
+15:47:02 --> 15:47:05
+Bill Timpe: I could fill out value there.
+
+15:47:03 --> 15:47:04
+Zachary Yankiver: Awesome.
+
+15:47:06 --> 15:47:19
+Bill Timpe: So specifically for our instance of Contentful, we use the DAM, and we use Binder as our DAM. So I didn't include any images in the import. But…
+
+15:47:09 --> 15:47:11
+Zachary Yankiver: Mm-hmm.
+
+15:47:19 --> 15:47:22
+Bill Timpe: I think if there was like a way to.
+
+15:47:22 --> 15:47:32
+Bill Timpe: like, drop a binder link or a DAM link to the asset inside of the Google Doc, and then have that create, like, an initial image asset.
+
+15:47:32 --> 15:47:39
+Bill Timpe: or a image component the way we use them. I think that could be a helpful.
+
+15:47:39 --> 15:47:46
+Zachary Yankiver: So, so you're saying link to the asset that lives in Binder in the document, and then have…
+
+15:47:39 --> 15:47:40
+Bill Timpe: addition.
+
+15:47:47 --> 15:48:04
+Zachary Yankiver: the… the app recognize that, and then populate your… your binder field with that asset. Is that… am I understanding correctly? Okay. Yeah, I think… I think, uh… yeah, multi-integration, um… is… it would be a new…
+
+15:47:57 --> 15:47:58
+Bill Timpe: Yeah.
+
+15:48:04 --> 15:48:12
+Zachary Yankiver: a new, uh, direction for apps, but potentially possible. I… I definitely…
+
+15:48:12 --> 15:48:28
+Zachary Yankiver: I think that you're not… I'm… that's not the first time I've heard it, it just adds a little layer of complexity with, like, um, one app working with multiple integration with Drive, and then with Binder, um, but something worth exploring.
+
+15:48:28 --> 15:48:29
+Bill Timpe: Of course, of course.
+
+15:48:30 --> 15:48:34
+Bill Timpe: I'll give you a little, so our…
+
+15:48:34 --> 15:48:36
+Bill Timpe: our image.
+
+15:48:36 --> 15:48:39
+Bill Timpe: Component we use.
+
+15:48:39 --> 15:48:41
+Bill Timpe: And we associate it with, um…
+
+15:48:41 --> 15:48:44
+Bill Timpe: Like our media entries.
+
+15:48:44 --> 15:48:54
+Bill Timpe: we use the binder selection, but, like, I would say, generally, the media ID is, like, what we use for referencing a lot of things.
+
+15:48:52 --> 15:48:54
+Zachary Yankiver: Mm-hmm.
+
+15:48:54 --> 15:49:02
+Bill Timpe: So, like, that could be an easy way if, you know, we already have the media idea, just to plug it into…
+
+15:49:00 --> 15:49:02
+Zachary Yankiver: Yes.
+
+15:49:02 --> 15:49:04
+Zachary Yankiver: Super helpful.
+
+15:49:03 --> 15:49:04
+Bill Timpe: Location.
+
+15:49:07 --> 15:49:10
+Bill Timpe: Let's see. So this is going right now.
+
+15:49:07 --> 15:49:10
+Zachary Yankiver: Looks like the other one you re-ran…
+
+15:49:12 --> 15:49:13
+Bill Timpe: Yeah.
+
+15:49:13 --> 15:49:17
+Bill Timpe: That's ready for review. Okay, that should be the same.
+
+15:49:17 --> 15:49:19
+Bill Timpe: So, it's…
+
+15:49:19 --> 15:49:26
+Bill Timpe: Selected all these as a… Like this is like the content tree.
+
+15:49:26 --> 15:49:29
+Bill Timpe: From the document, I believe.
+
+15:49:29 --> 15:49:41
+Bill Timpe: Um, and then I think when I was looking at it previously, this was successful in, like, taking the pieces to the correct components that we wanted for mapping.
+
+15:49:42 --> 15:49:45
+Bill Timpe: However, from this point.
+
+15:49:46 --> 15:49:55
+Bill Timpe: I'm not sure if it was too many entries, but creating the entries themselves failed for me. This is where the failure notices were coming from.
+
+15:49:55 --> 15:49:57
+Bill Timpe: So I got this unknown error.
+
+15:49:55 --> 15:49:58
+Zachary Yankiver: Uh, can you close it?
+
+15:49:58 --> 15:50:04
+Zachary Yankiver: Um, and do you mind just right-clicking and inspecting the page?
+
+15:50:05 --> 15:50:07
+Zachary Yankiver: Um…
+
+15:50:05 --> 15:50:07
+Bill Timpe: Yeah, no problem.
+
+15:50:08 --> 15:50:11
+Zachary Yankiver: Let's go to your network tab…
+
+15:50:13 --> 15:50:15
+Zachary Yankiver: And then run it again.
+
+15:50:21 --> 15:50:24
+Zachary Yankiver: All right, that 409 error.
+
+15:50:28 --> 15:50:31
+Zachary Yankiver: Yeah, open all that.
+
+15:50:32 --> 15:50:36
+Zachary Yankiver: Yeah, just if you can expand it all.
+
+15:50:36 --> 15:50:38
+Zachary Yankiver: Interesting. Okay.
+
+15:50:40 --> 15:50:42
+Zachary Yankiver: Um…
+
+15:50:43 --> 15:50:46
+Zachary Yankiver: And then in your console.
+
+15:50:48 --> 15:50:51
+Zachary Yankiver: Ah, here, this would be helpful.
+
+15:50:51 --> 15:50:54
+Zachary Yankiver: Do you mind if I take a screenshot of this?
+
+15:50:55 --> 15:51:00
+Bill Timpe: No, go right ahead. Let me know if you want me to export anything.
+
+15:51:00 --> 15:51:06
+Zachary Yankiver: Yeah, if you don't mind just pasting that into the chat too, that'd be great.
+
+15:51:07 --> 15:51:10
+Bill Timpe: Uh, the post error, is that what it…
+
+15:51:07 --> 15:51:09
+Zachary Yankiver: Yep.
+
+15:51:15 --> 15:51:17
+Bill Timpe: First copy console.
+
+15:51:16 --> 15:51:21
+Zachary Yankiver: I think you could just highlight… just highlight…
+
+15:51:22 --> 15:51:25
+Zachary Yankiver: From the top of that, all the way down. Yep.
+
+15:51:26 --> 15:51:31
+Bill Timpe: Okay. Do you want to chat or I can send an email?
+
+15:51:27 --> 15:51:29
+Zachary Yankiver: Yeah, chat's perfect.
+
+15:51:31 --> 15:51:32
+Bill Timpe: Cool.
+
+15:51:31 --> 15:51:33
+Zachary Yankiver: Thank you.
+
+15:51:34 --> 15:51:35
+Bill Timpe: Yeah.
+
+15:51:44 --> 15:51:49
+Bill Timpe: It's just… I'm not able to copy the whole thing.
+
+15:51:50 --> 15:51:52
+Bill Timpe: Hold on, let me copy that.
+
+15:51:54 --> 15:51:55
+Bill Timpe: Link part.
+
+15:52:08 --> 15:52:11
+Bill Timpe: I can send a screenshot if you like, Zach.
+
+15:52:09 --> 15:52:17
+Zachary Yankiver: Um, that… and then, I think the unknown error below, too, can… right below this, can you expand that, too?
+
+15:52:19 --> 15:52:21
+Zachary Yankiver: Because that's…
+
+15:52:21 --> 15:52:27
+Zachary Yankiver: what it says on the… on the modal, so I'm assuming this is what it might be referring to. Um…
+
+15:52:27 --> 15:52:35
+Zachary Yankiver: Yeah, I… I can snag a couple more screenshots if you scroll up and… and I'll get the full thing here… yep.
+
+15:52:35 --> 15:52:36
+Bill Timpe: Yeah.
+
+15:52:40 --> 15:52:47
+Zachary Yankiver: Perfect. And then scroll down, and I'll get the other one, and then I'll send that over to the team. Hopefully, that'll be…
+
+15:52:47 --> 15:52:49
+Zachary Yankiver: helpful to them.
+
+15:52:50 --> 15:53:00
+Zachary Yankiver: Thank you. That's really… I'm sure we can dig into this, because I've been hearing about these, but I haven't been able to recreate them, so that's helpful.
+
+15:53:02 --> 15:53:09
+Bill Timpe: Okay, let me know if you want a copy of, like, my Google Doc or anything like that, too. There's not any sensitive information there.
+
+15:53:08 --> 15:53:14
+Zachary Yankiver: Okay, yeah, I'll let you know. Wait, before you close, ooh, it's okay, you can jump back in.
+
+15:53:13 --> 15:53:15
+Bill Timpe: Oh.
+
+15:53:14 --> 15:53:19
+Zachary Yankiver: I think it'll just… it'll populate in a second here.
+
+15:53:21 --> 15:53:23
+Zachary Yankiver: There we go.
+
+15:53:24 --> 15:53:26
+Zachary Yankiver: I'll review that.
+
+15:53:27 --> 15:53:38
+Zachary Yankiver: Um, so I see you did the review. Did you have to do any editing at all, or everything looked right, so you didn't have to do any of the editing?
+
+15:53:39 --> 15:53:44
+Bill Timpe: It looked correct, so I didn't do any editing at this stage of it.
+
+15:53:42 --> 15:53:44
+Zachary Yankiver: Okay.
+
+15:53:44 --> 15:53:48
+Zachary Yankiver: Curious if you had to.
+
+15:53:48 --> 15:53:55
+Zachary Yankiver: Um, I'm just wondering how intuitive some of the editing functionality is.
+
+15:53:55 --> 15:54:01
+Zachary Yankiver: So, if you had to, I'd just be curious what you would do, if you can just…
+
+15:54:02 --> 15:54:05
+Bill Timpe: I would expect to do it, like…
+
+15:54:05 --> 15:54:07
+Bill Timpe: in dislocation.
+
+15:54:07 --> 15:54:09
+Bill Timpe: But it seems like…
+
+15:54:11 --> 15:54:13
+Bill Timpe: to my…
+
+15:54:13 --> 15:54:17
+Bill Timpe: Like, I honestly don't know how to do it. I'm here.
+
+15:54:14 --> 15:54:16
+Zachary Yankiver: Yeah, okay, so scroll up.
+
+15:54:17 --> 15:54:31
+Zachary Yankiver: So, the way editing works is it's content type by content, or as you were saying, components by components, so you'd have to, like, go into each one and then review the…
+
+15:54:31 --> 15:54:35
+Zachary Yankiver: Um, associated content to that.
+
+15:54:35 --> 15:54:38
+Zachary Yankiver: So now you scroll down…
+
+15:54:39 --> 15:54:44
+Zachary Yankiver: And you look… if you scroll all the way down… or if you know…
+
+15:54:44 --> 15:54:49
+Zachary Yankiver: Which content is associated to which component, you can find it.
+
+15:54:52 --> 15:54:58
+Zachary Yankiver: Yeah, I see… I see your pain here. Um, scroll… scroll further down.
+
+15:54:58 --> 15:55:02
+Zachary Yankiver: Keep scrolling until you see something highlighted.
+
+15:55:02 --> 15:55:14
+Zachary Yankiver: Yeah, there you go. So it looked like this was a piece of content associated to that component. And then if you scroll further down, was there anything else?
+
+15:55:16 --> 15:55:19
+Bill Timpe: Oh, like nested into another component.
+
+15:55:20 --> 15:55:22
+Bill Timpe: That's what that one should be.
+
+15:55:24 --> 15:55:29
+Zachary Yankiver: Okay, so it looks like it didn't capture any other content that would go in there.
+
+15:55:30 --> 15:55:33
+Zachary Yankiver: If you scroll all the way back to the top…
+
+15:55:34 --> 15:55:35
+Zachary Yankiver: Okay.
+
+15:55:37 --> 15:55:45
+Zachary Yankiver: Yeah, so based on this media text list, it was just the accordion slideshow that it was.
+
+15:55:45 --> 15:55:47
+Zachary Yankiver: going to capture in there.
+
+15:55:48 --> 15:55:52
+Bill Timpe: Oh, I see. It also changes the currently viewing.
+
+15:55:50 --> 15:55:52
+Zachary Yankiver: Mm-hmm.
+
+15:55:53 --> 15:55:55
+Bill Timpe: Interesting.
+
+15:56:02 --> 15:56:04
+Bill Timpe: Yes.
+
+15:56:04 --> 15:56:09
+Bill Timpe: I don't, I still don't know how to edit from the screen.
+
+15:56:09 --> 15:56:14
+Bill Timpe: Like edit mode doesn't really work for you only sort of insta strip thing.
+
+15:56:11 --> 15:56:22
+Zachary Yankiver: So go back to edit mode. I'll walk you through it. So if you were — now, if you go back — if you wanted to have the internal name —.
+
+15:56:22 --> 15:56:29
+Zachary Yankiver: just use AI workflow automation without use page, what would you do intuitively there?
+
+15:56:30 --> 15:56:32
+Bill Timpe: Oh, okay, I see, I can…
+
+15:56:33 --> 15:56:35
+Bill Timpe: Clean this up here.
+
+15:56:34 --> 15:56:40
+Zachary Yankiver: Wait, what? I've never seen that. That's not actually what it should do.
+
+15:56:40 --> 15:56:48
+Zachary Yankiver: Oh, my God. Wow, that's cool. I've never seen that. Try highlighting automation.
+
+15:56:40 --> 15:56:43
+Bill Timpe: That's how we're supposed to do.
+
+15:56:49 --> 15:56:51
+Zachary Yankiver: There we go.
+
+15:56:51 --> 15:56:53
+Zachary Yankiver: So…
+
+15:56:53 --> 15:56:59
+Zachary Yankiver: So now, it shouldn't actually edit, like, delete any of the actual…
+
+15:56:53 --> 15:56:55
+Bill Timpe: Oh, okay.
+
+15:56:59 --> 15:57:09
+Zachary Yankiver: the actual content in there, it won't… it wouldn't… it wouldn't delete it. Um, it's more about just, like, remapping and moving to a different field in that.
+
+15:57:09 --> 15:57:10
+Zachary Yankiver: Content type.
+
+15:57:12 --> 15:57:16
+Bill Timpe: I see. I see. In case it's just mismapped to the wrong field.
+
+15:57:13 --> 15:57:16
+Zachary Yankiver: Exactly, exactly.
+
+15:57:16 --> 15:57:20
+Zachary Yankiver: Wow, Aaron, have you seen that before? That was interesting.
+
+15:57:21 --> 15:57:22
+Zachary Yankiver: Can you…
+
+15:57:22 --> 15:57:27
+Erin Sandoval: I saw it like, yeah, can you do it again?
+
+15:57:25 --> 15:57:27
+Zachary Yankiver: It's like delete.
+
+15:57:26 --> 15:57:28
+Bill Timpe: Yeah.
+
+15:57:28 --> 15:57:29
+Bill Timpe: Oh.
+
+15:57:33 --> 15:57:35
+Bill Timpe: Now I can't do it.
+
+15:57:33 --> 15:57:36
+Zachary Yankiver: Yeah, that was interesting.
+
+15:57:37 --> 15:57:39
+Erin Sandoval: I…
+
+15:57:40 --> 15:57:44
+Erin Sandoval: I feel like I maybe saw it once, I think…
+
+15:57:44 --> 15:57:55
+Erin Sandoval: The fact that the cursor is showing up, I learned, does have to do with some, like, keyboard accessibility stuff we have in here to try and make it, um, you know, accessible through the keyboard.
+
+15:57:55 --> 15:57:58
+Erin Sandoval: But that's the closest that like.
+
+15:57:58 --> 15:58:03
+Erin Sandoval: I only saw that, like, internally with somebody else.
+
+15:58:03 --> 15:58:10
+Erin Sandoval: kind of doing some weird stuff like that, so… I think that's maybe where it's coming from, but it shouldn't be…
+
+15:58:10 --> 15:58:15
+Erin Sandoval: Out looking like you can like edit text like that.
+
+15:58:16 --> 15:58:30
+Zachary Yankiver: Alright, I know we only have a couple minutes left. Um, aside from the editing capabilities, if you close this… so you… did you have a version? It looks like you had a version you were able to complete. Um…
+
+15:58:30 --> 15:58:36
+Zachary Yankiver: What what was different from that version versus your, like, ideal document?
+
+15:58:32 --> 15:58:33
+Bill Timpe: Yeah.
+
+15:58:38 --> 15:58:50
+Bill Timpe: Yeah, so this is the successful, uh, version. It had… I would say I stripped out a lot of the formatting. I also, like, tried to make clear designations of which component.
+
+15:58:50 --> 15:58:55
+Bill Timpe: Would be, um, called, and then also the field title.
+
+15:58:55 --> 15:58:58
+Bill Timpe: This is me just trying to make sure I got an export.
+
+15:58:58 --> 15:59:15
+Bill Timpe: or got the fields created properly for a test, just looking at, like, a more basic model. So this was successful in, like, generating the three entries I was hoping it would, and then also creating those entries within our catalog.
+
+15:59:02 --> 15:59:04
+Zachary Yankiver: Mm-hmm.
+
+15:59:14 --> 15:59:15
+Zachary Yankiver: Mm-hmm.
+
+15:59:16 --> 15:59:21
+Bill Timpe: Also, I believe it nested.
+
+15:59:21 --> 15:59:32
+Bill Timpe: the components successfully, which was something I also designated in my Google Doc, was, like, a hierarchy of the components.
+
+15:59:32 --> 15:59:34
+Bill Timpe: And how it would be created.
+
+15:59:32 --> 15:59:33
+Zachary Yankiver: Mm-hmm.
+
+15:59:34 --> 15:59:46
+Bill Timpe: Um, I think the nesting of components was really great, because that saves a lot of time of, like, trying to find and connect. Um, I also tried to unsuccessfully.
+
+15:59:48 --> 15:59:53
+Bill Timpe: Links to components within the doc and ask the.
+
+15:59:53 --> 15:59:58
+Bill Timpe: Um, integration process to automatically, like, pull existing.
+
+15:59:58 --> 16:00:03
+Bill Timpe: Entries, and associate them with the, um…
+
+16:00:03 --> 16:00:05
+Bill Timpe: new, like, page I was creating.
+
+16:00:03 --> 16:00:05
+Zachary Yankiver: Mmhm.
+
+16:00:05 --> 16:00:18
+Bill Timpe: So I, like, listed them as, like, field internal, and then I tried to add an existing logo, tried to, uh, like, add a backlink. Um, being able to pull, like, existing.
+
+16:00:10 --> 16:00:12
+Zachary Yankiver: Yeah.
+
+16:00:18 --> 16:00:24
+Bill Timpe: components and add them, like, in the hierarchy of the page, I think would be, like, super helpful.
+
+16:00:21 --> 16:00:37
+Zachary Yankiver: Yeah, that is a gap we… that was intentional just for the first release. We… we recognize that, um, as a gap, we know we need to solve for it, but initially, it's just all net new, um, but a future iteration.
+
+16:00:37 --> 16:00:50
+Zachary Yankiver: we'll definitely take that into account. I mean, that's definitely what we want to work towards, so that's helpful to get some more customer signal to back that up.
+
+16:00:52 --> 16:01:04
+Bill Timpe: Yeah, and I… I was also pleased that, like, the, um, for… a lot of formatting carried through, too, for, like, this is a rich text field in our library, and it…
+
+16:01:04 --> 16:01:07
+Bill Timpe: like, pulled forward, and H…
+
+16:01:07 --> 16:01:17
+Bill Timpe: NH tag here, and, like, bolding tags here. Um, so that was helpful, too, to, like, get another step further in the authoring process without having to manually do it.
+
+16:01:16 --> 16:01:23
+Zachary Yankiver: Awesome. So, it seems like you're still just playing around, you haven't, like, fully productionalized this quite yet, right?
+
+16:01:24 --> 16:01:36
+Zachary Yankiver: Okay, and it's not in a place where you would just yet, unless you would be able to do that massive dock, like, dock that you showed us that failed, correct?
+
+16:01:24 --> 16:01:26
+Bill Timpe: Yeah, that's correct.
+
+16:01:37 --> 16:01:50
+Bill Timpe: I'd say somewhere in between. Like stripping a massive dock down into more just text-based like how this the successful one was. I think that can help in getting up.
+
+16:01:50 --> 16:01:58
+Bill Timpe: large bulk of content into Contentful or just continuing.
+
+16:01:58 --> 16:02:03
+Bill Timpe: Getting fresh pages of the same content type live quickly.
+
+16:02:02 --> 16:02:20
+Zachary Yankiver: Okay, awesome. No, this is super helpful. I know we're a couple minutes over, and I don't want to take up any more of your valuable time, so really, really appreciate it, Bill. I'll definitely follow up with you on some of these enhancements, um, and as we review that error and see what happened there, and.
+
+16:02:20 --> 16:02:30
+Zachary Yankiver: hopefully turn that around quite quickly, so you can put your real doc to the test and see what it spits out for you. But, um…
+
+16:02:30 --> 16:02:40
+Zachary Yankiver: Yeah, really appreciate the time, and would love to set up more time once we get to that next step, and also to discuss that Asana app as well.
+
+16:02:41 --> 16:02:47
+Bill Timpe: Cool. Yeah, that sounds good. I appreciate your all's time, and, um, love to see these, like.
+
+16:02:47 --> 16:02:51
+Bill Timpe: leap improvements too going on in the product. It's like.
+
+16:02:51 --> 16:02:54
+Bill Timpe: Pretty exciting, I think, from even my end.
+
+16:02:53 --> 16:02:57
+Zachary Yankiver: Awesome. Glad to hear it. Well, thanks so much.
+
+16:02:57 --> 16:02:59
+Jessie Xu: Thank you, Bill.
+
+16:02:58 --> 16:03:01
+Bill Timpe: Cool. Thank you all.
+
+16:02:59 --> 16:03:00
+Zachary Yankiver: Have a good one.
+
+16:02:59 --> 16:03:01
+Erin Sandoval: Thank you.
+
+16:03:00 --> 16:03:02
+Jessie Xu: Take care.

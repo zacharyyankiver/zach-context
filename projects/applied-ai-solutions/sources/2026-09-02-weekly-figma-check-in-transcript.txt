@@ -1,0 +1,950 @@
+13:31:10 --> 13:31:12
+Denise Stokowski: All right.
+
+13:31:12 --> 13:31:14
+Denise Stokowski: Welcome, Zach.
+
+13:31:14 --> 13:31:16
+Zachary Yankiver: Hello, hello.
+
+13:31:17 --> 13:31:21
+Denise Stokowski: Guess we're all part of Salesforce now. What?
+
+13:31:17 --> 13:31:20
+Zachary Yankiver: Twice in one day for me, Scott.
+
+13:31:21 --> 13:31:22
+Scott Rouse: All right.
+
+13:31:21 --> 13:31:24
+Zachary Yankiver: I said twice in one day for Scott and I.
+
+13:31:24 --> 13:31:27
+Denise Stokowski: Ah, wow.
+
+13:31:27 --> 13:31:28
+Denise Stokowski: Fun!
+
+13:31:28 --> 13:31:30
+Scott Rouse: Thank you.
+
+13:31:28 --> 13:31:38
+Denise Stokowski: Welcome, Andrew. Well, it turned out I canceled last week anyway, because I realized the meeting was, like, at 9.30 Berlin time, and…
+
+13:31:38 --> 13:31:43
+Denise Stokowski: I'll be honest, I don't often make it to 9:30.
+
+13:31:43 --> 13:31:51
+Denise Stokowski: I'm either out, and I'm able to be awake, or I'm in my hotel room and falling asleep.
+
+13:31:52 --> 13:31:57
+Zachary Yankiver: What do you mean? You're supposed to make every moment of the day available for us.
+
+13:31:56 --> 13:32:12
+Denise Stokowski: So, um, so yeah, like, glad to, uh, pick up on things. So, just to kind of get everyone on the same page, at least from a.
+
+13:32:12 --> 13:32:20
+Denise Stokowski: prod dev standpoint, right, Zach? It's still, like, another few weeks until potentially we get…
+
+13:32:20 --> 13:32:22
+Denise Stokowski: Someone assigned.
+
+13:32:20 --> 13:32:22
+Zachary Yankiver: Yeah.
+
+13:32:22 --> 13:32:26
+Zachary Yankiver: Yeah, so weekly on Fridays, we have our team, like.
+
+13:32:26 --> 13:32:27
+Denise Stokowski: Yep.
+
+13:32:27 --> 13:32:34
+Zachary Yankiver: Matrix, I don't even know what they call it, matrix planning. So like how we resource and prioritize.
+
+13:32:34 --> 13:32:37
+Zachary Yankiver: the projects that come in and.
+
+13:32:37 --> 13:32:41
+Zachary Yankiver: Just with, like, all the other EXO stuff…
+
+13:32:41 --> 13:32:49
+Zachary Yankiver: that we've got planned is just until we get those really in a good place for M2.
+
+13:32:41 --> 13:32:42
+Denise Stokowski: Yeah.
+
+13:32:49 --> 13:32:50
+Denise Stokowski: Yep.
+
+13:32:49 --> 13:33:03
+Zachary Yankiver: And unless, like, something else wraps up and we have the extra resources, it just might be hard to staff. What I'm hoping for at least, though, is, like, one engineering resource for, like.
+
+13:33:03 --> 13:33:19
+Zachary Yankiver: 25% of their time to just, like, start solutioning and, like, thinking about what the architecture might look like, but other than that, um, it'll… it might be a longer than a couple weeks before we actually can, like, staff it with more than that.
+
+13:33:06 --> 13:33:07
+Denise Stokowski: Mmhm.
+
+13:33:18 --> 13:33:19
+Denise Stokowski: Yeah.
+
+13:33:19 --> 13:33:24
+Denise Stokowski: And that's what I shared, at least previously with Carl, just about…
+
+13:33:24 --> 13:33:35
+Denise Stokowski: like, progress, and Emily brought it up this morning as well as an example. We had this whole discussion this morning about how we're making progress on all the…
+
+13:33:35 --> 13:33:38
+Denise Stokowski: BRDs, right?
+
+13:33:38 --> 13:33:44
+Denise Stokowski: And conflicts with especially XO-related priority items or…
+
+13:33:44 --> 13:33:48
+Denise Stokowski: I think fairly prevalent, so.
+
+13:33:46 --> 13:33:48
+Zachary Yankiver: Yeah.
+
+13:33:48 --> 13:33:56
+Denise Stokowski: Um, so that's good. I think, you know, as we had talked about last time, we still thought there would be…
+
+13:33:56 --> 13:34:06
+Denise Stokowski: some ability to proceed on, like, the UX prototyping, at least, talking through with some of…
+
+13:34:06 --> 13:34:13
+Denise Stokowski: customers, being able to showcase something, so I wanted to… I know, Andrew, I think you were out…
+
+13:34:13 --> 13:34:15
+Denise Stokowski: At least part of last week.
+
+13:34:15 --> 13:34:19
+Andrew Westgard: All the last week. All of it. Yep.
+
+13:34:15 --> 13:34:19
+Denise Stokowski: Or all of last week, okay.
+
+13:34:19 --> 13:34:24
+Denise Stokowski: So, my guess is there's probably not been, like, a lot of progress.
+
+13:34:24 --> 13:34:38
+Andrew Westgard: Not a ton. I know that Scott and I have had plenty of conversations and kind of working on a plan of attack. I don't know if Scott, our kind of initial kind of idea of a plan is approved at all.
+
+13:34:39 --> 13:34:54
+Andrew Westgard: We've been having those conversations. I've been doing a lot of that, some of that ideation. I know that we've kind of narrowed down on some of the big, some bigger problems that we need to solve that are some of the challenges between kind of Figma and Excel.
+
+13:34:54 --> 13:35:05
+Andrew Westgard: and kind of where we need to resolve. So we've been making a lot of good, kind of, like, I would say high-level progress. You can correct me if I'm wrong, Scott, on that, but, uh, yeah.
+
+13:34:55 --> 13:34:56
+Denise Stokowski: Yeah.
+
+13:35:04 --> 13:35:11
+Zachary Yankiver: I mean, and these are, like, I'm assuming, because we're not really putting anything in front of customers quite yet, these are, like.
+
+13:35:11 --> 13:35:19
+Zachary Yankiver: Things that we assume will be problems, but don't know because we haven't gotten anything in front of them yet.
+
+13:35:19 --> 13:35:21
+Zachary Yankiver: I don't know for sure.
+
+13:35:20 --> 13:35:22
+Denise Stokowski: Yes.
+
+13:35:21 --> 13:35:32
+Scott Rouse: Uh, there are technical problems, disconnects between what Figma can do. We talked about it a little bit earlier as well, like, there's just literally no way to take how Figma thinks about a component and put it into XO without.
+
+13:35:25 --> 13:35:27
+Denise Stokowski: Yeah.
+
+13:35:32 --> 13:35:33
+Scott Rouse: Um…
+
+13:35:33 --> 13:35:38
+Scott Rouse: like a major mess, essentially, so… but I've also ramped up the…
+
+13:35:36 --> 13:35:37
+Zachary Yankiver: Even…
+
+13:35:38 --> 13:35:43
+Zachary Yankiver: Sorry, sorry, even with the, like, tie-in to, like.
+
+13:35:38 --> 13:35:39
+Scott Rouse: I'm sorry?
+
+13:35:43 --> 13:35:50
+Zachary Yankiver: say it's, you know, we're leveraging agents to distill what's in Figma, and those agents have access to.
+
+13:35:50 --> 13:36:01
+Zachary Yankiver: what the components are next. So even with like having Figma and component information, there's still a big, would still be a disconnect.
+
+13:36:02 --> 13:36:10
+Scott Rouse: Uh, depends on what you're trying to accomplish. I mean, coded components are just kind of a solved thing, so that's not really an issue, but anytime that you want to do anything…
+
+13:36:05 --> 13:36:06
+Andrew Westgard: Yeah.
+
+13:36:07 --> 13:36:08
+Denise Stokowski: Yep.
+
+13:36:10 --> 13:36:25
+Scott Rouse: even remotely kind of compositional within Exo, things go off the rails really, really quickly. So, one, you have to know about what a foundational component looks like, and you have to have everyone on the same page there, and so that's going to be different relative to every customer, so that's a huge problem in and of itself, because.
+
+13:36:25 --> 13:36:42
+Scott Rouse: Figma is generally, you know, it's basically just a bunch of divs at the end of day. It's just a bunch of nodes that have auto layout. People don't reuse foundational components in Figma. So that's kind of the baseline problem. And then, on top of that, there's no states within components within Exo. So that idea of.
+
+13:36:42 --> 13:36:54
+Scott Rouse: you know, taking the idea of what is a state in Figma, which is a variant, and trying to transcribe that into design properties is kind of crazy. Uh, like, you can only… you're gonna…
+
+13:36:50 --> 13:36:52
+Denise Stokowski: Yeah.
+
+13:36:52 --> 13:36:53
+Zachary Yankiver: Okay.
+
+13:36:52 --> 13:36:55
+Denise Stokowski: It was interesting. Yeah.
+
+13:36:54 --> 13:37:07
+Scott Rouse: you're gonna surface several dozen design properties, and you're gonna have the agent turning on and off states in order to figure out which ones are actually the ones that should be on. Otherwise, you're gonna be sitting there as a designer and, you know, doing the same exact thing that you just did, and…
+
+13:37:05 --> 13:37:06
+Zachary Yankiver: Yeah.
+
+13:37:06 --> 13:37:08
+Zachary Yankiver: I'm what?
+
+13:37:07 --> 13:37:19
+Denise Stokowski: I mean, I will say, I'll just share one observation, like we had, I think it goes to a little bit both the problem that you're highlighting, Scott, and Zach.
+
+13:37:19 --> 13:37:37
+Denise Stokowski: to your point, whether it will be a problem or not, like, in the real world. So, we had one example, um, of a partner in our workshop last week, that basically, the woman wanted… what was cool, and I think this is someone we should.
+
+13:37:37 --> 13:37:46
+Denise Stokowski: follow up and have a further discussion with, she was thinking a lot about the designer workflow, especially from, like, Figma and XO.
+
+13:37:46 --> 13:37:48
+Denise Stokowski: And so…
+
+13:37:48 --> 13:38:01
+Denise Stokowski: They had time in the afternoon to work on their own use cases. And then we had a couple customers and partners present. And these guys actually focused on the design side quite a bit.
+
+13:38:00 --> 13:38:01
+Andrew Westgard: Sick.
+
+13:38:01 --> 13:38:12
+Denise Stokowski: And like what she actually articulated maybe is the problem or the limitation that EXO has right now.
+
+13:38:12 --> 13:38:28
+Denise Stokowski: as it relates to how she would think of a designer is thinking about these variants, the grouping of these properties to kind of travel together for certain variants, right? And so what they ended up doing.
+
+13:38:28 --> 13:38:35
+Denise Stokowski: And they literally showed both how Exo works natively and sort of how we would think about coding the component.
+
+13:38:35 --> 13:38:50
+Denise Stokowski: given how EXO works. And so what they did is showed, here's what it would look like if I had to deal with all the detailed properties, right? I'm not sure I would get what I want. So what they built was, like.
+
+13:38:50 --> 13:39:02
+Denise Stokowski: uh, the… the variant coded in the component, and that being the token that you select from. So, it kind of, like, speaks to…
+
+13:38:57 --> 13:39:00
+Scott Rouse: Yeah, that's the documents that I…
+
+13:39:00 --> 13:39:08
+Scott Rouse: That's the documents that I gave you last week, Denise, for you to look through. It is illustrating that exactly, and I've also actually reproduced XO in my own.
+
+13:39:02 --> 13:39:04
+Denise Stokowski: Yeah.
+
+13:39:08 --> 13:39:10
+Denise Stokowski: Yeah.
+
+13:39:08 --> 13:39:24
+Scott Rouse: desktop version, and it actually runs, compiles, it presents pages just like XO does. The reason why I want to do it locally is because I actually added a statefulness to the components, and I wrote a whole UI for it, and I can send you the links for that as well. And it eliminates…
+
+13:39:22 --> 13:39:24
+Denise Stokowski: Okay, that might be interesting, so…
+
+13:39:24 --> 13:39:40
+Scott Rouse: it eliminates huge amounts of complexity, it takes care of design properties entirely, and it actually creates a really awesome line between creating something as a designer and creating something as a content creator. And ultimately, it's the design properties that are causing.
+
+13:39:33 --> 13:39:34
+Denise Stokowski: Yeah.
+
+13:39:40 --> 13:39:56
+Scott Rouse: all of this kind of crazy noise. It's a really, really, really bad anti-pattern at the end of the day, because it is a deep linking into the implementation properties of a component which you just never, ever, ever want to do. So they're flawed to begin with, but they're also now revealing.
+
+13:39:56 --> 13:40:11
+Scott Rouse: that's just not the way designers think about components to begin with. They think about them as states. So my UI also reveals, and that's why I wanted to do it, how tough is this? What happens if you have 3 or 4 of them? And it's really not that big a deal. It's actually significantly easier than what we're doing with all this background.
+
+13:39:59 --> 13:40:00
+Denise Stokowski: Yeah.
+
+13:40:07 --> 13:40:08
+Denise Stokowski: Mmhm.
+
+13:40:11 --> 13:40:18
+Scott Rouse: hoisting, because when I did this, I realized that we are manually putting together these things, daisy-chaining them.
+
+13:40:13 --> 13:40:14
+Denise Stokowski: Yes.
+
+13:40:18 --> 13:40:38
+Scott Rouse: Uh, because, I mean, it's not like the things naturally hoist in this environment, so there's a huge amount of, like, odd complexity that can actually just be eliminated if we just simply made components that had states. And if we did that, everything falls into place. I'm telling you, like, the Figma handoff would just be completely flawless. The whole idea of what to do with this foundational component.
+
+13:40:22 --> 13:40:24
+Denise Stokowski: Yep.
+
+13:40:29 --> 13:40:30
+Denise Stokowski: Yeah.
+
+13:40:33 --> 13:40:35
+Denise Stokowski: Precisely.
+
+13:40:36 --> 13:40:37
+Denise Stokowski: Yeah.
+
+13:40:37 --> 13:40:38
+Zachary Yankiver: Sure.
+
+13:40:38 --> 13:40:57
+Scott Rouse: I think there's some interesting questions there, but I'm working with Konstantin right now as to how to kind of fine-tune that, because there's easy and little less easy ways to do it, but it's a resolved issue. And it also kind of begs the question why we even have tokens in there to begin with, unfortunately. But no, I think that has been a fulcrum between getting things to just kind of.
+
+13:40:44 --> 13:40:45
+Denise Stokowski: Yeah.
+
+13:40:47 --> 13:40:49
+Denise Stokowski: Yeah.
+
+13:40:49 --> 13:40:50
+Denise Stokowski: Yep.
+
+13:40:57 --> 13:40:59
+Denise Stokowski: Okay, yeah.
+
+13:40:57 --> 13:41:01
+Scott Rouse: One, work, and two, get designers' heads into it.
+
+13:41:00 --> 13:41:06
+Denise Stokowski: And I just thought it was interesting, like, how quickly that partner within the span of…
+
+13:41:00 --> 13:41:02
+Zachary Yankiver: Let me…
+
+13:41:06 --> 13:41:22
+Denise Stokowski: just kind of getting into XO for, what, like, two, three hours, like, was able to get to, like, an answer. So what that kind of says to me is, like, I think it's worth, like, assuming maybe that's not a.
+
+13:41:22 --> 13:41:26
+Denise Stokowski: Problem, a blocker problem, right?
+
+13:41:26 --> 13:41:42
+Denise Stokowski: Like at least that piece. So both to your point, Scott, like what you've been building and even like how quickly this partner as an example figured out what are the implications and how do I wanna design appropriately are both.
+
+13:41:41 --> 13:41:45
+Scott Rouse: Yeah, I mean, I can answer, but I want Zach to answer.
+
+13:41:42 --> 13:41:43
+Denise Stokowski: Like…
+
+13:41:44 --> 13:41:48
+Denise Stokowski: Yeah, yeah, Zach has his hand up. Yep.
+
+13:41:46 --> 13:41:48
+Zachary Yankiver: Yeah, yeah, I think, like…
+
+13:41:48 --> 13:42:01
+Zachary Yankiver: the… this is all kind of shaking out in the perfect timing, because one of the EXO priorities that we have, that… the reason we can't really staff this project yet, is because we are focusing in what we're calling.
+
+13:42:01 --> 13:42:12
+Zachary Yankiver: design groups, maybe not design types. Um, so I've reviewed a lot of what Scott has sent over, I watched the video today, I've seen what you put together. Um, I think that's, like.
+
+13:42:13 --> 13:42:20
+Zachary Yankiver: ideal state, like, if we can ship it all, like, that would be great. Um, but it also, like, hones in on, like.
+
+13:42:20 --> 13:42:38
+Zachary Yankiver: the component states or groups, as opposed to, like, maybe just a general assignment, not just of components, but, like, groups of components or component… or, like, composite components with some subcomponents and some properties that all get assigned to specific tokens to.
+
+13:42:38 --> 13:42:55
+Zachary Yankiver: then create a state, right? And then we can group them, assign them, and then in the, um, in the designer interface, when you're going to assign, let's call it, like, a landing page template, and you want to be, maybe you want to, like, group them by, like.
+
+13:42:41 --> 13:42:42
+Denise Stokowski: Mm-hmm.
+
+13:42:55 --> 13:43:15
+Zachary Yankiver: season, you've got Christmas, New Year's, Thanksgiving, all the other things, and those all have different states with different design tokens that get assigned to different components. You can then, like, say this landing page can leverage all these groups and, like, easily just apply it, or apply multiple and say, like, these are the.
+
+13:42:59 --> 13:43:00
+Denise Stokowski: Right.
+
+13:43:15 --> 13:43:26
+Zachary Yankiver: guardrails in which you can apply these different states to this landing page. So that's… that's kind of the overarching idea. I think we gotta take what you did, Scott, and maybe, like.
+
+13:43:19 --> 13:43:20
+Denise Stokowski: Yeah.
+
+13:43:26 --> 13:43:42
+Zachary Yankiver: step back a little bit and say, um, like, this is… this would be, like, the ideal future state, but how, like, which pieces of it are, like, the must-haves, and then, like, break it down, like, putting on my product manager hat, since that's… that's what I do here, I want to make sure that, like.
+
+13:43:38 --> 13:43:39
+Denise Stokowski: Yep.
+
+13:43:42 --> 13:43:52
+Zachary Yankiver: if we're gonna… if we're gonna tackle this, like, let's make sure, like, we tackle the most important part… pieces first, because, like, M2 is…
+
+13:43:52 --> 13:44:02
+Zachary Yankiver: slow… or quickly creeping up on us, and I want to make sure that we can accommodate this. Like, the first intention was to just give some capability in EXO to be able to, like.
+
+13:44:02 --> 13:44:11
+Zachary Yankiver: create a group, and then assign components to those groups, and which tokens live in those properties, uh, for… to, like.
+
+13:44:11 --> 13:44:29
+Zachary Yankiver: be part of that group. The other question you asked, Scott, was like, why do we even have tokens? Well, I believe in order to serve up the payload for the front end, we have to be able to combine it with the tokens as well, or else we wouldn't be able to surface any of these design tokens to represent the visual layer, right?
+
+13:44:30 --> 13:44:31
+Denise Stokowski: Right.
+
+13:44:30 --> 13:44:46
+Scott Rouse: No, that's not true. Because people's websites, essentially, they're the ones actually delivering the tokens. You don't need them. And in fact, you know, Aubrey has actually. Yeah, just let me finish this. So it's the customers who are loading up the actual.
+
+13:44:32 --> 13:44:34
+Zachary Yankiver: Okay.
+
+13:44:39 --> 13:44:41
+Denise Stokowski: We are not…
+
+13:44:41 --> 13:44:42
+Denise Stokowski: We're just…
+
+13:44:46 --> 13:45:11
+Scott Rouse: thing that's powering the tokens. So if you're actually asking people to, you know, unless you have something like studio where you actually are able to declare, you know, you can actually use this specific token for this specific property, which is, I don't recognize that happening here. If you're asking people to actually drop off their own foundational components, they're also going to be using string enumerations. And that's what I do in my example as well. And behind the scenes I connect them with.
+
+13:45:11 --> 13:45:30
+Scott Rouse: with tokens, and that's where the rubber hits the road. Like, I don't even need tokens at all with what I'm up to. And in fact, I would say best practices… a particular best practice would probably result in a similar kind of solution, unless you're really starting to reveal some sort of interface that's similar to Studio, where you actually have really deep.
+
+13:45:30 --> 13:45:47
+Scott Rouse: very knowledgeable properties that know that this is a background color, that knows that it can be overridden with a hard-coded, uh, hex, for instance. But at the end of the day, it's the customer that has to deliver the tokens. We don't have to. It's the website that just, you know, embeds them into the page, uh, in a way. Um, and even that, that's, like, processed CS.
+
+13:45:47 --> 13:45:59
+Scott Rouse: it's not, you know, necessarily connecting with the way that their components are put together, but I would just kind of point out, like, you kind of threw two or three different concepts into there as well, like, being able to do.
+
+13:45:59 --> 13:46:14
+Scott Rouse: You know, I mean, like, for instance, personalization variants are a whole different thing. Being able to stage components or having different components and different kind of clusters are kind of a different thing as well. That's kind of a workflow type of thing. But at the end of the day, all that I really did was just add one little extension.
+
+13:46:14 --> 13:46:16
+Scott Rouse: And honestly, it's like.
+
+13:46:16 --> 13:46:22
+Scott Rouse: Just the smallest handful of code to figure out how to apply that statefulness.
+
+13:46:22 --> 13:46:38
+Scott Rouse: Super simple. It actually applies to the code level. It applies at what would be the fragment level, or I guess the modular level as well as a template level. And it's infinite. You can actually put as many kind of interface properties you want and kind of deal with state and basically get the entire.
+
+13:46:38 --> 13:46:52
+Scott Rouse: farm with just that simple mechanism, and it's, you know, it's literally like an hour's worth of code to get it to be functional. The question is, the UI is probably the only real side effect to it, but all the other stuff that sits on top has a little bit more to do with.
+
+13:46:52 --> 13:47:17
+Scott Rouse: how you slow release things or change or create clusters of, you know, a time variable type of stuff is a different question than just basic kind of components, mechanics at the end of the day, if that makes sense. But but yeah, the token thing is, you know, I think there's a deeper question in there that's a little bit more embedded into what is a foundational component. And how does that work? And I think that's something that I think even Constantine right now feels like he's just kind of sort of walking into.
+
+13:47:17 --> 13:47:30
+Scott Rouse: Uh, and the side effects are just kind of weird, I guess. So, and ultimately, you know, is this a must-have with components? Uh, the answer, unfortunately, is probably yes, because, you know, even in my enablement.
+
+13:47:30 --> 13:47:47
+Scott Rouse: you know, if you want to make a decision whether or not it's coded or not, anytime you start bringing in stapleness, which is probably the deep, like, I can't even do this in Figma. I can't say, take this background and hoist it. It's not possible. So, you know, this advice of saying, okay, well, we can kind of limp in with.
+
+13:47:47 --> 13:48:05
+Scott Rouse: with design tokens is going to apply to just those people who may not even be using Figma, kind of want to just swirl their way in, and they're not that afraid of what happens six months from now when you have 50 different implementations of the same thing, all with different hard-coded values at the end of the day that they don't.
+
+13:48:05 --> 13:48:20
+Scott Rouse: they've lost control because they don't have those interface properties anymore. And that's a really dangerous place to to walk people into. So it's, you know. Yes, you can do it functionally. But but in terms of best best practices, it's an extremely dangerous thing to do. It's kind of like telling them, you know.
+
+13:48:20 --> 13:48:31
+Scott Rouse: You can make, like, content types that have, you know, direct access to the tables within the SQL table that it's… or the Postgres table that it connects to, and that's just not a… it's just dangerous.
+
+13:48:31 --> 13:48:33
+Scott Rouse: I'm sorry, Denise.
+
+13:48:32 --> 13:48:39
+Denise Stokowski: Yeah, I had two things, Scott. One is this thing you built, you mentioned a video.
+
+13:48:39 --> 13:48:44
+Denise Stokowski: Did you share something or is it something?
+
+13:48:42 --> 13:48:47
+Scott Rouse: I can share it. It's a full-blooded application that actually runs a version of Excel.
+
+13:48:45 --> 13:48:51
+Denise Stokowski: Okay, so maybe you could do a video, or we do a share next week on it.
+
+13:48:49 --> 13:49:04
+Scott Rouse: I can give you. Yeah, there is a video. I was doing this in concert with Aubrey just because we were because she she's hitting these dead ends like we can't use blueprints with Xo right now. And it's because of these reasons like I just there isn't a component in here that doesn't play ball with this. So.
+
+13:48:54 --> 13:48:56
+Denise Stokowski: Oh, okay.
+
+13:49:04 --> 13:49:05
+Denise Stokowski: Okay.
+
+13:49:04 --> 13:49:20
+Scott Rouse: And she's like, I cannot put tokens into the arguments. I cannot import this thing in there. And when I do, it's doing weird things. Let's figure it out. And so we went back and forth and I made this, uh, literally an application that runs off of static Jason that's mimicking the API from XO. So it's.
+
+13:49:20 --> 13:49:35
+Scott Rouse: modeled entirely after Exo. I can actually build a page the same way. But all I did was add one little extension that allowed for statefulness, so that I could kind of figure it out, because people have pushed back and said, Well, you know what happens when you have 3 of them together. And like, yeah, you have hundreds of very.
+
+13:49:28 --> 13:49:30
+Denise Stokowski: Okay.
+
+13:49:35 --> 13:49:43
+Scott Rouse: variations, but you only need to define, like, 4 at most, and that's kind of what I wanted to prove. I kind of wanted to be like, okay, am I actually…
+
+13:49:41 --> 13:49:42
+Denise Stokowski: Okay.
+
+13:49:43 --> 13:49:49
+Scott Rouse: You know, so I can actually, I'll give you all those URLs. I have them. I have to kind of pull them together because it wasn't designed to be.
+
+13:49:46 --> 13:49:47
+Denise Stokowski: Okay.
+
+13:49:47 --> 13:49:55
+Denise Stokowski: Okay, yeah, whatever time it takes, I just wanted to get clarity on that, and the second, maybe smaller thing, just, uh…
+
+13:49:51 --> 13:49:52
+Scott Rouse: Yep.
+
+13:49:55 --> 13:50:00
+Denise Stokowski: clarify one thing, because I think when we talk about design…
+
+13:50:00 --> 13:50:01
+Denise Stokowski: Tokens.
+
+13:50:01 --> 13:50:04
+Denise Stokowski: Like, just to be clear…
+
+13:50:04 --> 13:50:10
+Denise Stokowski: Um, EXO isn't tracking the enumerated values at all.
+
+13:50:10 --> 13:50:15
+Denise Stokowski: It is only tracking the allowed values.
+
+13:50:15 --> 13:50:30
+Denise Stokowski: Like, that you're using, so color.primary, color.secondary, depending on what they are. What I do appreciate, there's another level, the other level that we talked about originally, at least, Scott, like, months ago, this.
+
+13:50:30 --> 13:50:31
+Denise Stokowski: thematic.
+
+13:50:31 --> 13:50:39
+Denise Stokowski: kind of variant. I think that's what you were getting at, Zach, of grouping things together, but I just wanted to clarify, like.
+
+13:50:39 --> 13:50:48
+Denise Stokowski: XO, for most scenarios, is not tracking actual hard-coded values at all. In fact, it doesn't even know what they are.
+
+13:50:49 --> 13:50:59
+Scott Rouse: Well, when you actually apply a value to something that's hoisted, you're overriding an implication detail, which is the equivalent of hard coding. So you're not, you've given away the agency.
+
+13:50:58 --> 13:51:10
+Denise Stokowski: I mean, I wouldn't characterize it as hard coding. I hear what you're saying, but I think using that term could be… is misleading for most, yeah.
+
+13:51:05 --> 13:51:06
+Scott Rouse: You're welcome.
+
+13:51:06 --> 13:51:09
+Scott Rouse: You're breaking the implementation.
+
+13:51:10 --> 13:51:27
+Scott Rouse: Well, I understand it. But it's you're essentially in the world of Figma. You're you're detaching. So you're you are hard coding, because you're not allowed to actually change that value. So you've you've overridden it in a way that can't be undone without actually going through every single one of the components. So you know, I can. I can change my language if I like, but it's.
+
+13:51:16 --> 13:51:17
+Denise Stokowski: Yes.
+
+13:51:27 --> 13:51:33
+Scott Rouse: It's just as damaging as hard coding, you know, if you want to talk about.
+
+13:51:33 --> 13:51:48
+Scott Rouse: you know, putting in a specific value. But but Exo, you know what I'm referring to is an enumeration. So that's a value that is a possible answer to the question of what is this property being flooded with? And that is what Exo deals with. I mean, it's also doing some.
+
+13:51:48 --> 13:52:06
+Scott Rouse: you know, some weird kind of injection with injecting references to tokens within there as well. But at the end of the day, components don't do that. Like, I've never made a component that says, oh, by the way, you can actually use this token value. I always put some sort of string that goes in there. And in fact, if you do kind of.
+
+13:52:06 --> 13:52:16
+Scott Rouse: flood those values in there without, you know, having more control over it actually gets a little bit weird, and you can see some of that in the thing that I put together, too, because the Blueprints has.
+
+13:52:16 --> 13:52:32
+Scott Rouse: 4 or 5 dozen variations of background colors. And if you just kind of flood them with what's possible with the tokens. That's not an experience for anybody. You have to have control. So you actually say, Oh, no, let's let's have a value for background color. Let's have a value for.
+
+13:52:26 --> 13:52:28
+Denise Stokowski: Yeah.
+
+13:52:32 --> 13:52:46
+Scott Rouse: you know, what surface we're actually dealing with, and all of a sudden, a lot of that becomes… and again, that's all just stuff that would be done independently of the tokens. Now, they're on the same page, but tokens are really implementation details. They're not…
+
+13:52:46 --> 13:52:51
+Scott Rouse: compose it. They're not composing components. Like, we're making a low-code.
+
+13:52:51 --> 13:53:11
+Scott Rouse: editor here like tokens don't necessarily play ball there. You're configuring components. Studio kind of played a little bit closer across that line a little bit more, but it also built a huge kind of, you know, mechanism to to make that make sense. And they actually provided components in those situations. For instance.
+
+13:53:10 --> 13:53:20
+Denise Stokowski: Right, right, right, right. So it does strike me, just one takeaway I have for, like, the PRD side is, like.
+
+13:53:20 --> 13:53:24
+Denise Stokowski: That's one area of detail, like, we don't…
+
+13:53:24 --> 13:53:31
+Denise Stokowski: Really get into, but it is something that we have to, like, resolve.
+
+13:53:31 --> 13:53:38
+Denise Stokowski: in terms of… so it'd be helpful to see what you're seeing, but I also think bringing this kind of…
+
+13:53:38 --> 13:53:56
+Denise Stokowski: thing to some of these, even, like, partners or customers that are starting to get into Excel a little bit more, um, would be super useful. Like, so there are already people, like, willing to start to have these kind of conversations with us, and…
+
+13:53:56 --> 13:54:00
+Denise Stokowski: Even shared their point of view for the episode.
+
+13:54:00 --> 13:54:04
+Denise Stokowski: evolution. So Andrew, you have your hand up. Yeah.
+
+13:54:02 --> 13:54:04
+Scott Rouse: I mean…
+
+13:54:03 --> 13:54:12
+Andrew Westgard: Yeah, I just am trying to bring this back full circle. I would love to have some of those, those conversations, uh, with those people, like, I know you talked about, like.
+
+13:54:06 --> 13:54:08
+Denise Stokowski: Piece it all together.
+
+13:54:10 --> 13:54:11
+Denise Stokowski: Yes.
+
+13:54:13 --> 13:54:30
+Andrew Westgard: Designers are running into some of these issues and are focusing on from the design side. I would love to have those conversations so I can better sort of understand. So if we're going to do that, I would love to be there. Second, I think all this is really, really helpful when I'm thinking about this kind of ideal blue sky journey.
+
+13:54:30 --> 13:54:33
+Andrew Westgard: When it comes to, kind of.
+
+13:54:33 --> 13:54:39
+Andrew Westgard: Figma to XO, and maybe how can we reconcile? I'm trying to understand…
+
+13:54:39 --> 13:54:42
+Andrew Westgard: some of these details.
+
+13:54:42 --> 13:54:44
+Andrew Westgard: I…
+
+13:54:44 --> 13:54:50
+Andrew Westgard: sort of start to think, if we're trying to, like, do this… Zach, you might correct me if I'm wrong.
+
+13:54:50 --> 13:54:54
+Andrew Westgard: That we get very close into kind of.
+
+13:54:54 --> 13:55:09
+Andrew Westgard: DSI from Figma, because I'm trying to think of, okay, like, we found this issue with Compose components in XO. If we start messing around with, like, you're the hero, and you make an XO, and in Figma.
+
+13:54:56 --> 13:54:57
+Denise Stokowski: Hmm.
+
+13:55:09 --> 13:55:28
+Andrew Westgard: you make a hero, maybe there's a way, again, I'm just thinking out of the box, that you can do human in a loop and say, like, okay, I have this hero in Figma, and somebody on my team built this hero in XO, I know that they, or maybe I built it, I know that they're the same, I can maybe match it, I can maybe say, like, use this component.
+
+13:55:28 --> 13:55:29
+Andrew Westgard: in…
+
+13:55:29 --> 13:55:35
+Andrew Westgard: replacement for the one in Figma, or it's like, okay, I have this hero.
+
+13:55:29 --> 13:55:31
+Denise Stokowski: Right.
+
+13:55:35 --> 13:55:52
+Andrew Westgard: Maybe we recreate it with code layers and we import it as a coded component with variant state because as Scott mentioned, that's less of a problem if we are able to use a coded component instead of a composite component.
+
+13:55:52 --> 13:56:02
+Andrew Westgard: we just sort of add this hero, we recreate it, we upload it to Exo. I know that in this ideal state that I'm thinking about, like, talking to Scott, like, ideally we'd want.
+
+13:56:02 --> 13:56:13
+Andrew Westgard: like, the goal is, like, we want to remove engineering as the bottleneck, right? So we want to create fully hydrated experiences and publish it from Figma to Excel. So you…
+
+13:56:13 --> 13:56:14
+Scott Rouse: Yeah.
+
+13:56:13 --> 13:56:25
+Andrew Westgard: find your content in your hero, and you import it as a coded component, and you just have that… have that whole thing, uh, built in Excel, truly with just coded components.
+
+13:56:25 --> 13:56:29
+Andrew Westgard: Import it all from Figma. That's sort of…
+
+13:56:29 --> 13:56:34
+Andrew Westgard: Blue sky with the current restraints, what I'm thinking is maybe is a bypass.
+
+13:56:34 --> 13:56:39
+Scott Rouse: Yeah, I have that working now. That's what I'm doing now. But go ahead.
+
+13:56:36 --> 13:56:38
+Andrew Westgard: Yeah.
+
+13:56:38 --> 13:56:39
+Denise Stokowski: Mmm.
+
+13:56:38 --> 13:56:39
+Andrew Westgard: Yeah.
+
+13:56:39 --> 13:56:41
+Zachary Yankiver: Yeah, I was gonna say like.
+
+13:56:41 --> 13:56:49
+Zachary Yankiver: With design system import, you're pretty much there, right? Because those components live in code.
+
+13:56:49 --> 13:57:09
+Zachary Yankiver: either way, whether, like, whether or not they are in Figma, you'll be able to pull them in and represent them in Contentful. If you wanted… I don't know how much value there is, maybe there is, of, like, now you do your Figma integration, you're like, alright, does it match, and what do we need to tweak? I don't know if that's gonna be…
+
+13:57:09 --> 13:57:14
+Zachary Yankiver: Valuable enough at the component level, because, like.
+
+13:57:14 --> 13:57:15
+Denise Stokowski: Mmhm.
+
+13:57:14 --> 13:57:29
+Zachary Yankiver: I don't think we're pixel pushing in XO, right? Like, and what would those tweaks be? It's more so that, like, the next level where the value comes in is, like, I've got my coded components that I brought in through DSI.
+
+13:57:30 --> 13:57:32
+Zachary Yankiver: I've got my Figma…
+
+13:57:32 --> 13:57:43
+Zachary Yankiver: uh, design of a full page template. Now, combine the two to create that template so I don't have to go and do that manually myself. That's where the…
+
+13:57:41 --> 13:57:43
+Denise Stokowski: Uh-huh.
+
+13:57:42 --> 13:57:44
+Andrew Westgard: Yeah, of course. Yeah.
+
+13:57:43 --> 13:57:53
+Scott Rouse: Well, yeah, I mean, the workflow is starting from Figma. I mean, that's… that is the problem, that's the thing we're trying to solve. Uh, right now, the blueprints, uh…
+
+13:57:43 --> 13:57:44
+Zachary Yankiver: Yeah.
+
+13:57:50 --> 13:57:51
+Andrew Westgard: Yeah.
+
+13:57:53 --> 13:58:08
+Scott Rouse: Design system is is based on Figma. I export it, I point an agent at it. I have a component within 15 minutes. It would be absolutely trivial to basically upload that through an MCP and to XO so I can go from zero.
+
+13:58:08 --> 13:58:27
+Scott Rouse: from Figma to XO, right now, via coded components, with agents. No problem. Now, the problem is, like, maybe you're in a situation, like, one, we're handcuffing people pretty considerably there, because maybe you have a situation where you have designers who don't have access to that, don't really want to mess around with that AI agent within.
+
+13:58:15 --> 13:58:16
+Denise Stokowski: Yep.
+
+13:58:27 --> 13:58:43
+Scott Rouse: within Claude, or within OpenAI, or whatever, or Codex, and they want to just take this Figma thing, put it into XO. That's where things get really problematic, because all of a sudden, you don't have interface properties anymore. You have to deal with the design properties, and you're kind of shit out of luck.
+
+13:58:36 --> 13:58:38
+Denise Stokowski: Yeah.
+
+13:58:43 --> 13:58:58
+Scott Rouse: Uh, that's the one that I'm really concerned about, and that's the part of the… the story of, like, oh, wouldn't it be great if… if we didn't have to do that? Wouldn't it be great if we didn't have to tell everyone to basically vibe code their way into… into XL every time, because… because of the limitations of what's.
+
+13:58:58 --> 13:59:06
+Scott Rouse: composite components. Uh, so if there's already pre-existing stuff, then, you know, that's a whole different ballgame, and that's not even… I don't even know if there.
+
+13:58:58 --> 13:59:00
+Denise Stokowski: Yeah.
+
+13:59:04 --> 13:59:18
+Denise Stokowski: Yeah, I mean, and maybe that speaks to a little, like, just to make sure that we're clear on sort of how we prioritize the problem you're describing and working on for, like, blueprints.
+
+13:59:18 --> 13:59:37
+Denise Stokowski: is a bit different than the problem we're initially trying to build for. Like, we're not trying to circumvent DSI and code right now. What you're building may be where… I think fundamentally what you're doing, Scott, is where this workflow is going to.
+
+13:59:37 --> 13:59:42
+Denise Stokowski: But it does make its way through code, right?
+
+13:59:41 --> 13:59:42
+Zachary Yankiver: No.
+
+13:59:42 --> 13:59:44
+Denise Stokowski: And, like, so what we're…
+
+13:59:44 --> 14:00:02
+Denise Stokowski: at least initially, and I think we… we want to vet this and test this, but this is kind of how we specified it, which is, like, we're trying to take more, like, your layouts or your templates, which are built from your components.
+
+14:00:02 --> 14:00:15
+Denise Stokowski: Right? They… that are part of what you built in Figma, and you went to code, whether you use… I think everybody is trying to use AI pretty considerably in that motion.
+
+14:00:15 --> 14:00:26
+Denise Stokowski: is to see, could I bring these fuller things in then from Figma? So I have my building blocks, effectively. I think what you're describing, Scott, are ways to…
+
+14:00:26 --> 14:00:28
+Denise Stokowski: Get the building blocks.
+
+14:00:28 --> 14:00:32
+Denise Stokowski: Like, align with XO?
+
+14:00:32 --> 14:00:52
+Scott Rouse: They're not. I'm thinking in terms of molecules and larger things as well. They're going to be handcuffed in the same way. Anytime you want to reuse something within anything else, you're still going to want to have some sort of intent. One example would be, let's say, a section or a section that has a couple of them stacked up that you want to reuse across various different other templates.
+
+14:00:32 --> 14:00:34
+Denise Stokowski: Like.
+
+14:00:50 --> 14:00:52
+Denise Stokowski: Yep, yep.
+
+14:00:52 --> 14:01:10
+Scott Rouse: Uh, if you want to do the same thing, you know, put an emphasis on that, that other people can mess with, that's a state, and it's going to have multiple things within there that are side effects that some might track to the emphasis within a button, some of them might track directly to the background or something else, but you're going to have the same problem in those scenarios as well. And I, you know, I'd love to.
+
+14:01:05 --> 14:01:07
+Denise Stokowski: Yeah.
+
+14:01:10 --> 14:01:25
+Scott Rouse: put, like, a dozen of these components that I have in design in the blueprints into XO, because that's where they're most appropriate, too. So there's, you know, regardless of the size, the same problem applies. Even at the template level, I think it's gonna hit, uh, in various ways as well, but…
+
+14:01:23 --> 14:01:26
+Denise Stokowski: Yeah, I think this…
+
+14:01:25 --> 14:01:35
+Scott Rouse: But you can do molecules, you can make the case for molecules just as easily as anything else. And again, coded is going to work better in those situations too, but I don't think that's really what we want.
+
+14:01:30 --> 14:01:32
+Denise Stokowski: Yep.
+
+14:01:34 --> 14:01:40
+Denise Stokowski: that we ultimately want. I think that that is a totally valid point.
+
+14:01:36 --> 14:01:38
+Scott Rouse: Yeah.
+
+14:01:40 --> 14:01:47
+Denise Stokowski: Scott, um, what I will say, because we are at time, just to clarify, like.
+
+14:01:47 --> 14:01:48
+Denise Stokowski: Actions.
+
+14:01:48 --> 14:02:05
+Denise Stokowski: Um, first, like, Scott, if you can either… if it's easier to have a quick meeting where you show us this, that'd be great, or if you have, like, a… a video or something that you could do explaining what you and Aubrey were doing and sort of bridging that gap.
+
+14:02:05 --> 14:02:07
+Denise Stokowski: app, um…
+
+14:02:07 --> 14:02:23
+Denise Stokowski: would be super helpful. Um, two is I do think we should proceed with, like, some of the prototyping and highlighting. I think these are all valid things to call out and talk to.
+
+14:02:23 --> 14:02:33
+Denise Stokowski: like, some of these willing partners, like, for sure, Envoy, and I'll figure out what the partner name… she might even be Accenture, that…
+
+14:02:33 --> 14:02:39
+Denise Stokowski: Um, we met last week. We obviously have the workshop in… in Denver, um…
+
+14:02:39 --> 14:02:51
+Denise Stokowski: you know, later. Yeah, so it's good to at least introduce, and Zach will be there, so he'll also get a chance to meet some of these. To me, they're just…
+
+14:02:40 --> 14:02:42
+Andrew Westgard: Oh yeah.
+
+14:02:51 --> 14:02:55
+Denise Stokowski: A pool of knowledgeable people that.
+
+14:02:55 --> 14:03:02
+Denise Stokowski: Um, are pretty eager to work with us, right? So, uh…
+
+14:02:59 --> 14:03:15
+Scott Rouse: Yeah. And and just to kind of clarify, too, I mean, like there's pools of issues with doing the Figma widget. One of them is technically, we just can't do it like like there's things that are in the way that we need to clarify, or we need to get clarification from those who are making it. What do you want to do?
+
+14:03:06 --> 14:03:07
+Denise Stokowski: Yes.
+
+14:03:15 --> 14:03:35
+Scott Rouse: simple things like, there's just not enough metadata in place for us to do what we're doing, and that's trivial. So I'm not too worried about it. But I'm not going to wait until the last minute to talk about it. We can do a lot with what we have, because we can kind of assume that at a certain point we're going to be able to at least kind of somehow figure out what that means to walk this into a composite component at some point. So there's a lot that that I can stop and actually.
+
+14:03:15 --> 14:03:16
+Denise Stokowski: Yeah.
+
+14:03:16 --> 14:03:17
+Denise Stokowski: Right.
+
+14:03:17 --> 14:03:19
+Denise Stokowski: That's right.
+
+14:03:22 --> 14:03:24
+Denise Stokowski: Right.
+
+14:03:31 --> 14:03:34
+Denise Stokowski: Right. That's right.
+
+14:03:35 --> 14:03:56
+Scott Rouse: you know, I have a Figma widget made like the architecture. The 1st thing they're going to do is ask me what I did, you know. So like, we're not starting from 0 here. I've got 30 years of experience, development and design, probably twice the amount of the average here within here. So it's not like we're sitting here twiddling our thumbs, waiting for for help to be bestowed upon us from product. I I am.
+
+14:03:42 --> 14:03:43
+Denise Stokowski: Yes.
+
+14:03:44 --> 14:03:46
+Denise Stokowski: Correct.
+
+14:03:56 --> 14:04:06
+Scott Rouse: on this project. I'm going to be on this project, and I'm going to be contributing across the board. So again, we're not at 0. The only things that I'm trying to point out that we're.
+
+14:04:03 --> 14:04:06
+Denise Stokowski: Yeah, yeah, totally agree.
+
+14:04:06 --> 14:04:21
+Scott Rouse: point out that, yes, there are these problems that we need to discuss. These are problems that are much larger than us, but they are kind of deal-stoppers for what we're trying to do, so let's make sure that we're at least saying them out loud in some way and talking about solutions, because the solutions are there. They're actually…
+
+14:04:21 --> 14:04:33
+Scott Rouse: much easier than what we're doing now, when it's all said and done. So, uh, so I just, I want to make sure that that's very clear, that, you know, there's not a lot that's stopping us, except for the fact that we're just really not, you know.
+
+14:04:33 --> 14:04:43
+Scott Rouse: identifying the fact that, okay, yeah, we can get here and there, and a lot of this isn't even like, you know, usability stuff. This isn't like we need to ask some outside people. This is just…
+
+14:04:38 --> 14:04:40
+Denise Stokowski: Yeah.
+
+14:04:43 --> 14:04:51
+Scott Rouse: technically, I can't get from point A to point B because the blocks don't click, and I think we can get rid of those, or at least get those into the open really quickly.
+
+14:04:48 --> 14:04:49
+Denise Stokowski: Yes.
+
+14:04:50 --> 14:04:57
+Denise Stokowski: And I guess… I guess the… the one thing I will say about external validation is it helps with…
+
+14:04:57 --> 14:05:14
+Denise Stokowski: prioritization, right? So, I guess what I was just sharing, Scott, is, like, even in the course of a couple hours, like, there were customers… there were partners there that were seeing the problem that you've articulated.
+
+14:04:59 --> 14:05:02
+Scott Rouse: Oh, hell yeah. I do.
+
+14:05:14 --> 14:05:21
+Denise Stokowski: And figuring out for themselves what those solutions would look like, which means, like, one.
+
+14:05:21 --> 14:05:26
+Denise Stokowski: They're sort of just validating what you're saying is one of the gaps.
+
+14:05:26 --> 14:05:38
+Denise Stokowski: And 2, it was interesting to see how some of them decided to solve it. It came up with… so, anyway, that's… that's what I was trying to… and I think…
+
+14:05:37 --> 14:05:42
+Scott Rouse: Yeah, and I'm 100% behind that. I think it's great. I just don't think that…
+
+14:05:38 --> 14:05:41
+Denise Stokowski: For sure that helps, yeah.
+
+14:05:42 --> 14:05:50
+Scott Rouse: If we aren't conceptually strong enough to even ask the question, we can't get the answer. And that's all that I'm really trying to get to. I think we've really struggled.
+
+14:05:48 --> 14:05:49
+Denise Stokowski: Yeah.
+
+14:05:50 --> 14:05:54
+Scott Rouse: You know, I was the first user tester on binding.
+
+14:05:55 --> 14:06:04
+Scott Rouse: a year ago, close to it, and they showed me this, and the first thing I said to them was, you can't do that. You cannot do binding that way. It's not going to work.
+
+14:06:04 --> 14:06:21
+Scott Rouse: you know, and I gave diagrams. I gave examples. I gave in depth. You know, I've gotten a lot of very hostile responses to this, and a lot of basically just being ignored people walking away. This has been some part of this has been internalized as some sort of special part of the deal.
+
+14:06:12 --> 14:06:13
+Denise Stokowski: Mm-hmm.
+
+14:06:21 --> 14:06:36
+Scott Rouse: And we're now just kind of finding out that, oh, maybe, uh, maybe it doesn't quite work that well. So, I think that this is a problem for us not to be able to verbalize it, means that we're not asking the question, means that we're not actually solving it, because we're not able to understand the answer.

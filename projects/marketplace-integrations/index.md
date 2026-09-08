@@ -13,6 +13,7 @@ Tracking partner-facing work for Contentful Marketplace integrations — partner
 - [Bynder / Contentful - Use Cases + Integration Roadmap — July 17 2026](summaries/meetings/2026-07-17-bynder-use-cases-integration-roadmap.md) — New Bynder stakeholders (Toni Aquino, Karl Vassallo); FIFA retrospective; Salesforce/Bynder integration history (DAM Connect vs. Data360); Gen AI image-modification and federated search asks; both companies have live unannounced MCP servers; joint MCP/agentic tech call proposed (Nico + MK).
 - [Adobe DAM & Drive Integration Sync (Stephanie Diaz) — August 26 2026](summaries/meetings/2026-08-26-adobe-dam-drive-integration-stephanie-sync.md) — September partner newsletter bundling (Drive Integration, Adobe DAM V2, Figma); Figma phase-2 held back to avoid EXO-timeline collision; Drive Integration adoption data (21 installs, ~10 active) vs. Content Exporter's faster ramp points to a visibility/awareness gap, not a product issue; PM-to-PM working model to insulate engineering from comms friction.
 - [Drive Integration Success Story & New UX Demo (Brett Paglieri) — August 28 2026](summaries/meetings/2026-08-28-drive-integration-brett-paglieri.md) — Customer-zero web team success story (~8x faster SEO/legal page builds, ~20 hours saved/page); "walking deck" internal reference slide shared; known backend timeout/Lambda bug confirmed fixed; live demo of new import-history/review UX.
+- [Drive Integration App Feedback (Asana — Bill Timpe) — September 3 2026](summaries/meetings/2026-09-03-drive-integration-asana-bill-timpe.md) — Asana stress-testing Drive Integration with real docs; large "dream test" doc hit an unknown/409 error at entry creation (diagnostics captured), simpler structured doc succeeded with correct nesting; gaps surfaced: no linking to existing entries/DAM assets (net-new only), painful manual content-type selection, confusing in-preview editing UX; separate thread opened on Zach's in-progress Asana ↔ Contentful sync app.
 
 ## Decisions
 
@@ -36,6 +37,10 @@ Tracking partner-facing work for Contentful Marketplace integrations — partner
 - Add a new categorization field (3PI / Utility / Agent) to app listing entries in Contentful and populate it across existing apps, to replace the static "Contentful Apps" list used by the Product Strategy Dashboard.
 - Provide input to Bynder on workflow/permission placement for their in-progress Gen AI image-modification feature.
 - Evaluate feasibility of federated search across Contentful and Bynder assets, including auth/authorization across the iframe boundary.
+- Auto-detect likely content types/components from a Google Doc and present a confirm/adjust/remove step for Drive Integration, instead of requiring fully manual selection for docs with many components.
+- Support linking to existing Contentful entries (not just net-new creation) during Drive Integration import, for hierarchical/nested reuse (e.g., existing logo assets, backlinks).
+- Support a DAM (Bynder) asset link or media ID embedded in a source Google Doc to auto-populate an image/media field in Drive Integration.
+- Improve discoverability of the in-preview editing UX in Drive Integration for remapping content to the correct field/component after import.
 
 ## Open Questions
 
@@ -51,6 +56,10 @@ Tracking partner-facing work for Contentful Marketplace integrations — partner
 - Is Drive Integration's low active-install rate (~10 of 21) driven by visibility, real usability gaps, or something the upcoming CSV import feature would fix?
 - Should the Marketing Cloud integration be a customer-installable marketplace app or an invisible, out-of-the-box capability shipped with every new space?
 - Would a designated off-cycle re-release/re-announcement of Drive Integration meaningfully move install/usage numbers (pending Stephanie/Avery conversation)?
+- What is the root cause of the unknown/409 error hit when creating entries from Bill Timpe's large "dream test" Drive Integration document?
+- Whether/how to support a genuine multi-integration import path (Drive doc + Bynder DAM link in the same flow).
+- Whether the unexpected cursor/edit-mode-like UI behavior observed during Bill Timpe's review-screen walkthrough is a latent bug or an unintended side effect of existing keyboard-accessibility handling.
+- Where "import memory" (learning from prior similar imports) should draw the line between full automation and user confirmation for content-type/field mapping.
 
 ## Partners
 
@@ -60,3 +69,4 @@ Tracking partner-facing work for Contentful Marketplace integrations — partner
 | Adobe / Merkle | Nika Karliuchenko coordinating; Merkle expected to provide Adobe Asset Manager access | Active request — Ralph Lauren contractual connector obligation |
 | IKEA | Farschid Eshaghmohammadi (CSM) surfaced; app DMed to Zach | Pending — Zach needs to review app and respond |
 | Bynder | Meghan Dussault, Toni Aquino (Group PM, Integrations/CX Omnichannel), Karl Vassallo (Head of Strategy) | Active — joint MCP/agentic tech call being scheduled |
+| Asana | Bill Timpe (digital platform manager), Erin Sandoval (co-builder), Jessie Xu | Active — Bill stress-testing Drive Integration with real docs; separate thread on Zach's in-progress Asana ↔ Contentful sync app |

@@ -88,3 +88,21 @@
 - Jeff Gabriel - raised the structured-vs-loose Figma user population distinction, questioned previewer technology choices in the preceding mobile discussion, and connected "what does success look like" framing to both segments.
 - Alex Wood - asked about template-vs-instance import priority and Figma user population data; clarified the two ends of the Figma-usage spectrum.
 - Niko Berry - presented the mobile/XO business case (value realization + lost-deal win-rate) in the segment preceding the Figma review; committed to reviewing Preview tech research and continuing async.
+
+## Contentful + Hallmark — ExO Demo - 2026-09-01
+
+- Zachary Yankiver - PM, Applied AI Solutions; supported on component/design-token import questions, owns component/token grouping and auto-binding work called out as in-flight.
+- Ethan Winger - Contentful enterprise accounts; session coordinator; owns Hallmark sandbox-access follow-up and scoping session.
+- Emily McCammon - Contentful senior product design manager, ExO; ran the live demo (design-system import, component/template editors, experience canvas).
+- Brandon Wimberly - Hallmark; primary voice, product/tech process owner; framed the 75-80%/20-25%/in-between spectrum and asked about inline CSS overrides.
+- Taryn Coleman - Hallmark; Product Management; requesting sandbox/trial access, coordinating team's consolidated use-case document.
+- travis - Hallmark; design; probed non-technical control boundaries (manual token/hex overrides).
+- jessi kamler - Hallmark; design/publishing; compared tool favorably to internal "PDX" tool, flagged dev-involvement needs (referencing "Kishore," dev lead).
+- Uriel Reyes - Hallmark; technical/implementation partner; raised front-end framework (SFRA vs. Next.js) considerations.
+
+## Weekly Figma Check-in - 2026-09-02
+
+- Zachary Yankiver - reframed the Figma-integration value-add (DSI covers coded components; Figma integration's incremental value is auto-constructing full page templates) and proposed a scoped "component states/groups" MVP ahead of M2.
+- Denise Stokowski - offered independent validation of Scott's proposed state/variant workaround via a workshop partner anecdote; drew a scope boundary keeping the initial spec to Figma-layouts-from-coded-components; to take a first pass summarizing Scott's raised gaps.
+- Scott Rouse - argued XO's component model lacks a native "state" concept vs. Figma variants; built a standalone prototype (with "Aubrey") adding a lightweight statefulness mechanism; to share a live walkthrough/demo video.
+- Andrew Westgard - proposed a human-in-the-loop Figma-to-XO component-matching flow ("DSI from Figma"); was out the prior week, limiting concrete progress.

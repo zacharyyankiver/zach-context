@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "next_id": 110,
+  "next_id": 115,
   "items": [
     {
       "id": "A0002",
@@ -1394,6 +1394,71 @@
       "notes": "",
       "created_at": "2026-09-01",
       "updated_at": "2026-09-01"
+    },
+    {
+      "id": "A0110",
+      "title": "Investigate 409 error on Asana dream-test document import",
+      "status": "todo",
+      "owner": "Zachary Yankiver",
+      "project": "marketplace-integrations",
+      "category": "DAM Integration",
+      "priority": "high",
+      "source": "/Users/zachary.yankiver/personal-context/projects/marketplace-integrations/summaries/meetings/2026-09-03-drive-integration-asana-bill-timpe.md",
+      "notes": "",
+      "created_at": "2026-09-08",
+      "updated_at": "2026-09-08"
+    },
+    {
+      "id": "A0111",
+      "title": "Follow up with Bill Timpe on Drive Integration enhancement priorities",
+      "status": "todo",
+      "owner": "Zachary Yankiver",
+      "project": "marketplace-integrations",
+      "category": "DAM Integration",
+      "priority": "medium",
+      "source": "/Users/zachary.yankiver/personal-context/projects/marketplace-integrations/summaries/meetings/2026-09-03-drive-integration-asana-bill-timpe.md",
+      "notes": "",
+      "created_at": "2026-09-08",
+      "updated_at": "2026-09-08"
+    },
+    {
+      "id": "A0112",
+      "title": "Schedule Asana <-> Contentful sync app demo for Bill Timpe",
+      "status": "todo",
+      "owner": "Zachary Yankiver",
+      "project": "marketplace-integrations",
+      "category": "DAM Integration",
+      "priority": "medium",
+      "source": "/Users/zachary.yankiver/personal-context/projects/marketplace-integrations/summaries/meetings/2026-09-03-drive-integration-asana-bill-timpe.md",
+      "notes": "",
+      "created_at": "2026-09-08",
+      "updated_at": "2026-09-08"
+    },
+    {
+      "id": "A0113",
+      "title": "Scope component states/groups MVP slice ahead of M2",
+      "status": "todo",
+      "owner": "Zachary Yankiver",
+      "project": "applied-ai-solutions",
+      "category": "Figma Integration",
+      "priority": "high",
+      "source": "/Users/zachary.yankiver/personal-context/projects/applied-ai-solutions/summaries/meetings/2026-09-02-weekly-figma-check-in.md",
+      "notes": "",
+      "created_at": "2026-09-08",
+      "updated_at": "2026-09-08"
+    },
+    {
+      "id": "A0114",
+      "title": "Attend Denver workshop for Figma-to-XO partner validation",
+      "status": "todo",
+      "owner": "Zachary Yankiver",
+      "project": "applied-ai-solutions",
+      "category": "Figma Integration",
+      "priority": "medium",
+      "source": "/Users/zachary.yankiver/personal-context/projects/applied-ai-solutions/summaries/meetings/2026-09-02-weekly-figma-check-in.md",
+      "notes": "",
+      "created_at": "2026-09-08",
+      "updated_at": "2026-09-08"
     }
   ]
 }

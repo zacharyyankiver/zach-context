@@ -39,3 +39,19 @@
 - Large-enterprise ICP norms (working assumption, not yet validated with hard data): design work is expected to be handed to the dev team pixel-perfect and ready to go, which pushes the integration toward structured/disciplined Figma usage rather than freeform "make this pretty" usage.
 - Only a small percentage of customers specifically want content imported from Figma (most content-import demand points to other sources like Google Docs); pairing a Figma template with real existing content (via Scott Rouse's widget) resonated as valuable for previewing templates with real text.
 - Contentful's own web team is a real-world example of the idiosyncratic content-from-Figma ask — reinforces it's a real but non-majority use case.
+
+## Contentful + Hallmark — ExO Demo - 2026-09-01
+
+- Hallmark (Brandon Wimberly): ExO's component/template/design-system-collection model is "exactly what I was hoping to see" — direct contrast to their current tool, Salesforce Page Designer, described as not robust and restrictive.
+- Hallmark (jessi kamler): compared the component/template tree structure favorably to their internal tool "PDX"; wants to see the visual/interface layer once available (currently form-based, no visual preview yet).
+- Hallmark (travis, designer): repeatedly probed whether a designer can swap a component's styling (e.g., button color for a seasonal campaign) via manual value entry — confirmed yes, but only if that value already exists on the front end; new styling/spacing not already tokenized still requires dev support.
+- Hallmark (jessi kamler): flagged the team would likely need heavy dev involvement to set this up correctly, pending confirmation from their dev lead ("Kishore," not on the call) on bandwidth.
+- Hallmark (Uriel Reyes): front-end framework choice (e.g., SFRA vs. Next.js) is a major open variable materially affecting how much design flexibility is realistically achievable.
+- Hallmark (Brandon): core tension framed as a spectrum — ~75-80% of initiatives fit "existing components + configuration," ~20-25% are fully custom builds needing product/tech regardless; the real gap is the in-between case — a UI (not functionality) tweak that falls just outside current component support, today requiring a full dev/roadmap cycle for what feels like a small ask. Directly asked about inline CSS override capability for these cases (confirmed unsupported today if the override doesn't already exist on the front end).
+- Hallmark (Brandon): expects the need for ad hoc component changes to drop substantially once components are properly configured (with the right tokens/options) from the start — current need is inflated by outdated/legacy components and no efficient small-update process.
+- Hallmark (Taryn Coleman): requested sandbox/trial access for team members; noted an internal kickoff (week of 2026-08-25) with marketing/data teams compiling additional use cases into a shared document for Ethan.
+- Hallmark is not currently on Contentful (had a past instance); leaning toward single-space, multi-channel architecture, with Crayola (a separately branded Hallmark property) flagged as a likely future multi-space candidate.
+
+## Weekly Figma Check-in - 2026-09-02
+
+- Indirect: an unnamed workshop partner (workshop week of 2026-08-25/26, possibly "Envoy" or "Accenture" — needs confirmation) independently converged on the same "group properties into a state/variant" workaround Scott Rouse proposed, after only 2-3 hours in XO — read as a signal the Figma/XO component-state gap is real and prioritizable, not purely theoretical.

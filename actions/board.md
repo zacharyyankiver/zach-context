@@ -48,12 +48,17 @@
 | <strong>A0107</strong> Find/compile a single-source index of DPP documentation and share with Calvin<br><small>DSI</small><br><small>medium priority</small><br><small><a href="/Users/zachary.yankiver/summaries/customers/2026-08-31-zach-calvin-exo-dsi-troubleshooting.md">2026-08-31-zach-calvin-exo-dsi-troubleshooting.md</a></small> |  |  |  |  |
 | <strong>A0108</strong> Compare Calvin's existing documentation against internal docs to avoid duplication and identify gaps<br><small>DSI</small><br><small>medium priority</small><br><small><a href="/Users/zachary.yankiver/summaries/customers/2026-08-31-zach-calvin-exo-dsi-troubleshooting.md">2026-08-31-zach-calvin-exo-dsi-troubleshooting.md</a></small> |  |  |  |  |
 | <strong>A0109</strong> Confirm Calvin's member access to Zach's personal ExO environment is working<br><small>DSI</small><br><small>low priority</small><br><small><a href="/Users/zachary.yankiver/summaries/customers/2026-08-31-zach-calvin-exo-dsi-troubleshooting.md">2026-08-31-zach-calvin-exo-dsi-troubleshooting.md</a></small> |  |  |  |  |
+| <strong>A0110</strong> Investigate 409 error on Asana dream-test document import<br><small>DAM Integration</small><br><small>high priority</small><br><small><a href="/Users/zachary.yankiver/personal-context/projects/marketplace-integrations/summaries/meetings/2026-09-03-drive-integration-asana-bill-timpe.md">2026-09-03-drive-integration-asana-bill-timpe.md</a></small> |  |  |  |  |
+| <strong>A0111</strong> Follow up with Bill Timpe on Drive Integration enhancement priorities<br><small>DAM Integration</small><br><small>medium priority</small><br><small><a href="/Users/zachary.yankiver/personal-context/projects/marketplace-integrations/summaries/meetings/2026-09-03-drive-integration-asana-bill-timpe.md">2026-09-03-drive-integration-asana-bill-timpe.md</a></small> |  |  |  |  |
+| <strong>A0112</strong> Schedule Asana <-> Contentful sync app demo for Bill Timpe<br><small>DAM Integration</small><br><small>medium priority</small><br><small><a href="/Users/zachary.yankiver/personal-context/projects/marketplace-integrations/summaries/meetings/2026-09-03-drive-integration-asana-bill-timpe.md">2026-09-03-drive-integration-asana-bill-timpe.md</a></small> |  |  |  |  |
+| <strong>A0113</strong> Scope component states/groups MVP slice ahead of M2<br><small>Figma Integration</small><br><small>high priority</small><br><small><a href="/Users/zachary.yankiver/personal-context/projects/applied-ai-solutions/summaries/meetings/2026-09-02-weekly-figma-check-in.md">2026-09-02-weekly-figma-check-in.md</a></small> |  |  |  |  |
+| <strong>A0114</strong> Attend Denver workshop for Figma-to-XO partner validation<br><small>Figma Integration</small><br><small>medium priority</small><br><small><a href="/Users/zachary.yankiver/personal-context/projects/applied-ai-solutions/summaries/meetings/2026-09-02-weekly-figma-check-in.md">2026-09-02-weekly-figma-check-in.md</a></small> |  |  |  |  |
 
 ## Status Flow
 
 ```mermaid
 flowchart LR
-  todo["To Do: 44"]
+  todo["To Do: 49"]
   in_progress["In Progress: 6"]
   on_hold["On Hold: 2"]
   done["Done: 34"]
@@ -133,6 +138,11 @@ flowchart LR
 | A0107 | DSI | medium | applied-ai-solutions | Find/compile a single-source index of DPP documentation and share with Calvin | [2026-08-31-zach-calvin-exo-dsi-troubleshooting.md](/Users/zachary.yankiver/summaries/customers/2026-08-31-zach-calvin-exo-dsi-troubleshooting.md) |
 | A0108 | DSI | medium | applied-ai-solutions | Compare Calvin's existing documentation against internal docs to avoid duplication and identify gaps | [2026-08-31-zach-calvin-exo-dsi-troubleshooting.md](/Users/zachary.yankiver/summaries/customers/2026-08-31-zach-calvin-exo-dsi-troubleshooting.md) |
 | A0109 | DSI | low | applied-ai-solutions | Confirm Calvin's member access to Zach's personal ExO environment is working | [2026-08-31-zach-calvin-exo-dsi-troubleshooting.md](/Users/zachary.yankiver/summaries/customers/2026-08-31-zach-calvin-exo-dsi-troubleshooting.md) |
+| A0110 | DAM Integration | high | marketplace-integrations | Investigate 409 error on Asana dream-test document import | [2026-09-03-drive-integration-asana-bill-timpe.md](/Users/zachary.yankiver/personal-context/projects/marketplace-integrations/summaries/meetings/2026-09-03-drive-integration-asana-bill-timpe.md) |
+| A0111 | DAM Integration | medium | marketplace-integrations | Follow up with Bill Timpe on Drive Integration enhancement priorities | [2026-09-03-drive-integration-asana-bill-timpe.md](/Users/zachary.yankiver/personal-context/projects/marketplace-integrations/summaries/meetings/2026-09-03-drive-integration-asana-bill-timpe.md) |
+| A0112 | DAM Integration | medium | marketplace-integrations | Schedule Asana <-> Contentful sync app demo for Bill Timpe | [2026-09-03-drive-integration-asana-bill-timpe.md](/Users/zachary.yankiver/personal-context/projects/marketplace-integrations/summaries/meetings/2026-09-03-drive-integration-asana-bill-timpe.md) |
+| A0113 | Figma Integration | high | applied-ai-solutions | Scope component states/groups MVP slice ahead of M2 | [2026-09-02-weekly-figma-check-in.md](/Users/zachary.yankiver/personal-context/projects/applied-ai-solutions/summaries/meetings/2026-09-02-weekly-figma-check-in.md) |
+| A0114 | Figma Integration | medium | applied-ai-solutions | Attend Denver workshop for Figma-to-XO partner validation | [2026-09-02-weekly-figma-check-in.md](/Users/zachary.yankiver/personal-context/projects/applied-ai-solutions/summaries/meetings/2026-09-02-weekly-figma-check-in.md) |
 
 ## In Progress
 

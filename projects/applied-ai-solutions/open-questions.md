@@ -78,3 +78,19 @@
 - Should Contentful target a specific cross-platform (TypeScript/HTML-based) previewer technology for mobile, and is an aspect-ratio-adjusted web previewer sufficient, or does mobile require a genuinely different component set?
 - What specific, backed-up outcome (market share %, deal win rate) does a larger Preview investment buy?
 - Is Figma trending toward becoming a direct publishing/distribution competitor over the longer term, beyond its current design-of-record role?
+
+## Contentful + Hallmark — ExO Demo - 2026-09-01
+
+- What is Hallmark's actual appetite/frequency for the "in-between" design-tweak use case, and can ExO's composed-components and token-grouping capabilities close that gap without a full dev cycle each time?
+- What will Hallmark's front-end framework decision (e.g., SFRA vs. Next.js) mean for how much design flexibility ExO can realistically deliver for them?
+- What is the right multi-space vs. single-space architecture for Hallmark long-term, especially once/if Crayola's separate design system needs to be onboarded?
+- What is the defined scope, timeline, and requirement set for the sandbox environment Hallmark is requesting, and will it need to include design-system/ExO registration or just core CMS?
+- Will "Kishore" and Hallmark's dev team confirm the bandwidth/involvement needed for the upfront design-system setup process?
+
+## Weekly Figma Check-in - 2026-09-02
+
+- Which specific customer/partner from the workshop independently validated the states/variant workaround, and is a follow-up conversation with them warranted (Denise to confirm identity, possibly "Envoy" or "Accenture")?
+- How should XO ultimately resolve the token debate — is passing/hoisting a token value functionally equivalent to hard-coding, and does that matter for the PRD's theming approach?
+- Should XO adopt Scott's statefulness mechanism (or something like it) at the component/template/fragment level, and if so, what's the actual engineering lift once a resourced owner is assigned?
+- What are the specific Figma metadata gaps blocking a "Figma widget," and what clarification is needed from Figma directly to resolve them?
+- How far should the team go toward Andrew's human-in-the-loop Figma-to-XO component-matching idea, versus staying within the current DSI-plus-template-import scope?
