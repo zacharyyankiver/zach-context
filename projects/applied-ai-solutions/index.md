@@ -172,3 +172,23 @@
 ## Weekly Figma Check-in - 2026-09-02
 
 - [Weekly Figma Check-in](summaries/meetings/2026-09-02-weekly-figma-check-in.md) - Resourcing for the Figma-to-XO integration remains weeks out (best case ~25% of one engineer, gated by M2 matrix planning). Scott Rouse argued XO's component model has no native "state" concept (unlike Figma variants), causing a design-property explosion when translating Figma components; his standalone prototype adds a lightweight statefulness mechanism that eliminates most of this complexity. Denise Stokowski offered independent validation (an unnamed workshop partner converged on the same workaround unprompted). Zach reframed the ask into a scoped MVP: a "component states/groups" primitive that bundles components + tokens into a named state (e.g., seasonal states) applicable wholesale to a template, ahead of M2.
+
+## Upgrade Updates + DSI - 2026-09-08
+
+- [Upgrade Updates + DSI](summaries/meetings/2026-09-08-upgrade-updates-dsi-konstantin.md) - Konstantin/Zach 1:1: ExO Upgrade's ETL restructured into two steps (bring in components via DSI, then create composites/templates), introducing a reconciliation need, in response to Ben's pushback; new ExO general visual modeler previewed (schema/composite drill-down, Storybook-iframe embed heuristic via component description field), feature-flagged and tied to M1 entitlement, expected to ship imminently. Zach asked to be notified when it ships so he can demo it to his team.
+
+## First Iteration Figma Integration - 2026-09-09
+
+- [First Iteration Figma Integration](summaries/meetings/2026-09-09-first-iteration-figma-integration.md) - Zach/Andrew/Denise alignment call ahead of a Scott Rouse conversation, covering two initiatives: Figma-variants-driven Design Groups (vs. solving via DSI alone) and responsive/breakpoint behavior for composed components. Andrew's architectural analysis: composed components have no concept of state/variant (a fundamental gap), so full responsive/variant behavior likely requires Figma-driven code generation via automated PRs rather than pure ExO composition. Disambiguated "state" (interaction, out of scope) vs. "style variant" (meaning-changing, in scope) terminology tied to Scott Rouse's usage. Decision to pursue hands-on discovery with Luca (Contentful's own marketing/web dev) rather than reason abstractly.
+
+## Weekly Figma Check-in - 2026-09-09
+
+- [Weekly Figma Check-in](summaries/meetings/2026-09-09-weekly-figma-checkin.md) - Andrew announced Scott Rouse is stepping back from active Figma-integration development to a supporting/enablement role ("a massive 180" per Zach). Andrew walked through his in-progress mockup (component sync/mapping, content bindings); "design properties" renamed to "component mapping" per Zach's flag; content binding de-scoped/deferred from near-term demos. Core value-unlock debate: generating new composite/coded components directly from Figma-defined designs, contingent on coded components/tokens already existing in Contentful via DSI. Luca identified as key discovery partner; Zach asked to be included in that session, targeted ahead of the in-person Denver partner onsite.
+
+## Design Groups Discovery - 2026-09-11
+
+- [Design Groups Discovery](summaries/meetings/2026-09-11-design-groups-discovery.md) - Erin Sandoval demoed an early Design Groups prototype (named, reusable token-to-prop assignments that cascade upward through nested composed components: button → card → three-card section). Gil Weil (new Squad 4 PM) and Denise Stokowski validated the concept as reducing clicks and answering a recurring designer question. M2 scope confirmed as component/composed-component level only, excluding page/theme-level theming. Berlin workshop partners specifically requested "design grouping"; plan to record a demo video for DPP partners.
+
+## DSI Power Hour — Design Groups - 2026-09-11
+
+- [DSI Power Hour — Design Groups](summaries/meetings/2026-09-11-dsi-power-hour-design-groups.md) - Broader DSI team alignment on Design Groups scope ahead of M2 (November). M2 scope reconfirmed (component/composed-component level, no theming). Debated a dedicated management view (Option B) vs. component-tied groups already built (Option A); decided to prototype both for side-by-side comparison ahead of a partner video demo and the Sept 22 in-person DPP session. Andrew's theory that a coded component's existing "variant" property could auto-generate a design group scoped as a stretch goal, not core M2 work. Zach to write a one-pager covering Option A, Option B, and the stretch goal.

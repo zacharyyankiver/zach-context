@@ -1,0 +1,1271 @@
+First Iteration Figma Integration — 2026-09-09 10:01 (GMT-6:00)
+
+Attendees (as identified in transcript): Zachary Yankiver, Andrew Westgard, Denise Stokowski
+
+[... opening personal small-talk (deep sea vs. deep space fears) omitted for brevity in raw capture; full content preserved in original meeting export ...]
+
+10:01:56 --> 10:01:58
+Zachary Yankiver: Hey, Denise!
+
+10:01:57 --> 10:02:00
+Denise Stokowski: Hey, guys. How are you?
+
+10:02:00 --> 10:02:03
+Zachary Yankiver: Good, how are you doing?
+
+10:02:01 --> 10:02:02
+Andrew Westgard: Good.
+
+10:02:02 --> 10:02:04
+Denise Stokowski: I'm good.
+
+10:02:05 --> 10:02:10
+Zachary Yankiver: All right. Well, thanks for jumping on the last minute calendar invite.
+
+10:02:06 --> 10:02:07
+Denise Stokowski: Okay.
+
+10:02:08 --> 10:02:13
+Denise Stokowski: No, I'm excited. I was like, oh, this is a welcome addition.
+
+10:02:13 --> 10:02:29
+Zachary Yankiver: Yeah, yeah, so, um, it's prompted based on some discussions on Friday that Andrew and I had with Ben. We were, all three of us were just in the office, and Figma Integration came up, and I was like, okay, we gotta loop Denise in on this, um, and see if you're aligned.
+
+10:02:29 --> 10:02:31
+Zachary Yankiver: And also, just like…
+
+10:02:32 --> 10:02:42
+Zachary Yankiver: want to get aligned prior to our call later with Scott, so that, like, we're all on the same page, and we can go into it with, like, a strong force, because.
+
+10:02:36 --> 10:02:37
+Denise Stokowski: Yeah.
+
+10:02:42 --> 10:02:50
+Zachary Yankiver: Scott's super smart and opinionated, but can steer the direction a bit if we're not all on the same page, so…
+
+10:02:50 --> 10:03:04
+Zachary Yankiver: I figured, uh, this was a good opportunity to chat a bit about what we're thinking, first iterations of Figma Integration, and then kind of just have some back-and-forth discussion here. So, um…
+
+10:02:59 --> 10:03:00
+Denise Stokowski: Okay.
+
+10:03:04 --> 10:03:15
+Zachary Yankiver: What we talked about, um, was a couple features for Figma Integration. The first one being the ability to leverage.
+
+10:03:15 --> 10:03:30
+Zachary Yankiver: variance in your designs to, like, establish what, like, design groups might look like in EXO. So right now, I'm working… I'm working on an initiative, um, just initially, and this is something, Denise, I might need your opinion and help.
+
+10:03:21 --> 10:03:23
+Denise Stokowski: Hmm.
+
+10:03:30 --> 10:03:36
+Zachary Yankiver: with, um, to come up with these design groups, um, and, like.
+
+10:03:35 --> 10:03:39
+Denise Stokowski: This is like the theming kind of.
+
+10:03:37 --> 10:03:42
+Zachary Yankiver: The theming, yeah, exactly. So, um…
+
+10:03:39 --> 10:03:40
+Denise Stokowski: Yeah.
+
+10:03:40 --> 10:03:41
+Denise Stokowski: Yep.
+
+10:03:40 --> 10:03:49
+Andrew Westgard: I can show something that I've been putting together to try to explain it a little bit from a very simplistic way.
+
+10:03:46 --> 10:03:59
+Zachary Yankiver: Yeah, we could dive into that after. Let's just talk quickly, high level, the two initiatives, and then we could dive deeper. So yeah, so that's…
+
+10:03:53 --> 10:03:55
+Denise Stokowski: Yeah.
+
+10:03:54 --> 10:03:56
+Andrew Westgard: Cool.
+
+10:03:55 --> 10:03:56
+Denise Stokowski: Yep.
+
+10:03:59 --> 10:04:10
+Zachary Yankiver: the 1st one is like, instead of having to manually create that in Exo, which is what we're going. What Andrew's gonna show is like, how do we leverage.
+
+10:04:10 --> 10:04:17
+Zachary Yankiver: what you have in Figma to establish that. Now, there might be something to be said about.
+
+10:04:13 --> 10:04:14
+Denise Stokowski: Right.
+
+10:04:17 --> 10:04:25
+Zachary Yankiver: can we already determine that based on your code base? And, like, what's the true value there? And maybe a little bit deeper discovery into, like.
+
+10:04:24 --> 10:04:26
+Denise Stokowski: Mm-hmm.
+
+10:04:25 --> 10:04:39
+Zachary Yankiver: what that might look like via design system import without having to, like, integrate with Figma, and if it closes a lot of the gap, maybe we can, like, push the priority of this down the road a little bit. Um…
+
+10:04:29 --> 10:04:31
+Denise Stokowski: Yeah.
+
+10:04:39 --> 10:04:56
+Zachary Yankiver: But I do think there's gonna be code bases where they're referencing design tokens in a separate place. Then they're rep, you know. Then they're representing that the component and or or like the the bigger version of what the Ui is gonna look like. And therefore, like.
+
+10:04:54 --> 10:04:56
+Denise Stokowski: Yeah. Okay.
+
+10:04:56 --> 10:05:02
+Zachary Yankiver: It's still unknown in EXO, and so we need to figure that out via Figma.
+
+10:04:58 --> 10:04:59
+Denise Stokowski: Yeah.
+
+10:05:00 --> 10:05:10
+Denise Stokowski: Well, and also maybe thinking through, like, at some level, if you're starting to do more composed components, is this an unlock?
+
+10:05:10 --> 10:05:19
+Denise Stokowski: to allow you to do that, versus, like, I think I was explaining, you know, in the partner workshop, one partner ended up.
+
+10:05:10 --> 10:05:12
+Zachary Yankiver: Yeah.
+
+10:05:19 --> 10:05:29
+Denise Stokowski: building it into their codebase, because they couldn't figure out any way to, like, do it in XO, fundamentally. So, anyway, we can put that aside, but, like.
+
+10:05:24 --> 10:05:26
+Zachary Yankiver: Yeah.
+
+10:05:28 --> 10:05:29
+Zachary Yankiver: Yeah, thank you.
+
+10:05:29 --> 10:05:30
+Denise Stokowski: Yeah.
+
+10:05:30 --> 10:05:44
+Zachary Yankiver: And then the second big blocker that Ben called out that was new news to me, um, but maybe not new to you, is the responsiveness of, like, components and composed components, right? So, like.
+
+10:05:44 --> 10:05:52
+Zachary Yankiver: Yeah, we are not yet building EXO to work on, like, different channels. However, if…
+
+10:05:52 --> 10:06:08
+Zachary Yankiver: and, Andrew, feel free to chime in if I misunderstood, or I'm misrepresenting the the solution. But basically it's like, if you come, if you use design system import, you have your coded components, and now you start composing them.
+
+10:06:08 --> 10:06:16
+Zachary Yankiver: and putting them into a template or experience, it's really just this, like, web format. But now, what if you want to, like.
+
+10:06:16 --> 10:06:22
+Zachary Yankiver: Shrink it for the for a, you know, a phone app.
+
+10:06:20 --> 10:06:24
+Denise Stokowski: Yeah, like a mobile screen or a tablet or something.
+
+10:06:22 --> 10:06:38
+Zachary Yankiver: Yeah, how… what… what happens to that component, right? Does it… do you stack the pieces inside? Do they move? Do they turn into a different component once it shrinks? Like, what… what does that look like? And so, um…
+
+10:06:26 --> 10:06:28
+Denise Stokowski: Mmm.
+
+10:06:38 --> 10:06:55
+Zachary Yankiver: What we've determined is that a lot of that planning happens in Figma, where you, like, take a page and you're like, okay, this is what it looks like on this surface and this surface and this surface. Now, can we leverage that information to, like, decide what happens to these components once you start?
+
+10:06:55 --> 10:06:59
+Zachary Yankiver: Um, expanding or reducing space.
+
+10:07:00 --> 10:07:10
+Andrew Westgard: Yeah. I can walk through a way to — I've been trying to wrap my head around all of this from both a code and a design perspective.
+
+10:07:00 --> 10:07:02
+Denise Stokowski: Yeah.
+
+10:07:08 --> 10:07:22
+Denise Stokowski: Yeah, that's always like my question is like, but some of these problem spaces, I think it's always like, what happens now between Figma and code as like?
+
+10:07:11 --> 10:07:13
+Andrew Westgard: Yes.
+
+10:07:22 --> 10:07:24
+Denise Stokowski: And then maybe what are…
+
+10:07:24 --> 10:07:37
+Denise Stokowski: if we had this integration in our, like, compositions and stuff, would we be able to alleviate some of that? I think are sort of, like, value prop kind of questions.
+
+10:07:37 --> 10:07:49
+Denise Stokowski: to our integration, but, like, that one, too, I wonder, like, actually, what happens between… because I've heard that, too, actually, by a lot of designers, like, they work on all those…
+
+10:07:37 --> 10:07:38
+Andrew Westgard: Yeah.
+
+10:07:49 --> 10:08:03
+Denise Stokowski: different, um, viewports and breakpoints, like, in Figma. That's, like, a core use case that Figma helps them with, but I don't… then I was like, then what happens? But I don't… I'm not…
+
+10:07:54 --> 10:07:55
+Andrew Westgard: Yep.
+
+10:08:03 --> 10:08:05
+Denise Stokowski: super deep into that, but…
+
+10:08:04 --> 10:08:24
+Andrew Westgard: Yeah, so at the core of its issue is with composite components. The beautiful thing about coded components is that they are React component. We're hitting a React component. It has all this done, and so if everything is in code, and you have thought out a lot of these use cases, like even if we look at.
+
+10:08:05 --> 10:08:06
+Zachary Yankiver: Mm-hmm.
+
+10:08:08 --> 10:08:09
+Denise Stokowski: Yeah.
+
+10:08:15 --> 10:08:17
+Denise Stokowski: Yep.
+
+10:08:24 --> 10:08:32
+Andrew Westgard: this is Scott's, uh, blueprints, but if we look at… I've looked at material, I've looked at all of these different kind of design systems that, like.
+
+10:08:33 --> 10:08:50
+Andrew Westgard: When you import it, like, we bring in all of your different states, we bring in your different variants, all of that is surfaced. We can even, at a code level, we can start surfacing theming, we can surface all of that, because if your design system is robust enough.
+
+10:08:50 --> 10:08:57
+Andrew Westgard: Right? All of that's there. Code of components. We can kind of have this solved with a few minor tweaks. It's kind of my…
+
+10:08:57 --> 10:09:04
+Andrew Westgard: fundamental, or kind of my understanding, is that Coda components, like, it… we can…
+
+10:09:04 --> 10:09:15
+Andrew Westgard: code is great, right? If we bring in this… this embedded card, right? This card has a bunch of enumerations, right? These enumerations, if we look at… I'll just…
+
+10:09:07 --> 10:09:10
+Denise Stokowski: I can use whatever. Yeah.
+
+10:09:15 --> 10:09:17
+Andrew Westgard: Bring this.
+
+10:09:17 --> 10:09:19
+Andrew Westgard: Out front, bring to front.
+
+10:09:19 --> 10:09:30
+Andrew Westgard: right down here, the style. This is the enum. This is caution, default, information, warning. Right, we understand that it… this idea of state in a coded component.
+
+10:09:22 --> 10:09:23
+Denise Stokowski: Yeah.
+
+10:09:30 --> 10:09:36
+Andrew Westgard: But like what Zach was mentioning, when we start composing things within Excel.
+
+10:09:36 --> 10:09:52
+Andrew Westgard: This is what we're missing. We don't have any ability for a composite component to have any sort of state or variation. And so if you decided to try to make — this is the code for the embedded card from Scott's blueprint system.
+
+10:09:43 --> 10:09:46
+Denise Stokowski: Wait. Yeah. Yeah.
+
+10:09:52 --> 10:10:03
+Andrew Westgard: Which might not be the best system to replicate, but this is very similar to any sort of component. Button, an info alert, a material, whatever it might be.
+
+10:10:04 --> 10:10:06
+Andrew Westgard: You cannot do that.
+
+10:10:06 --> 10:10:22
+Andrew Westgard: Fundamentally, and how Exo is architected, this cannot be done because we do not have a concept of state. What you would have to do is create this Compose component and then create a blue one, a red one, whatever it is, and have each of those as its own component.
+
+10:10:13 --> 10:10:15
+Denise Stokowski: Right.
+
+10:10:22 --> 10:10:30
+Andrew Westgard: Um, and then you would have to start, like, when we're even looking at, like, like, responsiveness, like, that would have to then be…
+
+10:10:29 --> 10:10:31
+Denise Stokowski: Hmm.
+
+10:10:30 --> 10:10:39
+Andrew Westgard: some sort of just, uh, token or layout variable that you have to apply to it. Like, there's a whole… but it's hard to…
+
+10:10:39 --> 10:10:48
+Andrew Westgard: do all of this, and so that's where, like, from my kind of perspective with Figma, we're talking about, like, what is a really powerful Figma integration? I don't…
+
+10:10:48 --> 10:10:50
+Andrew Westgard: Want to say, like…
+
+10:10:50 --> 10:10:52
+Andrew Westgard: We don't even…
+
+10:10:53 --> 10:11:11
+Andrew Westgard: I come to this conclusion that code generation is probably the way to go. Because in Figma, you can define every instance, every bit of state, every bit, every enumeration. You can describe the behavior that you want from a mobile perspective.
+
+10:11:05 --> 10:11:07
+Denise Stokowski: Uh-huh.
+
+10:11:10 --> 10:11:12
+Denise Stokowski: Mmhm.
+
+10:11:11 --> 10:11:31
+Andrew Westgard: Even maybe at a data assembly level, we can look at like, okay, what is the behavior? What are some of the, how are we going to make this all work from a responsiveness, kind of a section perspective? I think the actual like composite component issue, that's a more of a fundamental architecture, composed component design grouping conversation.
+
+10:11:30 --> 10:11:31
+Denise Stokowski: Uh-huh.
+
+10:11:31 --> 10:11:33
+Andrew Westgard: But if we were able to say, like.
+
+10:11:34 --> 10:11:49
+Andrew Westgard: as a designer, make the hero, make its mobile states, define that behavior in Figma, and then use the Figma integration to export as a coded component, and then maybe being able to surface those enumerations as, like, this is my…
+
+10:11:40 --> 10:11:41
+Denise Stokowski: Mm-hmm.
+
+10:11:49 --> 10:11:54
+Andrew Westgard: my style variant, I want my image on this side, I want this, whatever.
+
+10:11:54 --> 10:12:09
+Andrew Westgard: as a coded component, that's a way to kind of get around a lot of this, this idea of composed components. Then we get to design grouping, and Zach, we can have that conversation later with Aaron, um, about, like, how are we gonna, like.
+
+10:12:00 --> 10:12:01
+Denise Stokowski: Mm-hmm.
+
+10:12:02 --> 10:12:03
+Denise Stokowski: Huh.
+
+10:12:09 --> 10:12:14
+Andrew Westgard: deal with a lot of this, but, like, from a Figma perspective, when we're looking at, like.
+
+10:12:14 --> 10:12:22
+Andrew Westgard: creating an experience, like, even mapping to a composed component, like a hero in Figma and a composed component in XO.
+
+10:12:22 --> 10:12:23
+Denise Stokowski: Mm-hmm.
+
+10:12:22 --> 10:12:24
+Andrew Westgard: Like, they're not, like…
+
+10:12:25 --> 10:12:35
+Andrew Westgard: we won't be able to do that unless you just have, like, one… like, a very basic hero with no variations and no state and no variant. Like…
+
+10:12:35 --> 10:12:50
+Andrew Westgard: Because that's how Exo would work. We just can't really do that in the way that Figma creates components and how we have made them in Exo. And so I am kind of thinking in kind of a conclusion of like, we might need this code generation.
+
+10:12:41 --> 10:12:42
+Denise Stokowski: Yeah, thank you.
+
+10:12:50 --> 10:12:56
+Andrew Westgard: I think that there's a lot of… again, we can talk about, like, strategy and personal kind of stuff, but…
+
+10:12:56 --> 10:13:02
+Andrew Westgard: that's kind of… I know we're talking about Ben, like, he's also kind of come to that conclusion, that, like.
+
+10:13:02 --> 10:13:04
+Andrew Westgard: component generation.
+
+10:13:04 --> 10:13:08
+Andrew Westgard: And making automatic PRs to your GitHub repo.
+
+10:13:08 --> 10:13:22
+Andrew Westgard: whatever, that might be the way to go with some of this, like, experience export. Um, yeah, I hope that I'm kind of trying to wrap my head around it, and there's a lot of other stuff here about, like, what's a group.
+
+10:13:13 --> 10:13:15
+Denise Stokowski: Yeah.
+
+10:13:18 --> 10:13:26
+Denise Stokowski: Yeah, no, I mean, this is a good… What you have… What you have outlined there, Andrew, is a good, um…
+
+10:13:27 --> 10:13:34
+Denise Stokowski: A good explanation, the one you had above, that embedded card one.
+
+10:13:34 --> 10:13:36
+Denise Stokowski: 'Cause I think there's…
+
+10:13:36 --> 10:13:44
+Denise Stokowski: There's something maybe explicit we can start talking about, which there's, like, you were saying, like.
+
+10:13:44 --> 10:13:50
+Denise Stokowski: style variants, right? Which is kind of this design group.
+
+10:13:50 --> 10:14:02
+Denise Stokowski: There's, like, something like size might be more straightforward, maybe something we handle a little bit already, unless what you're here talking about is, like, the breakpoints and stuff like that.
+
+10:14:02 --> 10:14:05
+Andrew Westgard: Slide's a little bit different, like, that's… yeah.
+
+10:14:02 --> 10:14:05
+Denise Stokowski: But the state, this…
+
+10:14:05 --> 10:14:18
+Denise Stokowski: Yeah, but the state piece is not something we're trying to handle at all, right? Like, it's a good example. Like, we don't expect XO to need to know anything about, like.
+
+10:14:18 --> 10:14:25
+Denise Stokowski: like, the actual states, like, hover states and inactive to active. We're not, like, dealing…
+
+10:14:21 --> 10:14:23
+Andrew Westgard: Yeah, we don't.
+
+10:14:24 --> 10:14:26
+Andrew Westgard: Yeah.
+
+10:14:25 --> 10:14:38
+Denise Stokowski: with any of that. And so this, like, at least starts blocking these different things into something we can meaningful… meaningfully talk about.
+
+10:14:38 --> 10:14:45
+Denise Stokowski: But I get what you're saying is, like, in some level, maybe what the integration needs to do is, like.
+
+10:14:45 --> 10:14:49
+Denise Stokowski: be a little bit directive in terms of the path.
+
+10:14:49 --> 10:14:56
+Denise Stokowski: And like, what are these kind of things that we like in any given component that we might encounter in.
+
+10:14:56 --> 10:15:06
+Denise Stokowski: Figma, like, I think what you're saying is, like, in some cases, the path you want to take is, you should go code this thing.
+
+10:15:06 --> 10:15:17
+Denise Stokowski: There's no way to actually present what you're trying to do effectively with configuration in Excel, right? Is that…
+
+10:15:07 --> 10:15:08
+Andrew Westgard: I would…
+
+10:15:16 --> 10:15:18
+Andrew Westgard: Yeah, you just can't…
+
+10:15:17 --> 10:15:18
+Denise Stokowski: Yeah.
+
+10:15:18 --> 10:15:22
+Andrew Westgard: Yeah, there are pieces you just cannot do based upon the…
+
+10:15:20 --> 10:15:23
+Denise Stokowski: You just can't go there, yeah.
+
+10:15:22 --> 10:15:32
+Andrew Westgard: you can't do that, and that's… anything that involves a Compose component of any kind is kind of the… going from Figma to 2XO is…
+
+10:15:32 --> 10:15:46
+Andrew Westgard: that's the blocker. You can just… there has to be some sort of… I think there has to be some modification with, like, how we surface some of these things, like variant, because we store variant in DSI, but it's a design.
+
+10:15:46 --> 10:16:06
+Andrew Westgard: prop, that should probably be the thing that we surface to a marketer, is that state, it's that style variant. There's, like, the wording is a little confusion, is that any… we should surface whatever changes the, like, fundamental core meaning, like, we should surface that as a variant. So, like, I have here a primary, secondary, tertiary for a.
+
+10:15:54 --> 10:15:57
+Denise Stokowski: Yeah, the style variant. Yeah.
+
+10:16:05 --> 10:16:06
+Denise Stokowski: Yeah.
+
+10:16:06 --> 10:16:17
+Andrew Westgard: this card, it changes the meaning. We should just surface those three options, not the… yeah, like, there's a few, like, it's like terminology issues.
+
+10:16:07 --> 10:16:08
+Denise Stokowski: Yeah.
+
+10:16:15 --> 10:16:20
+Denise Stokowski: Yeah, there's, like, style variants, and there's states, and those are different.
+
+10:16:18 --> 10:16:22
+Andrew Westgard: There's state and style variant. Yeah.
+
+10:16:20 --> 10:16:36
+Denise Stokowski: And those are different. Like, you manage both… you define both of them in Figma, but we don't do anything with state. The design group is sort of a way… what is a better way for us to deal with the style variants, which…
+
+10:16:22 --> 10:16:24
+Andrew Westgard: Yes.
+
+10:16:26 --> 10:16:27
+Andrew Westgard: Yep.
+
+10:16:35 --> 10:16:36
+Andrew Westgard: Yeah.
+
+10:16:36 --> 10:16:41
+Denise Stokowski: has come up very frequently, and it's kind of been one of Scott's.
+
+10:16:39 --> 10:16:41
+Andrew Westgard: Yep.
+
+10:16:41 --> 10:16:45
+Denise Stokowski: Big things for a while.
+
+10:16:43 --> 10:16:46
+Andrew Westgard: Yes, something he's been, which he is.
+
+10:16:45 --> 10:16:46
+Denise Stokowski: Yeah.
+
+10:16:46 --> 10:16:54
+Andrew Westgard: he, his, I will say this, his, his, his fundamental core idea that the only way to.
+
+10:16:54 --> 10:16:59
+Andrew Westgard: The best practice aligned with design system is to go code a component.
+
+10:16:59 --> 10:17:00
+Denise Stokowski: Yeah.
+
+10:16:59 --> 10:17:15
+Andrew Westgard: That idea still is very much, very, very, very relevant. And I think that composed components, we have to do a lot of work. I think design grouping gets us closer, but that's like a, they're starting to collide here.
+
+10:17:11 --> 10:17:12
+Denise Stokowski: Yeah.
+
+10:17:14 --> 10:17:15
+Denise Stokowski: Yeah.
+
+10:17:15 --> 10:17:16
+Andrew Westgard: But, like…
+
+10:17:16 --> 10:17:20
+Andrew Westgard: Yeah, it's going to be a little tough.
+
+10:17:20 --> 10:17:25
+Denise Stokowski: Got it. Yeah. This is helpful articulation. Yeah.
+
+10:17:20 --> 10:17:23
+Andrew Westgard: Yeah, okay. I'm just trying to…
+
+10:17:26 --> 10:17:30
+Denise Stokowski: So, like, in one sense, you're saying, like.
+
+10:17:26 --> 10:17:29
+Andrew Westgard: Because a React component… Yeah.
+
+10:17:30 --> 10:17:41
+Denise Stokowski: On on some of these kind of things that we don't handle at all in XO, like, coded component is the way to go. So, Scott, it yeah.
+
+10:17:39 --> 10:17:49
+Andrew Westgard: Because that information exists within code, we just don't surface a lot of it, but we store all of it.
+
+10:17:45 --> 10:17:47
+Denise Stokowski: That's right.
+
+10:17:47 --> 10:17:48
+Denise Stokowski: That's right.
+
+10:17:49 --> 10:18:04
+Andrew Westgard: And so it can be something that we can fairly — I don't say simple, but it's there, and we just have to do some tweaking for coded components is my understanding. I might be wrong, but I think that's correct. Sorry. OK.
+
+10:18:05 --> 10:18:06
+Andrew Westgard: I'm blabbering.
+
+10:18:10 --> 10:18:12
+Zachary Yankiver: Were you going to say something, Denise?
+
+10:18:12 --> 10:18:18
+Denise Stokowski: No, I didn't think. Did I make noise? I mean, sorry.
+
+10:18:13 --> 10:18:14
+Zachary Yankiver: Okay.
+
+10:18:13 --> 10:18:15
+Andrew Westgard: Okay.
+
+10:18:16 --> 10:18:21
+Zachary Yankiver: No, it seemed like you were chiming in, and then…
+
+10:18:20 --> 10:18:23
+Andrew Westgard: I steamrolled. That's my bet.
+
+10:18:22 --> 10:18:23
+Zachary Yankiver: Um, so…
+
+10:18:22 --> 10:18:24
+Denise Stokowski: Ah, yeah.
+
+10:18:23 --> 10:18:31
+Zachary Yankiver: Yeah, Andrew, I'm not fully following you, to be honest, on that.
+
+10:18:28 --> 10:18:29
+Andrew Westgard: Yes.
+
+10:18:31 --> 10:18:35
+Zachary Yankiver: coded component piece, maybe.
+
+10:18:33 --> 10:18:43
+Denise Stokowski: I think maybe, like, if I were to suggest, like, how do we articulate this more clearly?
+
+10:18:43 --> 10:18:58
+Denise Stokowski: clearly. I mean, I think it's like the challenge probably experienced talking with Scott a lot. Like there's so many things you define in Figma and there's so many things to getting a component.
+
+10:18:58 --> 10:19:06
+Denise Stokowski: Behavior in the way that you want that there, I think we have to be.
+
+10:19:07 --> 10:19:16
+Denise Stokowski: um, clear about what parts are realistic for us to maybe handle, and what parts are we not trying to handle? And that…
+
+10:19:16 --> 10:19:23
+Denise Stokowski: In a sense, like, give some of the framing for…
+
+10:19:23 --> 10:19:32
+Denise Stokowski: you know, when… when will you need a coded component, and when might you be able to construct something in XO, right?
+
+10:19:32 --> 10:19:35
+Denise Stokowski: Um, and I think that…
+
+10:19:33 --> 10:19:35
+Andrew Westgard: I would like to, like…
+
+10:19:35 --> 10:19:37
+Andrew Westgard: Yeah, that's a good…
+
+10:19:36 --> 10:19:37
+Denise Stokowski: Is that…
+
+10:19:37 --> 10:19:55
+Denise Stokowski: That's, like, sort of how I'm at least trying to frame it in my head with, okay, well, let's not get ourselves all caught up in maybe some of these things, because really, at the end of the day, these things are gonna end up in code.
+
+10:19:38 --> 10:19:39
+Andrew Westgard: Yes.
+
+10:19:55 --> 10:19:57
+Denise Stokowski: Like, no matter what.
+
+10:19:57 --> 10:20:00
+Denise Stokowski: Like, we're just never gonna handle, like…
+
+10:20:00 --> 10:20:12
+Denise Stokowski: um, state variants in XO, or we're not going to for any foreseeable future, let's say, right? Because we're not actually…
+
+10:20:10 --> 10:20:15
+Andrew Westgard: Like the, you, you mean like some of that behavior, like, I want to clarify, like a.
+
+10:20:13 --> 10:20:32
+Denise Stokowski: Yeah, the behavior, like the interaction patterns. When I hover on this button, it changes to this, from this to this, or like, there's certain, like, interaction states that we just aren't even attempting to deal with.
+
+10:20:16 --> 10:20:19
+Andrew Westgard: Yes, those things.
+
+10:20:32 --> 10:20:39
+Andrew Westgard: My question would be, if you compose a component then, how do you handle other states?
+
+10:20:32 --> 10:20:33
+Denise Stokowski: Right?
+
+10:20:39 --> 10:20:45
+Denise Stokowski: We don't. It has to be part of the underlying coded components.
+
+10:20:42 --> 10:20:44
+Andrew Westgard: Up here.
+
+10:20:45 --> 10:20:47
+Denise Stokowski: We don't deal with it at all.
+
+10:20:47 --> 10:20:52
+Andrew Westgard: So, like, if you make a hero, and you want the hero to change a state.
+
+10:20:52 --> 10:20:55
+Andrew Westgard: In… in that… thing.
+
+10:20:52 --> 10:21:05
+Denise Stokowski: Well, it depends, like, yeah, so another way to say it is, like, a hero is made up, I've got an image, I've got my headline, I've got my text, I've got my button.
+
+10:20:56 --> 10:20:58
+Andrew Westgard: As you hover over it.
+
+10:21:02 --> 10:21:03
+Andrew Westgard: Yep.
+
+10:21:05 --> 10:21:19
+Denise Stokowski: And the only interactive state is the button, let's say. Then, the only thing, as long as the button code knows what to do, right, then…
+
+10:21:14 --> 10:21:15
+Andrew Westgard: Yeah. Okay.
+
+10:21:17 --> 10:21:18
+Andrew Westgard: So we're…
+
+10:21:19 --> 10:21:22
+Denise Stokowski: It's actually okay, like…
+
+10:21:21 --> 10:21:31
+Andrew Westgard: So we're limiting… we're fundamentally limiting the interaction patterns of a composed component to just the underlying composites.
+
+10:21:30 --> 10:21:39
+Denise Stokowski: Yeah, like, at the end of the day, the way, like, a big aha moment for me, Andrew, in understanding Compose components is, like.
+
+10:21:31 --> 10:21:33
+Andrew Westgard: Is that, yeah.
+
+10:21:39 --> 10:21:48
+Denise Stokowski: They compose components simply when it gets sent to the front end, resolve into the coded components.
+
+10:21:47 --> 10:21:49
+Andrew Westgard: Yeah, yeah.
+
+10:21:48 --> 10:21:49
+Denise Stokowski: Like, all…
+
+10:21:49 --> 10:22:06
+Denise Stokowski: Right? So there's nothing I fundamentally am doing with the composed except to maybe set things on the coded component. And obviously it might be a more logical way to think about binding or content.
+
+10:22:06 --> 10:22:15
+Denise Stokowski: like that connection. But fundamentally, it if it's not in the code, like, there's no behavioral things that will happen.
+
+10:22:15 --> 10:22:24
+Denise Stokowski: So I think by definition, today, like, we're not dealing with state at all, so you have to think, if I have.
+
+10:22:24 --> 10:22:30
+Denise Stokowski: state changes, it fundamentally needs to be handled in my code. Right?
+
+10:22:26 --> 10:22:27
+Andrew Westgard: Yep.
+
+10:22:29 --> 10:22:44
+Andrew Westgard: Awesome. I also am thinking that it's a weird terminology thing that I think is causing some disconnect between all the teams. I think when Scott is talking about state, he's not referring to the interaction pattern. He's referring to variance.
+
+10:22:36 --> 10:22:37
+Denise Stokowski: Yeah.
+
+10:22:44 --> 10:22:51
+Denise Stokowski: Yeah, like the style, like variance. Yeah, like your. Yeah.
+
+10:22:45 --> 10:22:48
+Andrew Westgard: Meaning changes other than.
+
+10:22:48 --> 10:23:02
+Andrew Westgard: a style variant, a size variant, something like that, rather than the interaction pattern, which, again, I think is a terminology disconnect, um, that I think is causing a little bit of confusion. Um…
+
+10:22:51 --> 10:22:53
+Denise Stokowski: Yes.
+
+10:22:53 --> 10:22:54
+Denise Stokowski: Yeah.
+
+10:22:54 --> 10:22:56
+Denise Stokowski: Yes.
+
+10:22:58 --> 10:23:14
+Denise Stokowski: But I think in code, I think in code, maybe they're more called states, right? The interactive pattern. That's why I'm saying what you outlined here, like in that embedded is you differentiated those things.
+
+10:23:05 --> 10:23:08
+Andrew Westgard: I think so. I think so.
+
+10:23:14 --> 10:23:20
+Denise Stokowski: And it can just be helpful to make sure we're, like…
+
+10:23:18 --> 10:23:20
+Andrew Westgard: Yep.
+
+10:23:20 --> 10:23:24
+Denise Stokowski: Because when he says state, I always find it a little bit…
+
+10:23:24 --> 10:23:37
+Denise Stokowski: Like, I re-translate it to exactly what you said, but I was like, kind of stop using that word, because it isn't a state, it is just a variance.
+
+10:23:37 --> 10:23:39
+Andrew Westgard: Yeah. Yeah.
+
+10:23:37 --> 10:23:42
+Denise Stokowski: Like, in my mind, like, state is not even the right word.
+
+10:23:42 --> 10:23:45
+Denise Stokowski: 'Cause it is not a state, it is simply like…
+
+10:23:45 --> 10:23:52
+Denise Stokowski: A style variance is a much better description. Maybe it's called state somewhere.
+
+10:23:48 --> 10:23:56
+Andrew Westgard: Yeah. Or just variant, yeah. I think variant is probably a… because that can be a style, it can be a…
+
+10:23:52 --> 10:23:54
+Denise Stokowski: Yeah.
+
+10:23:54 --> 10:24:13
+Denise Stokowski: I mean, the only reason… the only reason I'd like to put style in it for use of internal conversations is variance is kind of a very loaded word in terms of personalization, because now you have personalization variance, you would have style variance, you would have, like.
+
+10:23:56 --> 10:23:58
+Andrew Westgard: Size, yeah.
+
+10:24:06 --> 10:24:08
+Andrew Westgard: It is.
+
+10:24:13 --> 10:24:17
+Denise Stokowski: So anyway, it needs a qualifier. That's all. That's my only.
+
+10:24:16 --> 10:24:21
+Andrew Westgard: Yeah, like it's something that I like to say is it changes.
+
+10:24:21 --> 10:24:28
+Andrew Westgard: some of the fundamental meaning is that's kind of I think there's like two different things like something that just changes a a a.
+
+10:24:28 --> 10:24:29
+Andrew Westgard: like a…
+
+10:24:30 --> 10:24:37
+Andrew Westgard: And this is also loaded. Uh, this is also very kind of complicated, because, like, I know that we talk about theming.
+
+10:24:34 --> 10:24:39
+Denise Stokowski: I mean, maybe it doesn't change, meaning it has… oh!
+
+10:24:39 --> 10:24:42
+Andrew Westgard: But, like, a secondary…
+
+10:24:39 --> 10:24:44
+Denise Stokowski: So what you're saying, changes meaning… yeah, got it, like…
+
+10:24:43 --> 10:24:57
+Andrew Westgard: Yes, like a secondary button has this fundamental kind of design meaning or a meaning that's different than a primary. But like a holiday theme does not change the fundamental…
+
+10:24:46 --> 10:24:48
+Denise Stokowski: Meaning?
+
+10:24:48 --> 10:24:50
+Denise Stokowski: Got it, got it.
+
+10:24:51 --> 10:24:52
+Denise Stokowski: Yes.
+
+10:24:56 --> 10:24:58
+Denise Stokowski: Meaning.
+
+10:24:57 --> 10:25:03
+Andrew Westgard: of a primary button, it's just a coat. And so, when we think about, like, a theme.
+
+10:25:01 --> 10:25:04
+Denise Stokowski: Yeah. I'd say. Yeah.
+
+10:25:01 --> 10:25:02
+Zachary Yankiver: Thank you.
+
+10:25:03 --> 10:25:10
+Andrew Westgard: That's a… that's a variable change, that's a token-level change for, like, an entire page, like, dark mode.
+
+10:25:07 --> 10:25:08
+Denise Stokowski: Got it.
+
+10:25:10 --> 10:25:11
+Denise Stokowski: Right.
+
+10:25:10 --> 10:25:12
+Andrew Westgard: Flight mode.
+
+10:25:12 --> 10:25:18
+Andrew Westgard: holiday mode, that's just a variable change for all of the components. It cascades downwards.
+
+10:25:17 --> 10:25:18
+Denise Stokowski: Yeah.
+
+10:25:18 --> 10:25:20
+Andrew Westgard: But, like, when we're, like…
+
+10:25:18 --> 10:25:21
+Denise Stokowski: And you would call that, like, a theme?
+
+10:25:20 --> 10:25:25
+Andrew Westgard: That'd be more like a theme or a mode, and that's another… but, like…
+
+10:25:22 --> 10:25:23
+Denise Stokowski: Bye.
+
+10:25:23 --> 10:25:25
+Denise Stokowski: Right.
+
+10:25:25 --> 10:25:28
+Denise Stokowski: And these are more like semantic, what I think.
+
+10:25:25 --> 10:25:27
+Andrew Westgard: That's a different way to handle it.
+
+10:25:27 --> 10:25:43
+Andrew Westgard: semantic things, like, if you look at your design system, you have your light mode, dark mode, and then that changes based upon what you've selected, what your system preferences are. If we were gonna go the route of theming, I know that was another conversation we had, like, what if we wanted a holiday theme?
+
+10:25:29 --> 10:25:31
+Denise Stokowski: Yeah, right.
+
+10:25:33 --> 10:25:34
+Denise Stokowski: Yeah. Okay.
+
+10:25:34 --> 10:25:36
+Denise Stokowski: Yep.
+
+10:25:43 --> 10:25:44
+Denise Stokowski: Yes.
+
+10:25:43 --> 10:25:49
+Andrew Westgard: That would be like a token variable level thing that Figma is really good at.
+
+10:25:47 --> 10:25:54
+Denise Stokowski: Right. It's a whole set of set all these tokens to these values for this theme, right?
+
+10:25:49 --> 10:25:51
+Andrew Westgard: Yeah.
+
+10:25:53 --> 10:26:07
+Andrew Westgard: for this theme. Yeah, and so that's, like, a kind of different… but it doesn't change the meaning. Where it gets… I think where I'm trying to, like, simplify this is when you're starting to change the meaning of a thing. That's where, like, the coded and composite.
+
+10:26:07 --> 10:26:20
+Andrew Westgard: things start to, like, get where Coda components can do that, because it surfaces those enumerations in code that we store, we just maybe should surface them.
+
+10:26:08 --> 10:26:09
+Denise Stokowski: Yeah.
+
+10:26:09 --> 10:26:11
+Denise Stokowski: Yep.
+
+10:26:13 --> 10:26:15
+Denise Stokowski: Correct.
+
+10:26:18 --> 10:26:20
+Denise Stokowski: That's right.
+
+10:26:20 --> 10:26:25
+Andrew Westgard: A little bit differently, the marketers, but that composite components don't…
+
+10:26:22 --> 10:26:24
+Denise Stokowski: Ah, I've got it.
+
+10:26:25 --> 10:26:32
+Andrew Westgard: Do… like, yeah, uh, like, the variant, that's a design group, if we were gonna, like…
+
+10:26:25 --> 10:26:27
+Denise Stokowski: Right.
+
+10:26:27 --> 10:26:29
+Denise Stokowski: Correct.
+
+10:26:31 --> 10:26:33
+Denise Stokowski: Yep.
+
+10:26:32 --> 10:26:42
+Andrew Westgard: talk about it, but we store that as an enumeration in code that can now… that is currently, I believe, stored as a design property.
+
+10:26:41 --> 10:26:43
+Denise Stokowski: Yes.
+
+10:26:42 --> 10:26:44
+Andrew Westgard: But that should probably be more of a…
+
+10:26:44 --> 10:26:55
+Andrew Westgard: that should be a, in my opinion, a step above a lot of those other design props, which I've tried to show here as, like, this is just a design prop, show media.
+
+10:26:49 --> 10:26:52
+Denise Stokowski: Yeah, got it. Right.
+
+10:26:54 --> 10:26:56
+Denise Stokowski: Got that. Yeah.
+
+10:26:55 --> 10:26:58
+Andrew Westgard: Or something like that, or show image.
+
+10:26:56 --> 10:27:01
+Denise Stokowski: That we've kind of, like, effectively, like, flattened out, um…
+
+10:27:00 --> 10:27:04
+Andrew Westgard: We've flattened out things, encoded components.
+
+10:27:01 --> 10:27:06
+Denise Stokowski: We flatten this differentiation. Yeah. Yep.
+
+10:27:04 --> 10:27:06
+Andrew Westgard: Yep.
+
+10:27:05 --> 10:27:11
+Zachary Yankiver: I feel like we're getting, like, very nuanced and in the weeds here, and maybe we need to, like…
+
+10:27:08 --> 10:27:11
+Denise Stokowski: I read too many details, yeah.
+
+10:27:10 --> 10:27:11
+Andrew Westgard: Yep.
+
+10:27:11 --> 10:27:15
+Zachary Yankiver: Bubble back up, and just make sure we're aligned on, like.
+
+10:27:15 --> 10:27:20
+Zachary Yankiver: Direction… um, I think we all agree that, like.
+
+10:27:20 --> 10:27:28
+Zachary Yankiver: These themes, variants, groupings of components live within…
+
+10:27:28 --> 10:27:30
+Zachary Yankiver: Figma.
+
+10:27:29 --> 10:27:30
+Denise Stokowski: Okay.
+
+10:27:30 --> 10:27:32
+Zachary Yankiver: and within code.
+
+10:27:32 --> 10:27:33
+Andrew Westgard: Yep.
+
+10:27:33 --> 10:27:38
+Zachary Yankiver: And so we need to be able to somehow surface that.
+
+10:27:38 --> 10:27:46
+Zachary Yankiver: So that a designer can set the guardrails and say, for this template, you can use this.
+
+10:27:46 --> 10:27:59
+Zachary Yankiver: this list of design groups, whether it applies at, like, the page level, or at the composed component level, or at, like, the atomic component level, right? We all agree on that, and we feel like there's value there.
+
+10:27:51 --> 10:27:53
+Andrew Westgard: Yeah.
+
+10:27:53 --> 10:27:54
+Denise Stokowski: Right.
+
+10:27:57 --> 10:27:58
+Denise Stokowski: Yeah.
+
+10:27:59 --> 10:28:00
+Andrew Westgard: Yeah.
+
+10:28:00 --> 10:28:06
+Zachary Yankiver: And then the sec- and then the second piece being the, um, responsives.
+
+10:28:05 --> 10:28:07
+Denise Stokowski: Yeah.
+
+10:28:06 --> 10:28:09
+Zachary Yankiver: Designs I that I think we haven't touched.
+
+10:28:09 --> 10:28:13
+Zachary Yankiver: Not too much on, but I think.
+
+10:28:11 --> 10:28:13
+Andrew Westgard: That would…
+
+10:28:13 --> 10:28:19
+Andrew Westgard: It's gonna… that's gonna get complicated, because that would be something that we would either have to create a set of.
+
+10:28:19 --> 10:28:34
+Andrew Westgard: standard primitives that we would use. Like, if you make a hero, we just say, like, for things like heroes, we're gonna use this set of resp… if you compose a hero, it's going to… image is gonna stay up top, and we're gonna flex everything at the bottom, and we're gonna do all that.
+
+10:28:32 --> 10:28:48
+Zachary Yankiver: But that's the whole point, is we don't want to be opinionated by that. We want our customers to have that opinion and make those decisions, right? So we need to be able to pull in what those different versions of those.
+
+10:28:35 --> 10:28:37
+Andrew Westgard: We don't.
+
+10:28:38 --> 10:28:40
+Andrew Westgard: Nope.
+
+10:28:44 --> 10:28:45
+Denise Stokowski: Yeah, I…
+
+10:28:48 --> 10:28:51
+Zachary Yankiver: Components are, and then…
+
+10:28:51 --> 10:28:56
+Zachary Yankiver: surface that depending on the responsive size of the page, right?
+
+10:28:56 --> 10:29:10
+Andrew Westgard: Which we could absolutely do with a, this is where it gets into a Figma integration. If we generate code based upon predefined things in Figma that we generate a coded component for you to use instead of your composite, we're good.
+
+10:29:02 --> 10:29:04
+Zachary Yankiver: Yep.
+
+10:29:07 --> 10:29:08
+Zachary Yankiver: Oh.
+
+10:29:09 --> 10:29:22
+Zachary Yankiver: Yeah, yeah, and I think, like, that's the solution we'll probably pursue, but let's leave it to our, like, engineering minds to make those decisions. Um, but for me, I just want to confirm, like.
+
+10:29:14 --> 10:29:16
+Denise Stokowski: Right.
+
+10:29:16 --> 10:29:18
+Denise Stokowski: Yeah.
+
+10:29:17 --> 10:29:18
+Andrew Westgard: Yeah.
+
+10:29:22 --> 10:29:29
+Zachary Yankiver: Our original exercise in prioritization was like, let's bring a template in…
+
+10:29:29 --> 10:29:31
+Denise Stokowski: Yeah.
+
+10:29:29 --> 10:29:38
+Zachary Yankiver: from Figma and use the components that you have in code to surface that template in EXO.
+
+10:29:32 --> 10:29:33
+Denise Stokowski: Figma.
+
+10:29:36 --> 10:29:37
+Denise Stokowski: Right.
+
+10:29:37 --> 10:29:38
+Andrew Westgard: Yep.
+
+10:29:38 --> 10:29:40
+Andrew Westgard: Should be.
+
+10:29:39 --> 10:29:56
+Zachary Yankiver: I think what Ben was saying was, like, the value there, unless we have this responsive capability, is minimized, because what happens to that template if something in the size changes, what happens to the components within that template?
+
+10:29:54 --> 10:29:55
+Andrew Westgard: Yep.
+
+10:29:56 --> 10:29:57
+Zachary Yankiver: So…
+
+10:29:56 --> 10:29:57
+Andrew Westgard: Yep.
+
+10:29:57 --> 10:30:01
+Zachary Yankiver: The question is, do we need to solve for that first or not? I don't know.
+
+10:30:01 --> 10:30:03
+Denise Stokowski: And my gut…
+
+10:30:05 --> 10:30:14
+Denise Stokowski: I mean, my gut is not is no, but maybe I need to understand better.
+
+10:30:15 --> 10:30:30
+Denise Stokowski: how Ben's thinking about… the other thought I just had, and you guys let me know, like, the… maybe my biggest blind spot that I'm going to clod all the time for is, like, because I've never… I don't develop front-end code.
+
+10:30:30 --> 10:30:47
+Denise Stokowski: Like, so I, like, am least familiar with, like, Zach in that use case. Like, if I had this card, there's two things. Like, I have, like, a card, maybe I know.
+
+10:30:47 --> 10:31:04
+Denise Stokowski: how it'll… like, it's probably size, like, if it shrinks to mobile, I'm probably okay, and what's changing is the composition in the experience, right? So now, instead of horizontal cards, they have to be responsive and be, like, vertical cards, right? Like, on…
+
+10:31:04 --> 10:31:11
+Denise Stokowski: mobile. What I don't know is how is that, like, most typically.
+
+10:31:11 --> 10:31:16
+Denise Stokowski: sort of done? And does it, does it mean?
+
+10:31:12 --> 10:31:14
+Zachary Yankiver: Yeah.
+
+10:31:14 --> 10:31:15
+Zachary Yankiver: So…
+
+10:31:16 --> 10:31:21
+Denise Stokowski: matter outside of, like, when I'm in, like, experience or something.
+
+10:31:21 --> 10:31:36
+Denise Stokowski: like, I want to see, okay, now if I… I'm looking at this in mobile, like, what will my experience look like? Right? That's what, like, the marketer would want to do, right? If they… because I've talked to them, where it's like.
+
+10:31:34 --> 10:31:35
+Zachary Yankiver: Mm-hmm.
+
+10:31:36 --> 10:31:45
+Denise Stokowski: We have to make sure everything works in web and, like, mobile web, right? Because those are the two primary, like, user surfaces.
+
+10:31:45 --> 10:31:49
+Denise Stokowski: Um, and so what I don't know is just kind of…
+
+10:31:49 --> 10:32:03
+Denise Stokowski: how does that actually? Like, are they the same components, and they're just responsive? And in that way, to your point, maybe there's no way for that to be a composed component, like, somehow the…
+
+10:31:51 --> 10:31:53
+Zachary Yankiver: Yeah, so it depends…
+
+10:32:04 --> 10:32:07
+Denise Stokowski: I don't know. That's… I don't know the answer to that.
+
+10:32:06 --> 10:32:17
+Zachary Yankiver: Yeah, so… so, like, if it's a coded component, and it's built in, let's say, React, most of these, like, frameworks are, like, built in a responsive way, but if…
+
+10:32:15 --> 10:32:18
+Denise Stokowski: Build responsive from the ground up.
+
+10:32:17 --> 10:32:26
+Zachary Yankiver: But if you take the coded component and now you build on top of it a composite component, how do we know what to do with it?
+
+10:32:25 --> 10:32:31
+Denise Stokowski: Which effectively is what a template is, right, if we think about it, right? So if we think of, like.
+
+10:32:27 --> 10:32:29
+Zachary Yankiver: Yeah.
+
+10:32:29 --> 10:32:45
+Zachary Yankiver: Yeah, just at a smaller scale, but, like, how do we know what to do with it in a responsive way? Because we're just, like, taking, like, building blocks of the com- of the component, and it, like, with the coded components, but now we don't know what it's gonna do.
+
+10:32:31 --> 10:32:33
+Denise Stokowski: Yeah.
+
+10:32:45 --> 10:32:52
+Zachary Yankiver: when it needs to be responsive, and that doesn't live in code, so how do we enable that? That's where the gap is.
+
+10:32:49 --> 10:32:51
+Denise Stokowski: Yeah.
+
+10:32:51 --> 10:33:01
+Denise Stokowski: So, I mean, fundamentally, like, the most significant Compose component we have is a template, right?
+
+10:33:00 --> 10:33:01
+Andrew Westgard: Yep.
+
+10:33:01 --> 10:33:16
+Denise Stokowski: And so the template is the foundation of the experience. So maybe that's like, maybe somebody in like engineering, whatever, or maybe even Luca from our own Contentful Marketing.
+
+10:33:16 --> 10:33:25
+Denise Stokowski: Web team, like, how would that work? Like, I have a page with a bunch of cards, and now I'm showing it in a mobile.
+
+10:33:25 --> 10:33:31
+Denise Stokowski: what actually would happen in the XO world, where I just send you all, like.
+
+10:33:31 --> 10:33:38
+Denise Stokowski: the repeated cards. You know that there's 15 cards using the card component.
+
+10:33:39 --> 10:33:41
+Denise Stokowski: What do you do with it?
+
+10:33:39 --> 10:33:53
+Zachary Yankiver: Does it put them on a carousel, or does it keep them in a list view? Who knows? Yeah, and I think that's a big gap. So I think, like, this is the type of discovery we need to go down this path, and, like, understand what the expectations are, and.
+
+10:33:43 --> 10:33:46
+Denise Stokowski: Exactly. Yeah.
+
+10:33:49 --> 10:33:52
+Denise Stokowski: Yeah. Yeah. I agree.
+
+10:33:53 --> 10:34:00
+Zachary Yankiver: find out like, does does like getting this information from Figma take us to a place where.
+
+10:33:58 --> 10:34:03
+Denise Stokowski: Help? Yeah. Like, does it help? I don't know.
+
+10:34:00 --> 10:34:06
+Zachary Yankiver: Which I… my assumption and hypothesis is absolutely, and given…
+
+10:34:06 --> 10:34:12
+Zachary Yankiver: we have your coded components, and we have your Figma design, we can… and, like, all the…
+
+10:34:12 --> 10:34:24
+Zachary Yankiver: responsive variants of that template, we can, like, assume, create code, and, like, send it to… as a PR, like Andrew was saying, back. Um…
+
+10:34:14 --> 10:34:16
+Denise Stokowski: Right.
+
+10:34:24 --> 10:34:30
+Zachary Yankiver: Uh, we're forming, it's over, and I need to run to another meeting, but I think this was a good start.
+
+10:34:26 --> 10:34:27
+Denise Stokowski: Yeah, oh.
+
+10:34:27 --> 10:34:28
+Andrew Westgard: Me too.
+
+10:34:28 --> 10:34:31
+Denise Stokowski: Oh, yeah, me too, actually. Yeah.
+
+10:34:30 --> 10:34:32
+Zachary Yankiver: Um…
+
+10:34:31 --> 10:34:32
+Andrew Westgard: Okay, cool.
+
+10:34:32 --> 10:34:42
+Zachary Yankiver: I think this is a good start. I think, like, if we're comfortable looping in Scott, or do we… or do we feel like we need to dig deeper into it? Either way, I'm okay.
+
+10:34:41 --> 10:34:56
+Denise Stokowski: I mean, I would love to dig in with, like, a dev a little bit, you know, and exploring a couple of these would be helpful. I'm thinking maybe, like, even Luca, like, on our Contentful Marketing.
+
+10:34:56 --> 10:34:57
+Denise Stokowski: Team.
+
+10:34:56 --> 10:34:58
+Zachary Yankiver: Yeah.
+
+10:34:58 --> 10:35:00
+Denise Stokowski: Would be great, um…
+
+10:34:59 --> 10:35:04
+Zachary Yankiver: Do you want to take that as an action and set up some time and we'll do some discovery with Luca?
+
+10:35:00 --> 10:35:02
+Denise Stokowski: Yeah, yeah.
+
+10:35:02 --> 10:35:04
+Denise Stokowski: Yep.
+
+10:35:04 --> 10:35:05
+Denise Stokowski: Yep.
+
+10:35:05 --> 10:35:07
+Denise Stokowski: Cool.

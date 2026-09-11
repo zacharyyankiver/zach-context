@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "next_id": 115,
+  "next_id": 119,
   "items": [
     {
       "id": "A0002",
@@ -1459,6 +1459,58 @@
       "notes": "",
       "created_at": "2026-09-08",
       "updated_at": "2026-09-08"
+    },
+    {
+      "id": "A0115",
+      "title": "Write one-pager covering Design Groups Option A, Option B, and the variant/DSI-recognition stretch goal",
+      "status": "todo",
+      "owner": "Zachary Yankiver",
+      "project": "applied-ai-solutions",
+      "category": "Design Groups",
+      "priority": "medium",
+      "source": "/Users/zachary.yankiver/personal-context/projects/applied-ai-solutions/summaries/meetings/2026-09-11-dsi-power-hour-design-groups.md",
+      "notes": "Serves as a lightweight reference (not a full PRD) ahead of the partner video demo and Sept 22 in-person DPP session.",
+      "created_at": "2026-09-11",
+      "updated_at": "2026-09-11"
+    },
+    {
+      "id": "A0116",
+      "title": "Help Erin record/produce the Design Groups demo video for Berlin workshop design partners",
+      "status": "todo",
+      "owner": "Zachary Yankiver",
+      "project": "applied-ai-solutions",
+      "category": "Design Groups",
+      "priority": "medium",
+      "source": "/Users/zachary.yankiver/personal-context/projects/applied-ai-solutions/summaries/meetings/2026-09-11-design-groups-discovery.md",
+      "notes": "For early engagement/feedback from Berlin workshop design partners who specifically requested design grouping.",
+      "created_at": "2026-09-11",
+      "updated_at": "2026-09-11"
+    },
+    {
+      "id": "A0117",
+      "title": "Get notified by Konstantin when the ExO visual modeler ships, then demo it to the team",
+      "status": "todo",
+      "owner": "Zachary Yankiver",
+      "project": "applied-ai-solutions",
+      "category": "ExO",
+      "priority": "low",
+      "source": "/Users/zachary.yankiver/personal-context/projects/applied-ai-solutions/summaries/meetings/2026-09-08-upgrade-updates-dsi-konstantin.md",
+      "notes": "New schema/composite visual modeler with Storybook-iframe heuristic; feature-flagged under M1, expected to ship imminently as of 2026-09-08.",
+      "created_at": "2026-09-11",
+      "updated_at": "2026-09-11"
+    },
+    {
+      "id": "A0118",
+      "title": "Set up / join Luca discovery session on Figma integration responsive behavior",
+      "status": "todo",
+      "owner": "Zachary Yankiver",
+      "project": "applied-ai-solutions",
+      "category": "Figma Integration",
+      "priority": "high",
+      "source": "/Users/zachary.yankiver/personal-context/projects/applied-ai-solutions/summaries/meetings/2026-09-09-first-iteration-figma-integration.md",
+      "notes": "Co-owned with Denise Stokowski. Discovery session with Luca (dev on Contentful's own marketing/web team) on how responsive behavior for composed components/templates is handled today, and whether Figma-derived info can help solve it in ExO. Zach explicitly asked to be included. Raised in both the First Iteration Figma Integration and same-day Weekly Figma Check-in meetings (see also summaries/meetings/2026-09-09-weekly-figma-checkin.md); targeted ahead of the in-person Denver partner onsite.",
+      "created_at": "2026-09-11",
+      "updated_at": "2026-09-11"
     }
   ]
 }

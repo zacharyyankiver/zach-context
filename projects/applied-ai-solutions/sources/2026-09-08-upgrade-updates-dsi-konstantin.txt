@@ -1,0 +1,545 @@
+Upgrade Updates +DSI — 2026-09-08 08:30 (GMT-6:00)
+
+Attendees (as identified in transcript): Zachary Yankiver, Konstantin Shtondenko
+
+---
+
+08:32:42 --> 08:32:43
+Konstantin Shtondenko: Exactly.
+
+08:32:43 --> 08:32:50
+Konstantin Shtondenko: Just had my previous call ended. Do you mind I'm going to grab water?
+
+08:32:49 --> 08:32:51
+Zachary Yankiver: No, go for it.
+
+08:32:50 --> 08:32:54
+Konstantin Shtondenko: Short break, three minutes, be with you in five.
+
+08:32:53 --> 08:32:54
+Zachary Yankiver: Go for it.
+
+08:32:54 --> 08:32:55
+Konstantin Shtondenko: Yeah, 35.
+
+08:32:54 --> 08:32:56
+Zachary Yankiver: No hurry. Go for it.
+
+08:35:34 --> 08:35:36
+Konstantin Shtondenko: Hey.
+
+08:35:39 --> 08:35:41
+Zachary Yankiver: Hello.
+
+08:35:41 --> 08:35:42
+Konstantin Shtondenko: Hey, how's it going?
+
+08:35:43 --> 08:35:50
+Zachary Yankiver: Good, just trying to shake off the long weekend and get my mind back into work mode.
+
+08:35:49 --> 08:35:52
+Konstantin Shtondenko: Did you have a holiday Monday?
+
+08:35:51 --> 08:35:53
+Zachary Yankiver: Yeah, we were off yesterday.
+
+08:35:53 --> 08:35:57
+Konstantin Shtondenko: What's the occasion? Sorry, I'm not following the…
+
+08:35:56 --> 08:35:58
+Zachary Yankiver: Labor Day?
+
+08:35:57 --> 08:35:59
+Konstantin Shtondenko: Labor Day.
+
+08:35:59 --> 08:36:00
+Zachary Yankiver: Yeah.
+
+08:35:59 --> 08:36:06
+Konstantin Shtondenko: That's such a confusing thing. Labor Day is a holiday.
+
+08:36:04 --> 08:36:06
+Zachary Yankiver: Yeah.
+
+08:36:06 --> 08:36:13
+Zachary Yankiver: Exactly. Exactly. It's not what it sounds like. There is no labor on Labor Day.
+
+08:36:11 --> 08:36:15
+Konstantin Shtondenko: Mm-hmm. It should be called Holiday Day.
+
+08:36:14 --> 08:36:29
+Zachary Yankiver: Yeah, yeah, it's just a… like, there's these three-day weekends we get, one in the beginning of September, and one in, like, May, Labor Day, Memorial Day, every year. Um…
+
+08:36:28 --> 08:36:29
+Konstantin Shtondenko: Mm-hmm.
+
+08:36:29 --> 08:36:33
+Zachary Yankiver: So yeah, that just…
+
+08:36:33 --> 08:36:42
+Zachary Yankiver: Enjoyed it, but now back into the swing of things, so appreciate you making the time here. I think, um, I just wanted to get realigned…
+
+08:36:42 --> 08:36:43
+Zachary Yankiver: Um…
+
+08:36:44 --> 08:36:59
+Zachary Yankiver: Basically, last we spoke, we were still kind of reviewing the PRD, and then, like, I got some pushback from Ben and some of the, like, higher-up engineers on, like, still, why is… why are…
+
+08:36:59 --> 08:37:15
+Zachary Yankiver: is Upgrade not leveraging DSI? And then I think Ben and maybe Alex went back to you and gave you some more direction, and I just don't know what, like, the whole fallout was, and instead of playing broken telephone, I figured I'd go directly to you and just say, like.
+
+08:37:15 --> 08:37:26
+Zachary Yankiver: ask, like, where… where things are at, um, have you refocused, are you still going down the same path, like, what… what… what may have changed or not, um, and just getting an update from…
+
+08:37:24 --> 08:37:35
+Konstantin Shtondenko: Yeah, yeah. No, you remember what we agreed on is that we're gonna steer people towards.
+
+08:37:35 --> 08:37:40
+Konstantin Shtondenko: Implement things in code and then import them.
+
+08:37:40 --> 08:37:41
+Konstantin Shtondenko: Uh…
+
+08:37:41 --> 08:37:48
+Konstantin Shtondenko: But anyway, I think you folks still need to take into consideration someone might.
+
+08:37:48 --> 08:37:54
+Konstantin Shtondenko: Go and create a component in the platform before they run the import tool.
+
+08:37:54 --> 08:38:01
+Konstantin Shtondenko: Like, you can, you have some reconciliation strategies anyway, regardless of what upgrade.
+
+08:38:01 --> 08:38:03
+Konstantin Shtondenko: how Upgrade is set up.
+
+08:38:03 --> 08:38:10
+Konstantin Shtondenko: Uh, what we are figuring out on our end is, like, that change…
+
+08:38:10 --> 08:38:18
+Konstantin Shtondenko: means we would need to do some changes to our ETL process. In particular, we would need to…
+
+08:38:18 --> 08:38:20
+Konstantin Shtondenko: Ah, go and.
+
+08:38:20 --> 08:38:31
+Konstantin Shtondenko: Import components with DSI. Sorry, we still call it DSI. I kind of want to call it component import. So use component import.
+
+08:38:26 --> 08:38:28
+Zachary Yankiver: Yeah, internally, I don't know.
+
+08:38:31 --> 08:38:33
+Zachary Yankiver: Mm-hmm.
+
+08:38:31 --> 08:38:46
+Konstantin Shtondenko: to bring components in and then you run to create composite components according to the upgrade plan and the templates and so on. So we're going to need to split our execution process versus.
+
+08:38:46 --> 08:38:51
+Konstantin Shtondenko: How it is right now, just creating everything, and then —.
+
+08:38:51 --> 08:38:54
+Konstantin Shtondenko: Yeah, which would produce for you a problem of reconciliation.
+
+08:38:54 --> 08:38:56
+Zachary Yankiver: Mm-hmm.
+
+08:38:55 --> 08:39:12
+Konstantin Shtondenko: We need to see if that's an epic or a user story. I don't see it as a big problem. One thing that wasn't super clear for us, whether you would like us to still inform you about.
+
+08:39:12 --> 08:39:21
+Konstantin Shtondenko: The components we think the customer will implement based on the upgrade guidance, so that you don't need to be…
+
+08:39:21 --> 08:39:31
+Konstantin Shtondenko: Like, hey, you guys just get an extra safe safeguard there. Uh, but on on another hand, like, you have your own, uh.
+
+08:39:31 --> 08:39:34
+Konstantin Shtondenko: A process of discovering components.
+
+08:39:34 --> 08:39:37
+Konstantin Shtondenko: And this would be —.
+
+08:39:37 --> 08:39:54
+Konstantin Shtondenko: a fork in this process, so, like, oh, like, if we have… if Upgrade told us that customer implemented section component, uh, and, um, I don't know, superhero component, that I could, like, find them by a name, because, uh…
+
+08:39:54 --> 08:39:56
+Konstantin Shtondenko: It's, um…
+
+08:39:56 --> 08:39:59
+Konstantin Shtondenko: Upgrade told us. What do you think about this?
+
+08:40:00 --> 08:40:03
+Zachary Yankiver: I'm trying to wrap my head around it, so, like…
+
+08:40:03 --> 08:40:12
+Zachary Yankiver: They still use Design System Import, they bring in components, but then they go through Upgrade, and then they created a section component?
+
+08:40:08 --> 08:40:10
+Konstantin Shtondenko: No, no.
+
+08:40:11 --> 08:40:16
+Konstantin Shtondenko: No, not like that. Uh, they… they run an upgrade.
+
+08:40:16 --> 08:40:27
+Konstantin Shtondenko: the Upgrade tells them, hey, like, you… uh, you miss a section component, go implement a section component. You miss a hero component, go implement the hero component.
+
+08:40:27 --> 08:40:30
+Konstantin Shtondenko: And then they go and implement them.
+
+08:40:30 --> 08:40:39
+Konstantin Shtondenko: And this is where you could just discover them with your existing approach.
+
+08:40:39 --> 08:40:40
+Zachary Yankiver: Mm-hmm.
+
+08:40:39 --> 08:40:45
+Konstantin Shtondenko: Or we could actually tell you, like, we could have, like, a handoff to you and say.
+
+08:40:45 --> 08:40:51
+Konstantin Shtondenko: Upgrade told this customer to implement a section component and hero component.
+
+08:40:51 --> 08:40:56
+Konstantin Shtondenko: So when you go and search the code base, you're actually like not just.
+
+08:40:56 --> 08:41:01
+Konstantin Shtondenko: like, look in a fuzzy way, but, like, actually look in a…
+
+08:41:01 --> 08:41:07
+Konstantin Shtondenko: things Aubrey told you would exist that customer confirmed they implemented.
+
+08:41:07 --> 08:41:13
+Zachary Yankiver: Got it. Okay. Yeah, I mean, I see value there, I'm just wondering if that's something…
+
+08:41:14 --> 08:41:19
+Zachary Yankiver: that we should approach for M2 or if that's more of like a nice to have.
+
+08:41:17 --> 08:41:26
+Konstantin Shtondenko: Discuss… discuss with your team, like, yeah, I also, like, wasn't quite sure. I think on the one hand, it, like, kinda makes…
+
+08:41:26 --> 08:41:42
+Konstantin Shtondenko: Uh, make sure that there is no gap between what you just kind of, like, you accidentally didn't miss something that we told the customer to implement, they implemented, but then component import didn't bring this in, and now we're failing when we're trying to create.
+
+08:41:42 --> 08:41:44
+Konstantin Shtondenko: Templates and stuff.
+
+08:41:44 --> 08:41:45
+Zachary Yankiver: Mm-hmm.
+
+08:41:44 --> 08:41:47
+Konstantin Shtondenko: So it kind of reduces that risk.
+
+08:41:47 --> 08:41:49
+Konstantin Shtondenko: But I don't know, like, yes.
+
+08:41:47 --> 08:42:01
+Zachary Yankiver: Yeah, I mean, given the current version, like, of component import, I mean, we'll… if they went and created those components in code, we wouldn't… there's… I don't see any…
+
+08:42:01 --> 08:42:16
+Zachary Yankiver: version in which we would miss it. It would just be a matter of, like, the user being in the CLI, like, being directed to those components, if, like, we wanted to do that handoff, as opposed to them having to, like, pick them out and then import them.
+
+08:42:03 --> 08:42:04
+Konstantin Shtondenko: Yep.
+
+08:42:14 --> 08:42:31
+Konstantin Shtondenko: You know what? I think there's another possibility that we check before we start creating composite components and templates. We could check, hey, did we get all of the components we were expecting from the component import tool?
+
+08:42:31 --> 08:42:36
+Konstantin Shtondenko: And if not, we could say to the user, hey, component import didn't import this. Did you implement it?
+
+08:42:31 --> 08:42:32
+Zachary Yankiver: Mm-hmm.
+
+08:42:36 --> 08:42:38
+Zachary Yankiver: Mm-hmm.
+
+08:42:36 --> 08:42:48
+Konstantin Shtondenko: they just pick it up, and, like, maybe, like… and then they could go and fix it in the component input, they could… I think you have a possibility to, like, specify a pass that they could give, like.
+
+08:42:48 --> 08:42:51
+Konstantin Shtondenko: Okay, there's a component here you missed.
+
+08:42:51 --> 08:42:52
+Konstantin Shtondenko: Bring this in.
+
+08:42:52 --> 08:43:01
+Zachary Yankiver: Yeah, yeah, that makes a lot of sense to me. I think, like, yeah, I think we have the tools in place for them to, like.
+
+08:42:52 --> 08:42:53
+Konstantin Shtondenko: Yeah. Okay.
+
+08:42:53 --> 08:42:55
+Konstantin Shtondenko: Thank you.
+
+08:43:01 --> 08:43:08
+Zachary Yankiver: Rectify it any way they need to, but if we wanted to, like, bubble something up and, like.
+
+08:43:06 --> 08:43:08
+Konstantin Shtondenko: Okay.
+
+08:43:08 --> 08:43:11
+Zachary Yankiver: Give them a little bit more information, it's probably more helpful.
+
+08:43:08 --> 08:43:09
+Konstantin Shtondenko: Is that…
+
+08:43:09 --> 08:43:19
+Konstantin Shtondenko: I think then, like, I think it makes more sense to do this check on our end, especially because we will… we are…
+
+08:43:19 --> 08:43:29
+Konstantin Shtondenko: uh… like, your flow would succeed without this, like, our flow would fail if we don't get… so, like, it makes sense to show the validation error there.
+
+08:43:29 --> 08:43:39
+Zachary Yankiver: Yeah. Okay, yeah, I'm good with that, and like, we can always pivot and adjust, depend on customer feedback, but I think for now, I think that's a good start.
+
+08:43:34 --> 08:43:35
+Konstantin Shtondenko: Mm-hmm.
+
+08:43:36 --> 08:43:37
+Konstantin Shtondenko: Okay.
+
+08:43:38 --> 08:43:40
+Konstantin Shtondenko: Yep, yep.
+
+08:43:40 --> 08:43:42
+Zachary Yankiver: Okay.
+
+08:43:41 --> 08:43:50
+Konstantin Shtondenko: I don't know if you're aware of this, but we're doing our review interface into a general visual modeler for Excel.
+
+08:43:51 --> 08:44:03
+Konstantin Shtondenko: So we're going to be able to model Excel from scratch, including modeling content types, modeling templates, components, the data bindings and stuff.
+
+08:44:03 --> 08:44:17
+Konstantin Shtondenko: Um, and yeah, just wanted you to be aware of this development. Uh, gonna put it in, uh, in the internal accounts. Now you, I think you would be able to go into the interface and…
+
+08:44:09 --> 08:44:10
+Zachary Yankiver: Is it?
+
+08:44:17 --> 08:44:19
+Konstantin Shtondenko: enable that soon.
+
+08:44:19 --> 08:44:22
+Konstantin Shtondenko: Uh, yeah. Let's just see.
+
+08:44:20 --> 08:44:31
+Zachary Yankiver: Yeah, just let me know when that's ready. I'd like… I definitely would like to see it and play around with it. Um, any potential downstream impacts with that that we should be aware of? Like…
+
+08:44:31 --> 08:44:39
+Zachary Yankiver: If they're modeling components via the interface, is there, like, something we would have to, like, pick up and read instead?
+
+08:44:37 --> 08:44:47
+Konstantin Shtondenko: I mean, potentially, maybe you could reuse some of our interface, like, we could explore that direction, because what we can show is we can show…
+
+08:44:47 --> 08:44:49
+Konstantin Shtondenko: Um…
+
+08:44:49 --> 08:44:56
+Konstantin Shtondenko: We could show coded components and composing them together visually.
+
+08:44:56 --> 08:44:57
+Zachary Yankiver: Mm-hmm.
+
+08:44:56 --> 08:45:04
+Konstantin Shtondenko: So I'm thinking in your case, we could show all of the coded components that component import brought in.
+
+08:45:04 --> 08:45:05
+Zachary Yankiver: Mm-hmm.
+
+08:45:04 --> 08:45:06
+Konstantin Shtondenko: And…
+
+08:45:06 --> 08:45:13
+Zachary Yankiver: So you could visually represent those components the way they would look on a UI? Is that what you're saying?
+
+08:45:07 --> 08:45:08
+Konstantin Shtondenko: Potential.
+
+08:45:12 --> 08:45:25
+Konstantin Shtondenko: No, we have a schema representation. We actually have an idea for UI. We basically have something like that. Let me just show you.
+
+08:45:16 --> 08:45:18
+Zachary Yankiver: Okay.
+
+08:45:23 --> 08:45:28
+Zachary Yankiver: Yeah, yeah, yeah, that I've seen, the, like, the, like, mapping. Mm-hmm.
+
+08:45:25 --> 08:45:26
+Konstantin Shtondenko: Bye.
+
+08:45:26 --> 08:45:27
+Konstantin Shtondenko: Yeah.
+
+08:45:27 --> 08:45:41
+Konstantin Shtondenko: Yeah, yeah, yeah. And this is the map of a template and all the pieces that go into it. Uh, but what we were thinking also for this, that if, uh…
+
+08:45:34 --> 08:45:36
+Zachary Yankiver: Mm-hmm.
+
+08:45:41 --> 08:45:56
+Konstantin Shtondenko: if you open, if you focus on the component, and we have a storybook link, uh, in the description of the component, we would actually embed, uh, like, a storybook, uh, in it. So, like, when you're looking at the schema.
+
+08:45:44 --> 08:45:46
+Zachary Yankiver: Yes.
+
+08:45:56 --> 08:45:58
+Konstantin Shtondenko: Of, say, this, um…
+
+08:45:58 --> 08:46:14
+Konstantin Shtondenko: I mean, those are layout components, they are invisible, but maybe like this one spacer, like I could be looking at this schema, but I could also be seeing on the right an embed of Storybook.
+
+08:46:14 --> 08:46:16
+Konstantin Shtondenko: And I like seeing how it works.
+
+08:46:14 --> 08:46:19
+Zachary Yankiver: Is that only for cut… is that only for customers who are Storybook?
+
+08:46:19 --> 08:46:21
+Zachary Yankiver: Users…
+
+08:46:20 --> 08:46:24
+Konstantin Shtondenko: That, of course, yeah, that would work only for those with Storybook.
+
+08:46:21 --> 08:46:23
+Zachary Yankiver: Yeah.
+
+08:46:24 --> 08:46:34
+Zachary Yankiver: Yeah, yeah. I mean, worth the consideration, but then are you looking to build an integration with Storybook for this?
+
+08:46:34 --> 08:46:49
+Konstantin Shtondenko: So, this kind of integration I'm talking is, like, super, uh, low-hanging fruit, uh, is, uh, is basically, uh, just you have a URL to the component page, to the story of the component.
+
+08:46:49 --> 08:46:58
+Konstantin Shtondenko: And Storybook out of the box comes with embedding — a setup for embedding. So I could just embed it as a iframe.
+
+08:46:58 --> 08:47:14
+Konstantin Shtondenko: So it's not a full-blown integration or anything. It's just some heuristics, basically. I was thinking to reuse the description field, actually not have anything more fancy. If you add to your description of the component a storybook URL.
+
+08:46:58 --> 08:47:00
+Zachary Yankiver: Okay.
+
+08:47:15 --> 08:47:33
+Konstantin Shtondenko: And, uh, then we, we, we, because like, I think it's nice to see not only just on this, this is conceptual, but I want to see like, uh, how this works and like storybook gives me ability to click experiment with settings and see different states of the component.
+
+08:47:24 --> 08:47:26
+Zachary Yankiver: Mm-hmm.
+
+08:47:33 --> 08:47:35
+Zachary Yankiver: Mm-hmm.
+
+08:47:33 --> 08:47:39
+Konstantin Shtondenko: So I think it's actually listed here. Maybe you've seen this doc.
+
+08:47:40 --> 08:47:43
+Konstantin Shtondenko: It's one of the ideas is —.
+
+08:47:43 --> 08:47:45
+Konstantin Shtondenko: Oh, yeah.
+
+08:47:45 --> 08:47:48
+Konstantin Shtondenko: Here it is, reference artifacts.
+
+08:47:48 --> 08:47:51
+Konstantin Shtondenko: And in particular, I would love to see this.
+
+08:47:51 --> 08:47:59
+Konstantin Shtondenko: near the image component and not just the image component properties in Excel.
+
+08:47:57 --> 08:47:58
+Zachary Yankiver: Yeah.
+
+08:47:59 --> 08:48:08
+Zachary Yankiver: Yeah, let's explore that a little further, I don't know, probably, definitely post them too, but I feel like…
+
+08:48:08 --> 08:48:16
+Zachary Yankiver: There is an opportunity here to do more of a deeper storybook implementation and integration.
+
+08:48:11 --> 08:48:13
+Konstantin Shtondenko: Yeah.
+
+08:48:14 --> 08:48:23
+Konstantin Shtondenko: But that's what we're showing in general. That's our interface. We could show the relationship between things, bindings.
+
+08:48:23 --> 08:48:27
+Konstantin Shtondenko: Uh, reference bindings we're gonna show…
+
+08:48:27 --> 08:48:29
+Konstantin Shtondenko: Um…
+
+08:48:30 --> 08:48:46
+Konstantin Shtondenko: Composites we're going to show. I could explore, OK, I have a composite component. Hero section consists of a section, hero heading, inline, primary CTA, secondary CTA. I could drill down into them.
+
+08:48:46 --> 08:48:55
+Konstantin Shtondenko: I can see what they accept and I could see what this composite exposes. So out of the…
+
+08:48:55 --> 08:49:06
+Konstantin Shtondenko: five set design settings the hero heading has. For example, in the composite, I'm only exposing one or two things like that.
+
+08:49:04 --> 08:49:05
+Zachary Yankiver: Mmhm.
+
+08:49:06 --> 08:49:08
+Konstantin Shtondenko: Um…
+
+08:49:06 --> 08:49:08
+Zachary Yankiver: Yep.
+
+08:49:08 --> 08:49:13
+Konstantin Shtondenko: So that's the general idea behind the UI.
+
+08:49:12 --> 08:49:23
+Zachary Yankiver: Yeah. Oh, this is super interesting. I was wanting to see if it's worth one once we get it to once it's available.
+
+08:49:23 --> 08:49:35
+Zachary Yankiver: Uh, in our lo- in our, um, internal environments to demo it to my team, just so that they have some visibility to it as well. When did you say that was gonna be?
+
+08:49:27 --> 08:49:29
+Konstantin Shtondenko: Mm-hmm.
+
+08:49:35 --> 08:49:37
+Zachary Yankiver: You said sometime this week?
+
+08:49:35 --> 08:49:44
+Konstantin Shtondenko: I think that's either today or tomorrow. I got to check if the entitlement change has been shipped because right now it's feature flagged.
+
+08:49:44 --> 08:49:51
+Konstantin Shtondenko: But we're doing it based on the entitlement so that you, anybody with an M1 entitlement could go.
+
+08:49:49 --> 08:49:51
+Zachary Yankiver: Okay.
+
+08:49:51 --> 08:49:59
+Konstantin Shtondenko: for now to the URL, but we're also going to probably put a button in the feature preview center.
+
+08:49:59 --> 08:50:04
+Zachary Yankiver: Okay. Um, and it's exposed no matter…
+
+08:50:00 --> 08:50:01
+Konstantin Shtondenko: Okay.
+
+08:50:04 --> 08:50:18
+Zachary Yankiver: What state the in like the org is in, right? Like even if you have components already created or anything like that. Okay. Okay. Yeah, I'll get in there and play around with it. Just gimme, if you don't mind just like slacking me or whatever.
+
+08:50:11 --> 08:50:13
+Konstantin Shtondenko: Yeah, yeah.
+
+08:50:17 --> 08:50:19
+Konstantin Shtondenko: Yeah.
+
+08:50:18 --> 08:50:23
+Zachary Yankiver: Letting me know as soon as it's available, I'll start jumping in and playing around with it.
+
+08:50:21 --> 08:50:26
+Konstantin Shtondenko: Yes. Yep. All right. Thanks. Bye.
+
+08:50:23 --> 08:50:24
+Zachary Yankiver: Cool.
+
+08:50:25 --> 08:50:32
+Zachary Yankiver: Yeah, uh, uh, one more thing quickly. Did you have a chance to, uh, chat with Clorox at all? Was that helpful?
+
+08:50:27 --> 08:50:28
+Konstantin Shtondenko: Mm-hmm.
+
+08:50:33 --> 08:50:36
+Konstantin Shtondenko: I am scheduling. They haven't scheduled yet.
+
+08:50:36 --> 08:50:39
+Konstantin Shtondenko: But hope, hope, yeah.

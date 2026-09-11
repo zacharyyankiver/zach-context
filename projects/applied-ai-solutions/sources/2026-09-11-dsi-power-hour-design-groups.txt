@@ -1,0 +1,1040 @@
+DSI Power Hour [Remote] — 2026-09-11 10:31 (GMT-6:00)
+
+Attendees (as identified in transcript): Zachary Yankiver, Tyler Washington, Andrew Westgard, Ryun Song, Tyler Pina, Harika Kondur
+
+---
+
+10:31:10 --> 10:31:13
+Zachary Yankiver: Happy Friday, everyone.
+
+10:31:11 --> 10:31:13
+Tyler Washington: More.
+
+10:31:14 --> 10:31:15
+Tyler Washington: Happy Friday.
+
+10:31:47 --> 10:31:49
+Zachary Yankiver: Alright, I think we have…
+
+10:31:49 --> 10:31:52
+Zachary Yankiver: There we go. Now we've got everyone.
+
+10:31:52 --> 10:32:02
+Zachary Yankiver: Did we want to pick up on yesterday's conversation today on design groups and chat through it?
+
+10:32:02 --> 10:32:10
+Zachary Yankiver: Um, before we jump into that, was there anything pressing that the team wanted to talk about regarding, like, in-flight work?
+
+10:32:15 --> 10:32:17
+Zachary Yankiver: Okay.
+
+10:32:18 --> 10:32:26
+Zachary Yankiver: All right. So I'm going to use this time to align on design groups.
+
+10:32:28 --> 10:32:38
+Zachary Yankiver: So, I know after yesterday's demo, there were some side conversations after the fact, and talking about how this solution might work. Um…
+
+10:32:39 --> 10:32:45
+Zachary Yankiver: I think there's… was definitely some great discussion around, like, what, like, the…
+
+10:32:45 --> 10:33:02
+Zachary Yankiver: larger scope solution should look like when we get all the way up to, like, theming and being able to apply a theme at, like, the page level, but that brings in some, like, inherent complexity that I don't think we want to.
+
+10:33:02 --> 10:33:14
+Zachary Yankiver: touch on for M2. So basically, what Andrew and Aaron explained to me yesterday, and I don't know, Andrew, was this the conversation you had with Tyler and Tyler yesterday as well?
+
+10:33:13 --> 10:33:19
+Andrew Westgard: It was kind of… they can correct me if I'm wrong, but yes, the…
+
+10:33:19 --> 10:33:29
+Andrew Westgard: When we're talking about groups at a page level, right, it's one of the same issues of we'll need to kind of think about.
+
+10:33:29 --> 10:33:40
+Andrew Westgard: this, like, cascading level of tokens, where you're forcing, like, a specific, like, set. I can use design-specific language, but I'm trying to use the language that we used yesterday.
+
+10:33:40 --> 10:33:55
+Andrew Westgard: kind of force, if your theme is X, all tokens of similar value need to be another… all tokens, all components need to kind of force everything in a cascading kind of downward fashion. Um…
+
+10:33:53 --> 10:33:54
+Zachary Yankiver: Yeah.
+
+10:33:55 --> 10:33:56
+Andrew Westgard: Yeah.
+
+10:33:56 --> 10:34:01
+Zachary Yankiver: Yeah, so I guess, like, the complexity there that was called out was, like.
+
+10:34:02 --> 10:34:17
+Zachary Yankiver: the token primary color for a Christmas theme could be, like, a red hex code, and for a Thanksgiving theme, it could be a orange hex code, but, like, the token itself is called primary color.
+
+10:34:17 --> 10:34:28
+Zachary Yankiver: And so, when we get to that theme level, how do we, like, decipher that from the code, and what does that look like? Gets really complicated. I think to narrow down the scope.
+
+10:34:28 --> 10:34:36
+Zachary Yankiver: The best solution, and, like, we're already getting some confirmation and thumbs up that there's value here at the, like.
+
+10:34:36 --> 10:34:45
+Zachary Yankiver: component level at its highest level, from… all the way from, like, a coded component, Atomic component block, to, like.
+
+10:34:45 --> 10:34:48
+Zachary Yankiver: All the way to a composed component where it's.
+
+10:34:48 --> 10:34:52
+Zachary Yankiver: Now, creating a design group is just assigning.
+
+10:34:52 --> 10:34:54
+Zachary Yankiver: a…
+
+10:34:55 --> 10:35:02
+Zachary Yankiver: a token to a prop in a specific instance, let's call it a group, and then.
+
+10:35:02 --> 10:35:09
+Zachary Yankiver: Saying that this, you know, that the user can apply that in the experience when they go to the component.
+
+10:35:09 --> 10:35:19
+Zachary Yankiver: there's, like, a drop-down of different groups, and they can just assign it, and now all those prop values with tokens get automatically populated. So…
+
+10:35:19 --> 10:35:31
+Zachary Yankiver: I think that's where we're kind of drawing the line on scope for M2, is solving it only at the component level. Now, from a solution standpoint, Ryan, if you don't want to, like, tie.
+
+10:35:31 --> 10:35:35
+Zachary Yankiver: groups to components like I'm off.
+
+10:35:35 --> 10:35:51
+Zachary Yankiver: For whatever you think is right from like a scalable perspective, but from a functionality perspective, like the value add is a marketer who doesn't understand design tokens doesn't have to.
+
+10:35:51 --> 10:36:00
+Zachary Yankiver: select a specific token for a prop, and they can just pick from a dropdown and say, I want to apply this group.
+
+10:36:02 --> 10:36:10
+Ryun Song: Yeah, I think that makes total sense. Like, to me, if I just had, like, a two-line summary of what we're trying to accomplish for M2 is…
+
+10:36:10 --> 10:36:17
+Ryun Song: Two parts. Part one is users have a way to define the groups.
+
+10:36:17 --> 10:36:20
+Ryun Song: And then the other part is when they're…
+
+10:36:21 --> 10:36:23
+Ryun Song: composing their components.
+
+10:36:23 --> 10:36:25
+Ryun Song: They can apply a group.
+
+10:36:25 --> 10:36:28
+Ryun Song: To it, instead of manually assigning.
+
+10:36:28 --> 10:36:31
+Ryun Song: It's basically my understanding.
+
+10:36:31 --> 10:36:35
+Zachary Yankiver: Correct. Yeah, so I'm happy to pull up…
+
+10:36:35 --> 10:36:45
+Zachary Yankiver: Aaron's demo environment again and walk through it if anybody wants to see that piece of it again to refresh your memories.
+
+10:36:45 --> 10:36:50
+Zachary Yankiver: But I'll lean on the group here to let me know if that's necessary.
+
+10:36:50 --> 10:36:52
+Tyler Washington: Yes, please.
+
+10:36:51 --> 10:37:01
+Zachary Yankiver: OK, cool. Let me find it, Andrew, unless you have it handy. But I think I can pick it up pretty quickly.
+
+10:37:01 --> 10:37:03
+Zachary Yankiver: Here we go.
+
+10:37:04 --> 10:37:06
+Zachary Yankiver: All right, let me share my screen.
+
+10:37:08 --> 10:37:10
+Zachary Yankiver: Alright, so…
+
+10:37:11 --> 10:37:15
+Zachary Yankiver: I'll start with the value add. The goal is…
+
+10:37:15 --> 10:37:18
+Zachary Yankiver: At the experience level.
+
+10:37:18 --> 10:37:21
+Zachary Yankiver: When I have a…
+
+10:37:22 --> 10:37:32
+Zachary Yankiver: component that is, like, a composite component made up of multiple components, or even at the most granular level, when I go into this design.
+
+10:37:32 --> 10:37:53
+Zachary Yankiver: Uh, tab under the card. Now I could just, like, apply a group, whatever it's named manually, whether it's bold or subtle, and then once bold is applied, all these props are automatically populated. Uh, whether or not, like, that's what we want the functionality to be, or if this is all hidden, or do we want to, like, gate it?
+
+10:37:54 --> 10:38:09
+Zachary Yankiver: I think if it adds more complexity to the solution, where, like, we give the designer the ability to, like, gate it, maybe we leave that out of scope as well, and we just, like, leave it to this auto-populate, and maybe it's just visible or not.
+
+10:38:09 --> 10:38:18
+Zachary Yankiver: Uh, that's still TBD, but definitely auto-populating these props is the true value. What does that look like from, like, a…
+
+10:38:18 --> 10:38:26
+Zachary Yankiver: functional setup perspective. It's in your design system, you go to your components, and you've got.
+
+10:38:26 --> 10:38:29
+Zachary Yankiver: your button component.
+
+10:38:29 --> 10:38:34
+Zachary Yankiver: And in here, you can add a design group, you can call it.
+
+10:38:34 --> 10:38:42
+Zachary Yankiver: Bold, or whatever you want to call it, and then from there, you can select color primary.
+
+10:38:42 --> 10:38:44
+Zachary Yankiver: whatever the…
+
+10:38:44 --> 10:38:48
+Zachary Yankiver: Border color is, and so on, and then…
+
+10:38:48 --> 10:38:52
+Zachary Yankiver: Once you've done that, you've got this bold group.
+
+10:38:52 --> 10:38:55
+Zachary Yankiver: And then you go back.
+
+10:38:57 --> 10:39:03
+Zachary Yankiver: Ooh, how did… Here we go. And then if that…
+
+10:39:03 --> 10:39:08
+Zachary Yankiver: component is that button component is based on a card.
+
+10:39:08 --> 10:39:11
+Zachary Yankiver: Now, in here…
+
+10:39:11 --> 10:39:16
+Zachary Yankiver: You can see that design group, you can apply it.
+
+10:39:16 --> 10:39:18
+Zachary Yankiver: Or…
+
+10:39:18 --> 10:39:31
+Zachary Yankiver: create… oh, sorry, you could see the design group for the button here, and apply it, do whatever guardrails you want to do for it. Say, primary and secondary groups are available here, and then on top of that, you can.
+
+10:39:31 --> 10:39:35
+Zachary Yankiver: Add a new design group and stack on top of it.
+
+10:39:35 --> 10:39:47
+Zachary Yankiver: And then, taking that even a step further, is this, like, 3-card section that now you have this card design group that.
+
+10:39:47 --> 10:39:55
+Zachary Yankiver: you… somebody named Heavy or Soft, and then you can apply and stack a design group on top of that. Any questions?
+
+10:40:00 --> 10:40:05
+Zachary Yankiver: Do we feel like we, I'm sorry, Ryan, were you gonna say something? You looked like you were about to start talking.
+
+10:40:04 --> 10:40:07
+Ryun Song: Yeah, I was gonna say…
+
+10:40:07 --> 10:40:11
+Ryun Song: Wait. Is there a management view? Let's say they create like.
+
+10:40:12 --> 10:40:15
+Ryun Song: 15 groups, right?
+
+10:40:12 --> 10:40:14
+Zachary Yankiver: Yes.
+
+10:40:17 --> 10:40:20
+Zachary Yankiver: Yeah, uh, the answer to that is…
+
+10:40:20 --> 10:40:24
+Zachary Yankiver: Probably valuable. At the same time.
+
+10:40:24 --> 10:40:30
+Zachary Yankiver: what does that look like for M2 scope? Is that gonna be massive? Like, maybe we…
+
+10:40:30 --> 10:40:36
+Zachary Yankiver: Maybe we can, like, understand what the level of effort is before we decide to, like.
+
+10:40:36 --> 10:40:39
+Zachary Yankiver: Strip it, but I'm assuming.
+
+10:40:39 --> 10:40:48
+Zachary Yankiver: That adds some extra level of complexity to what we want to deliver, and I'm okay with leaving that out and, like, having that be, like, the fast follow.
+
+10:40:50 --> 10:41:07
+Tyler Pina: I feel like the hard part about a management view is that if we choose to create that type of view that's, like, shown in this main design system kind of sidebar there to the left, I feel like we need a lot of alignment on, like, actually getting that in there. Whereas if we were just to keep it kind of tied to the component.
+
+10:41:04 --> 10:41:06
+Zachary Yankiver: Yeah.
+
+10:41:07 --> 10:41:10
+Tyler Pina: We might not need so much kind of.
+
+10:41:11 --> 10:41:15
+Tyler Pina: Uh, uh, alignment on making sure that…
+
+10:41:13 --> 10:41:16
+Zachary Yankiver: Yeah, I know, like, there need…
+
+10:41:15 --> 10:41:16
+Tyler Pina: People are good with it, you know?
+
+10:41:16 --> 10:41:37
+Zachary Yankiver: Good, good, good call out. I agree. Like, where does that live? Is it, is it its own tab here? Is it a under tokens or is it under components? Like where does that live? Who makes that decision? I, and then like, yeah, there's definitely value at like seeing all your groups in one place and seeing.
+
+10:41:37 --> 10:41:49
+Zachary Yankiver: What, like, components, with what props, with what tokens, like, build up that group, um, in one, like, visual kind of tree would probably be very valuable.
+
+10:41:49 --> 10:41:51
+Zachary Yankiver: Um, but…
+
+10:41:51 --> 10:42:04
+Zachary Yankiver: Is it necessary to provide the immediate value of this, like, auto setting of groupings and not enforcing token selections for marketers who don't understand them?
+
+10:42:04 --> 10:42:06
+Zachary Yankiver: I think…
+
+10:42:06 --> 10:42:09
+Zachary Yankiver: The answer is I don't think it's necessary. No.
+
+10:42:09 --> 10:42:22
+Tyler Pina: Yeah, I'm kind of with you there. I think no management view just means we're kind of accepting the fact that there might end up being some duplication of groups across multiple components, but that's all right for M2.
+
+10:42:18 --> 10:42:19
+Zachary Yankiver: Okay.
+
+10:42:19 --> 10:42:20
+Zachary Yankiver: What?
+
+10:42:20 --> 10:42:22
+Zachary Yankiver: Now…
+
+10:42:22 --> 10:42:30
+Zachary Yankiver: Now, could that change, potentially? Um, we're gonna start…
+
+10:42:30 --> 10:42:31
+Zachary Yankiver: Like.
+
+10:42:31 --> 10:42:40
+Zachary Yankiver: sharing a demo of this to our design partner program, like, we'll take a… we'll do a video demo and share it with them and get some feedback, and then also.
+
+10:42:40 --> 10:42:55
+Zachary Yankiver: on the 22nd, we'll have, like, our partners in office going through EXO, and going through design system import, as well as looking to get, like, feedback from them, so I think that's gonna be a good opportunity to, like.
+
+10:42:55 --> 10:42:59
+Zachary Yankiver: after they've gone through Design System Import, seen what, like.
+
+10:42:59 --> 10:43:04
+Zachary Yankiver: components look like and how managing props with tokens looks like.
+
+10:43:04 --> 10:43:21
+Zachary Yankiver: Um, we can share with them, like, our vision for this and get some immediate feedback and see, like, if they're just like, wow, if we don't have a one place to, like, manage and see all these groups, like, then I'm not even gonna use it, then, like, we have to reconsider. But I, I would assume that's not gonna be the case.
+
+10:43:22 --> 10:43:27
+Tyler Pina: Cool, okay. Yeah, because correct me if I'm wrong, Ryan or anybody, like…
+
+10:43:27 --> 10:43:42
+Tyler Pina: having that management view can allow us to create that sort of end-to-end relationship that we were talking about yesterday, Ryan, where a single component can be mapped to a bunch of different groups, and those groups can also map to other components, whereas if we don't have that management view, it'll be more of a one-to-one relationship where.
+
+10:43:42 --> 10:43:50
+Tyler Pina: a group and a component are very tightly coupled, and there's no way to, like, use the same group for multiple components, which is probably fine for M2.
+
+10:43:50 --> 10:44:00
+Zachary Yankiver: Yeah, as long as we architect it in a scalable way where we know what the future vision looks like and it's not going to cause a bunch of rework, I think we'll be good.
+
+10:44:02 --> 10:44:09
+Ryun Song: Um, yeah, I think I'm pretty open-minded to seeing what they say.
+
+10:44:09 --> 10:44:10
+Ryun Song: Because, like.
+
+10:44:10 --> 10:44:12
+Ryun Song: I, I think…
+
+10:44:12 --> 10:44:21
+Ryun Song: Well, they're just trade-offs. I mean, it really just depends on what we say, because I don't really know what the real…
+
+10:44:22 --> 10:44:30
+Ryun Song: Problem is, because, like, uh, it could be the case that they have themes that they want to execute on, because they have, like.
+
+10:44:30 --> 10:44:32
+Ryun Song: Halloween, Christmas, and Thanksgiving.
+
+10:44:32 --> 10:44:36
+Ryun Song: And they have, like, hundreds of components for each…
+
+10:44:36 --> 10:44:52
+Ryun Song: season, right? And then, if they have to, if they're tied to the component level, and they need to change a specific color, and they want to propagate that across all the components, they have to go through each one that's tied to each design token group, and that's kind of annoying. It's kind of defeats the whole purpose.
+
+10:44:52 --> 10:44:53
+Ryun Song: Maybe.
+
+10:44:52 --> 10:44:55
+Zachary Yankiver: Yeah, but they would still have to do that.
+
+10:44:55 --> 10:45:10
+Zachary Yankiver: manually without the groupings, and that would be dependent on like the marketer or like experience editor to make that decision. So I still think, like, we're alleviating that pressure either way.
+
+10:45:12 --> 10:45:18
+Andrew Westgard: I think right now in in in the current if I'm understanding correctly if I might not be but.
+
+10:45:20 --> 10:45:22
+Andrew Westgard: Beaming.
+
+10:45:23 --> 10:45:28
+Andrew Westgard: in the way that we talked about yesterday, we don't…
+
+10:45:28 --> 10:45:31
+Andrew Westgard: In the way that we're discussing, kind of, M2.
+
+10:45:32 --> 10:45:39
+Andrew Westgard: to do a theming, as we were talking about, is going to be a pain. Like…
+
+10:45:39 --> 10:45:59
+Andrew Westgard: we are kind of saying, like, we're not supporting this idea of top down level theming. So if you're gonna do that, it's gonna be rough until we kind of get to that state of supporting that that page level theme, as some of these really mature systems do at that like.
+
+10:45:59 --> 10:46:14
+Andrew Westgard: at that token or variable level, being able to like, okay, this primary button, all of my tokens and my primary or my background primary is linked to all of the other kind of change based upon that theme.
+
+10:46:14 --> 10:46:15
+Andrew Westgard: It's gonna be a bit of a.
+
+10:46:15 --> 10:46:22
+Andrew Westgard: Yeah. Sorry. Maybe I'm making it more confusing than I'm helping.
+
+10:46:20 --> 10:46:24
+Zachary Yankiver: No, I think we… we are all aligned, like…
+
+10:46:23 --> 10:46:25
+Andrew Westgard: Okay.
+
+10:46:24 --> 10:46:35
+Zachary Yankiver: Managing those at the component level per each component is gonna be a pain, yeah, but is it more painful than what it is today?
+
+10:46:30 --> 10:46:32
+Andrew Westgard: Yep.
+
+10:46:35 --> 10:46:44
+Zachary Yankiver: No. Like, there's still… that still has to be done manually, but it's also, now at the experience level, the marketer has to, like.
+
+10:46:44 --> 10:46:57
+Zachary Yankiver: still go through each prop and select a design token out of the list for each one, um, depending on whether they're, you know, those are, like, props that are private or public. But, like.
+
+10:46:57 --> 10:47:08
+Zachary Yankiver: it's still a painful experience that is still managed component by component. So it's just a matter of, like, taking that pain and diminishing it.
+
+10:47:09 --> 10:47:24
+Zachary Yankiver: Um, for that persona specifically, and then we can move to the next stage of, like, theming and figuring out how we want to solve for that, um, when those tokens are inter… like, the values of those tokens are interchangeable.
+
+10:47:24 --> 10:47:33
+Zachary Yankiver: interchangeable in a design system, right? And then that being applied across multiple components would be.
+
+10:47:33 --> 10:47:40
+Zachary Yankiver: easier to, like, one-click manage, as opposed to diving into component by component.
+
+10:47:42 --> 10:47:47
+Ryun Song: Yeah. Also, I mean, yeah, like I said, like, I.
+
+10:47:47 --> 10:48:00
+Ryun Song: I mean, like, it just depends on what they say, like, that to me is, like, the ultimate thing, so if they're like, yeah, this is something that'd be a great stopgap, right, or makes our lives easier, then, okay, then, I'm totally on board with it.
+
+10:48:00 --> 10:48:08
+Ryun Song: There's just other things where it just like, let's say we present. It's like, Hey, it's yeah, we don't. Theming is gonna be pretty rough.
+
+10:48:08 --> 10:48:13
+Ryun Song: Uh, when you update your token values and want to re upload them.
+
+10:48:15 --> 10:48:25
+Ryun Song: I mean, it's going to be pretty tough to propagate. Like, we won't, do we just automatically, we probably won't automatically update all the groupings, right, for each component level.
+
+10:48:24 --> 10:48:26
+Zachary Yankiver: Well, what do we…
+
+10:48:25 --> 10:48:26
+Ryun Song: Whereas, like.
+
+10:48:26 --> 10:48:35
+Zachary Yankiver: What happens today if we upload tokens to any component prop that's assigned that token?
+
+10:48:36 --> 10:48:39
+Ryun Song: Oh, they're just, they just come as new props.
+
+10:48:39 --> 10:48:40
+Ryun Song: Or new values.
+
+10:48:41 --> 10:48:43
+Zachary Yankiver: So why would that change?
+
+10:48:43 --> 10:48:47
+Ryun Song: Well, I'm just saying, if it's in a centralized managed system, like, it'.
+
+10:48:47 --> 10:48:51
+Ryun Song: The propagation is just easier because you just know that.
+
+10:48:52 --> 10:48:58
+Ryun Song: The new tokens that come in hit this source of truth right in the web app.
+
+10:48:58 --> 10:49:03
+Ryun Song: Because all the groupings live there, so you can just do a direct change in the management portal.
+
+10:49:03 --> 10:49:05
+Ryun Song: But if it's…
+
+10:49:05 --> 10:49:08
+Ryun Song: for every component, right?
+
+10:49:08 --> 10:49:22
+Ryun Song: then each source of truth is kind of fragmented per component, so it's, like, it's a little more… it's more tedious. I'm not saying, like, this is right or wrong, I'm just saying, like, we present this to the customer, and the customer can be like, oh, that is a problem, or, like, no, that's fine.
+
+10:49:21 --> 10:49:36
+Zachary Yankiver: Yeah, no, that's fair, and I think we all agree, like, we'll have to just wait and see what they say, but either way, like, foundationally, what I'm proposing for M2 still needs to be in place before we can, like.
+
+10:49:36 --> 10:49:39
+Zachary Yankiver: Do the management stuff, right?
+
+10:49:42 --> 10:49:43
+Ryun Song: Um…
+
+10:49:44 --> 10:50:00
+Ryun Song: To me, there's not much of a difference technically between building a grouping that has its own managed system and then apply it per component versus it living, you define the groupings in the component and also applied it.
+
+10:50:01 --> 10:50:04
+Zachary Yankiver: Got it. So, so…
+
+10:50:02 --> 10:50:04
+Ryun Song: Not that different, but…
+
+10:50:04 --> 10:50:09
+Zachary Yankiver: But the big, I guess, gap would be, like…
+
+10:50:09 --> 10:50:12
+Zachary Yankiver: the new, I guess.
+
+10:50:12 --> 10:50:14
+Zachary Yankiver: Exo…
+
+10:50:14 --> 10:50:25
+Zachary Yankiver: page related to these groupings? And, like, as opposed to just building on top of what already exists today, and maybe that's where, like, the added complexity comes in.
+
+10:50:27 --> 10:50:29
+Ryun Song: Yeah.
+
+10:50:27 --> 10:50:44
+Tyler Pina: maybe it's worth for the partner program for sure, and then, like, our in-person session in a couple weeks, maybe it's worth throwing together, like, a demo POC page for what a potential group management screen might look like, and then also give them, uh, Aaron's.
+
+10:50:44 --> 10:51:00
+Tyler Pina: design that she's been working on, just so they can kind of see the difference between the two, because I feel like it's a very abstract concept, and, like, if you're just kind of presented with this question and given a couple minutes to think about it before giving an answer, people probably aren't going to really know what they need. So if we can kind of give those visualizations, that might be really helpful to get some better feedback.
+
+10:51:01 --> 10:51:05
+Zachary Yankiver: Andrew, you think that's something you can whip up?
+
+10:51:05 --> 10:51:09
+Andrew Westgard: That's sort of on my top priority is.
+
+10:51:10 --> 10:51:17
+Andrew Westgard: helping Erin, at least while she's still here, with this. And then, yeah, I think that management…
+
+10:51:17 --> 10:51:21
+Andrew Westgard: Yes. Long story short, yes. That is, I think…
+
+10:51:18 --> 10:51:19
+Zachary Yankiver: Yes.
+
+10:51:19 --> 10:51:21
+Zachary Yankiver: Yeah.
+
+10:51:21 --> 10:51:23
+Zachary Yankiver: So…
+
+10:51:21 --> 10:51:24
+Andrew Westgard: That needs to be my priority.
+
+10:51:23 --> 10:51:29
+Zachary Yankiver: Let's, uh, let's, yeah, let's have, like, option A and option B, and, like.
+
+10:51:29 --> 10:51:43
+Zachary Yankiver: come up with an option B that maybe lives under tokens, or components, or in its own… I don't know, you just… you decide what the best practice might be, where it's like, you go in, and then it's like a create, and then it's like…
+
+10:51:43 --> 10:51:58
+Zachary Yankiver: design groups, and then you can, like, create a group and then link it to components and their props, like, a different workflow as opposed to going in from the components themselves. Can you start giving some thought to that and getting some…
+
+10:51:57 --> 10:51:59
+Andrew Westgard: Yep.
+
+10:51:58 --> 10:52:00
+Zachary Yankiver: or prototype together.
+
+10:52:00 --> 10:52:01
+Andrew Westgard: Absolutely.
+
+10:52:01 --> 10:52:02
+Zachary Yankiver: And then…
+
+10:52:02 --> 10:52:15
+Zachary Yankiver: from a, like, solution standpoint, maybe it also makes sense to, like, have option A and option B, so that we can compare them side by side, and, like, if Ryan's, uh…
+
+10:52:15 --> 10:52:16
+Zachary Yankiver: If if you're.
+
+10:52:17 --> 10:52:34
+Zachary Yankiver: If what you're saying is potentially correct, that they're like the same level of effort, then like we can actually see that and like compare one versus the other. I think that would be really helpful to like know the scope and sizing on both. Harika?
+
+10:52:35 --> 10:52:39
+Harika Kondur: I just wanted to clarify what option A and B is.
+
+10:52:39 --> 10:52:47
+Harika Kondur: Option A, like managing on a component level. And then option B is like experience level.
+
+10:52:47 --> 10:52:57
+Zachary Yankiver: No. So, option A is what Aaron already built, which is the managing at the component level, so being, like, doing…
+
+10:52:57 --> 10:53:00
+Zachary Yankiver: design groups from here.
+
+10:53:00 --> 10:53:02
+Harika Kondur: Okay.
+
+10:53:00 --> 10:53:20
+Zachary Yankiver: Option B is at a different page level. You just like from from a blank canvas, start creating a design group. And now you start saying, this design group applies to these components. You get like your list of components. And then, based on that list of components, what are the props? And what are the tokens associated?
+
+10:53:20 --> 10:53:32
+Zachary Yankiver: And now you've just got this, like, one view of a design group, and, like, you can see the, like, trickle-down effect of it and what components it impacts.
+
+10:53:20 --> 10:53:21
+Harika Kondur: Okay.
+
+10:53:20 --> 10:53:22
+Andrew Westgard: Hi.
+
+10:53:32 --> 10:53:46
+Andrew Westgard: One thing I would like clarification on, and please educate me, tell me, tell me just, I just want to ask a question. When we are importing a component, say button, I've seen this a few places where we have a variant design property.
+
+10:53:46 --> 10:53:49
+Andrew Westgard: What does that mean?
+
+10:53:49 --> 10:53:53
+Zachary Yankiver: Like an enum that is applied to the design prompt.
+
+10:53:51 --> 10:53:53
+Andrew Westgard: Yes.
+
+10:53:53 --> 10:54:02
+Andrew Westgard: Yes, like when you select that design prop of variant in the component editor as like a public property.
+
+10:54:02 --> 10:54:04
+Andrew Westgard: What does that do?
+
+10:54:06 --> 10:54:18
+Ryun Song: Uh, for us, or most of the time, it's just, like, it's an alias for a set of design property values. So, like, there's positive, negative, for example, for a button, and that makes it, like.
+
+10:54:16 --> 10:54:17
+Andrew Westgard: Yep.
+
+10:54:18 --> 10:54:25
+Ryun Song: Either blue or red or like a warning color and it maybe have other properties that are associated with this. So when it says like.
+
+10:54:25 --> 10:54:31
+Ryun Song: variant positive. It's an alias for a set of design property values.
+
+10:54:32 --> 10:54:37
+Andrew Westgard: I have a theory, I have an idea for a coded component.
+
+10:54:38 --> 10:54:48
+Andrew Westgard: Can those be our automatic design groups? Can the variant property, because that is kind of what we're solving, is that variant.
+
+10:54:48 --> 10:54:59
+Andrew Westgard: at its core level, right, that is an alias for a select group of properties. So, like, for Coda components, for the most part, we're kind of already.
+
+10:54:59 --> 10:55:03
+Andrew Westgard: Doing all of the design group stuff.
+
+10:55:04 --> 10:55:05
+Andrew Westgard: at that…
+
+10:55:05 --> 10:55:16
+Andrew Westgard: variant design property. Like, that's what, at its core, kind of what we're trying to solve. And so my theory, and what I've been thinking about.
+
+10:55:16 --> 10:55:26
+Andrew Westgard: is that, where, like, I think maybe there could be the option of making a new design property, or design grouping for coded components, but I think a lot of the… if we're already…
+
+10:55:26 --> 10:55:39
+Andrew Westgard: have most of that information. I don't see a lot of customers who would require making, like, a new primary group if they already have a primary variant for their button already defined in their system.
+
+10:55:40 --> 10:55:47
+Zachary Yankiver: But that layers in scope for DSI to recognize that, right? Or does it not?
+
+10:55:41 --> 10:55:42
+Ryun Song: Yes.
+
+10:55:47 --> 10:55:50
+Ryun Song: I think Tyler actually…
+
+10:55:50 --> 10:55:52
+Ryun Song: Already recognizes those things and enabled.
+
+10:55:52 --> 10:56:09
+Tyler Pina: It does. Yeah. DSI recognizes the variant types that can be chosen. And Andrew, I think you bring up a good point because if you think about any component that we might import it, if it has a variant prop, you would assume that the value of that variant prop would probably.
+
+10:56:09 --> 10:56:20
+Tyler Pina: dictate what the values of the other design props in that component should be. Um, right now, that's a relationship that's on the developer to…
+
+10:56:20 --> 10:56:27
+Tyler Pina: code and actually ensure is met when they choose a variant type.
+
+10:56:27 --> 10:56:29
+Tyler Pina: But…
+
+10:56:28 --> 10:56:30
+Zachary Yankiver: But…
+
+10:56:29 --> 10:56:33
+Tyler Pina: It'd be interesting to think if there's like a way we could kind of encode that relationship.
+
+10:56:33 --> 10:56:36
+Tyler Pina: On our side, and then create the group out of that, maybe.
+
+10:56:33 --> 10:56:34
+Zachary Yankiver: I guess…
+
+10:56:35 --> 10:56:41
+Zachary Yankiver: I guess the gap in knowledge that we might not be able to understand is, like.
+
+10:56:36 --> 10:56:37
+Andrew Westgard: That.
+
+10:56:41 --> 10:56:47
+Zachary Yankiver: what is the combination of tokens and props that make up that variant. We know what the, like.
+
+10:56:47 --> 10:56:59
+Zachary Yankiver: variant values could be of the like. So in this instance, like, it could be a variant that has color, secondary primary and background. And but like, how do we know?
+
+10:56:59 --> 10:57:00
+Zachary Yankiver: that…
+
+10:57:00 --> 10:57:09
+Zachary Yankiver: Color primary belongs with border color primary in that variant. Can we decipher that?
+
+10:57:11 --> 10:57:14
+Tyler Pina: Maybe? That's on the developer, though, to define.
+
+10:57:15 --> 10:57:22
+Andrew Westgard: That would be, like, their design system would have that defined when they import?
+
+10:57:23 --> 10:57:27
+Andrew Westgard: Am I understanding? Like, if it's in their code base as…
+
+10:57:23 --> 10:57:25
+Tyler Pina: Yeah, it should, yeah.
+
+10:57:28 --> 10:57:31
+Andrew Westgard: Primary button has these…
+
+10:57:32 --> 10:57:47
+Andrew Westgard: things that are referenced to it, you know, background color primary, border primary, text primary, whatever it might be. Those are, yeah, they're defined by the developer in their design system, we're just sort of replicating.
+
+10:57:47 --> 10:57:49
+Andrew Westgard: that, right?
+
+10:57:49 --> 10:57:58
+Zachary Yankiver: Yeah, yeah, I'm just still not sure if in their design system they dictate for the primary button, this is the combination of.
+
+10:57:49 --> 10:57:51
+Tyler Pina: Yeah, and then…
+
+10:57:58 --> 10:58:01
+Zachary Yankiver: token to prop.
+
+10:58:01 --> 10:58:11
+Zachary Yankiver: Those are probably just like, these are the allowed three token values, but not like for this version, it is this.
+
+10:58:11 --> 10:58:17
+Tyler Washington: Yeah, the conditionals, I've, I've never seen it defined that way.
+
+10:58:17 --> 10:58:19
+Tyler Washington: If I do this…
+
+10:58:17 --> 10:58:20
+Tyler Pina: But when they're…
+
+10:58:19 --> 10:58:26
+Tyler Washington: top-level component, everything else will be this. I don't think that's defined. I don't think that's gonna be defined.
+
+10:58:27 --> 10:58:29
+Andrew Westgard: Can you?
+
+10:58:29 --> 10:58:31
+Andrew Westgard: I don't know if I'm…
+
+10:58:30 --> 10:58:31
+Tyler Pina: I think…
+
+10:58:32 --> 10:58:33
+Andrew Westgard: Time of…
+
+10:58:32 --> 10:58:33
+Tyler Washington: What?
+
+10:58:32 --> 10:58:43
+Tyler Pina: I think it would… it would be defined, though, when they're actually rendering their experiences, right, in code. At that point, they would have to relate these…
+
+10:58:36 --> 10:58:37
+Andrew Westgard: Yeah.
+
+10:58:43 --> 10:58:50
+Tyler Pina: variants to whatever tokens or other prop variants they actually correlate to.
+
+10:58:50 --> 10:59:06
+Tyler Pina: On the render side, because right now, you know, variants or whatever get passed through to Contentful as manual values and as a manual value, basically the render SDK does nothing with it. It just takes the manual value from the Json of the component.
+
+10:59:06 --> 10:59:16
+Tyler Pina: and puts it straight up into however they're rendering these experiences. So it's on the developer to actually define what that value means, and at render time, they would have to.
+
+10:59:16 --> 10:59:19
+Tyler Pina: Draw the tree between.
+
+10:59:19 --> 10:59:26
+Tyler Pina: a primary variant, and what design tokens or prop values it actually corresponds to. I think that's how it works, I might be wrong, but…
+
+10:59:26 --> 10:59:27
+Andrew Westgard: So…
+
+10:59:26 --> 10:59:28
+Tyler Pina: That's what my understanding's been.
+
+10:59:27 --> 10:59:33
+Andrew Westgard: Would there be a case that a a developer would would not be.
+
+10:59:33 --> 10:59:34
+Andrew Westgard: Doing.
+
+10:59:34 --> 10:59:36
+Andrew Westgard: that.
+
+10:59:36 --> 10:59:40
+Andrew Westgard: I don't know if that's the right question to ask. Yeah.
+
+10:59:36 --> 10:59:38
+Tyler Pina: Well, I think they would have to.
+
+10:59:38 --> 10:59:53
+Tyler Pina: I think if they didn't do that, then the primary variant has no meaning. Like, there's nothing that we do in Contentful to define what a primary variant actually is. All we do is say that it's a potential option for that.
+
+10:59:44 --> 10:59:45
+Andrew Westgard: Yeah.
+
+10:59:53 --> 11:00:00
+Tyler Pina: component, and then it's on the developer during render to actually define what that variant looks like.
+
+10:59:59 --> 11:00:11
+Zachary Yankiver: But like XO aside, sorry, Andrew, just trying to wrap my head around XO aside for front end application code, does that need to be defined in order for that version of that button to be represented?
+
+10:59:59 --> 11:00:00
+Andrew Westgard: that…
+
+11:00:12 --> 11:00:14
+Tyler Pina: Yes, right?
+
+11:00:12 --> 11:00:15
+Zachary Yankiver: On the phone, yeah. So, like…
+
+11:00:13 --> 11:00:15
+Andrew Westgard: So, like…
+
+11:00:14 --> 11:00:15
+Tyler Pina: Yeah.
+
+11:00:16 --> 11:00:21
+Andrew Westgard: Oh, sorry. I'm trying to — you go, Zach. Sorry. I got overzealous again.
+
+11:00:18 --> 11:00:27
+Zachary Yankiver: No, no, so then, like, that has to be defined in some sort of way in the front-end code, and, like, as we scrape it…
+
+11:00:27 --> 11:00:32
+Zachary Yankiver: for DSI, we can, like, understand what those different variants are.
+
+11:00:33 --> 11:00:37
+Tyler Pina: Are we scraping that code for DSI?
+
+11:00:37 --> 11:00:40
+Zachary Yankiver: I'm saying, could we, in general?
+
+11:00:41 --> 11:00:46
+Tyler Pina: I'm not sure. I think maybe there's a disconnect for me.
+
+11:00:46 --> 11:00:47
+Tyler Pina: But…
+
+11:00:47 --> 11:00:50
+Tyler Pina: Can't… does EXO… is EXO built to work.
+
+11:00:47 --> 11:00:48
+Andrew Westgard: Okay.
+
+11:00:51 --> 11:01:03
+Tyler Pina: with kind of these pre-existing front-end codebases that our customers have, or do we expect them to import into EXO and then kind of rewrite some parts of their front-end to work with.
+
+11:01:03 --> 11:01:05
+Tyler Pina: the new EXO entities.
+
+11:01:05 --> 11:01:19
+Zachary Yankiver: I think the goal is to allow them to do whatever they're doing now as much as possible, but we know that there's probably gonna be some gaps that they'll have to overcome, but, like, I don't think we need to… I don't think…
+
+11:01:19 --> 11:01:25
+Zachary Yankiver: It behooves us to, like, be opinionated about, like, how they need a structure, and.
+
+11:01:26 --> 11:01:39
+Zachary Yankiver: build their front end application for it to work in Xo for this like specific use case like I don't. I I would rather take their front end code the way it is and say, Can we? Can we?
+
+11:01:39 --> 11:01:58
+Zachary Yankiver: come up with what the design groups are based on that, and if so, great. If not, then, like, maybe it's not worth pursuing. I don't know. But also, like, this is all, like, deep conversation on what I consider, like, beyond M2 scope. Like, whether or not we can do it, I don't think that's something we need to, like.
+
+11:01:47 --> 11:01:50
+Tyler Pina: Okay. That's something…
+
+11:01:58 --> 11:02:00
+Zachary Yankiver: Pursue?
+
+11:02:00 --> 11:02:01
+Zachary Yankiver: Yet.
+
+11:02:01 --> 11:02:03
+Andrew Westgard: All right, so can I…
+
+11:02:02 --> 11:02:03
+Tyler Pina: Okay, I think…
+
+11:02:03 --> 11:02:07
+Tyler Pina: Sorry, let me… real quick, I think that's something that…
+
+11:02:07 --> 11:02:23
+Tyler Pina: We could potentially explore that, Zach, like if we can kind of create group mappings during import. When I talked to Chase last week, he had basically said kind of what I had just told you that, like, it's not on us to define any of this stuff like.
+
+11:02:23 --> 11:02:33
+Tyler Pina: whatever the developer says goes, all we need to do is provide a front-end that visualizes this stuff in an accurate way. But if we are…
+
+11:02:33 --> 11:02:35
+Tyler Pina: making these design groups for people, then yeah, I think…
+
+11:02:35 --> 11:02:39
+Tyler Pina: There could potentially be an opportunity to.
+
+11:02:39 --> 11:02:41
+Tyler Pina: Create these mappings on our end.
+
+11:02:41 --> 11:03:05
+Andrew Westgard: Zach, this might be a conversation that we should have with maybe our design partners and saying like, Okay, if you're importing a coded component, what is your likelihood of needing to create a new group that you don't have in your code that you'd have to do in Exo versus if we're able to just reference the already predefined variants that they have defined in their code and leaving design groups kind of more up into the.
+
+11:03:05 --> 11:03:21
+Andrew Westgard: composite component. If you're building something net new inside of contentful, then you would need to kind of have these groups. But if you're using your base level coded components that you've already defined its style variants. It's different variants. Then we can take that.
+
+11:03:21 --> 11:03:27
+Andrew Westgard: those things and surface those as maybe what we're thinking of as groups.
+
+11:03:27 --> 11:03:36
+Andrew Westgard: And leaving kind of overarching this idea of assigning and creating something new for that composite within Contentful.
+
+11:03:36 --> 11:03:54
+Zachary Yankiver: Yeah, I think… I think in an ideal world, it'd be both, right? Like, you… like, there could be a situation in which, like, a designer's like, you know what, let me just, like, create this group in Contentful so that a marketer can have a different variation of this component that may not…
+
+11:03:54 --> 11:04:12
+Zachary Yankiver: that like may work because the token is already defined in their code, and the component is already defined in their code, and as long as we can associate the token to the prop for that component. I think they could like that gives flexibility to the marketer, and that's the whole value of Exo. Right? It's like.
+
+11:04:12 --> 11:04:18
+Zachary Yankiver: Not having to have the developer be the bottleneck. On the other hand, if this is already all defined in code.
+
+11:04:18 --> 11:04:26
+Zachary Yankiver: um, definitely would be a much easier experience to define it in XO as well. What I'm trying to be cautious about is, like.
+
+11:04:27 --> 11:04:31
+Zachary Yankiver: M2 is November, whatever.
+
+11:04:31 --> 11:04:32
+Andrew Westgard: Yep.
+
+11:04:32 --> 11:04:50
+Zachary Yankiver: what can we deliver by then? And I want to make sure, like, what we're delivering has value, but is also not, like, the full-fledged potential solution, because, like, as soon as we start bringing in enhancements to design system import, now we're, like, doubling our effort on this design grouping, because it's not just changes to.
+
+11:04:50 --> 11:05:05
+Zachary Yankiver: the UI, it's also changes to design system import, which we've already have, like, a lot on our plate to get that ready to go for M2. And, like, I'm all for, like, let's push and, like, see what we can get out there that's, like, even more valuable.
+
+11:05:05 --> 11:05:09
+Zachary Yankiver: But I'm also trying to be realistic into, like, what our timeline looks like.
+
+11:05:12 --> 11:05:16
+Andrew Westgard: Sorry for derailing that conversation a little bit.
+
+11:05:15 --> 11:05:18
+Tyler Pina: So, I think, uh…
+
+11:05:18 --> 11:05:31
+Tyler Pina: I don't… I'm not sure, I guess, to answer your question, Zach, but what I will say is, like, I'm game to kind of do some exploration today, and potentially on Monday as well, to see if, like, this group mapping is something that is kind of…
+
+11:05:31 --> 11:05:38
+Tyler Pina: easily apparent to our import generation. And if it is, then.
+
+11:05:37 --> 11:05:39
+Zachary Yankiver: Yeah.
+
+11:05:38 --> 11:05:43
+Tyler Pina: Maybe we can go from there, and if not, then just kind of treat it as a front-end thing for now, but yeah.
+
+11:05:39 --> 11:05:40
+Zachary Yankiver: I mean…
+
+11:05:42 --> 11:05:55
+Zachary Yankiver: I would say, don't use Forma 36 as, like, the gold standard here. Like, I shared that other codebase from MYOB, maybe there's something there you can leverage to see if it's useful. Um…
+
+11:05:55 --> 11:06:03
+Zachary Yankiver: And then maybe just try and find anything else you can. It's so hard to find an example code.
+
+11:06:03 --> 11:06:20
+Zachary Yankiver: But I, like, I just don't want to be opinionated on something based on, like, our design system, because ours is pretty mature in comparison to a lot of customers. So, um, if you want to do some digging, great. I think it's worth, like, discovering and seeing what is possible.
+
+11:06:20 --> 11:06:36
+Zachary Yankiver: But I would like, if I'm, we're talking about like prioritization on your time, like let's hone into like those options A and B that we already established. And that could be like a nice to have stretch goal for the solution if we want to dig deeper into that value.
+
+11:06:36 --> 11:06:53
+Tyler Pina: Yeah, sure. I'm running evals already on a bunch of the public code design systems that I could find. So I think it might just be an extra prompt to have it kind of be on the watch for this type of stuff. So I'll let you know if I find anything, but I won't treat it as a priority.
+
+11:06:54 --> 11:06:55
+Zachary Yankiver: Cool.
+
+11:06:55 --> 11:07:01
+Zachary Yankiver: I know we're six minutes over. Did anyone else want to chime in or add anything?
+
+11:07:02 --> 11:07:04
+Ryun Song: I think, uh…
+
+11:07:05 --> 11:07:06
+Ryun Song: When we…
+
+11:07:07 --> 11:07:11
+Ryun Song: Didn't want to establish like a PRD for this or is there?
+
+11:07:11 --> 11:07:13
+Ryun Song: Do we want to do that or?
+
+11:07:12 --> 11:07:29
+Zachary Yankiver: I mean, I can definitely write something up, um, I think, but it, like, we shouldn't, like, waterfall this and, like, have the PRD in order to write the solution, like, we're collaborating, we're talking, like, I think that's… if you need something to go back to reference to in case.
+
+11:07:29 --> 11:07:45
+Zachary Yankiver: there's some blockers, then yeah, I should have had something written up. I think we were still kind of defining what the requirements and the scope was, so I hadn't written anything up yet, but happy to put a formal document together.
+
+11:07:45 --> 11:07:46
+Zachary Yankiver: I'm just like…
+
+11:07:46 --> 11:07:52
+Zachary Yankiver: a one-pager or something, and I can call out the two options and then the stretch goal as well.
+
+11:07:54 --> 11:07:57
+Ryun Song: Okay, understood. Um…
+
+11:07:59 --> 11:08:00
+Ryun Song: Cool.
+
+11:08:00 --> 11:08:03
+Zachary Yankiver: Awesome. Yeah, I'll work on that today.
+
+11:08:07 --> 11:08:08
+Zachary Yankiver: All right.
+
+11:08:10 --> 11:08:12
+Zachary Yankiver: Thanks, everyone.
+
+11:08:12 --> 11:08:14
+Zachary Yankiver: Talk later.

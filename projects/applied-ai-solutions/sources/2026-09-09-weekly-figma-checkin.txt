@@ -1,0 +1,680 @@
+Weekly Figma Check-in
+Date: 2026-09-09 13:31 (GMT-6:00)
+Attendees: Denise Stokowski, Zachary Yankiver, Andrew Westgard
+
+[... opening personal small-talk omitted for brevity in raw capture (Scott Rouse not joining; catching up on Slack; Denise taking on external roadmap work; Mary leaving the company; Salesforce acquisition equity/stock timing banter). Full content preserved in original meeting export ...]
+
+13:35:06 --> 13:35:15
+Andrew Westgard: I do have some news regarding Figma. I don't know if it's officially announced or whatever, but Scott's off the prod dev Figma integration.
+
+13:35:15 --> 13:35:31
+Andrew Westgard: He will be in more of a supporting role, like, with just the, like, whatever, but he's gonna focus on enablement for EXO and the CIA Figma widget, and he is going to be more of in a full support slash review role for our Figma widget.
+
+Denise Stokowski: Oh.
+
+13:35:31 --> 13:35:34
+Andrew Westgard: But that's why he declined all the meetings.
+
+Denise Stokowski: Oh, I noticed that he declined. That's news to me. That's…
+
+Andrew Westgard: Yeah, he is… he is off.
+
+13:35:37 --> 13:35:48
+Andrew Westgard: Yep. I think I was supposed to wait until, like, talk to Jeff and it went up the line, but I told Emily right before this, so I thought it's fine to tell all of you, but yep.
+
+Denise Stokowski: Well… Yeah, okay, well I'll need to, I wanna connect with Jeff 'cause it goes to you like.
+
+13:35:51 --> 13:36:05
+Denise Stokowski: Zach and I were having this conversation about the existing one, how will that like move together? What would phase two look like? And I think it's still important with the existing one to not. Like, go across purposes.
+
+13:36:08 --> 13:36:17
+Andrew Westgard: Yeah, I think, like, in that case, if there is, like, oh, we want to use Scott's… part of Scott's… I think, like, that involvement is still there, but I don't think, like…
+
+Denise Stokowski: Yeah, but I also don't want him doing a…
+
+Andrew Westgard: He will be, like, a true development.
+
+13:36:20 --> 13:36:29
+Denise Stokowski: Right. But even if he's doing a Phase 2, I don't want that to derail from what we're doing, like, and just confuse the market, like, so…
+
+13:36:27 --> 13:36:40
+Andrew Westgard: No, I don't think anything is, like… is, like, we're gonna make sure things aren't conflicting, but he is just sort of, like, stepped back from an active developer and design role from our… our widget.
+
+Denise Stokowski: Oh, okay. Well, that we made.
+
+Zachary Yankiver: That's like a massive 180.
+
+Denise Stokowski: might make our lives easier. Yeah, that's like, yeah.
+
+13:36:46 --> 13:36:54
+Zachary Yankiver: I was like, I feel like a week ago in this meeting, he was like, I am fully dedicated to this project and nothing else.
+
+Denise Stokowski: It'll be interesting to maybe… Yeah, and he was like, fly out, do this, do that, I don't know. It'll be interesting. Who knows? There's probably a deeper story behind this whole thing.
+
+13:37:03 --> 13:37:15
+Andrew Westgard: Probably. I think that a lot of it happened is just he's being looped into a lot of enablement for customers from that side to make sure that they're using Excel correctly, which I think has.
+
+Denise Stokowski: Yeah. Yep. Yeah.
+
+13:37:15 --> 13:37:20
+Andrew Westgard: superseded his cross-functional involvement with our little team.
+
+Zachary Yankiver: I mean, from a prioritization standpoint, it makes sense.
+
+13:37:18 --> 13:37:29
+Denise Stokowski: Well, and maybe I'll learn, yeah, like right after this meeting, I have, Leah and I have a meeting with Jeff about the best practices, kind of blueprint stuff. around EXOs, it may be. Anyway, interesting. Okay, that's how far.
+
+Andrew Westgard: I might not be the… I might not have been the one to say it, so if, like…
+
+Denise Stokowski: It doesn't matter. Doesn't matter.
+
+13:37:39 --> 13:37:52
+Andrew Westgard: Jeff gets annoyed, but I'm just trying to get out of heaven. That's why he said no to the meetings. That's why. But yeah, official step back from our initiative.
+
+Denise Stokowski: Got it. Got it. Okay. Okay.
+
+13:37:50 --> 13:37:56
+Denise Stokowski: And I think that's fine, quite honestly, for our project. Might make…
+
+13:37:56 --> 13:38:08
+Denise Stokowski: like, moving forward a little bit. Like, we can work on some of this stuff, like we were talking about, um, earlier today. So what I was thinking, Andrew, because I did see that Scott declined.
+
+13:38:08 --> 13:38:15
+Denise Stokowski: Um, I didn't notice that it was for everything, but neither here nor there. Um, but what I thought…
+
+Andrew Westgard: I can always walk through what I have been doing over the last couple of weeks.
+
+13:38:18 --> 13:38:33
+Denise Stokowski: Yeah, that's what I thought is like sort of where are we at and then what do we wanna do in terms of next steps around like discovery, validation? Like I know you and I have exchanged messages about, yeah, I'd love to talk to some. Customers, or partners, or whatever, right?
+
+13:38:36 --> 13:38:51
+Andrew Westgard: So, don't mind this, it's really kind of messy. So there's kind of this two… I was talking to Emily about what's valuable and, like, what's the plan. It gets… it's all gotten a little messy, as you can probably tell. It gets into Figma import, it gets into design system import. So what I…
+
+13:38:51 --> 13:39:06
+Andrew Westgard: Kind of thought about was like. Blue Sky, like, like, from a… because there was so much talk, and this was back when we, you know, when we were working with Scott for an MVP and all this kind of stuff, and so my direct friend Emily was like, let's look at this from a.
+
+13:39:07 --> 13:39:17
+Andrew Westgard: true, like, blue sky, what is the ideal thing that we're solving? And I was like, okay, from a designer perspective, like, we want to reduce.
+
+13:39:17 --> 13:39:27
+Andrew Westgard: slash eliminate the developer bottleneck for the creation of experiences through the Figma integration, right? Like, that, I feel like, on a blue sky, true…
+
+13:39:27 --> 13:39:33
+Andrew Westgard: One click from Figma, you got an experience in Excel that you can send out into the world, right? Blue sky, that's kind of…
+
+Zachary Yankiver: No matter how unrealistic that is.
+
+Andrew Westgard: And so… I was — I toned it.
+
+13:39:41 --> 13:39:51
+Denise Stokowski: Well, and I would say, like us, maybe a sub point of that equally in this kind of what we highlighted, I think, even in the Brd. Zach.
+
+13:39:51 --> 13:40:06
+Denise Stokowski: is even if, like, Dev doesn't have to get involved, at least the CMS team always has to do a bunch of work. So you have two bottlenecks as, like, a person trying to bring experience live. You have.
+
+13:40:06 --> 13:40:12
+Denise Stokowski: this triangle of your developers, and whoever runs your Cms. Right? And both.
+
+13:40:14 --> 13:40:25
+Denise Stokowski: there's a lot of double entry, double work, and communication gaps in that, and we're trying to, I would say more broadly, reduce those in every place.
+
+13:40:26 --> 13:40:41
+Andrew Westgard: that's kind of… that's kind of where I landed. That blue sky thing, that was too… too far out there, but I kind of landed to exactly, Denise, what you were talking about, which is, how can we just reduce the friction? We make Figma kind of a really solid place to start. And so I started with something that, like.
+
+13:40:41 --> 13:40:57
+Andrew Westgard: How could we maybe refine or make things a little more friendly from a content perspective for running our content in each of the components? Because that's kind of already been solved. I was like, maybe I'll explore some of that. And then I was going to do design properties and design import.
+
+13:40:57 --> 13:41:08
+Andrew Westgard: that has morphed into design groups. And that's what I showed this morning. And my little thing, that's what is down here, which is me trying to both. Figma Integrate, but also.
+
+13:41:11 --> 13:41:27
+Andrew Westgard: How are we solving for this design group thing? That's where I'm a little bit, I'm still very much exploring. So the path that I've looked at, just kind of ignore this screen for right now, but you come in and you attach the plugin to a specific frame.
+
+13:41:28 --> 13:41:38
+Andrew Westgard: thinking we do the same, like, the ritual site that we had. It kind of gets a little blurred with the exact components, but overall, you attach it to a template or an experience that you have in Figma.
+
+13:41:39 --> 13:41:52
+Andrew Westgard: maybe there's some sort of this, so it's like, okay, we have a bunch of components that have been synced that we've kind of found, they exist, maybe a few have not been found, right? We have to sync that, right? And then you get into this.
+
+13:41:52 --> 13:41:56
+Andrew Westgard: This other part of the flow, where you get this top-level.
+
+13:41:56 --> 13:42:11
+Andrew Westgard: And I was sort of, at this point, I'm kind of combining content and design and doing it from a component-by-component breakdown rather than a template or experience level. To me, that felt more natural.
+
+13:42:11 --> 13:42:20
+Andrew Westgard: to, like, you configure everything at the component level, and then import, you approve it, and then import. I also was experiencing, like.
+
+Denise Stokowski: Wait, explain that part. So if the starting point, did I start with kind of like a whole layout?
+
+Andrew Westgard: Yeah. Right. Yep.
+
+Denise Stokowski: And then I've broken it down component by component.
+
+Andrew Westgard: And then you…
+
+13:42:33 --> 13:42:47
+Andrew Westgard: component by component, and there is more complexity here than what's shown, because a component in Figma could also have a slot, that slot can contain components, right? So there's more here that I need to think through, but…
+
+13:42:47 --> 13:43:03
+Andrew Westgard: From a general speak, like kind of thinking, you see it by component by component, maybe it's data assembly by data. We can think about it in different ways, but I'm thinking about how Figma might do it and then you map it to Contentful at that more modular level.
+
+13:43:03 --> 13:43:19
+Andrew Westgard: I also kind of… this is jumping ahead a little bit, but this idea to also be able to view a… maybe a template tree, right? So you can see, like, okay, this is my Figma template. It is an auto layout frame, or maybe it's a green auto layout, right? It's…
+
+13:43:19 --> 13:43:29
+Andrew Westgard: this overarching thing that goes across the entire page. But inside of that, we maybe have a nav. That nav is a… maybe that's a…
+
+13:43:29 --> 13:43:43
+Andrew Westgard: a wrapper, it has a slot, that slot has three components, right? And it goes through the whole page. So I'm kind of exploring how can you also… you can get the modular level, but also the top-level view, without just completely overwhelming somebody. Um…
+
+13:43:43 --> 13:43:53
+Andrew Westgard: That could also be this widget idea that Scott has, but I was trying to think of maybe a different way of showing that. There's a few different approaches.
+
+Denise Stokowski: Oh, like some different ways to visualize, yeah.
+
+13:43:53 --> 13:44:08
+Andrew Westgard: yeah, do we want a widget and a plugin, or do we want one plugin? How can we show that? And this is this idea of one, just a singular pane of glass, rather than two things, um, sort of my approach. But each of these cards then has a bunch of details.
+
+13:44:08 --> 13:44:30
+Andrew Westgard: Right? This is an embedded card component, right? In Figma, that's a component. Sometimes, right, that component could have a slot. I still have to kind of wrap my head around that fully, but, like, that card, maybe, might be some information down here, but then design properties, again, this is what I'm still kind of thinking. Maybe you could map it to a specific component that already exists in Contentful.
+
+13:44:30 --> 13:44:37
+Andrew Westgard: Right? Maybe it already auto-matches, so we have a confidence score, something like that. You can approve it.
+
+Zachary Yankiver: One thing to call out here, design properties. So design properties. doesn't seem like it's actually relating to, like, what a design prop is. You're just, like, using that as a term, but that could be complicated as it comes to, like.
+
+Andrew Westgard: Right.
+
+Denise Stokowski: Oh, yeah, yeah, yeah. It doesn't translate.
+
+Zachary Yankiver: Well. what design prompts actually are in code.
+
+Andrew Westgard: that… That is why I am.
+
+Zachary Yankiver: So…
+
+Andrew Westgard: Design prop is the design part is still very much in progress.
+
+Zachary Yankiver: Wow.
+
+Denise Stokowski: I don't know.
+
+Andrew Westgard: The content part is what this shows.
+
+Zachary Yankiver: Okay, yeah, I mean… Yeah, I… like, to me, that just shows… that's, like, showing the component and mapping it to what the, like, coded component is in EXO that you've already done through import, so maybe it's, like.
+
+Andrew Westgard: Yep.
+
+Denise Stokowski: In… yeah.
+
+Zachary Yankiver: Component mapping, or…
+
+Denise Stokowski: Component match or map. Yeah. Yeah. Great.
+
+Zachary Yankiver: Yeah.
+
+Andrew Westgard: Right now, I will think through this far more, but I agree with that. It should be like a component mapping.
+
+Zachary Yankiver: But then that does bring up design properties, right?
+
+Andrew Westgard: Yeah, that's kind of what…
+
+Denise Stokowski: And then… Yeah, which is something you have to map or not map, right? Yeah.
+
+Zachary Yankiver: And and like me.
+
+Andrew Westgard: It does.
+
+Zachary Yankiver: Yeah, I would say, like, yeah, it would be… it would be…
+
+Denise Stokowski: Oh, I see. Okay.
+
+Zachary Yankiver: Okay, you've got it here.
+
+13:45:46 --> 13:46:01
+Andrew Westgard: There is too much, and this is where I don't even know if I'm gonna have anything on that card to do right there, because there is too much information to show on one card, and if you have 46 components, it's gonna be way too much. So then you open up…
+
+Denise Stokowski: Yeah, I… Yeah. Yep.
+
+13:46:01 --> 13:46:17
+Andrew Westgard: You click into that… into that specific component, you configure it for XL. And this is kind of where, like, I'm thinking about where a lot of Scott's work fits here perfectly. We're just kind of updating this to be more designer-friendly, to remove that designer content editor.
+
+13:46:17 --> 13:46:26
+Andrew Westgard: bottleneck, we kind of put them together. And I was thinking of ways that we can, like, make this very designer-friendly, make this so that, like.
+
+13:46:26 --> 13:46:33
+Andrew Westgard: Someone who doesn't fully understand content modeling can do this to a fairly solid, like. You can do a good first pass at it.
+
+Zachary Yankiver: Yeah.
+
+13:46:37 --> 13:46:47
+Andrew Westgard: Content bindings, right? Maybe there's… that's… I don't know why I have this slot thing, but maybe it's like… I think I was gonna make this an info banner, maybe, yeah.
+
+13:46:47 --> 13:46:57
+Andrew Westgard: Yeah, something like an info banner that's, like, how to do this, what's going on. But the real gist is down here. This comes from the migrations team, this pattern.
+
+13:46:57 --> 13:47:00
+Andrew Westgard: in… to basically, like. something that… I can share Confluence doc… the upgrade team, yep, the upgrade team, they kind of use this to show.
+
+Zachary Yankiver: You mean the upgrade, Jaydee. Don't be… Okay.
+
+13:47:09 --> 13:47:16
+Andrew Westgard: current content model, a possible better version that fits for Excel. But I thought it worked really, really well.
+
+13:47:16 --> 13:47:28
+Andrew Westgard: or a kind of a… not a game-like, but a very Figma-esque way of content binding. So you have your Figma card, um, on this side, you have the component.
+
+13:47:28 --> 13:47:35
+Andrew Westgard: Right, we go through, we scan it for those content properties, has a text, a description, an image, right?
+
+13:47:35 --> 13:47:43
+Andrew Westgard: maybe we… I was… this is me thinking, like, okay, what if we just take every single property, and we just sort of, like, show it or not? Again. This probably shouldn't be there at all, but…
+
+13:47:46 --> 13:47:52
+Andrew Westgard: And then, that embedded card is made up of, right, it's the embedded card, but it also has a button.
+
+Denise Stokowski: Yeah, those things and I have a button.
+
+Andrew Westgard: In it as well.
+
+13:47:54 --> 13:48:10
+Andrew Westgard: And so from here, you can select Contentful content models to bind it to, right? So up here, the person selected four content models, right, to bind it, right? Maybe they're on person right now, and so then say, okay, this title.
+
+13:48:10 --> 13:48:25
+Andrew Westgard: uh, content prop is gonna match to this field in the content model, blah blah blah. You can do that for each of the content types that you've selected, approve it, and so now you have everything binded. And then another idea that I had, right, maybe you could.
+
+13:48:25 --> 13:48:40
+Andrew Westgard: show it, right? Maybe you… there's a way that we can hit the application code, and we can show that things are binded. So once you're done with binding, you can go in and be like, oh, this is what this card looks like attached to this… this entry. This… I have to add an entry.
+
+Andrew Westgard: Okay. That's something I gotta add. Entry selector.
+
+13:48:45 --> 13:49:01
+Andrew Westgard: Right, I can view this, I can approve it, and then, right, now I'm done with that. Now I'll select, and I'll work on my design properties, or design component mapping, whatever that term is, which is what I'm trying to decide, which I'm working on.
+
+13:49:01 --> 13:49:09
+Andrew Westgard: down here. I have small details up here that I still have to solve. As you see, it's not perfect. I'm just getting kind of a broad, um…
+
+13:49:10 --> 13:49:24
+Zachary Yankiver: Yeah. I'm just wondering, Andrew, this is awesome and super detailed. And I'm sure once we narrow down scope, we can piecemeal out what we want and pick up the rest of it later. That's great.
+
+Andrew Westgard: This would be from a content perspective.
+
+13:49:24 --> 13:49:40
+Zachary Yankiver: My fear is you're putting a lot of effort into, like, the big picture beforehand, and, like, what can we get in front of customers quicker to, like, get that early feedback, and so that you don't have to build based on assumptions, but, like, based on true.
+
+Andrew Westgard: Fair.
+
+Denise Stokowski: Right.
+
+Zachary Yankiver: Value add.
+
+13:49:40 --> 13:49:49
+Andrew Westgard: It's a good point. It's a great point. I will… I'll… with the design prop, I'll maybe look at less of this ideal state of, like. whatever, and I'll put there something, and I'll narrow this all down a little bit. Um…
+
+Zachary Yankiver: Yeah, like in my mind, I would strip out the content binding piece altogether and just focus in.
+
+Denise Stokowski: Because we had kind of… Yeah, or like, put it, yeah, put it, like, further down, because I think even in the PRD, as I mapped out milestones, I think I put the content binding piece as, like.
+
+Andrew Westgard: Okay. Downward, yeah.
+
+13:50:12 --> 13:50:26
+Denise Stokowski: down 'cause it's a little bit like how do we just get, and then I think it's worth having something like you're showing as we talk to customers 'cause they may also say like, actually I would draw the line here. And like, I think…
+
+13:50:29 --> 13:50:39
+Denise Stokowski: I mean, the interesting thing about content binding, it does allow you to bring in potential placeholder content, like, to really vet kind of what Scott's widget's doing.
+
+Andrew Westgard: That's what I was supposed to say. This is more of prepping it for export.
+
+Denise Stokowski: But I would make it, like, to Zach's point, make it separate so that we can have that kind of… progressive conversation with customers.
+
+Andrew Westgard: Yeah, of course.
+
+13:50:51 --> 13:51:06
+Zachary Yankiver: And it's worth it because, like, who knows? Maybe, like, a DPP's gonna be like, oh my god, this is an unlock because, like, content binding in XO is so painful right now. If I could do it this way, it would make things so much easier. And maybe that's…
+
+Denise Stokowski: Yeah. Right. That's right.
+
+Andrew Westgard: Emily, Emily pointed out.
+
+13:51:06 --> 13:51:22
+Zachary Yankiver: Maybe that is like the direction we go. I'm not saying completely remove it, but maybe like maybe per job to be done, let's like simplify the flow a little because like If you're going to present this to customers, I feel I'm like overwhelmed and I understand what you're showing.
+
+Denise Stokowski: Yeah.
+
+Andrew Westgard: There. It'll balloon it.
+
+Denise Stokowski: Yeah.
+
+Zachary Yankiver: I can't imagine what they're going to feel.
+
+Andrew Westgard: Yeah, that was my initial. Yeah, I… I agree, okay, I will tone it down, and for design prop, I will… Okay, I'll make this…
+
+13:51:32 --> 13:51:50
+Denise Stokowski: I think it's worth covering like the idea of like I have a set of components, I need to match those to that first like card kind of mapping screen I think is pretty important. We may wanna figure out like. Um, yeah, like that piece.
+
+13:51:55 --> 13:52:00
+Denise Stokowski: And then maybe, if we're talking with customers, we can even… think about, like, you were getting at, like, the visual representation, like, you know, Scott had one approach with that side… kind of blueprint. It's not…
+
+13:52:11 --> 13:52:16
+Denise Stokowski: I mean, it's reasonable to say, like, what kind of representation might… make more sense to a designer. But the 1st piece is just structure and components.
+
+Zachary Yankiver: Yeah.
+
+Andrew Westgard: Yep. Yeah, that's the first piece.
+
+13:52:23 --> 13:52:31
+Denise Stokowski: And I think design props does have to play into it, because that's a core part of what you're trying to get from Figma.
+
+Andrew Westgard: Yep.
+
+Denise Stokowski: Right.
+
+Andrew Westgard: Yeah. And so, yeah, I got a fear. I think for a…
+
+13:52:37 --> 13:52:46
+Andrew Westgard: it has to be a way of saying, like, here are the design properties from Figma, here are your states, make sure that all of those.
+
+13:52:46 --> 13:52:58
+Andrew Westgard: states that you have, all of your variants, all of your things that you have in Figma map to your coded component. If you're using your DSI stuff, it should.
+
+13:52:59 --> 13:53:02
+Andrew Westgard: But this all gets very kind of like. intertwined.
+
+Denise Stokowski: Mmhm.
+
+13:53:04 --> 13:53:08
+Andrew Westgard: Because if you're looking at a button.
+
+13:53:08 --> 13:53:16
+Andrew Westgard: your button in Figma should have all your states, all your… this primary, secondary, and tertiary, what we talked about earlier. And your button in component… your… your…
+
+13:53:16 --> 13:53:22
+Andrew Westgard: Your imported button should also have all of those enums.
+
+13:53:22 --> 13:53:33
+Andrew Westgard: in Contentful, um, maybe as a design prop, which I think, Zach, you're… you can correct me if I'm wrong, is what Tyler was working on this last week, was making the enums for…
+
+Denise Stokowski: Oh.
+
+Andrew Westgard: your different variants.
+
+13:53:36 --> 13:53:51
+Zachary Yankiver: Yeah, but those are still dynamic. It's just a narrowed down list. So the way I envision this is being two-way between EXO and Figma, right?
+
+Andrew Westgard: Visible in EXO is a design prop.
+
+13:53:51 --> 13:54:01
+Zachary Yankiver: You need to establish your design, your components and your design tokens and code before anything will probably work here.
+
+Andrew Westgard: Yes.
+
+Denise Stokowski: Yes.
+
+Andrew Westgard: Yeah, you can't do any of it.
+
+13:54:01 --> 13:54:14
+Zachary Yankiver: So, that means that when you're going through this flow, and you're saying, okay, here's this component that's made up of all these sub-components, atomic components, whatever we want to call it, and I'm trying to, like.
+
+13:54:14 --> 13:54:24
+Zachary Yankiver: pull this… these different variants or groupings of this component into Contentful, now I could go in and maybe do that pre… assigning of…
+
+13:54:26 --> 13:54:42
+Zachary Yankiver: tokens to props in here and not have to, like, go through that pain in Contentful again later on. So now I'm just, like, I'm doing the work in Figma because this is where I'm already kind of figuring this out. Now let me leverage this Contentful integration to, like.
+
+Denise Stokowski: Oh, you can… Mmhm.
+
+Andrew Westgard: That's a good idea.
+
+13:54:42 --> 13:54:57
+Zachary Yankiver: find out, oh, what are my design tokens that apply to this prop? All right, these are the ones that apply here that I can use. And now, if there's a gap, I can, like, recognize that gap now and already reach out to my developer and say, hey, we don't have this token yet, or we don't have this component yet.
+
+13:54:56 --> 13:55:03
+Andrew Westgard: So we're basically, the idea is we're using Figma to usurp the UI in Contentful.
+
+Zachary Yankiver: Um…
+
+13:55:03 --> 13:55:11
+Andrew Westgard: We import all the stuff, and we assign the design props in Figma. Kind of is what you're… am I understanding that correctly?
+
+13:55:09 --> 13:55:27
+Zachary Yankiver: I mean, it's one interpretation of the value. I don't know if, like… I don't know if that's, like, the true value, and that's why, like, I want to get versions of this in front of customers to get their feedback. But, like, if I am the… if I'm the design… like, you are a designer, you are the persona here, Andrew, like…
+
+Denise Stokowski: Yeah.
+
+Andrew Westgard: Yes.
+
+Denise Stokowski: Yeah.
+
+Andrew Westgard: Super fair.
+
+Denise Stokowski: Yep.
+
+13:55:28 --> 13:55:34
+Zachary Yankiver: Wouldn't you prefer to just, like, do all this shit in Figma, and then, like, hand it off?
+
+13:55:32 --> 13:55:40
+Andrew Westgard: I would. I would. But my… I totally would. Um, and I'm viewing this as, like, I'm a… I am viewing this from a designer lens.
+
+Andrew Westgard: Which is why, like… I keep running into a wall, which is like, I have… there's value in assigning design properties and things in Figma, and I think that is a use case, but…
+
+13:56:01 --> 13:56:16
+Andrew Westgard: I keep thinking like, okay, if I have all that in Contentful, yeah, that's what like this first stage of this design map and what I was thinking about was the exact thing that you're saying, which is I have a component in XO. I have a component in Figma.
+
+13:56:16 --> 13:56:21
+Andrew Westgard: I just want to configure that component with the right stuff.
+
+13:56:21 --> 13:56:28
+Andrew Westgard: But the value unlock that we're talking about on Friday would be, like, now I have this hero that is not a component.
+
+13:56:29 --> 13:56:36
+Andrew Westgard: I want that in Contentful, based upon everything that I have defined of it. And, like.
+
+Denise Stokowski: Mm.
+
+13:56:37 --> 13:56:46
+Andrew Westgard: That is like the unlock of like, yeah, there we go. Now I can create that composite thing that I have in Figma.
+
+13:56:43 --> 13:56:58
+Zachary Yankiver: Yeah, I agree 100%. I think… I think at the composite component level, at the template level, like, then we can, like, use those LEGO pieces to build up as big as we want to build, but until those…
+
+Andrew Westgard: And then I get into… Yeah. Okay.
+
+Denise Stokowski: Yes.
+
+Andrew Westgard: Okay, I'm seeing what you mean. I see what you mean.
+
+13:56:58 --> 13:57:08
+Zachary Yankiver: until those LEGO pieces exist in Contentful, we're gonna be, you know, shooting in the dark. Like, we're gonna have no idea what the hell's happening. So, like.
+
+Denise Stokowski: Right.
+
+13:57:08 --> 13:57:25
+Zachary Yankiver: we still need to have a forcing function of like component like your your coded components and your design tokens need to exist in contentful. Now, if you want to like, go into Figma and piece them together and come up with different variants or different.
+
+Andrew Westgard: I think… Yeah, okay.
+
+Denise Stokowski: Right.
+
+13:57:25 --> 13:57:30
+Zachary Yankiver: tones, or whatever wording you want to call it, grouping, and, like.
+
+13:57:30 --> 13:57:40
+Zachary Yankiver: understand that in Figma, and then bring that into Contentful, I think that's, like, part of the unlock that I'm seeing here.
+
+13:57:39 --> 13:57:44
+Andrew Westgard: I think like I think there was a little I think what happened was there was a. bunch of different stuff coming in from, like, Rukay Scott and I were gonna build out the MVP, and so I was gonna devote this time, as Emma was talking about, we're not in a huge rush to think about the.
+
+13:57:55 --> 13:58:05
+Andrew Westgard: full state of that whole designer journey, and I… but now things have obviously changed, so I will change my approach, um, and I appreciate that… that letting me know.
+
+Denise Stokowski: Yep.
+
+13:58:02 --> 13:58:07
+Zachary Yankiver: Yeah, but I think no matter what the, like, no matter what… You know, direction we get, like…
+
+13:58:10 --> 13:58:25
+Zachary Yankiver: EXO is, like, a brand new product. Like, nobody else is doing the thing. We have customers that don't even understand what it truly means for it to be valuable or not. We need to be having these conversations before we, like.
+
+Andrew Westgard: Yeah.
+
+Denise Stokowski: Yeah. Yeah.
+
+Andrew Westgard: Very, very true.
+
+13:58:25 --> 13:58:35
+Zachary Yankiver: really, really dedicate time to, like, working on things. Like, we need to say, like… and it's all theoretical, right? Because nothing is really being used in production yet, so, like…
+
+Denise Stokowski: Build too much. Yeah. Yeah.
+
+Zachary Yankiver: Hey, if we but.
+
+Denise Stokowski: I mean…
+
+13:58:37 --> 13:58:50
+Denise Stokowski: Yeah, so what I was thinking on that front, 'cause 100%, like it's hard to talk to anybody about this unless they're like have gone down the path somewhat of XO.
+
+13:58:50 --> 13:58:58
+Denise Stokowski: But what I was thinking that can just at least help, like, in the pure discovery, kind of… form is that we… We like try to target, hey, if we were to meet you with, say.
+
+13:59:06 --> 13:59:18
+Denise Stokowski: Envoy and whatever the partner was with this, the woman that focused on design, she was super interested to just talk and think about what does this workflow look like with Figma? in the process.
+
+13:59:20 --> 13:59:22
+Denise Stokowski: So what I was thinking. Yeah, and so I'm thinking…
+
+13:59:25 --> 13:59:35
+Denise Stokowski: like, a couple things. There might be… like, I do think starting to show and talk through things is super helpful to, like.
+
+13:59:35 --> 13:59:51
+Denise Stokowski: have people react to, this makes no sense to me, or this is what I was thinking, or whatever, but have it quite, like, open-ended. We're not showing you a prototype, we're showing you some ideas, and we're looking for input. So what I was thinking is we could, one.
+
+13:59:51 --> 13:59:55
+Denise Stokowski: layout… oh, I know we're gonna be out of time, but, like.
+
+13:59:55 --> 14:00:12
+Denise Stokowski: One of the things is set some context for like the use cases, Zach, that we were like exploring overall, right? And just say like, oh yeah, when I saw XO and thought about our workflows, I started thinking about how could we do these things?
+
+14:00:12 --> 14:00:20
+Denise Stokowski: Right? That was, like, our use case. It's kind of like the stuff we even went through on the Miro board, like, ages ago, right?
+
+Zachary Yankiver: Mm-hmm.
+
+14:00:20 --> 14:00:29
+Denise Stokowski: Um, and then number 2 is really, sort of, be able to show them a couple of. these things, like around first just the components themselves. So what that means is components and design.
+
+14:00:37 --> 14:00:39
+Denise Stokowski: Right? So the… the look and feel of things like in context of like a page or experience.
+
+14:00:46 --> 14:00:55
+Denise Stokowski: Um, and then the third thing is how deep would we go into the kind of XO piece, which kind of would incorporate the binding.
+
+14:00:55 --> 14:01:03
+Denise Stokowski: some of, like, those binding layouts. I don't even know if we get that far, to be honest, in a conversation, but, like…
+
+Zachary Yankiver: Okay.
+
+14:01:03 --> 14:01:14
+Zachary Yankiver: I mean, we also… there's another thing, like, our customer zero is our marketing team, like, maybe we leverage them as much as possible, our web marketing team, and also…
+
+Andrew Westgard: Okay.
+
+Denise Stokowski: Bye. Yeah, yeah, yeah.
+
+Zachary Yankiver: I feel like we're missing a key…
+
+Denise Stokowski: Okay.
+
+14:01:17 --> 14:01:26
+Zachary Yankiver: like, stakeholder and, like, somebody that could really, really influence the direction we go in, which is, like, a front-end developer. Like, maybe there's…
+
+Denise Stokowski: Totally. Yeah.
+
+Zachary Yankiver: Like, what was his name?
+
+Denise Stokowski: That's why Luca could really help, yeah, because he's…
+
+Zachary Yankiver: Luca. Yeah. Yeah, so I think, like, whatever…
+
+Denise Stokowski: He's deep into XO at this point and is a dev like he writes.
+
+14:01:37 --> 14:01:49
+Zachary Yankiver: Yeah, I think whatever… uh, whatever, like, early-stage version of this we have, like, get it… let's get it in front of Luca, let's start talking through it with him, maybe let's not…
+
+Denise Stokowski: It's Luca. It looks like Lucas. He goes by Luca because I think he's French.
+
+Zachary Yankiver: Yeah, I, like, maybe let's take an approach where we, like, we don't try and… lead the witness, but, like, say if you had an integration with Figma, what would that look like to you? And then dive into what our thoughts are, but, like, I think.
+
+Denise Stokowski: Yeah.
+
+Zachary Yankiver: There's a few approaches we can… get into before, like, before Andrew, you spend, like, hours upon hours on… like, you could… you could spend…
+
+14:02:18 --> 14:02:33
+Zachary Yankiver: 8 hours a day for months on this stuff, and, like, still may not get the right direction, because it's all built on, like, me, you, Denise, Scott, like, we all have a different perspective on what this can look like, and so…
+
+14:02:33 --> 14:02:38
+Zachary Yankiver: We need to really just get it in front of folks that are going to end up using it.
+
+Denise Stokowski: Yeah.
+
+Zachary Yankiver: is is I know I'm like. I've been driving that point for way too long, but I just want to really make sure that's clear so that.
+
+Andrew Westgard: You're good. I appreciate it.
+
+14:02:46 --> 14:03:02
+Zachary Yankiver: Yeah, I'm, like, I'm just trying to save your time, my time, all of our time, and, like, make sure whatever we're focusing our energy on is really valuable, because, like, every time we talk about a Figma integration, some other new opportunity comes up, and it's, like.
+
+Andrew Westgard: I appreciate those notes.
+
+Denise Stokowski: Yeah.
+
+14:03:02 --> 14:03:10
+Zachary Yankiver: Okay, well, we're pivoting again. Like, let's, like, narrow it down and narrow it down based on some good feedback.
+
+Andrew Westgard: Cool. All right. Thank you. Appreciate it. Awesome.
+
+Zachary Yankiver: Yeah, for sure.
+
+Denise Stokowski: I could definitely make the intro, Andrew.
+
+Andrew Westgard: Yeah, I was thinking…
+
+Denise Stokowski: That I'm in like. The other…
+
+Andrew Westgard: Maybe mid next week.
+
+Denise Stokowski: Yeah, yeah, yeah. 'Cause I do believe in like showing something like to react to sometime.
+
+Andrew Westgard: Yeah.
+
+Zachary Yankiver: Absolutely.
+
+Denise Stokowski: But… 'Cause it helps to validate our starting point, like, but like…
+
+Andrew Westgard: Agreed.
+
+13:58:38 --> 14:03:47
+Denise Stokowski: Anyway, Luca would be great to start with and maybe even Laura too. Or maybe we have Luca and Toby.
+
+Zachary Yankiver: When is the partner onsite? When is the partner onsite in Denver? Next week?
+
+Denise Stokowski: 20 a second.
+
+Zachary Yankiver: Okay, so, like, let's definitely target that to, like, have some really good material to get feedback on, but…
+
+Denise Stokowski: Week after next.
+
+Zachary Yankiver: But definitely, let's get with Luca for, like, whatever you set up, Denise, please include me. I'd love to be involved in the conversation.
+
+Denise Stokowski: Yeah, definitely.
+
+14:04:07 --> 14:04:12
+Andrew Westgard: This will be the final V1 goal. I've made it bold and purple, so…
+
+Denise Stokowski: Don't call it final at this stage. There's no final.
+
+Andrew Westgard: That's why I said final V1 goal. I was specific. 0.1. Yeah. Cool. Awesome.
+
+Denise Stokowski: 0.1.
+
+Zachary Yankiver: Oh.

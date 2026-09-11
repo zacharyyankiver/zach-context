@@ -1,0 +1,553 @@
+08:30:43 --> 08:30:49
+Zachary Yankiver: I have a feeling we're gonna get some no-shows situation.
+
+08:30:51 --> 08:30:55
+Erin Sandoval: Yeah, Annabel did not respond to my message, so…
+
+08:30:55 --> 08:31:01
+Zachary Yankiver: Gil responded, and he said he was in some other meeting, but I saw him available at this time, so…
+
+08:31:01 --> 08:31:02
+Erin Sandoval: Okay.
+
+08:31:01 --> 08:31:04
+Zachary Yankiver: So we shall see.
+
+08:31:05 --> 08:31:08
+Erin Sandoval: And he's the PM, right?
+
+08:31:06 --> 08:31:07
+Andrew Westgard: Okay.
+
+08:31:08 --> 08:31:10
+Zachary Yankiver: I believe so, yeah.
+
+08:31:13 --> 08:31:19
+Andrew Westgard: If anything, we'll just have a nice conversation with Denise, which will be good. So…
+
+08:31:20 --> 08:31:22
+Zachary Yankiver: Yes.
+
+[... personal/small-talk portion about weekend plans, Colorado Railroad Museum, Mount Albert, Melanzana apparel omitted for brevity in raw capture; full content preserved in original meeting export ...]
+
+08:37:53 --> 08:37:55
+Zachary Yankiver: Hey, Gil.
+
+08:37:54 --> 08:37:56
+Gil Weil: Hey, hey, hey.
+
+08:37:56 --> 08:37:59
+Gil Weil: Sorry, jumping between the meetings, always fun.
+
+08:38:36 --> 08:38:39
+Gil Weil: Uh, who else is joining us?
+
+08:38:40 --> 08:38:44
+Gil Weil: Who else is joining? I saw that Denise was supposed to join as well.
+
+08:38:43 --> 08:38:57
+Zachary Yankiver: Denise was supposed to, but we could kind of kick things off. I'm like, I'm hoping I have… you're the right person to talk to, Gil, um, so maybe… maybe not, and I should have asked before including you on the call, but uh…
+
+08:38:57 --> 08:39:01
+Zachary Yankiver: We are looking to contribute to some of, like, the…
+
+08:39:01 --> 08:39:17
+Zachary Yankiver: like, core EXO product stuff, not just the design system import piece. There was some design partner program feedback about managing your design tokens and, like, some of the complexity around, like.
+
+08:39:17 --> 08:39:34
+Zachary Yankiver: once you have to go into the experience after you've done your import, having to, like, select design tokens for every single prop. Um, and we're looking into a feature that will allow a designer to, like.
+
+08:39:34 --> 08:39:35
+Zachary Yankiver: Group.
+
+08:39:35 --> 08:39:50
+Zachary Yankiver: uh, we're calling it, like, Design Groups right… right now. I don't know if that'll be the final name, um, but mostly at, like, the compo… the coded component and composed component level, where you can say.
+
+08:39:50 --> 08:40:08
+Zachary Yankiver: I have, like, a group or a theme, and now I can assign a token to a prop for that state, and then on the marketer persona side of things, when they go into the experience, they just toggle between those groups, whatever they're defined as.
+
+08:40:08 --> 08:40:17
+Zachary Yankiver: Um, and we've got a demo to share, uh, of what we're thinking, but, um, just was, first of all, just curious, is, is that, like.
+
+08:40:17 --> 08:40:24
+Zachary Yankiver: Um, component and token management area, your domain? I'm, like, still trying to chase…
+
+08:40:22 --> 08:40:32
+Gil Weil: Yeah, I'll make it easier. So I am in Squad 4 for the PM of Squad 4 for one week now.
+
+08:40:32 --> 08:40:43
+Gil Weil: I'm still quite fresh, and there's a duo, which is Sarah and Francesco, which they do not work on Fridays, so you cannot find them on Fridays.
+
+08:40:43 --> 08:40:53
+Gil Weil: They are still the experts with months and months, and they are onboarding me and the team, so…
+
+08:40:53 --> 08:41:00
+Gil Weil: Let's say I do believe I am the right person, just maybe not at the right time. Uh, it would be…
+
+08:41:00 --> 08:41:12
+Gil Weil: I mean, I would love to see what you have, um, but I'm… to be honest, I will still not be at the point where I will be the most meaningful contact to give you, like, the best input on it.
+
+08:41:12 --> 08:41:20
+Gil Weil: Um, if you do want the PMs, we can try to set up another one in the beginning of next week, with having all three of us together.
+
+08:41:19 --> 08:41:40
+Zachary Yankiver: Yeah, I think we could, we could double dip. Um, but since we have you, I'm happy to, uh, I'm sure, uh, it'd be great to share. And also, you know, this is still a concept that we're trying to figure out what makes sense to be in scope. And as the more and more we like talk about it and like our target is to deliver something for M2.
+
+08:41:40 --> 08:41:53
+Zachary Yankiver: And so the more we talk about it, the more we share it, the better we understand, really, what we're trying to deliver here, too. So I don't think it hurts. Aaron, if you want to take it away and share what we've got.
+
+08:41:53 --> 08:42:08
+Zachary Yankiver: so far. Um, and then, uh, Gil, if you have any questions, please shout them out as we go, and then I'll move this meeting again to, like, early next week. Hopefully, we can get some more feedback from…
+
+08:42:09 --> 08:42:16
+Gil Weil: I'm amazing at question. I still don't have enough answers for you as I'm quite fresh at this, but do expect questions.
+
+08:42:18 --> 08:42:24
+Erin Sandoval: Well, yeah, and this is just a very rough prototype, so there's lots of room for improvement.
+
+08:42:31 --> 08:42:39
+Erin Sandoval: So, so yeah, so like Zach mentioned, really the end goal is, um, when…
+
+08:42:40 --> 08:42:52
+Erin Sandoval: somebody… oh, here, I wanted to start here. Um, when somebody's in here building out an experience, I've got my page test, um, template here.
+
+08:42:52 --> 08:42:56
+Erin Sandoval: that I would be using, and um…
+
+08:42:56 --> 08:43:05
+Erin Sandoval: we see this component here that I'm using called the three-card section. Right now, somebody would have to still go through and fill out all of these.
+
+08:43:05 --> 08:43:13
+Erin Sandoval: fields. And so we want it to be really simple for somebody to just apply.
+
+08:43:13 --> 08:43:28
+Erin Sandoval: the kind of, like, the settings, the style, the theme that they want for this page, um, with just, like, an easy, you know, easy selection like that. Um, so that's kind of the end.
+
+08:43:28 --> 08:43:39
+Erin Sandoval: end result of, um, getting these filled out really quickly and easily, and, you know, with some guardrails, however someone wants to use it. So, um, to kind of start from…
+
+08:43:39 --> 08:43:45
+Erin Sandoval: the beginning here, I have a button component, and um…
+
+08:43:45 --> 08:43:57
+Erin Sandoval: we've… we're exploring this design group section, and so you could give it a name like we do elsewhere. Um, maybe we want to do something like.
+
+08:43:57 --> 08:44:08
+Erin Sandoval: A soft style or something like that, and then you could give it a description, and then fill out all of your, um, specific tokens for this component.
+
+08:44:08 --> 08:44:10
+Erin Sandoval: And then you could save that.
+
+08:44:10 --> 08:44:17
+Erin Sandoval: And you could keep adding whatever you need for this button component.
+
+08:44:17 --> 08:44:29
+Erin Sandoval: And so once you have those in here, you can just keep building on top of that. So we have this card example, which uses button.
+
+08:44:29 --> 08:44:46
+Erin Sandoval: Similar to the functionality today over here in my design tab, if I'm on button, I could use, if I had set up like primary or secondary, I could use one of these design groups to just pre-fill all of the properties that I need here.
+
+08:44:46 --> 08:45:03
+Erin Sandoval: By saying, okay, when this button is used in this card, we have, we're using this same sort of like exposed at the next level functionality that says, okay, I want somebody to be able to use primary or secondary styling when this card is brought in.
+
+08:45:03 --> 08:45:14
+Erin Sandoval: Um, and then you can just keep building, like I mentioned. So, if we want to do the same thing with CARD, we can do that here. We could say, um, you know.
+
+08:45:14 --> 08:45:20
+Erin Sandoval: heavy card, or something like that, and, you know, fill everything in.
+
+08:45:20 --> 08:45:30
+Erin Sandoval: And then down here, same thing. So in this particular design group for CARD, we could say which button options there should be.
+
+08:45:30 --> 08:45:44
+Erin Sandoval: And so we would just keep building those out. And then I just have one level higher, thinking about a larger composed component, calling this three card section. So we kind of think about like a full width.
+
+08:45:44 --> 08:45:59
+Erin Sandoval: section on a page with like 3 cards across. We have the same options here to say, Okay, what kind of card styling do I want? Which has that downstream effect downstream of what button options? So.
+
+08:45:59 --> 08:46:09
+Erin Sandoval: You could do the same here and just keep building these out until you have what you need that you would be bringing in again to.
+
+08:46:19 --> 08:46:25
+Erin Sandoval: Yeah, that's kind of the working concept we have right now to start to…
+
+08:46:25 --> 08:46:40
+Erin Sandoval: Uh, kind of set these groups so that somebody can really easily just click through and not have to make these little individual decisions that they might not be as familiar with as somebody else, like a designer, if this is like a, you know.
+
+08:46:41 --> 08:46:43
+Erin Sandoval: Editor or something like that, so…
+
+08:46:47 --> 08:47:02
+Gil Weil: You want feedback? I like it. So first, I like it, right? I do understand it's a first idea. The idea of grouping or themes, it's really great for some.
+
+08:47:02 --> 08:47:17
+Gil Weil: Uh, some customers would want the option of predefined themes or groupings automatically. I do see it as a lot of value. It reduces, you know, the first aspect, it reduces the amount of clicks one would need to do, instead of setting each one by itself.
+
+08:47:17 --> 08:47:26
+Gil Weil: Just one parent clearly automatically sets everything under it by something that was preset by the designer.
+
+08:47:27 --> 08:47:35
+Gil Weil: It sounds like it has a lot of usability. In reality, it reduces the amount of clicks one might need at the end.
+
+08:47:41 --> 08:47:46
+Gil Weil: If this is the first version, what else do you see as the future to make it even better?
+
+08:47:47 --> 08:47:55
+Zachary Yankiver: Yeah, so this is, like, what we have as our concept for M2. What would make it better is…
+
+08:47:55 --> 08:48:10
+Zachary Yankiver: taking it one scale ahead, where now you can have a theme at the page level, as opposed to at the, like, component level, where, say, you've got different holiday themes, you've got Christmas, Thanksgiving.
+
+08:48:10 --> 08:48:11
+Zachary Yankiver: New Year's.
+
+08:48:11 --> 08:48:27
+Zachary Yankiver: now you can combine those themes. The thing is, in a very mature design system, and Andrew and Aaron have done a lot of digging on this, so they can chime in if I'm explaining incorrectly, but in a very mature design system.
+
+08:48:28 --> 08:48:35
+Zachary Yankiver: Um, those themes are represented in code, and you… now, at that theme level.
+
+08:48:35 --> 08:48:42
+Zachary Yankiver: um… those tokens are… are interchangeable, right? So wherever you have, like, if…
+
+08:48:42 --> 08:48:47
+Zachary Yankiver: Aaron, if you click into, like, background color, and we see, like, what the tokens are that…
+
+08:48:48 --> 08:48:53
+Zachary Yankiver: Or you could go into the Design tab there.
+
+08:48:51 --> 08:48:53
+Gil Weil: Hey, Denise.
+
+08:48:54 --> 08:49:00
+Denise Stokowski: Yeah, so sorry you guys for being so late. Hopefully you record it.
+
+08:49:00 --> 08:49:06
+Andrew Westgard: Isn't this 7:48 for you too? So it's pretty early.
+
+08:49:04 --> 08:49:10
+Denise Stokowski: No, I was on at 7am, and I'm not used to, like, back-to-back, and then…
+
+08:49:10 --> 08:49:16
+Denise Stokowski: I got, I mean, honestly, I got stuck in the Slack vortex and I…
+
+08:49:16 --> 08:49:19
+Denise Stokowski: Only hear him hurt himself.
+
+08:49:18 --> 08:49:36
+Zachary Yankiver: No worries. Um, Aaron just did a demo on, like, what we're trying to do for M2 scope of design groups, um, and then Gil was asking, like, okay, so if that's first phase, what's, like, the big picture value? Um, and so what I was saying is, like.
+
+08:49:27 --> 08:49:29
+Denise Stokowski: Groups, yeah.
+
+08:49:37 --> 08:49:45
+Zachary Yankiver: So at the first M2 scope phase, like it really would be at the component level and composed component level.
+
+08:49:43 --> 08:49:46
+Denise Stokowski: The coded component level, or…
+
+08:49:45 --> 08:49:53
+Zachary Yankiver: From coded component all the way through composed component, so that at any time in an experience.
+
+08:49:53 --> 08:50:05
+Zachary Yankiver: You can then see the components in your design tab on the left-hand side, and then just select a group to auto-populate those design tokens.
+
+08:50:05 --> 08:50:21
+Zachary Yankiver: Um, so that would be, like, M2 scope, and as of right now, what we're, like, thinking makes the most sense. So here, being able to assign a design group at the component level. The future state of this, where, like, where big value comes in, what I was letting Gil know is, like.
+
+08:50:21 --> 08:50:26
+Zachary Yankiver: Doing that design group, but under the page level, as opposed to.
+
+08:50:26 --> 08:50:31
+Denise Stokowski: Yeah, being able to go up to, like, uh…
+
+08:50:29 --> 08:50:33
+Zachary Yankiver: Yeah, but the… but the added complexity…
+
+08:50:31 --> 08:50:37
+Denise Stokowski: So when you say component, does that mean it doesn't apply to template or?
+
+08:50:37 --> 08:50:39
+Zachary Yankiver: Yeah, so at the moment, it…
+
+08:50:39 --> 08:50:41
+Zachary Yankiver: Sorry, go ahead, Andrew.
+
+08:50:41 --> 08:50:56
+Andrew Westgard: Sorry, Zach. My bad. I was just going to explain. Yeah, Zach was going to explain. It gets more and more complicated the further and further you go up as we talk about, you know, we look at design systems that have this idea of theme baked into their system.
+
+08:50:56 --> 08:51:07
+Andrew Westgard: Um, where it's this cascading level of, of, of, of tokens that, that are handled at that root level, which we don't, I don't think we really do at this level.
+
+08:51:07 --> 08:51:22
+Andrew Westgard: Right now. And so, like, yeah, you have your Thanksgiving theme, and you select your, okay, I'm gonna do this theme, and then primary color changes across your entire site. And so, at that level, that's kind of best practice, but we kind of want to.
+
+08:51:22 --> 08:51:25
+Andrew Westgard: Move towards but.
+
+08:51:25 --> 08:51:37
+Andrew Westgard: I think for M2, as Zach mentioned, that scope is way too big. And so we are looking at, like you said, composed encoded component level, kind of introducing this idea of group.
+
+08:51:37 --> 08:51:40
+Andrew Westgard: state variant at that level. Yeah.
+
+08:51:38 --> 08:51:44
+Zachary Yankiver: Yeah, so the… so the token identifier could be, like, called, like.
+
+08:51:44 --> 08:52:00
+Zachary Yankiver: Primary dot color, but primary dot color in, in like the M two scope, which is just associated to like whatever color token that has. But in the future, if once we get it up to the page level and with a theme.
+
+08:52:00 --> 08:52:18
+Zachary Yankiver: that primary dot color can be in code established as multiple different tokens behind the scenes, just depending on what theme is applied, right? So that's… so that's where the, like, real complexity comes in if we wanted to go page-level theming, is they can, like, select Thanksgiving theme.
+
+08:52:18 --> 08:52:36
+Zachary Yankiver: or Christmas theme, and primary.color for Thanksgiving could be, uh, orange, but it could be red for Christmas, you know? Um, and so that's why, um, we can't get up to that, like, highest of levels, but I think there's still value.
+
+08:52:36 --> 08:52:46
+Zachary Yankiver: And grouping at the component, at the highest level of component, so that you can still select that grouping, um…
+
+08:52:38 --> 08:52:39
+Denise Stokowski: Yes.
+
+08:52:39 --> 08:52:42
+Denise Stokowski: Yes, 100%.
+
+08:52:46 --> 08:52:57
+Zachary Yankiver: And not have to have your editors, marketers, whoever's, like, building the experience know what the hell token they need to apply at every component prop.
+
+08:52:58 --> 08:53:00
+Denise Stokowski: Exactly. Yeah.
+
+08:53:00 --> 08:53:09
+Denise Stokowski: And, like, it's sort of allowing us to move, like, a set of defined values together, right?
+
+08:53:08 --> 08:53:09
+Zachary Yankiver: Exactly.
+
+08:53:09 --> 08:53:18
+Denise Stokowski: So we have, like, the merge right now, which says I can pick all these colors and set them to the same thing. But this is… I can set color to X.
+
+08:53:19 --> 08:53:26
+Denise Stokowski: like font to Y and whatever size to Z.
+
+08:53:26 --> 08:53:30
+Zachary Yankiver: Yeah, here, Aaron will show this piece. Yeah, so it's here.
+
+08:53:29 --> 08:53:33
+Denise Stokowski: Sorry, I don't mean to make you repeat it. Totally my fault.
+
+08:53:31 --> 08:53:39
+Zachary Yankiver: No, no worries, um, it's just following the conversation. But yeah, so in here, when Aaron… when you go add design group…
+
+08:53:41 --> 08:53:44
+Denise Stokowski: Find group.
+
+08:53:41 --> 08:53:44
+Zachary Yankiver: Um, there you just… Sorry, go ahead, Aaron.
+
+08:53:43 --> 08:53:46
+Denise Stokowski: You give it a name. Okay.
+
+08:53:45 --> 08:53:58
+Erin Sandoval: Yeah, you can give it whatever name you want, give it a description, and you can say, okay, for this specific group, I want background color to be color primary, and you'd be breaking out, and then you would have that.
+
+08:53:57 --> 08:54:04
+Denise Stokowski: How did I… oh, I see, so setting something puts it in the design group.
+
+08:54:05 --> 08:54:24
+Erin Sandoval: Yeah, yeah, so kind of like we have to add a pro- I use the same pattern as we have to just, like, add a property, but instead just adding a group and giving it a name, and then, um, you would have that available. So then, now, if I'm in another component that uses that.
+
+08:54:24 --> 08:54:26
+Erin Sandoval: button, so now I'm in…
+
+08:54:25 --> 08:54:38
+Denise Stokowski: For the… just one thing, for the props, like, when you're, um, going to design groups, and you're adding design group, it's not clear to me in this UX.
+
+08:54:38 --> 08:54:40
+Denise Stokowski: how I would be asked.
+
+08:54:40 --> 08:54:43
+Denise Stokowski: Adding to that group.
+
+08:54:46 --> 08:54:50
+Erin Sandoval: Um, like adding a new property?
+
+08:54:49 --> 08:54:53
+Denise Stokowski: Yes, adding a property to the group.
+
+08:54:53 --> 08:54:58
+Erin Sandoval: Yes, that's a good point. I don't have that in here. I think basically.
+
+08:54:58 --> 08:55:08
+Denise Stokowski: I think you could use… it's not the best pattern, but it is the pattern we're using. Like, here, where you add a property, you get that…
+
+08:55:08 --> 08:55:14
+Denise Stokowski: The left, you know, the list that comes out, and you check which ones you want.
+
+08:55:14 --> 08:55:25
+Denise Stokowski: something like that because that's at least a pattern we're using in this right panel and then I get you set the values.
+
+08:55:25 --> 08:55:28
+Denise Stokowski: That part makes sense to me. Yeah.
+
+08:55:27 --> 08:55:32
+Erin Sandoval: Yeah, yeah, it's missing that piece of adding that one, yeah.
+
+08:55:32 --> 08:55:38
+Erin Sandoval: Um, but yeah, so once you set that up, then if you are using it somewhere else.
+
+08:55:42 --> 08:55:53
+Erin Sandoval: I have it kind of in two places, just, like, in all of our, um, properties here, or if I click on button, I can see design groups.
+
+08:55:53 --> 08:56:02
+Erin Sandoval: And I'm just using the same patterns that we have for this again, saying like primary is available, secondary is available, being able to set the default.
+
+08:56:04 --> 08:56:05
+Denise Stokowski: This is awesome.
+
+08:56:05 --> 08:56:21
+Erin Sandoval: card in, I have three cards here in this three card section component and now it just kind of keeps nesting like that and leveling up. So whatever I set like a soft card group to.
+
+08:56:21 --> 08:56:33
+Erin Sandoval: that, therefore, is whatever I set that button to, and so I can just keep doing that, and keep kind of creating these groups, and that's what leads us up to…
+
+08:56:33 --> 08:56:38
+Erin Sandoval: When I'm in here, and I'm using that 3-card section.
+
+08:56:38 --> 08:56:48
+Erin Sandoval: I have options that I just created all of those levels with, where I can just apply, and everything's set up for me.
+
+08:56:48 --> 08:56:52
+Denise Stokowski: Got it. Can you… so when you're, like, in this current…
+
+08:56:52 --> 08:56:55
+Denise Stokowski: interaction.
+
+08:56:55 --> 08:57:01
+Denise Stokowski: Were you setting bold, and then you see all the actual properties that are part of it?
+
+08:57:01 --> 08:57:20
+Erin Sandoval: Yeah, but I think that's something we could explore, because I could see this being, you know, maybe… maybe part of this is setting guardrails, like, maybe you still see these, but they're just in a disabled state, or maybe you don't see them at all, and so you… so somebody can't just, like, change them, because obviously, like.
+
+08:57:21 --> 08:57:30
+Erin Sandoval: I wouldn't want to change stuff after I set it up. Maybe somebody does… like, we could have different, you know, levels of permission there, but um…
+
+08:57:31 --> 08:57:43
+Denise Stokowski: Because what I was thinking, it's helpful… one use case where what it's doing is helpful is the only place right now to visualize what's happening is here.
+
+08:57:45 --> 08:58:02
+Denise Stokowski: there's no other place. I think when we get preview with components, there's a little more vetting you could do there. But, like, right now, this would be the only place to do it, but I'm sure designers wouldn't want to expose to editors anything other than.
+
+08:58:02 --> 08:58:04
+Denise Stokowski: And pick this group.
+
+08:58:04 --> 08:58:07
+Erin Sandoval: Yes. Yeah. Agreed. Yeah. Yeah.
+
+08:58:11 --> 08:58:20
+Denise Stokowski: And so, Zach, is this something, like… I know there's the design system import piece, right?
+
+08:58:20 --> 08:58:28
+Denise Stokowski: And then, is this something, like, one of the Denver teams would work on? Is that the idea?
+
+08:58:26 --> 08:58:27
+Zachary Yankiver: Yeah, so…
+
+08:58:27 --> 08:58:31
+Zachary Yankiver: Yeah, this will be us taking it on, um…
+
+08:58:31 --> 08:58:39
+Zachary Yankiver: the, like, core EXO teams over in Europe are, like, swamped with a bunch of other things, so this is our way of, like.
+
+08:58:39 --> 08:58:44
+Zachary Yankiver: Supporting what has come up from DPP and and so yeah, this will be.
+
+08:58:44 --> 08:58:52
+Zachary Yankiver: new for us to be contributing to, like, CoreXO product functionality, but uh… since we have.
+
+08:58:48 --> 08:58:49
+Denise Stokowski: And that's awesome.
+
+08:58:52 --> 08:58:59
+Zachary Yankiver: the experience with the design system import and understanding components and tokens. It made sense to just.
+
+08:58:59 --> 08:59:00
+Denise Stokowski: That's cool.
+
+08:58:59 --> 08:59:09
+Zachary Yankiver: leverage that expertise to… to pile on. Um, so before… the goal of this meeting is really before we jump into this.
+
+08:59:09 --> 08:59:20
+Zachary Yankiver: I think, Denise, you've been closest to design partners and, like, feedback. Does this seem… does this, like, resonate with you on, like, solving a pain point?
+
+08:59:17 --> 08:59:20
+Denise Stokowski: Totally. Like, we actually…
+
+08:59:20 --> 08:59:31
+Denise Stokowski: I don't know if you remember, Gil, like the one partner that — I mean, one, this question comes up every time we talk about design properties, number one.
+
+08:59:31 --> 08:59:34
+Denise Stokowski: Like, when we introduced that part of…
+
+08:59:34 --> 08:59:50
+Denise Stokowski: when we go into detail with design partners, if there's… if there's a designer in the room, they will immediately ask that question, number one. So it's a very consistent pattern, right, in terms of how designers plan and think.
+
+08:59:51 --> 08:59:57
+Denise Stokowski: Um, I can think of, like, a variant on that scenario in terms of the words they use was, like.
+
+08:59:57 --> 09:00:13
+Denise Stokowski: okay, I wanna use this set of components, and then I wanna use it for brand A and brand B, but brand A must have, like, these colors, right? Brand B has a set of these colors, right? But they do wanna use, like.
+
+09:00:14 --> 09:00:21
+Denise Stokowski: consistent component, it's the… the details. Okay, you have a hard stop. The… the only other thing I was gonna…
+
+09:00:22 --> 09:00:40
+Denise Stokowski: say is that, um, I don't know if it's possible that Erin would do, like, a quick little video, because I'm thinking there was the partner… there were a couple partners, specifically in the Berlin workshop, that kind of said, oh yeah, design grouping would be super helpful.
+
+09:00:40 --> 09:00:56
+Denise Stokowski: And we could send a quick post in that shared channel, and say, hey, here's a prototype, I know this came up. Like, one, it would, like, get them more engaged, like, the more I engage with you guys, the better this product's gonna be for me, and two.
+
+09:00:56 --> 09:00:58
+Denise Stokowski: Obviously, get feedback.
+
+09:00:57 --> 09:01:12
+Zachary Yankiver: Yeah, that sounds great. Aaron, the only suggestion I would make is, like, let's make a few tweaks to make the, like, groupings consistently show the way that, like, whatever you label, have that show at the next level, so it's clear.
+
+09:01:12 --> 09:01:20
+Zachary Yankiver: So but I think that that should work. And Aaron, if you need, I can help out with that or or or record the videos.
+
+09:01:18 --> 09:01:26
+Erin Sandoval: Yeah, I just… I have my doctor's appointment, so we can connect when I get home and get that.
+
+09:01:26 --> 09:01:28
+Erin Sandoval: Put together. Yeah.
+
+09:01:27 --> 09:01:36
+Zachary Yankiver: Awesome. Well, thank you for the feedback, really appreciate it, and we'll keep you all posted, and uh, Gil, let us know if we need to also…
+
+09:01:36 --> 09:01:39
+Zachary Yankiver: Set some time up next week with Sarah, and…
+
+09:01:39 --> 09:01:40
+Zachary Yankiver: Francisco, right?
+
+09:01:40 --> 09:01:47
+Gil Weil: Okay, sounds good. It really does look great, and it does solve a real problem that people gave us feedback upon. So that's great.
+
+09:01:47 --> 09:01:52
+Denise Stokowski: And it's kind of an immediate reaction, so I feel like it's a pretty…
+
+09:01:52 --> 09:02:00
+Denise Stokowski: Obviously, Scott's been kind of harping on this since I joined Contentful.
+
+09:02:00 --> 09:02:05
+Denise Stokowski: That was probably before that too. All right. Awesome work.
+
+09:02:03 --> 09:02:06
+Erin Sandoval: Thank you. Thanks.
+
+09:02:05 --> 09:02:09
+Zachary Yankiver: Thank you. Have a good one. Have a great weekend.
+
+09:02:08 --> 09:02:09
+Gil Weil: Bye-bye.
