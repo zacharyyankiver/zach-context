@@ -81,3 +81,4 @@ None new in this session (internal alignment meeting); references the Berlin wor
 
 - Raw transcript: [`sources/2026-09-11-dsi-power-hour-design-groups.txt`](../../sources/2026-09-11-dsi-power-hour-design-groups.txt)
 - Related: [Design Groups Discovery — September 11 2026](2026-09-11-design-groups-discovery.md) (prior-day demo and initial partner-feedback discussion that this session builds on)
+- Related: [Design Groups Brainstorm with Erin — September 11 2026](2026-09-11-design-groups-brainstorm-erin.md) (1:1 edge-case brainstorm with Erin the same day — multi-group conflict resolution, state-vs-token modeling, group variants)

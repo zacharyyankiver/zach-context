@@ -67,3 +67,4 @@ Erin Sandoval demoed an early prototype of "Design Groups" — a feature letting
 
 - Raw transcript: [`sources/2026-09-11-design-groups-discovery.txt`](../../sources/2026-09-11-design-groups-discovery.txt)
 - Related: [DSI Power Hour — Design Groups — September 11 2026](2026-09-11-dsi-power-hour-design-groups.md) (same-day follow-on discussion with the broader team, M2 scope re-confirmed, DPP demo/Denver in-person planning)
+- Related: [Design Groups Brainstorm with Erin — September 11 2026](2026-09-11-design-groups-brainstorm-erin.md) (same-day 1:1 edge-case brainstorm with Erin — multi-group conflict resolution, state-vs-token modeling, group variants)
