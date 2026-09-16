@@ -1,0 +1,1154 @@
+09:01:39 --> 09:01:41
+Zachary Yankiver: Yeah, I'm good.
+
+09:01:41 --> 09:01:44
+Zachary Yankiver: Rough weekend, but I'm alright.
+
+09:01:44 --> 09:01:46
+Alex Wake: Rough weekend?
+
+09:01:46 --> 09:01:48
+Zachary Yankiver: Had a stomach bug.
+
+09:01:48 --> 09:01:49
+Alex Wake: Aye.
+
+09:01:49 --> 09:01:51
+Zachary Yankiver: Yeah.
+
+09:01:50 --> 09:01:53
+Alex Wake: Rough, indeed. That is…
+
+09:01:52 --> 09:01:54
+Zachary Yankiver: I think I, uh…
+
+09:01:54 --> 09:02:01
+Zachary Yankiver: I went to go see the new, um, Odyssey movie, and I just, like, ate a bunch of junk.
+
+09:02:01 --> 09:02:10
+Zachary Yankiver: I was just like… I was like, I've always wanted to try this, where you put the peanut M&Ms in the popcorn, and, like, mix it all up, and then, like…
+
+09:02:03 --> 09:02:04
+Alex Wake: Well…
+
+09:02:10 --> 09:02:13
+Zachary Yankiver: The rest of the week, and I was like, why?
+
+09:02:13 --> 09:02:18
+Alex Wake: Oh, that does sound good though.
+
+09:02:18 --> 09:02:25
+Zachary Yankiver: Oh my god, it was delicious, but now that I think about it, I'm like, oh, I don't want that anymore.
+
+09:02:23 --> 09:02:27
+Alex Wake: Was it any good? They honestly haven't seen it yet.
+
+09:02:27 --> 09:02:39
+Zachary Yankiver: Yeah, it was really good. I mean, I think it's, like, a bit overhyped. Everyone, like, it's the best movie ever. I think it was just, like, it was entertaining, and I'm glad I went to see it, but…
+
+09:02:32 --> 09:02:34
+Alex Wake: Okay.
+
+09:02:40 --> 09:02:43
+Zachary Yankiver: Not like the best ever.
+
+09:02:44 --> 09:02:45
+Alex Wake: Yeah.
+
+09:02:45 --> 09:02:50
+Alex Wake: Yeah, good. So I probably will see it at some point. But yeah.
+
+09:02:48 --> 09:02:50
+Zachary Yankiver: Hmm. Okay.
+
+09:02:50 --> 09:02:51
+Zachary Yankiver: Yes.
+
+09:02:51 --> 09:02:57
+Alex Wake: Yeah, nice, nice. Is your week setting up all right? You got much on?
+
+09:02:51 --> 09:02:52
+Zachary Yankiver: Okay.
+
+09:02:57 --> 09:03:04
+Zachary Yankiver: Yeah, yeah, I mean, every week is busy these days, but…
+
+09:03:04 --> 09:03:06
+Alex Wake: Like in.
+
+09:03:04 --> 09:03:12
+Zachary Yankiver: Just, uh, still trying to wrap my head around what that means for this week right now, you know, just starting my day out, so…
+
+09:03:11 --> 09:03:13
+Alex Wake: Oh yeah, true.
+
+09:03:13 --> 09:03:19
+Zachary Yankiver: Yeah, but uh, yeah, a lot of EXO-related stuff that we need to sort through.
+
+09:03:13 --> 09:03:14
+Alex Wake: Yeah, bye.
+
+09:03:19 --> 09:03:23
+Alex Wake: Yes, yes, fun stuff, yeah.
+
+09:03:20 --> 09:03:22
+Zachary Yankiver: All right.
+
+09:03:22 --> 09:03:27
+Zachary Yankiver: The fun — the fun EXO stuff.
+
+09:03:25 --> 09:03:27
+Alex Wake: Yeah.
+
+09:03:27 --> 09:03:33
+Zachary Yankiver: So do you want me to jump in and give you a demo of this Drive integration?
+
+09:03:32 --> 09:03:43
+Alex Wake: Yeah, if that's alright, just a bit of a tour around, um, like, how it works, where it works well, where you've, uh, where the learnings especially could be applied for, like, future sessions.
+
+09:03:43 --> 09:03:54
+Zachary Yankiver: Yeah, and then I guess the goal is to, like, how to, like, get to a point of, like, how do we include this in the Content Ops agent somehow?
+
+09:03:54 --> 09:04:12
+Alex Wake: Yes, so I think it will probably just build on what you guys already have planned, which is to use the simple storage that Tyler and Ivo built, and that is part of… I think it will become part of the solution for the platform-wide initiative, where we want to store.
+
+09:04:12 --> 09:04:23
+Alex Wake: this kind of learning information that makes future sessions for agents better, whether that's importing, migrating, using ContentOps, using Exo, all that kind of stuff.
+
+09:04:23 --> 09:04:30
+Zachary Yankiver: Okay. Sounds good. I'm just opening up a few more.
+
+09:04:30 --> 09:04:32
+Zachary Yankiver: Docs to share.
+
+09:04:33 --> 09:04:34
+Zachary Yankiver: Mm-hmm.
+
+09:04:34 --> 09:04:37
+Zachary Yankiver: Let's see. Okay.
+
+09:04:39 --> 09:04:43
+Zachary Yankiver: All right, I'll share my screen and we can jump in.
+
+09:04:51 --> 09:04:53
+Zachary Yankiver: All right.
+
+09:04:54 --> 09:04:56
+Zachary Yankiver: You see my screen?
+
+09:04:55 --> 09:04:57
+Alex Wake: I do.
+
+09:04:57 --> 09:05:04
+Zachary Yankiver: Sweet. Alright, so… I did a few imports prior, just cause it can take, like…
+
+09:05:04 --> 09:05:17
+Zachary Yankiver: 10 minutes sometimes, but I'll walk through the import flow, and then I'll go to, like, the results that are already happened. Um, so there's two docs I imported. One is this, like.
+
+09:05:06 --> 09:05:08
+Alex Wake: Sure.
+
+09:05:17 --> 09:05:28
+Zachary Yankiver: blog entry that is one of ours. Um, so it's got, like, meta description, slug, um, a header image, a published date.
+
+09:05:19 --> 09:05:21
+Alex Wake: Mm-hmm.
+
+09:05:28 --> 09:05:32
+Zachary Yankiver: an author, um…
+
+09:05:32 --> 09:05:37
+Zachary Yankiver: And then a bunch of rich text content with images in it, right?
+
+09:05:36 --> 09:05:38
+Alex Wake: Yeah.
+
+09:05:37 --> 09:05:41
+Zachary Yankiver: Um, and so…
+
+09:05:41 --> 09:05:49
+Zachary Yankiver: this is the one here, so I already ran it, but… so now there's a bit of a difference in the flow, so now we…
+
+09:05:49 --> 09:05:51
+Zachary Yankiver: Go, ooh.
+
+09:05:51 --> 09:05:55
+Zachary Yankiver: Oh, great. The curse of the demo.
+
+09:05:57 --> 09:05:58
+Zachary Yankiver: Uh…
+
+09:06:00 --> 09:06:02
+Zachary Yankiver: That happens every once in a while.
+
+09:06:01 --> 09:06:03
+Alex Wake: Yeah.
+
+09:06:03 --> 09:06:06
+Zachary Yankiver: What the… That's weird.
+
+09:06:06 --> 09:06:08
+Zachary Yankiver: Here we go.
+
+09:06:09 --> 09:06:14
+Zachary Yankiver: So here, I look for my Drupal doc.
+
+09:06:16 --> 09:06:17
+Zachary Yankiver: This is okay.
+
+09:06:17 --> 09:06:23
+Zachary Yankiver: Of course, it's being slow now. OK, so it was this sample article.
+
+09:06:22 --> 09:06:23
+Alex Wake: Mm-hmm.
+
+09:06:23 --> 09:06:35
+Zachary Yankiver: or this one here, select it, and then you could pick which content types you wanted to apply to. I think this is an area where we could probably get better at, and, like.
+
+09:06:35 --> 09:06:52
+Zachary Yankiver: assume them, and then let the person change it if they want to, but, um, some feedback we got from Asana was, like, some of my docs are, like, a big list of content types and entries that I'd want to create, and, like, going through this list is a little bit…
+
+09:06:52 --> 09:06:54
+Zachary Yankiver: cumbersome.
+
+09:06:53 --> 09:07:05
+Alex Wake: Right, so let me just confirm my understanding here. So, you want to import this doc, you've selected the doc, but now you want to select the specific content types that that doc should map to.
+
+09:07:04 --> 09:07:10
+Zachary Yankiver: map to, like, the entries it will create. So, if you select a content type.
+
+09:07:07 --> 09:07:08
+Alex Wake: Yep.
+
+09:07:10 --> 09:07:11
+Zachary Yankiver: And…
+
+09:07:12 --> 09:07:17
+Zachary Yankiver: We're helping inform the agent that, like, okay, from the dock.
+
+09:07:17 --> 09:07:25
+Zachary Yankiver: you will be able to create entries out of these content types. Like I was saying, I think, um, I think we could be more…
+
+09:07:20 --> 09:07:21
+Alex Wake: Yeah.
+
+09:07:25 --> 09:07:48
+Zachary Yankiver: uh, suggestive here, as opposed to having them enforce, like, maybe there's just, like, a pre-populated list here, and, like, here are the ones we think we're gonna create based on reviewing the doc. However, it changes the agent workflow a little bit, because up until this point, the agent's not doing anything, right? So, like, it hasn't, like, reviewed the doc, so it could, like.
+
+09:07:45 --> 09:07:46
+Alex Wake: Sure.
+
+09:07:48 --> 09:07:50
+Zachary Yankiver: This was a step.
+
+09:07:50 --> 09:07:59
+Zachary Yankiver: that we took, or we pushed forward, because it just makes the agent workflow shorter, and it will make it take a little bit less time. But…
+
+09:07:59 --> 09:08:05
+Alex Wake: Do we? Do we see this as an opportunity potentially for the learning. So basically, let's say we.
+
+09:07:59 --> 09:08:01
+Zachary Yankiver: Oh.
+
+09:08:05 --> 09:08:24
+Alex Wake: Every time the agent does the import, and it looks at the file type, and then it looks at the content types that the customer selected, it stores some sort of representation of that, of like, if the document is structured like this, these are the content types most likely that they want to use.
+
+09:08:23 --> 09:08:25
+Zachary Yankiver: Yeah.
+
+09:08:24 --> 09:08:28
+Alex Wake: Then it could surface up here as like a, no.
+
+09:08:26 --> 09:08:37
+Zachary Yankiver: Yeah, like, maybe we just look at the name of the doc, and we, like, can, like, infer based on a similar NAIT title of the doc. Um, like, there's probably a few…
+
+09:08:37 --> 09:08:54
+Zachary Yankiver: telltale signs of what it will do. The question I have, like, because I know we already have some work planned for, like, using app storage to be able to store information to help with future imports, but, like, I'm also a little concerned from a legal.
+
+09:08:37 --> 09:08:39
+Alex Wake: Sure.
+
+09:08:54 --> 09:08:59
+Zachary Yankiver: perspective on, like, what are we allowed to store there? Um…
+
+09:08:59 --> 09:09:06
+Zachary Yankiver: Like, are we allowed to store actual content in the docs, since that's probably…
+
+09:09:00 --> 09:09:01
+Alex Wake: Hmm.
+
+09:09:08 --> 09:09:11
+Zachary Yankiver: I don't know. Probably. Like.
+
+09:09:11 --> 09:09:16
+Zachary Yankiver: Could it be sensitive information until published?
+
+09:09:16 --> 09:09:22
+Zachary Yankiver: That customers don't want us to, like, store or consume somehow. I don't know.
+
+09:09:22 --> 09:09:24
+Zachary Yankiver: I need to give that some thought as well.
+
+09:09:24 --> 09:09:26
+Alex Wake: Yeah. Okay.
+
+09:09:26 --> 09:09:29
+Alex Wake: Yeah, true.
+
+09:09:29 --> 09:09:32
+Alex Wake: That is a good question, actually.
+
+09:09:29 --> 09:09:30
+Zachary Yankiver: Because, like…
+
+09:09:31 --> 09:09:35
+Zachary Yankiver: Because, like, what I'm thinking we could store…
+
+09:09:35 --> 09:09:43
+Zachary Yankiver: So, we'll get there. I guess we'll get there as I, like, continue through the demo, but, like, one could be just, like…
+
+09:09:43 --> 09:09:46
+Zachary Yankiver: The title of the doc.
+
+09:09:46 --> 09:09:56
+Zachary Yankiver: And then the content types related to it. And maybe an agent can infer based on that future content types that need to be selected.
+
+09:09:56 --> 09:10:06
+Zachary Yankiver: And then another thing we ask is if a user wants to include images, yes or no. Usually they'll have a DAM or maybe they already have images.
+
+09:10:06 --> 09:10:18
+Zachary Yankiver: in Contentful as assets, and maybe they won't want to include it. The quality of the image is probably not great. Maybe they want to include it as a placeholder until they get the higher quality images, but…
+
+09:10:17 --> 09:10:19
+Alex Wake: Sure.
+
+09:10:18 --> 09:10:29
+Zachary Yankiver: This is, like, pretty much the flow. The only other thing is if the document has tabs in it, then there will be a follow-up question here, like, do you want to include a specific tab?
+
+09:10:28 --> 09:10:30
+Alex Wake: Mm-hmm.
+
+09:10:29 --> 09:10:31
+Zachary Yankiver: Or all the tabs for review, right?
+
+09:10:31 --> 09:10:33
+Alex Wake: Okay, yep, yep.
+
+09:10:32 --> 09:10:38
+Zachary Yankiver: And then you select next, and it kicks it off, and then you'll see…
+
+09:10:38 --> 09:10:45
+Zachary Yankiver: In a matter of seconds, something running here. There it goes. And now it's like in progress.
+
+09:10:45 --> 09:10:47
+Alex Wake: Sure, yep.
+
+09:10:46 --> 09:10:55
+Zachary Yankiver: So then once that's done, you've got the review stage here. So now this pretty much gives you a visual of.
+
+09:10:55 --> 09:11:05
+Zachary Yankiver: the document itself, and then everything that's been mapped. I think we can do a lot better. I don't love the user experience here. Um, it's not very intuitive. Right now, like.
+
+09:11:05 --> 09:11:22
+Zachary Yankiver: You don't know that you're on view only. We have to fix that. Usually it should be showing that it's on view only. Now it's not showing that. And then also in a hover state, you should be able to hover on the view only to see what fields are mapped to what.
+
+09:11:23 --> 09:11:29
+Zachary Yankiver: pieces of content, and that's not working. That works in the edit mode, so once you get here…
+
+09:11:24 --> 09:11:25
+Alex Wake: Yeah.
+
+09:11:29 --> 09:11:37
+Zachary Yankiver: It should highlight. And that's also a little bit of a bug right now because it's not highlighting here.
+
+09:11:37 --> 09:11:42
+Alex Wake: Update… what's… what does this mean? Update to the… so that's the slug, but what's the…
+
+09:11:37 --> 09:11:38
+Zachary Yankiver: Oh.
+
+09:11:40 --> 09:11:50
+Zachary Yankiver: So this is the slug. So like, for example, I actually wouldn't want this to be my slug. I would probably edit this and remove that piece.
+
+09:11:49 --> 09:11:51
+Alex Wake: Sure.
+
+09:11:52 --> 09:12:07
+Zachary Yankiver: And now it will just be this, you know, so that's an example of what somebody might come in and edit. Usually images come through. I don't know what happened here. The image didn't come through. This is like everything's breaking in this demo.
+
+09:11:54 --> 09:11:55
+Alex Wake: Okay.
+
+09:12:07 --> 09:12:09
+Zachary Yankiver: Um…
+
+09:12:09 --> 09:12:15
+Zachary Yankiver: But yeah, so the date here is the date time associated here.
+
+09:12:09 --> 09:12:11
+Alex Wake: Billy?
+
+09:12:15 --> 09:12:25
+Zachary Yankiver: The author didn't come… so, oh, that's the other thing that's not super intuitive, is, like, you have to toggle between the entries to actually see…
+
+09:12:25 --> 09:12:29
+Zachary Yankiver: the mapping per that entry, right?
+
+09:12:29 --> 09:12:31
+Zachary Yankiver: Um…
+
+09:12:30 --> 09:12:31
+Alex Wake: Yeah. Okay.
+
+09:12:32 --> 09:12:39
+Zachary Yankiver: And then, like, make an edit to it. And then you can see… this is the introduction, this is the body…
+
+09:12:39 --> 09:12:43
+Zachary Yankiver: Then I don't know why it did not.
+
+09:12:44 --> 09:12:49
+Zachary Yankiver: But I'll create the selected entries. And then sometimes we have like.
+
+09:12:49 --> 09:12:53
+Zachary Yankiver: a problem at this stage where if the document is too big.
+
+09:12:53 --> 09:12:59
+Zachary Yankiver: And it's creating a lot. There's a timeout issue and this just crashes and like.
+
+09:12:59 --> 09:13:09
+Zachary Yankiver: doesn't create entries. I think that's an AI platform restriction just based on like.
+
+09:13:02 --> 09:13:03
+Alex Wake: Yeah.
+
+09:13:10 --> 09:13:13
+Zachary Yankiver: the max amount of…
+
+09:13:14 --> 09:13:20
+Zachary Yankiver: time it can take for the agent to, like, run this task. I don't know where we're going.
+
+09:13:18 --> 09:13:22
+Alex Wake: Oh, yeah, yeah, yeah, yep, yep, I'm with you, yep.
+
+09:13:22 --> 09:13:29
+Alex Wake: Okay, so this viewer here is showing me.
+
+09:13:22 --> 09:13:24
+Zachary Yankiver: So…
+
+09:13:29 --> 09:13:38
+Alex Wake: What was in the uploaded document, and it's showing me where it's mapped it to relevant fields and the content types that the customer selected.
+
+09:13:37 --> 09:13:44
+Zachary Yankiver: Exactly. So now here's, I'll show another example. This one is like actual.
+
+09:13:38 --> 09:13:40
+Alex Wake: Yeah, okay.
+
+09:13:44 --> 09:13:51
+Zachary Yankiver: customer document, our customer Pinterest. This is how they structure it. They've got.
+
+09:13:51 --> 09:13:59
+Zachary Yankiver: You know, this kind of table-y thing here. And then some…
+
+09:13:59 --> 09:14:07
+Zachary Yankiver: Body content. They also got some, like, metadata table here. Some directory info on, like, tags.
+
+09:14:07 --> 09:14:09
+Zachary Yankiver: Um…
+
+09:14:09 --> 09:14:13
+Zachary Yankiver: and stuff like that. So that resulted in…
+
+09:14:14 --> 09:14:15
+Zachary Yankiver: This.
+
+09:14:16 --> 09:14:21
+Zachary Yankiver: And so now you could see what like a big nested.
+
+09:14:22 --> 09:14:27
+Zachary Yankiver: So Pinterest said like this saved them a lot of time.
+
+09:14:26 --> 09:14:28
+Alex Wake: Yep.
+
+09:14:28 --> 09:14:29
+Zachary Yankiver: So…
+
+09:14:29 --> 09:14:35
+Zachary Yankiver: Again, we're on, like, the view only. Again, images didn't come through. This is really weird.
+
+09:14:35 --> 09:14:38
+Zachary Yankiver: I don't know why they didn't come through.
+
+09:14:38 --> 09:14:40
+Zachary Yankiver: Oh, and here we go, this one.
+
+09:14:40 --> 09:14:47
+Alex Wake: just created. Yep, nice. Okay, got it. Cool. Yep. Jump straight into preview. Nice.
+
+09:14:42 --> 09:14:44
+Zachary Yankiver: And…
+
+09:14:44 --> 09:14:46
+Zachary Yankiver: Oh.
+
+09:14:47 --> 09:14:49
+Zachary Yankiver: Um…
+
+09:14:49 --> 09:14:51
+Alex Wake: That's pretty cool.
+
+09:14:49 --> 09:14:53
+Zachary Yankiver: But like, I don't know what happened with the images.
+
+09:14:53 --> 09:15:01
+Zachary Yankiver: That has always worked. I don't know. And you'll see like some of this, the rich text came through too, which is really nice.
+
+09:15:00 --> 09:15:02
+Alex Wake: Sweet. Yep.
+
+09:15:01 --> 09:15:03
+Zachary Yankiver: um…
+
+09:15:03 --> 09:15:08
+Alex Wake: Okay. So learning potential.
+
+09:15:04 --> 09:15:05
+Zachary Yankiver: Yes.
+
+09:15:08 --> 09:15:20
+Alex Wake: Is based on the document format, titles, map it to content types automatically so that it doesn't need to figure that out.
+
+09:15:20 --> 09:15:23
+Zachary Yankiver: Yeah, and then, uh…
+
+09:15:21 --> 09:15:22
+Alex Wake: I guess…
+
+09:15:23 --> 09:15:25
+Alex Wake: The field mapping as well.
+
+09:15:23 --> 09:15:27
+Zachary Yankiver: Yeah, any time an edit is made.
+
+09:15:27 --> 09:15:32
+Zachary Yankiver: I feel like we need to know if, for example.
+
+09:15:33 --> 09:15:47
+Zachary Yankiver: something was moved from… like, this is actually not the short text, it's actually, you know, the label for the short text shouldn't be this, it should be something else on… maybe it's something… maybe it's this.
+
+09:15:47 --> 09:15:50
+Zachary Yankiver: And we move and move.
+
+09:15:47 --> 09:15:51
+Alex Wake: Okay, so maybe it's finding… Yeah.
+
+09:15:51 --> 09:15:59
+Alex Wake: So if a user… if a user points, like, the… the field that should exist, it changes the content from one part of the doc to another.
+
+09:15:59 --> 09:16:10
+Zachary Yankiver: Exactly. So it could be within the same content type or to a different content type. So, like, for example, like, maybe I…
+
+09:16:05 --> 09:16:07
+Alex Wake: Okay, okay.
+
+09:16:10 --> 09:16:18
+Zachary Yankiver: edit this one. This is not the best, also. I don't love this user experience, but, like, right now the content type is under page.
+
+09:16:18 --> 09:16:23
+Zachary Yankiver: internal label, but I wanted to move it to.
+
+09:16:23 --> 09:16:28
+Zachary Yankiver: I want to remove it from here. I actually want to —.
+
+09:16:28 --> 09:16:33
+Zachary Yankiver: Move it to the page content wrapper internal label, and I'll save that.
+
+09:16:33 --> 09:16:38
+Zachary Yankiver: And now it's at the page content wrapper, but at the page…
+
+09:16:40 --> 09:16:42
+Zachary Yankiver: It shouldn't be here anymore.
+
+09:16:44 --> 09:16:48
+Zachary Yankiver: I think that's what I did. I got to make sure that's what I did.
+
+09:16:48 --> 09:16:51
+Zachary Yankiver: Yeah, here.
+
+09:16:51 --> 09:16:54
+Zachary Yankiver: Edit content mapping.
+
+09:16:55 --> 09:16:59
+Alex Wake: So this is you changing a field.
+
+09:17:00 --> 09:17:04
+Alex Wake: Okay, because within the same content type. But you're changing the field.
+
+09:17:03 --> 09:17:10
+Zachary Yankiver: Yeah, but now it's not at the page level, it's at only the page content wrapper. You see that?
+
+09:17:10 --> 09:17:12
+Alex Wake: Ah, what did I?
+
+09:17:12 --> 09:17:20
+Zachary Yankiver: See, page, page, page content wrapper. So I removed it from page and I put it to the page content wrapper.
+
+09:17:13 --> 09:17:14
+Alex Wake: Yep.
+
+09:17:15 --> 09:17:18
+Alex Wake: Ah, I'm waiting, okay.
+
+09:17:20 --> 09:17:24
+Alex Wake: OK, can you change it back just so I can see that again? Sorry.
+
+09:17:22 --> 09:17:35
+Zachary Yankiver: edit content mapping, and now I'll put this as the internal label here, and I'll remove it from the page content wrapper here, and I'll save it. So now it's no longer.
+
+09:17:28 --> 09:17:29
+Alex Wake: In.
+
+09:17:35 --> 09:17:41
+Zachary Yankiver: assigned at the page content wrapper, but at the page level, now it's here.
+
+09:17:41 --> 09:17:44
+Alex Wake: Gotcha. Okay. Yep. Yep. Thank you.
+
+09:17:43 --> 09:17:48
+Zachary Yankiver: So those are the kind of things, like, maybe the internal label might change, maybe, like, just…
+
+09:17:48 --> 09:18:03
+Zachary Yankiver: I don't know, there's all these, like, universe… universal footnote items down here. Maybe, like, all of them go into one, and they're not six separate items. You know, those… those are the kind of things that people might… and also, like.
+
+09:17:53 --> 09:17:54
+Alex Wake: Mm-hmm.
+
+09:18:04 --> 09:18:16
+Zachary Yankiver: we had to, like, balance between what do we do here versus, like, what do people just need to create the draft and do it in the content editor? Like, we're not trying to recreate the content editor, like…
+
+09:18:16 --> 09:18:21
+Zachary Yankiver: page, like, the entry editor page, like, then, like.
+
+09:18:21 --> 09:18:33
+Zachary Yankiver: what's the point? So, like, worst case scenario, they can, like… I think it's more for, like, remapping across entries, but once everything's in place within an entry, if they need to edit some stuff.
+
+09:18:33 --> 09:18:38
+Zachary Yankiver: They should just probably do that in the draft entry.
+
+09:18:37 --> 09:18:39
+Alex Wake: Yeah.
+
+09:18:39 --> 09:18:46
+Alex Wake: Yeah. Do you have any data by any chance on, like, the number of edits that get made during an import?
+
+09:18:48 --> 09:18:49
+Zachary Yankiver: No.
+
+09:18:49 --> 09:18:50
+Alex Wake: Okay.
+
+09:18:50 --> 09:18:51
+Zachary Yankiver: Zero.
+
+09:18:51 --> 09:19:00
+Alex Wake: Yeah, the only reason I'm asking is because, like, I'm assuming, like, you've got… this is, like, a product best…
+
+09:19:00 --> 09:19:06
+Alex Wake: Assumption that if we have this, it will make the experience better, and customers have reported.
+
+09:19:06 --> 09:19:08
+Alex Wake: The, uh…
+
+09:19:08 --> 09:19:23
+Alex Wake: time required to edit it, and if we solve that problem, it makes it more of an automatic import, which is what we want to get to. Yeah, the only reason I was asking is so that, like, in my document, I can point to, hey, our goal is to reduce the number of edits per import by blah blah blah. That's the only reason I was asking.
+
+09:19:23 --> 09:19:30
+Zachary Yankiver: Yeah, I mean, depends, like, where you track those edits too, right? Because, like, maybe they'll…
+
+09:19:30 --> 09:19:36
+Zachary Yankiver: Just import, and then do all the editing once the draft entries are created.
+
+09:19:37 --> 09:19:50
+Alex Wake: Yeah, but I guess what we're hoping is, like, that the import is so good that it automatically does it, and, like, if you edit once the entries are created, fine, like, that's probably a content change you want to make anyway, but…
+
+09:19:48 --> 09:19:53
+Zachary Yankiver: Yeah, exactly. Exactly. That was, like, our goal, right? It's like…
+
+09:19:50 --> 09:19:52
+Alex Wake: The actual mapping is what we would.
+
+09:19:53 --> 09:19:56
+Zachary Yankiver: Initially, we didn't even have this, like.
+
+09:19:56 --> 09:19:58
+Zachary Yankiver: A human in the loop.
+
+09:19:58 --> 09:20:11
+Zachary Yankiver: editing page, because we're like, the goal is it should just do it exactly the way you want, but we know it will never be perfect. But eventually it should, especially as you continue to do more and more inputs.
+
+09:20:00 --> 09:20:01
+Alex Wake: Yeah.
+
+09:20:11 --> 09:20:13
+Alex Wake: Yeah. Okay.
+
+09:20:11 --> 09:20:13
+Zachary Yankiver: Or imports.
+
+09:20:13 --> 09:20:15
+Zachary Yankiver: Uh…
+
+09:20:14 --> 09:20:17
+Alex Wake: Nice, I think that's pretty cut and dry then.
+
+09:20:16 --> 09:20:22
+Zachary Yankiver: Another thing I wanted to call out that, like, is not great right now, um, is, like.
+
+09:20:20 --> 09:20:21
+Alex Wake: Mm-hmm.
+
+09:20:22 --> 09:20:28
+Zachary Yankiver: There's this type of document that was… came from one customer where, like, we have, like.
+
+09:20:28 --> 09:20:43
+Zachary Yankiver: numeric fields in Contentful, but this is, like, more of a string than, like, a numeric field, and so the agent isn't good at, like, recognizing the combination, so, like, the field in Contentful actually.
+
+09:20:29 --> 09:20:31
+Alex Wake: Yeah.
+
+09:20:43 --> 09:20:45
+Zachary Yankiver: Let me pull it up.
+
+09:20:48 --> 09:20:50
+Zachary Yankiver: Let's see.
+
+09:20:52 --> 09:20:56
+Zachary Yankiver: I tried to recreate their —.
+
+09:20:56 --> 09:20:59
+Zachary Yankiver: space. And basically.
+
+09:21:00 --> 09:21:02
+Zachary Yankiver: In here.
+
+09:21:04 --> 09:21:07
+Zachary Yankiver: No, it's the other one.
+
+09:21:09 --> 09:21:16
+Zachary Yankiver: Uh-huh. You see, there's these, like, dimensions in centimeters and dimensions in inches.
+
+09:21:13 --> 09:21:15
+Alex Wake: Yep, gotcha.
+
+09:21:16 --> 09:21:18
+Zachary Yankiver: Inches, I feel like…
+
+09:21:18 --> 09:21:23
+Zachary Yankiver: The app recognized, or the agent recognized this as, like.
+
+09:21:23 --> 09:21:32
+Zachary Yankiver: a numeric field, although it's, like, a normal string field, and it just, like, didn't know what to do with this information. It was really weird.
+
+09:21:33 --> 09:21:36
+Alex Wake: Ah, okay.
+
+09:21:35 --> 09:21:38
+Zachary Yankiver: I mean, that's something, like, we could probably…
+
+09:21:38 --> 09:21:49
+Zachary Yankiver: Update the — here. Actually, let me go to the space or the environment that I actually did the import on.
+
+09:21:49 --> 09:21:54
+Zachary Yankiver: Oh, I did do it here. OK. Just a while ago.
+
+09:21:54 --> 09:21:57
+Zachary Yankiver: I could probably show you.
+
+09:22:08 --> 09:22:09
+Zachary Yankiver: a few minutes.
+
+09:22:16 --> 09:22:17
+Zachary Yankiver: Oh.
+
+09:22:18 --> 09:22:19
+Zachary Yankiver: Okay.
+
+09:22:20 --> 09:22:26
+Zachary Yankiver: Oh, man, these — I've got some old runs that have been running here for a while. That's some other —.
+
+09:22:24 --> 09:22:26
+Alex Wake: Okay.
+
+09:22:26 --> 09:22:33
+Zachary Yankiver: bugs we've been trying to figure out. It just… I think that's what happened, is it, like, didn't know what to do, and it just stalled.
+
+09:22:32 --> 09:22:34
+Alex Wake: It's bugged out, yeah.
+
+09:22:33 --> 09:22:37
+Zachary Yankiver: Yeah, so we have some enhancements coming where, like.
+
+09:22:37 --> 09:22:46
+Zachary Yankiver: If something is in progress for too long, they can either delete it or we should just make it fail after some crazy amount of time.
+
+09:22:46 --> 09:22:54
+Alex Wake: Yeah. Okay. So actually, there's a learning here then that like, so, so was the problem that it didn't.
+
+09:22:54 --> 09:23:02
+Alex Wake: recognize that in the Google Doc, it was… there was, like, a measurement that was then supposed to map to a field in the entry that they'd selected.
+
+09:23:01 --> 09:23:10
+Zachary Yankiver: Yeah, exactly. So, like, didn't understand that this is, like, measurement in inches because…
+
+09:23:03 --> 09:23:05
+Alex Wake: Don't miss it.
+
+09:23:09 --> 09:23:10
+Alex Wake: Yeah.
+
+09:23:10 --> 09:23:25
+Zachary Yankiver: And there, we have it in centimeters and inches. They don't, like, it doesn't understand that for some reason. I don't know, like, and again, like, maybe it's just things we need to do to update the prompt, we just haven't got. This seems quite edge-casey to me, so we haven't practiced.
+
+09:23:19 --> 09:23:20
+Alex Wake: Welcome.
+
+09:23:24 --> 09:23:35
+Alex Wake: Yeah, but the learning would be, I'm assuming that there's some user went in and then manually, during the editor, like, manually added that to a field in the new entry that was being created?
+
+09:23:25 --> 09:23:26
+Zachary Yankiver: It's okay.
+
+09:23:38 --> 09:23:44
+Zachary Yankiver: What do you mean? Like, before they did drive import, like, they would just, like, come in here and copy?
+
+09:23:42 --> 09:23:47
+Alex Wake: So, yeah, during the import, you showed that screen where it, like, gives you the, um…
+
+09:23:47 --> 09:23:49
+Zachary Yankiver: The content types?
+
+09:23:47 --> 09:23:49
+Alex Wake: If you.
+
+09:23:49 --> 09:23:51
+Alex Wake: Yeah, like, it shows you which…
+
+09:23:51 --> 09:23:55
+Alex Wake: content is being mapped to which field in the content type.
+
+09:23:56 --> 09:24:01
+Zachary Yankiver: Yeah, so I haven't even gotten to, like, see that yet with this.
+
+09:23:59 --> 09:24:01
+Alex Wake: Yeah…
+
+09:24:01 --> 09:24:03
+Zachary Yankiver: Because it's just totally —.
+
+09:24:03 --> 09:24:17
+Alex Wake: Yeah. But then the learning would be, like, observing that behavior, seeing that the user added a particular part of the document to a new field, we want to reserve, like, save that as an observation for potential future imports.
+
+09:24:03 --> 09:24:06
+Zachary Yankiver: Bugged out. Yeah.
+
+09:24:17 --> 09:24:19
+Zachary Yankiver: Yep, exactly.
+
+09:24:18 --> 09:24:22
+Alex Wake: Yeah, okay, makes sense. Cool. Yep.
+
+09:24:20 --> 09:24:25
+Zachary Yankiver: So the only other thing is like, so this is.
+
+09:24:25 --> 09:24:39
+Zachary Yankiver: I guess the goal here for you is to, like, understand the learning piece of it, but also eventually getting it into the content ops agent, or more specifically, just the, like, learning memory side of it.
+
+09:24:39 --> 09:24:44
+Alex Wake: Yeah, it's to see, like, if we offer this, like, learning service as a platform.
+
+09:24:44 --> 09:24:51
+Alex Wake: your guys are writing to Simple Storage, and Simple Storage may be the thing that we end up using, but then I guess…
+
+09:24:51 --> 09:25:02
+Alex Wake: if we offered this, if this was important, like, for the upgrade, for example, like, if this customer moves to, uh, the migration to XO, and they need to migrate, um.
+
+09:25:03 --> 09:25:05
+Alex Wake: I'll have that be useful.
+
+09:25:07 --> 09:25:14
+Alex Wake: I'm trying to think if the learnings here are transferable across platform, or whether it's just something specific to your product.
+
+09:25:15 --> 09:25:16
+Zachary Yankiver: Well…
+
+09:25:18 --> 09:25:22
+Zachary Yankiver: When you say that, like, are you trying to say, like.
+
+09:25:22 --> 09:25:26
+Zachary Yankiver: In general, I guess, like…
+
+09:25:26 --> 09:25:32
+Zachary Yankiver: if I were gonna get the content ops agent to do something similar for me, like, maybe say, like.
+
+09:25:33 --> 09:25:36
+Zachary Yankiver: Put this content in this entry.
+
+09:25:37 --> 09:25:43
+Zachary Yankiver: And then it does it wrong. You probably want to learn from that too.
+
+09:25:43 --> 09:25:48
+Zachary Yankiver: Like, you might say, like, put this content in this entry, but not specify the field.
+
+09:25:47 --> 09:25:49
+Alex Wake: Yeah, yeah.
+
+09:25:48 --> 09:25:51
+Zachary Yankiver: I don't know if the content ops agent do that.
+
+09:25:53 --> 09:25:55
+Alex Wake: Hmph.
+
+09:25:55 --> 09:25:57
+Alex Wake: Yes.
+
+09:25:58 --> 09:26:05
+Zachary Yankiver: So if they're like, no, it has to go in this field, then I guess there's overlap there.
+
+09:26:05 --> 09:26:06
+Alex Wake: Mmhm.
+
+09:26:05 --> 09:26:07
+Zachary Yankiver: Um…
+
+09:26:08 --> 09:26:12
+Zachary Yankiver: Other than that, like, yeah, I think…
+
+09:26:08 --> 09:26:10
+Alex Wake: Yeah, like…
+
+09:26:12 --> 09:26:16
+Zachary Yankiver: The interesting thing behind all this is, like, it…
+
+09:26:17 --> 09:26:25
+Zachary Yankiver: What we're doing really puts them in a specific workflow.
+
+09:26:25 --> 09:26:28
+Zachary Yankiver: Here we go. Images are back.
+
+09:26:28 --> 09:26:29
+Zachary Yankiver: Let me see.
+
+09:26:30 --> 09:26:48
+Alex Wake: Actually, no, this is relevant, because, like, the learnings that we get from here, like, it's all about what content should be going into what fields and what content types, like, if a user is creating new entries for this content type in the future, like, there may be useful information about the type of information that should be in these fields.
+
+09:26:39 --> 09:26:40
+Zachary Yankiver: Mm-hmm.
+
+09:26:48 --> 09:27:04
+Alex Wake: that the agent can use, so that, like, if the user misses something, or if they enter something incorrectly, like, that we can prompt it to say, we know this thing about how these entries have been created before because we have the Google Drive import, like, then we can kind of surface those.
+
+09:27:03 --> 09:27:08
+Zachary Yankiver: Yeah, there's also some a gap in the current import.
+
+09:27:08 --> 09:27:10
+Zachary Yankiver: Uh, app that I think…
+
+09:27:10 --> 09:27:12
+Zachary Yankiver: My…
+
+09:27:12 --> 09:27:22
+Zachary Yankiver: be solved via, like, the Content Ops agent, at least until we close the gap, which is, this is only for net new entries.
+
+09:27:22 --> 09:27:23
+Alex Wake: Yes.
+
+09:27:23 --> 09:27:24
+Zachary Yankiver: So…
+
+09:27:24 --> 09:27:26
+Zachary Yankiver: say…
+
+09:27:27 --> 09:27:37
+Zachary Yankiver: the author is actually an existing reference entry. I might go in and, like, create blog entry and SEO, and then afterwards, I might want to, like.
+
+09:27:37 --> 09:27:38
+Zachary Yankiver: But.
+
+09:27:38 --> 09:27:42
+Zachary Yankiver: Like, if this is done, like, on a larger scale, I might want to, like…
+
+09:27:42 --> 09:27:48
+Zachary Yankiver: reference the right existing entries to what was just created. Maybe it's like.
+
+09:27:48 --> 09:28:01
+Zachary Yankiver: maybe just, like, knowing what was… if the Content Ops agent knows what was just import, and you want to, like, work from there in your, like, operational workflow, you might say, like, okay, I just created.
+
+09:28:01 --> 09:28:11
+Zachary Yankiver: these five new blogs now add these authors as references to all of them. Like, just maybe not, like, learning from what.
+
+09:28:08 --> 09:28:09
+Alex Wake: No.
+
+09:28:12 --> 09:28:25
+Zachary Yankiver: editing happened in the workflow, but maybe more so just, like, as part of your operational flow, what's your next step? And then how can we, like, leverage Content Ops Agent to, like, get them to the finish line?
+
+09:28:25 --> 09:28:27
+Alex Wake: Yeah. Okay.
+
+09:28:27 --> 09:28:30
+Alex Wake: Yeah. Alright, let me, let me… Yeah.
+
+09:28:27 --> 09:28:41
+Zachary Yankiver: And if it has the context of what was done via the import, then it knows, okay, you just created these, like, 5 new entries that you're going to want to work with and, like, continue to edit.
+
+09:28:42 --> 09:28:43
+Alex Wake: Yeah.
+
+09:28:43 --> 09:28:45
+Zachary Yankiver: Does that make sense?
+
+09:28:44 --> 09:28:47
+Alex Wake: It does. I wonder if that's…
+
+09:28:48 --> 09:28:50
+Alex Wake: If it's a follow-up session.
+
+09:28:50 --> 09:28:53
+Alex Wake: Now, do we want to start…
+
+09:28:53 --> 09:29:09
+Alex Wake: Yeah, but my worry then is that you then blow the scope up, because, like, every entry that you create is going to be stored somewhere with a description, whereas, like, if you just ask the agent to get the most recent 5 entries that you uploaded or something, like, as long as it knows where to look for those, that's the problem solved.
+
+09:29:09 --> 09:29:11
+Zachary Yankiver: Mm-hmm.
+
+09:29:10 --> 09:29:15
+Alex Wake: I need to digest it anyway, but that was very useful. Thank you.
+
+09:29:15 --> 09:29:16
+Zachary Yankiver: Yes.
+
+09:29:15 --> 09:29:20
+Alex Wake: Um, one interesting… it's a side topic, but…
+
+09:29:20 --> 09:29:23
+Alex Wake: I wonder if we should look at getting.
+
+09:29:23 --> 09:29:41
+Alex Wake: the ContentOps agent to be able to basically use the exact logic that you've built into the app, but be able to do it from an agent instead, because it would use exactly the same thing where you essentially upload your doc or docs, it uses your mechanism to do the mapping.
+
+09:29:41 --> 09:29:47
+Alex Wake: We would just need a review screen for the user to be able to see it, which would be quite difficult, because it currently lives in an app.
+
+09:29:47 --> 09:29:49
+Zachary Yankiver: Yeah, or…
+
+09:29:50 --> 09:29:54
+Zachary Yankiver: The other gap is, like, the authentication piece.
+
+09:29:57 --> 09:30:00
+Alex Wake: Yes, yes, but if you think…
+
+09:29:58 --> 09:30:05
+Zachary Yankiver: How would you get them to authenticate into Google via the content ops agent?
+
+09:30:01 --> 09:30:03
+Alex Wake: Yeah.
+
+09:30:03 --> 09:30:21
+Alex Wake: Yeah, that's less appealing. Yeah, so the use case I'm thinking for this was like, we're going to build probably an MCP or integrate the content ops agent into the existing MCP. So a customer theoretically could do this via Claude, ChatGPT or whatever.
+
+09:30:21 --> 09:30:30
+Alex Wake: And what I'm imagining is that they will have authenticated there if they had this use case, but it's a lot of, like, ifs, buts, and maybes. It's not really based on any kind of…
+
+09:30:28 --> 09:30:38
+Zachary Yankiver: But it's still also, if they're doing it, oh, but if they're doing it in the MCP, then it still has right access to, like, create the entries in Contentful. Okay.
+
+09:30:38 --> 09:30:40
+Alex Wake: Yeah.
+
+09:30:41 --> 09:30:44
+Alex Wake: Yeah, but… yeah.
+
+09:30:44 --> 09:30:48
+Alex Wake: Anyway, it's something to think about, I guess.
+
+09:30:46 --> 09:30:49
+Zachary Yankiver: I honestly think, like…
+
+09:30:49 --> 09:30:57
+Zachary Yankiver: From, like, the direction we're seeing our customers go in, that's probably gonna be the more common workflow.
+
+09:30:57 --> 09:31:11
+Alex Wake: I think so too, like, because you've already built all the logic to do everything, it's just now it's the… the interface is an app rather than via an agent, so, like, all the work we would need to do is just transferring all of that across so that the agent can do it too.
+
+09:31:09 --> 09:31:11
+Zachary Yankiver: Yeah, I mean…
+
+09:31:12 --> 09:31:14
+Zachary Yankiver: The thing is, is like…
+
+09:31:14 --> 09:31:17
+Zachary Yankiver: You lose out on this.
+
+09:31:17 --> 09:31:18
+Zachary Yankiver: editing…
+
+09:31:18 --> 09:31:20
+Zachary Yankiver: Mode.
+
+09:31:20 --> 09:31:30
+Alex Wake: I mean, this is the thing, like, if that UI was built as part of, like, a general purpose review screen, you would just send the user a link to, like, the artifact to review.
+
+09:31:31 --> 09:31:34
+Zachary Yankiver: Ah, yeah.
+
+09:31:34 --> 09:31:42
+Alex Wake: So it would still be reused, like, and you'd still have that ability to go in and see, like, what was done or what was predicted to be done. But yeah, I'll have a think about it.
+
+09:31:40 --> 09:31:49
+Zachary Yankiver: So you're like… so you're saying, like, after it completes, this screen is just, like, a URL, and then they can go in and, like…
+
+09:31:48 --> 09:31:50
+Alex Wake: Yeah, exactly.
+
+09:31:49 --> 09:31:54
+Zachary Yankiver: But just where would that live? And how would that live? I don't know.
+
+09:31:53 --> 09:31:55
+Alex Wake: Right. Yeah.
+
+09:31:56 --> 09:32:03
+Alex Wake: Yeah, this is where we get into this conversation of like, do we need review as a primitive in the platform? Because like.
+
+09:32:02 --> 09:32:06
+Zachary Yankiver: It does, yeah. Yeah, we do.
+
+09:32:05 --> 09:32:07
+Alex Wake: Yeah.
+
+09:32:07 --> 09:32:09
+Alex Wake: I mean, I agree, yes.
+
+09:32:09 --> 09:32:12
+Zachary Yankiver: I mean, who doesn't agree? I thought we all agreed.
+
+09:32:09 --> 09:32:10
+Alex Wake: Thank you.
+
+09:32:11 --> 09:32:12
+Alex Wake: Yes, sir.
+
+09:32:12 --> 09:32:14
+Alex Wake: Yeah.
+
+09:32:14 --> 09:32:16
+Zachary Yankiver: Okay.
+
+09:32:14 --> 09:32:22
+Alex Wake: Yeah. Cool. No, that was very helpful. Thanks, Zach. I will send you over the finished doc when I finish writing it.
+
+09:32:21 --> 09:32:23
+Zachary Yankiver: Okay.

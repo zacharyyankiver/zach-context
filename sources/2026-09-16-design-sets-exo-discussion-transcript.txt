@@ -1,0 +1,929 @@
+07:00:32 --> 07:00:34
+Gil Weil: Long time no see.
+
+07:00:36 --> 07:00:41
+Zachary Yankiver: Sorry, I think my computer didn't have sound on.
+
+07:00:40 --> 07:00:41
+Gil Weil: Oh.
+
+07:00:42 --> 07:00:46
+Gil Weil: Now you can hear me. I said long time now, Steve. It's been a while.
+
+07:00:43 --> 07:00:44
+Zachary Yankiver: Yes.
+
+07:00:45 --> 07:00:47
+Zachary Yankiver: I don't know.
+
+07:00:48 --> 07:00:53
+Gil Weil: Hey, Annabel. Hey, Francisco. Hey, Tyler. Hey. Hey, everyone.
+
+07:00:53 --> 07:00:54
+Zachary Yankiver: Okay.
+
+07:00:54 --> 07:00:56
+Jonathan Stoye: Yes, yes.
+
+07:00:56 --> 07:01:00
+Zachary Yankiver: Oh, it's nice to see all these great minds on one call.
+
+07:00:59 --> 07:01:01
+Annabel Wennekes: This meeting excites me.
+
+07:01:01 --> 07:01:02
+Gil Weil: Is that…
+
+07:01:02 --> 07:01:04
+Jonathan Stoye: Gil is also here, right?
+
+07:01:04 --> 07:01:06
+Gil Weil: Nope, not here.
+
+07:01:06 --> 07:01:07
+Jonathan Stoye: Okay.
+
+07:01:06 --> 07:01:09
+Zachary Yankiver: Not present.
+
+07:01:08 --> 07:01:14
+Gil Weil: Zachary, are you working in the dark? Is it that early for you, or you just like working in the dark?
+
+07:01:14 --> 07:01:16
+Zachary Yankiver: Both.
+
+07:01:17 --> 07:01:24
+Zachary Yankiver: I'm in my garage, uh… when my son was born, he took my office, you know.
+
+07:01:23 --> 07:01:25
+Jonathan Stoye: Same…
+
+07:01:24 --> 07:01:26
+Zachary Yankiver: I got kicked out of the house.
+
+07:01:28 --> 07:01:30
+Jonathan Stoye: Outlook.
+
+07:01:31 --> 07:01:39
+Zachary Yankiver: All right. Are we waiting on anyone else? I think this is everyone.
+
+07:01:39 --> 07:01:48
+Zachary Yankiver: Let's just jump right into it, since we only have 30 minutes. Thank you all for joining from across the globe, appreciate it.
+
+07:01:48 --> 07:02:01
+Zachary Yankiver: So, uh, the Denver Prod Dev team has been looking into what we were calling design groups, now calling design sets. This came out of the Design Partner Program.
+
+07:02:01 --> 07:02:13
+Zachary Yankiver: Basically, multiple customers were asking for ways to simplify how the marketer persona can.
+
+07:02:13 --> 07:02:27
+Zachary Yankiver: assign design tokens to props when they're building out an experience. Right now, when you have your design tab open on the side, you have your components, and now you get, like, all your list of.
+
+07:02:27 --> 07:02:45
+Zachary Yankiver: tokens that you can apply to props, and it's a very messy and annoying process for marketers, because they don't really know what to assign there, for the most part. Um, so, in order to simplify that further, uh, we've come up with this concept called design sets, where.
+
+07:02:45 --> 07:02:50
+Zachary Yankiver: For at the component level, uh, being able to, like.
+
+07:02:50 --> 07:02:55
+Zachary Yankiver: pre-determine what tokens apply to each prop.
+
+07:02:55 --> 07:03:11
+Zachary Yankiver: And then give it a name. We'll allow them to have a dropdown in that experience where then they can just select what grouping or set by name, and then it will like auto apply those props.
+
+07:03:12 --> 07:03:20
+Zachary Yankiver: and make that process a little simpler. So that's the problem we're trying to solve for. Stoya, thank you for reporting.
+
+07:03:20 --> 07:03:30
+Zachary Yankiver: replying or commenting in the doc, I saw, quickly to respond to your question about, can we solve this as variance? Um, the one thing.
+
+07:03:30 --> 07:03:33
+Zachary Yankiver: we explored was, yeah.
+
+07:03:33 --> 07:03:45
+Zachary Yankiver: I think this does solve it as variants, but the problem is, variant is, like, a very strict concept, and designers correct me if I'm wrong, but in Figma, variants really apply to, like.
+
+07:03:45 --> 07:03:56
+Zachary Yankiver: a component, um, that might be, like, primary, secondary, tertiary for, like, a button, for example. But when it comes to, like.
+
+07:03:56 --> 07:04:01
+Zachary Yankiver: size, that's more like a style, as opposed to a variance. So, like, there's, like.
+
+07:04:01 --> 07:04:12
+Zachary Yankiver: Different terminology, and we want to be able to have the flexibility to, like, call it whatever, you know, sets, so that, like, it can be a variant, or it could be a style group, or it could be…
+
+07:04:12 --> 07:04:17
+Zachary Yankiver: Something else, so that's kind of why we went with sets.
+
+07:04:16 --> 07:04:24
+Andrew Westgard: And I think that… oh, sorry, if I can say one more thing. And… and because, like, we already are, if a customer… and this is where it got…
+
+07:04:18 --> 07:04:21
+Zachary Yankiver: No, go ahead. Go ahead.
+
+07:04:24 --> 07:04:26
+Andrew Westgard: Really, really kind of…
+
+07:04:26 --> 07:04:28
+Andrew Westgard: I wouldn't say muddy, but there is…
+
+07:04:28 --> 07:04:34
+Andrew Westgard: If a customer comes in, say, with their button, and their button has a variant.
+
+07:04:34 --> 07:04:42
+Andrew Westgard: DesignProp or Enum that's linked to their code base, they can kind of do what we're talking about with design sets.
+
+07:04:42 --> 07:04:52
+Andrew Westgard: already with that variant prop or with that size prop that they're bringing in from their code. So there is this kind of overlap.
+
+07:04:52 --> 07:04:53
+Andrew Westgard: with…
+
+07:04:53 --> 07:05:03
+Andrew Westgard: Yeah, with already existing, yeah, depending on the system. So sets kind of steps in. If you don't have variant in your code base, then you…
+
+07:05:03 --> 07:05:09
+Andrew Westgard: You would create a set for a primary, secondary, tertiary button. Yes, Annabel.
+
+07:05:10 --> 07:05:12
+Annabel Wennekes: Mine's unrelated, my question.
+
+07:05:12 --> 07:05:19
+Andrew Westgard: Oh, okay, cool. I just wanted to also, Zach, you can correct me if I'm wrong with what I just said, but yeah.
+
+07:05:15 --> 07:05:16
+Annabel Wennekes: Okay.
+
+07:05:18 --> 07:05:24
+Jonathan Stoye: One of the main reasons why I asked that, of course, Zach, is, um, that I was like, okay.
+
+07:05:24 --> 07:05:29
+Jonathan Stoye: Sure, there's a ton of those things where I'm like, yeah, we could make this better and better and better.
+
+07:05:29 --> 07:05:45
+Jonathan Stoye: But right now, we're missing some of the more critical pieces right now that actually make Axel work in the first place. And I was like, is this the best thing to invest right now versus other things? And this one was like, hey, can we maybe, you know, bolster at least a little bit some of the things that our design partners are struggling with?
+
+07:05:45 --> 07:05:59
+Jonathan Stoye: With just saying, like, hey, create a variant for this, create a variant for that. If that's not the case, it's not the case, you know? It's just like, hey, trying to get away with, like, not doing it now versus doing it later. I can definitely see how this is gonna be useful at some point.
+
+07:05:59 --> 07:06:01
+Jonathan Stoye: for this for sure.
+
+07:06:03 --> 07:06:20
+Annabel Wennekes: Something small to think about that doesn't need to be actually figured out in this call, but maybe with the DPP, is the word set, because we also have binding set, which is not descriptive to content.
+
+07:06:20 --> 07:06:33
+Annabel Wennekes: But then we have design set, and so it sounds like binding set is an umbrella, and design set lives within it, which is not technically correct. And you also assume that those things will do the same thing, but they…
+
+07:06:33 --> 07:06:43
+Annabel Wennekes: do in some ways, and they don't in other ways. So, maybe just feedback for Denise or someone to take away and think about if we want to lock in the word set or not.
+
+07:06:43 --> 07:06:53
+Annabel Wennekes: And how happy we are with binding set as well. And, and like, maybe just like we can change it and we can change it again, but maybe not lock this in just yet.
+
+07:06:53 --> 07:06:59
+Zachary Yankiver: Yeah, I… the naming is not locked in 100%. I think this was, like, based on…
+
+07:06:59 --> 07:07:00
+Zachary Yankiver: recent…
+
+07:07:00 --> 07:07:05
+Zachary Yankiver: designer calls, actually, that Andrew and Emily had, but I'm not sure. Um…
+
+07:07:04 --> 07:07:05
+Annabel Wennekes: Cool.
+
+07:07:05 --> 07:07:20
+Andrew Westgard: This all came out of Annabel because you left our wonderful crit. So this all came out of the crit we had yesterday. We caught up all the groups. So you weren't there. This was Tony and Daniel.
+
+07:07:20 --> 07:07:22
+Andrew Westgard: sort of, uh…
+
+07:07:22 --> 07:07:23
+Andrew Westgard: Thing, yeah.
+
+07:07:24 --> 07:07:40
+Jonathan Stoye: On that note, by the way, it would be amazing if we this time could start with the right naming from the start, because we had two times renaming though, and I will never rename anything again before the beta, because that ends up being way more expensive than we thought. On another note, in the document itself.
+
+07:07:40 --> 07:07:41
+Jonathan Stoye: Um…
+
+07:07:41 --> 07:07:42
+Zachary Yankiver: Yep.
+
+07:07:42 --> 07:07:49
+Jonathan Stoye: We… like, theming comes up there deliberately as something that we don't want to do right now.
+
+07:07:49 --> 07:07:52
+Jonathan Stoye: But then, to me, the…
+
+07:07:52 --> 07:08:13
+Jonathan Stoye: second piece of the problem sounds very much like theming, you know, where it's like, it's not even dark, white, or branding. Branding, same thing as theming in the end, in terms of how it's implemented in the end. But it seems different from, like, I have a small set of things, you know, specifically for this one component, for these other components, and I have maybe multiple of those groups.
+
+07:08:13 --> 07:08:29
+Jonathan Stoye: But then summing them up to a brand that I can switch out with another brand, probably something different than that. And knowing that we work on the design library piece, maybe that's something we can solve with design libraries, which is something that is intended to support multi-brands eventually as well.
+
+07:08:29 --> 07:08:35
+Jonathan Stoye: I'm just throwing it out there because I think that would bring a little bit of different complexity to this.
+
+07:08:29 --> 07:08:31
+Zachary Yankiver: Mmhm.
+
+07:08:34 --> 07:08:45
+Zachary Yankiver: Yeah, yeah, and also, uh, as it pertains to theming and, like, image… and this is what I understand, so designers on the call, correct me if I'm wrong, um…
+
+07:08:45 --> 07:08:59
+Zachary Yankiver: a more mature design system. Why, we can't solve for theming quite yet, and what the complexity it brings in is that like, if the token value.
+
+07:08:59 --> 07:09:20
+Zachary Yankiver: for a specific theme that we see in Contentful is, like, primary.color. The way that these advanced design systems are set up is, like, for a Christmas theme, primary.color might be red, but for a New Year's theme, primary.color might be black.
+
+07:09:20 --> 07:09:35
+Zachary Yankiver: And like the hex code behind it might swap at the theme level, but the value that we get in Contentful doesn't change. And so there's a little bit of extra legwork that needs to be done there that I don't think works.
+
+07:09:35 --> 07:09:38
+Zachary Yankiver: be able to solve for. And yeah, if we're gonna…
+
+07:09:38 --> 07:09:40
+Zachary Yankiver: I'm sorry?
+
+07:09:39 --> 07:09:54
+Jonathan Stoye: So, I think it's more on the interpretation side of those values rather than changing them out, right? Because you probably don't want customers having to change them while saying, it's Christmas time, you know, Black Friday, whatever, and suddenly everything turns, like, dark, white, or…
+
+07:09:45 --> 07:09:46
+Zachary Yankiver: Mm-hmm.
+
+07:09:53 --> 07:09:58
+Zachary Yankiver: Exactly. Exactly.
+
+07:09:57 --> 07:09:58
+Jonathan Stoye: Great.
+
+07:09:57 --> 07:09:58
+Andrew Westgard: I think…
+
+07:09:58 --> 07:10:10
+Andrew Westgard: Oh, sorry, talking with… with Emily, I think template is a workaround. If you create sets for, like, oh, this is my dark… you have a template, you can… you can work around theming, kind of.
+
+07:09:58 --> 07:10:00
+Zachary Yankiver: Sorry.
+
+07:10:10 --> 07:10:14
+Andrew Westgard: with this via the template. Again, I don't know…
+
+07:10:13 --> 07:10:28
+Zachary Yankiver: Yeah, so… so to piggyback on that, it would be, like, say I have my landing page Christmas template and my landing page New Year's template, then I can apply the, like, sets… allowed sets per component.
+
+07:10:14 --> 07:10:15
+Andrew Westgard: Yeah.
+
+07:10:28 --> 07:10:30
+Zachary Yankiver: in that template.
+
+07:10:30 --> 07:10:44
+Zachary Yankiver: and then it can pretty much, like, solve for that theming problem. But what I'm realizing right now is I didn't really, like, give you all, like, the goal of what I'm trying to accomplish on this call, so let me… let me… let me…
+
+07:10:41 --> 07:10:45
+Jonathan Stoye: You read the document with very much awareness.
+
+07:10:44 --> 07:10:52
+Zachary Yankiver: Yeah, yeah, I know. I could tell everyone seemed very lost. Um, so… so the first goal of this call is, like.
+
+07:10:52 --> 07:11:05
+Zachary Yankiver: I wanted to make sure that nobody in, uh, that's currently working on Exo is, like, already trying to solve for this, and we're not duplicating effort. Um, uh, and then number two.
+
+07:11:05 --> 07:11:06
+Zachary Yankiver: is, like.
+
+07:11:06 --> 07:11:21
+Zachary Yankiver: we'll go through the prototype, and then, uh, definitely get some additional feedback here, and, like, the kind of conversation that we're already having. So, I guess for number one, is the assumption correct that, like, this is a new problem that nobody's solving for quite yet?
+
+07:11:23 --> 07:11:26
+Zachary Yankiver: I get knots from Sarah.
+
+07:11:23 --> 07:11:38
+Amr Elgeddawy: It's not a new problem. It's like something we discussed probably five, six times before during the last few months. We have also prototypes and we had everything, but we always deprioritize it. So I guess back to Jonathan's question, is this…
+
+07:11:35 --> 07:11:36
+Zachary Yankiver: Mmm.
+
+07:11:38 --> 07:11:53
+Amr Elgeddawy: Is this important? From my point of view, from a designer point of view, it's very important. I use it in my prototype. It's quite important to showcase how you can switch a complete multiple properties.
+
+07:11:53 --> 07:11:55
+Amr Elgeddawy: All in one click.
+
+07:11:55 --> 07:11:56
+Zachary Yankiver: Mm-hmm.
+
+07:11:55 --> 07:12:03
+Amr Elgeddawy: Is there something else that we can do that is much more important than this? That's the question you probably need to answer. If this is…
+
+07:12:03 --> 07:12:19
+Amr Elgeddawy: If you don't see anything that is more important, then definitely this is a priority. But I mean, I cannot say whether this is high priority or not unless I compare it with what exactly are the other things you might be also considering to work on.
+
+07:12:19 --> 07:12:36
+Zachary Yankiver: So, we picked this up just because we have the background and knowledge behind, like, components and design tokens via the, you know, design system import project that we worked on, um, to support ExO, um, and then just seeing the design partner.
+
+07:12:36 --> 07:12:40
+Zachary Yankiver: Uh, program feedback regarding this, uh, but, um…
+
+07:12:41 --> 07:12:50
+Zachary Yankiver: Sarah, you say that like this is not the most important thing and that we don't need this, then we can we can.
+
+07:12:50 --> 07:12:54
+Zachary Yankiver: Probably focus more on something else.
+
+07:12:54 --> 07:13:14
+Jonathan Stoye: I mean, I have 10 other things on my list, and this was not on the list. But again, this is a discussion we can follow through on this meeting, anyway, and say, Okay, let's get us somewhere, and then we can still make the prioritization call out afterwards. I very much agree with what Amr said here earlier in terms of like, Hey, we have this on the list. We have actually something similar.
+
+07:13:14 --> 07:13:30
+Jonathan Stoye: for props like content props, right? Where we say like, Hey, we want to be able to group props somehow. Let's do this, you know. So we don't have to select individual pieces all the time. So I think it's a little bit of a no brainer in that sense. Definitely make sure makes sense.
+
+07:13:30 --> 07:13:34
+Jonathan Stoye: Whether it is the most important thing, and coming back now here to…
+
+07:13:34 --> 07:13:46
+Jonathan Stoye: Um, maybe Tyler, I guess, as well, because Tyler's the engineer in the room, like, if you have spare capacity, mate, I have so much more substitute. But, um, I think that's the conversation we can have at the end of this.
+
+07:13:51 --> 07:13:54
+Zachary Yankiver: Okay, um…
+
+07:13:55 --> 07:13:56
+Zachary Yankiver: So…
+
+07:13:56 --> 07:14:05
+Zachary Yankiver: Would it be helpful for us to, like, share our prototype and share what we've been thinking and how we're going to solve this? Andrew, do you want to take the lead on that?
+
+07:14:06 --> 07:14:16
+Andrew Westgard: Um, do you mind doing so? I think that particular option, I'm… yeah, that would be wonderful if I could speak to it, that option, a little bit better than I can at this moment.
+
+07:14:09 --> 07:14:11
+Zachary Yankiver: I don't mind.
+
+07:14:16 --> 07:14:18
+Zachary Yankiver: Okay.
+
+07:14:16 --> 07:14:21
+Jonathan Stoye: But real quick, we're looking at a prototype for option A or option B.
+
+07:14:20 --> 07:14:25
+Zachary Yankiver: Okay, so we… there's a recent, um…
+
+07:14:25 --> 07:14:30
+Zachary Yankiver: update is we are going to cross out option B.
+
+07:14:30 --> 07:14:45
+Zachary Yankiver: Basically, we'll just… and option B was just kind of a pile… it was more like step 1, step 2, or milestone 1, milestone 2, not so much option A, option B. It's, um, what… from a discussion yesterday we had with the team.
+
+07:14:45 --> 07:14:55
+Zachary Yankiver: Option B, uh, seems like it's not, like, how a designer would want to manage these sets, um, from a, like.
+
+07:14:56 --> 07:15:04
+Zachary Yankiver: you know, uh, visualizing the set and all the potential components that fall into that. From what we…
+
+07:15:04 --> 07:15:09
+Zachary Yankiver: From that discussion, we initially interpreted that, like.
+
+07:15:09 --> 07:15:25
+Zachary Yankiver: a button component and a hero component can all live under the same set. What we're learning now is actually, like, a set wouldn't have multiple different types of components. Um, it would usually just be one type of component, and therefore.
+
+07:15:25 --> 07:15:28
+Zachary Yankiver: Managing it at the component level is…
+
+07:15:28 --> 07:15:32
+Zachary Yankiver: Um, will suffice, so that's why. Um…
+
+07:15:32 --> 07:15:34
+Zachary Yankiver: Stoya, did you have a follow-up question there?
+
+07:15:33 --> 07:15:46
+Jonathan Stoye: Yeah, just to understand that correctly, for me, option B sounded more like the… the brand thingy, where it's like, I now take multiple of those groups that you've done on a component level, and I can…
+
+07:15:46 --> 07:16:06
+Jonathan Stoye: put them in a collection, brand, whatever we want to call this in the future, and then they can swap them out for a new collection of those things that are tied to the same, um, components. Um, but when we're saying this is not what we want to solve right now, it's easy to say option B might come in the future, but it's not what we need for component… okay, that's fair.
+
+07:16:05 --> 07:16:23
+Zachary Yankiver: Yeah, I mean, we can, like, maybe wait and see from customers and see if we get signals to pick that up. But for now, it seemed like managing it at the component level was good enough and actually, like, the more direct path to what designers would be looking for.
+
+07:16:23 --> 07:16:32
+Jonathan Stoye: And again, would be consistent with our content sets, the prop type sets. Annabel, what do we call this again? It had a name, but I'm so stupid to —.
+
+07:16:23 --> 07:16:25
+Zachary Yankiver: But just.
+
+07:16:32 --> 07:16:34
+Annabel Wennekes: You mean the binding sense?
+
+07:16:33 --> 07:16:39
+Jonathan Stoye: Binding sets. Jesus. Yeah. I hate binding so much that I think this shouldn't be called like this. But anyway.
+
+07:16:38 --> 07:16:53
+Annabel Wennekes: I will say, though, we keep in mind that that is… maybe I'm wrong based on what Jonathan just said, but I don't know if that's a locked-in, locked-in term. I would say that there is so much learning we still have to do with pre-binding to kind of get that juicy feedback.
+
+07:16:52 --> 07:16:54
+Jonathan Stoye: I agree, but at least for her.
+
+07:16:53 --> 07:16:58
+Zachary Yankiver: But nothing is named forever. You know that, right?
+
+07:16:55 --> 07:17:09
+Jonathan Stoye: No. Well, it depends. No. But what I wanted to say is that it at least feels like a consistent experience if we manage binding sets on the component and we manage now the design token sets as well. So that's cool.
+
+07:17:11 --> 07:17:24
+Zachary Yankiver: All right. Um, all right, so I'll jump into the prototype we put together, um, and feel free to stop me, jump in if you've got anything to call out. Um, so…
+
+07:17:24 --> 07:17:35
+Zachary Yankiver: we're gonna start with, like, the most atomic version of the component, the button component. So, the way that we have put it… and none of this is set in stone, we're just, like.
+
+07:17:35 --> 07:17:47
+Zachary Yankiver: seeing what is the possible way we could add these sets. So, when you go into the design tab here, you've got your design sets, and now you add a design set. And so, the goal…
+
+07:17:47 --> 07:18:03
+Zachary Yankiver: is for each prop to be able to assign allowed tokens. Um, right now, it's just one-to-one per prop. After doing some more thinking, um, that is probably not the case, uh, just because for a button… primary button.
+
+07:18:03 --> 07:18:18
+Zachary Yankiver: You might want your sizing, um, props to be more flexible, so you might have a primary button, but it's still small, medium, or large, so, like, you might want to have a multiple choice for these, um.
+
+07:18:18 --> 07:18:26
+Zachary Yankiver: but be very specific about what color, uh, tokens you want to apply to it. Um, and so…
+
+07:18:25 --> 07:18:30
+Annabel Wennekes: Can you take me back? Sorry, how you got there again, because I already, like, I missed that.
+
+07:18:29 --> 07:18:33
+Zachary Yankiver: Yep. So you go to the Design tab.
+
+07:18:30 --> 07:18:32
+Annabel Wennekes: Yep, got it.
+
+07:18:34 --> 07:18:39
+Zachary Yankiver: And then there's this design sets underneath, and you add a design set.
+
+07:18:39 --> 07:18:40
+Annabel Wennekes: Thank you.
+
+07:18:40 --> 07:18:44
+Jonathan Stoye: Annabelle, I think for binding sets, that's on the top actually, right?
+
+07:18:45 --> 07:18:49
+Annabel Wennekes: Technically, it's… yeah, it is.
+
+07:18:48 --> 07:18:52
+Zachary Yankiver: It would be under content and then binding.
+
+07:18:52 --> 07:18:54
+Annabel Wennekes: Um, yeah.
+
+07:18:52 --> 07:18:53
+Jonathan Stoye: Yep.
+
+07:18:52 --> 07:18:54
+Zachary Yankiver: Right? I'm sorry.
+
+07:18:54 --> 07:18:57
+Zachary Yankiver: This is a prototype, so I don't know if it has the.
+
+07:18:57 --> 07:19:00
+Zachary Yankiver: Functionality for other.
+
+07:18:58 --> 07:19:03
+Annabel Wennekes: Yeah, we can go into, like, design details later, if we want.
+
+07:18:58 --> 07:19:00
+Jonathan Stoye: No, no, that's okay.
+
+07:19:01 --> 07:19:02
+Zachary Yankiver: Yep.
+
+07:19:03 --> 07:19:04
+Annabel Wennekes: Yeah.
+
+07:19:03 --> 07:19:13
+Zachary Yankiver: So say I was going to create a primary set here. I can describe it.
+
+07:19:13 --> 07:19:18
+Zachary Yankiver: And then I can add, like, color primary for…
+
+07:19:18 --> 07:19:20
+Zachary Yankiver: these…
+
+07:19:20 --> 07:19:31
+Zachary Yankiver: And then for below, I could either, like, leave it as flexible as I want, or select multiple, and then when that's done, now I've got my primary set here.
+
+07:19:32 --> 07:19:33
+Zachary Yankiver: Now…
+
+07:19:33 --> 07:19:43
+Zachary Yankiver: I want that button set to live in a card. So now I've got a card.
+
+07:19:43 --> 07:19:46
+Zachary Yankiver: And in, uh…
+
+07:19:47 --> 07:19:56
+Zachary Yankiver: I've got my design sets here, but I could also see that I have a button design set that… so, I guess…
+
+07:19:56 --> 07:20:15
+Zachary Yankiver: one of the other pre-configured ones could have been subtle or loud, and so I could either enable or dissinate… disable that for this, um, composed component, um, and apply those as options for the… for the card, or I can go in and add another set.
+
+07:20:15 --> 07:20:27
+Zachary Yankiver: and now I start, like, drilling into all the, like, specific tokens I need to apply, um, for that, and it's per each.
+
+07:20:27 --> 07:20:30
+Zachary Yankiver: Subcomponent that's in this card, right?
+
+07:20:30 --> 07:20:35
+Zachary Yankiver: Um, see, and then the button has these…
+
+07:20:35 --> 07:20:38
+Zachary Yankiver: Um, and that…
+
+07:20:35 --> 07:20:49
+Annabel Wennekes: Yeah. I think Jonathan's making a good point, like, he's… he… we… I think we are gonna end up having to unite bindings sets, and how that works in the content, and then also the UI here.
+
+07:20:49 --> 07:20:57
+Annabel Wennekes: as in maybe different tabs or, like, the same UI formats and stuff, so we can work together on that, Andrew. It's… yeah.
+
+07:20:56 --> 07:21:07
+Jonathan Stoye: And we could align it either way, right? It's like, if we're saying, hey, we have actually some cool new ideas, as long as Tyler's implementing all that stuff, I'm happy to see his progress.
+
+07:20:59 --> 07:21:00
+Annabel Wennekes: Yeah.
+
+07:21:08 --> 07:21:12
+Zachary Yankiver: Tyler, it's all on you.
+
+07:21:09 --> 07:21:10
+Jonathan Stoye: Thank you.
+
+07:21:09 --> 07:21:10
+Andrew Westgard: I think that…
+
+07:21:12 --> 07:21:13
+Jonathan Stoye: Okay.
+
+07:21:12 --> 07:21:14
+Andrew Westgard: I think that…
+
+07:21:12 --> 07:21:15
+Tyler Pina: Hey, we're good. I'll follow designs.
+
+07:21:14 --> 07:21:15
+Jonathan Stoye: Thank you.
+
+07:21:17 --> 07:21:22
+Andrew Westgard: I think just an interesting conversation that we're talking about design sets and content.
+
+07:21:17 --> 07:21:19
+Zachary Yankiver: Go ahead.
+
+07:21:22 --> 07:21:32
+Andrew Westgard: binding and all of these things, like, Tyler and I have been having conversations, like, this kind of starts to get close to, like, design binding. And so, like.
+
+07:21:32 --> 07:21:45
+Andrew Westgard: like, not… I might be speaking different, like, I might be adding a whole new can of worms here, but, like, the fact that we can… we can kind of maybe look at mirroring those two UIs and those two patterns, right, I think is something that…
+
+07:21:46 --> 07:21:52
+Andrew Westgard: is tickling the back of our brains at the moment. So that's exciting and great call out Annabel.
+
+07:21:52 --> 07:22:07
+Annabel Wennekes: Agreed. And keep on that because Amr and I love it when anyone is like not deep, deep in it and can come in with those like fresh perspectives and like look at things differently. It's very valuable right now. So never think you're an idiot. Just keep pitching stuff forward.
+
+07:22:11 --> 07:22:13
+Zachary Yankiver: Alright, um…
+
+07:22:13 --> 07:22:21
+Jonathan Stoye: So, obviously, there's defining the set, and there's using the set. I haven't really understood the whole using piece yet. Maybe I'm stupid, but can we have a…
+
+07:22:20 --> 07:22:36
+Zachary Yankiver: Yeah, so now say you've taken from button to card component to this three card section, which I wasn't able to show that in the prototype. That page wasn't working.
+
+07:22:36 --> 07:22:44
+Zachary Yankiver: The end result is now you've got this 3-card component made up of buttons that each have their set.
+
+07:22:44 --> 07:22:48
+Zachary Yankiver: Um, cards that each have their set, and then this one…
+
+07:22:48 --> 07:22:53
+Zachary Yankiver: big 3-card section that has it set. And now…
+
+07:22:53 --> 07:22:56
+Zachary Yankiver: The, like, the end goal is now you can…
+
+07:22:56 --> 07:23:02
+Zachary Yankiver: Just change it between subtle and loud, and it will, like.
+
+07:23:02 --> 07:23:19
+Zachary Yankiver: underneath it, apply all the subsets. I mean, that's in its most, like, simple form. Now, if there was other flexibility that a designer wanted to give, maybe you would be able to see the sub… and this is part of the, like.
+
+07:23:19 --> 07:23:24
+Zachary Yankiver: thread that we were, um, a conversation we were having, um…
+
+07:23:24 --> 07:23:39
+Zachary Yankiver: with Amr about, like, being able to show all the, like, sub-components and props underneath that, and get that component tree fully at this experience level, to be able to see, like, everywhere that can be managed. But, like.
+
+07:23:39 --> 07:23:51
+Zachary Yankiver: in its most basic form, you'd just be able to toggle between these sets. Sorry, this wasn't changed yet, but… and show them.
+
+07:23:50 --> 07:23:56
+Jonathan Stoye: Can you scroll up real quick? Because I was just wondering, we are on an experience level right now in the designs tab.
+
+07:23:55 --> 07:24:10
+Zachary Yankiver: Yeah, so in the design tab, you've got your, like, list of components that live in the experience, and then whichever component has a set applied to it, now you can toggle, and all the props just get assigned.
+
+07:24:10 --> 07:24:14
+Zachary Yankiver: Based on what was reconfigured.
+
+07:24:14 --> 07:24:15
+Jonathan Stoye: I…
+
+07:24:14 --> 07:24:30
+Andrew Westgard: I apologize if there's any weirdness with the prototype. This was Erin's, and then she sent me the file, and then I had to initialize. There might be a little bit of inconsistencies from the old one, just based upon her leaving for maternity leave. There was a little bit of swapping issues, so…
+
+07:24:28 --> 07:24:30
+Zachary Yankiver: No worries.
+
+07:24:29 --> 07:24:32
+Jonathan Stoye: I didn't know. Good for her.
+
+07:24:32 --> 07:24:37
+Jonathan Stoye: And for the other one, hopefully. Question here on the whole…
+
+07:24:37 --> 07:24:38
+Jonathan Stoye: Thank you.
+
+07:24:39 --> 07:24:42
+Jonathan Stoye: It just seems to be convoluting the…
+
+07:24:42 --> 07:24:46
+Jonathan Stoye: the tree quite a lot, quite extensively, like, I have…
+
+07:24:46 --> 07:24:48
+Jonathan Stoye: Yeah.
+
+07:24:48 --> 07:25:03
+Jonathan Stoye: You know, I've created a realistic tree from Contentful.com now, like, on a couple of pages, and the tree looks a lot more elaborate without any of this yet, so I just wonder how we can, like, fit it in without fitting it in. But, you know, TBD for you folks to figure out, I guess, on the design side.
+
+07:25:03 --> 07:25:05
+Jonathan Stoye: Just saying.
+
+07:25:03 --> 07:25:08
+Zachary Yankiver: Yeah. Did I mention that this isn't final?
+
+07:25:03 --> 07:25:05
+Annabel Wennekes: Yeah, that's right.
+
+07:25:08 --> 07:25:11
+Zachary Yankiver: We don't have to follow this design.
+
+07:25:10 --> 07:25:23
+Annabel Wennekes: Yeah, the other thing to think about moving forward is, like, we have gotten some feedback about uniting those two tabs, the design and content. So also something that you can help us explore, Andrew, while you're in there.
+
+07:25:24 --> 07:25:26
+Andrew Westgard: Awesome.
+
+07:25:24 --> 07:25:27
+Zachary Yankiver: Combining these?
+
+07:25:24 --> 07:25:26
+Jonathan Stoye: Good luck.
+
+07:25:27 --> 07:25:28
+Annabel Wennekes: Yes.
+
+07:25:28 --> 07:25:29
+Zachary Yankiver: Oh.
+
+07:25:28 --> 07:25:29
+Jonathan Stoye: Good luck.
+
+07:25:30 --> 07:25:33
+Zachary Yankiver: That sounds like a fun problem to solve for.
+
+07:25:33 --> 07:25:45
+Jonathan Stoye: Hmm, cool. So you're saying you're applying this here as a marketer somewhere, right? Like, the people to use are not other designers that build on top of the components that have sets, but it's literally just a marketer saying, okay.
+
+07:25:45 --> 07:25:47
+Jonathan Stoye: So that you don't expose…
+
+07:25:47 --> 07:25:50
+Jonathan Stoye: design tokens, maybe even at all ones.
+
+07:25:47 --> 07:26:04
+Zachary Yankiver: All these, yeah, exactly. Yeah, so instead of having to, like, in these other components, I mean, and there probably will be some exposing because there are going to be some of the props that are more flexible than others.
+
+07:26:04 --> 07:26:06
+Zachary Yankiver: Um, but it will definitely, like…
+
+07:26:06 --> 07:26:19
+Zachary Yankiver: diminish the amount of props they have to select on this page. And depending on how well they configure these design sets, they could… it could probably, like, get down to as simple as.
+
+07:26:19 --> 07:26:22
+Zachary Yankiver: So just selecting between these two.
+
+07:26:23 --> 07:26:38
+Amr Elgeddawy: I think, I mean, that's that's great. I guess, to be honest, this drop down is what it's all about, right? Like, let's let's leave the design and the steps in the flow to get there. We're talking basic about we want to allow this. We want to allow.
+
+07:26:30 --> 07:26:32
+Zachary Yankiver: Uh-huh.
+
+07:26:38 --> 07:26:43
+Amr Elgeddawy: A marketer to switch between two different, uh…
+
+07:26:43 --> 07:26:55
+Amr Elgeddawy: design, properties, group, whatever it is, it's what you used to call semantic, kind of, like, design property, so it's, like, it means something. There is, like, a highlight here, or there is, like, an emphasize here, so I wanna…
+
+07:26:55 --> 07:26:58
+Amr Elgeddawy: I want to switch between these two sets.
+
+07:26:59 --> 07:27:12
+Amr Elgeddawy: let's ignore the flow. For us, yes, it brings value. Yes, we had this on our roadmap, or at least not on our roadmap, but at least it was planned, it was important, we know that it's important.
+
+07:27:12 --> 07:27:18
+Amr Elgeddawy: We can discuss the details of getting there in a different…
+
+07:27:18 --> 07:27:23
+Amr Elgeddawy: Working session or something, but I guess that we remain.
+
+07:27:23 --> 07:27:29
+Amr Elgeddawy: The remaining question is whether this is the first thing we want to start working on or not.
+
+07:27:29 --> 07:27:30
+Zachary Yankiver: Okay.
+
+07:27:29 --> 07:27:30
+Amr Elgeddawy: So…
+
+07:27:30 --> 07:27:43
+Amr Elgeddawy: I guess that's the whole value we need to figure out from this meeting, to know whether this is something we need to pursue and start working on it now, or there is something much more urgent that we need to start working on.
+
+07:27:45 --> 07:27:48
+Zachary Yankiver: That's very fair.
+
+07:27:48 --> 07:27:57
+Zachary Yankiver: I thought the product managers needed to ask that question, so I must not have done my job.
+
+07:27:55 --> 07:28:02
+Jonathan Stoye: Well, no, I think the question is more in the grand scheme of things, right? Like, I know that everybody individually is rushing right now.
+
+07:28:02 --> 07:28:04
+Jonathan Stoye: To get the stuff for the beta out.
+
+07:28:04 --> 07:28:10
+Jonathan Stoye: And now the big question is always, hey, with our scarce resources that we have everywhere.
+
+07:28:10 --> 07:28:18
+Jonathan Stoye: Um, where do we, in which, you know, in which, which buckets we put all the eggs, you know, or like some of those, you know.
+
+07:28:18 --> 07:28:27
+Jonathan Stoye: And, uh, one of the topics that just came up out of feedback again is that not having the inspector mode is just making it unbearable to work with…
+
+07:28:27 --> 07:28:35
+Jonathan Stoye: any experience that is complex than anything. So I'm like, hey, that would be one of the things that we can absolutely not squeeze in anymore on our side.
+
+07:28:35 --> 07:28:37
+Jonathan Stoye: But it could be.
+
+07:28:37 --> 07:28:41
+Jonathan Stoye: a great problem to solve before we solve this problem, honestly.
+
+07:28:40 --> 07:28:43
+Zachary Yankiver: Inspector mode?
+
+07:28:42 --> 07:28:46
+Jonathan Stoye: And spectrum basically — sorry?
+
+07:28:43 --> 07:28:45
+Tyler Pina: Yeah, I was gonna ask, what is that?
+
+07:28:45 --> 07:28:48
+Tyler Pina: I was gonna ask the same thing, what is Inspector Mode?
+
+07:28:49 --> 07:28:59
+Jonathan Stoye: Right, so if you do, like, Command-Alt-I in your browser, right? Click Command-Alt-I, Zach, while you're sharing real quick.
+
+07:28:58 --> 07:29:02
+Zachary Yankiver: Oh, I'm, I'm scared. I don't even know it doesn't fit.
+
+07:28:59 --> 07:29:04
+Gil Weil: But if you're using Chrome, right, so the inspector mode.
+
+07:29:03 --> 07:29:07
+Jonathan Stoye: Yeah, he's using it. Well, every browser has it. It's always come on.
+
+07:29:04 --> 07:29:05
+Zachary Yankiver: Oh.
+
+07:29:05 --> 07:29:07
+Zachary Yankiver: Just like this.
+
+07:29:07 --> 07:29:14
+Jonathan Stoye: Yeah, here we go. And now if you click on the little toggle on the top left there, like the small thing here.
+
+07:29:07 --> 07:29:09
+Zachary Yankiver: Okay.
+
+07:29:13 --> 07:29:16
+Gil Weil: The small arrow noticing.
+
+07:29:15 --> 07:29:17
+Zachary Yankiver: Wow.
+
+07:29:16 --> 07:29:18
+Gil Weil: Exactly.
+
+07:29:17 --> 07:29:28
+Jonathan Stoye: And, well, sorry, you have to make this go away here first, like, fucking Chrome, you know, they're always like, you know, we go. If you now hover over this, you see directly what it's doing here, right?
+
+07:29:28 --> 07:29:29
+Zachary Yankiver: Mm-hmm.
+
+07:29:28 --> 07:29:38
+Jonathan Stoye: This is basically inspector mode. And we need the same thing for saying, like, hey, I hover over something here, and I see here what's highlighted. You know, what is this about?
+
+07:29:36 --> 07:29:42
+Zachary Yankiver: Uh, yeah, I thought the same thing when I was in the Experience Builder, yeah.
+
+07:29:38 --> 07:29:40
+Jonathan Stoye: How does this thing connect with this?
+
+07:29:42 --> 07:29:53
+Jonathan Stoye: It's terrible. It's very terrible. And you know, that's one of the things was like anybody with skills, knowledge, and the time to do it.
+
+07:29:53 --> 07:29:58
+Jonathan Stoye: could solve this as well, and that's something that would immediately make this better.
+
+07:29:59 --> 07:30:03
+Jonathan Stoye: And that would, in my world at least, be…
+
+07:30:03 --> 07:30:06
+Jonathan Stoye: one or two steps above that priority.
+
+07:30:06 --> 07:30:12
+Zachary Yankiver: Yeah, so it's like a hover state, really, where you, like, hover over a component, and then it shows which component.
+
+07:30:10 --> 07:30:25
+Jonathan Stoye: It's the first step, right? And the way we have to implement that in the future, we can tell you, click on this now. And it's not just for this, it's also for personalization. You know, it could be any, any sort of thing could say, like, I hover over an attribute or a dropdown somewhere, whatever, and I see.
+
+07:30:25 --> 07:30:39
+Jonathan Stoye: in the preview. How like, what is it? What is it impacting in the end? Right? Like, how is this related, anyway? And I would say, this is one of the things that is higher priority than that, and we cannot squeeze it in in the roadmap on our end right now.
+
+07:30:35 --> 07:30:36
+Zachary Yankiver: Okay.
+
+07:30:39 --> 07:30:43
+Jonathan Stoye: And I guess this is where the question from Amr is coming from, Zach. Sorry.
+
+07:30:39 --> 07:30:40
+Zachary Yankiver: Okay.
+
+07:30:42 --> 07:30:48
+Zachary Yankiver: Yeah, no, that's totally fair. I mean, I… my only insights into your…
+
+07:30:48 --> 07:30:52
+Zachary Yankiver: You know, roadmap and capacity was getting, you know.
+
+07:30:52 --> 07:31:11
+Zachary Yankiver: trickle-down information, so I think, uh, Sarah, maybe you and I can align, and we can just see, like, what are, like, the highest priority items on your list that you can't get in, and if this is not the right thing for us to be focused on, and if there's something that, like.
+
+07:31:12 --> 07:31:18
+Zachary Yankiver: our team can pick up that doesn't need, like, extensive ExO knowledge, um…
+
+07:31:18 --> 07:31:23
+Zachary Yankiver: Then I'm happy to pick up something else.
+
+07:31:23 --> 07:31:37
+Jonathan Stoye: Right, and that's the thing, you know, you have this nice document, you've written it down, you have your prototype, let's keep it, we need it anyway, right? It's not gonna go away. It's just, like, bumping one or two levels down where it is right now, or one or two steps.
+
+07:31:24 --> 07:31:25
+Tyler Pina: But.
+
+07:31:37 --> 07:31:39
+Jonathan Stoye: Yeah. Well, anyway.
+
+07:31:40 --> 07:32:03
+Sarah Ann Stratford: Um, I do have to jump now, but, um, Zach, let's chat about that, and then I also will revert back with Jonathan on what's capable on, uh, like, what can be handed over on the technical front as well, like, what's easiest, uh, without the extensive knowledge. But I, this basically came on from the fact that Ben, you know, from the design partner program, and then we didn't have the capacity to take this on, and that's why I kind of got handed over to this team.
+
+07:32:03 --> 07:32:13
+Sarah Ann Stratford: Um, and I do think maybe we should look at, um, a different lens of what you can take on that is higher priority on that end. So, yeah, happy to chat about that further.
+
+07:32:13 --> 07:32:24
+Zachary Yankiver: Okay, sounds great. Well, I'm glad it's not lost work, we'll definitely pick it up at some point, it's just a matter of when, um, but… and definitely want to align with, like.
+
+07:32:24 --> 07:32:37
+Zachary Yankiver: the higher priority items that we know would be much more valuable to get in. So, um, sounds great. Thank you, everyone, for joining. Really appreciate it. Um, this was a great conversation, so…
+
+07:32:37 --> 07:32:39
+Zachary Yankiver: So, uh, we'll chat soon.
+
+07:32:39 --> 07:32:41
+Amr Elgeddawy: Thank you.
+
+07:32:43 --> 07:32:46
+Zachary Yankiver: Oh, of course!
+
+07:32:48 --> 07:32:50
+Amr Elgeddawy: Thank you.
+
+07:32:50 --> 07:32:51
+Zachary Yankiver: But…

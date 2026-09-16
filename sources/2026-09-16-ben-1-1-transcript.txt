@@ -1,0 +1,1304 @@
+13:01:35 --> 13:01:40
+Zachary Yankiver: You in the hotel room? You escaped the madness of the Dreamforce?
+
+13:01:38 --> 13:01:40
+Ben Golden: Okay.
+
+13:01:40 --> 13:01:43
+Ben Golden: Yeah, I, like, came back over here for…
+
+13:01:43 --> 13:01:49
+Ben Golden: A quick respite and to take this call, and then I'm gonna turn around and go back.
+
+13:01:49 --> 13:01:51
+Zachary Yankiver: How close are you to the conference?
+
+13:01:51 --> 13:01:56
+Ben Golden: It's, like, 17, 18 minute walk or something like that.
+
+13:01:55 --> 13:01:58
+Zachary Yankiver: Oh, nice. That's not too bad.
+
+13:01:56 --> 13:01:58
+Ben Golden: Yeah.
+
+13:01:58 --> 13:02:00
+Ben Golden: Not too bad, yeah.
+
+13:01:59 --> 13:02:01
+Zachary Yankiver: How's it been?
+
+13:02:02 --> 13:02:07
+Ben Golden: I mean, between you and me, I don't know why the fuck we're here.
+
+13:02:07 --> 13:02:14
+Zachary Yankiver: Honestly, I haven't mentioned Contentful 1 in any of the keynotes I watched, but I did bail on the last keynote a bit early.
+
+13:02:14 --> 13:02:20
+Ben Golden: No, I don't… yeah, I don't… I haven't seen any big mentions of Contentful at all.
+
+13:02:20 --> 13:02:25
+Ben Golden: Um, like, Rodolph and I are doing, like, booth duty shifts, but, like…
+
+13:02:25 --> 13:02:37
+Ben Golden: like, that's honestly kind of a stupid use of our time, like, the SEs can do that shit, we should be focused on delivering XO, like… There was, last night, there was, like, a…
+
+13:02:37 --> 13:02:47
+Ben Golden: product marketing and product management happy hour with Contentful and Marketing Cloud, so that was pretty useful. Got to, like, meet some people and, like.
+
+13:02:47 --> 13:02:53
+Ben Golden: Um, like, they have a role called, uh, the COO of, of, like, the business units.
+
+13:02:53 --> 13:03:09
+Ben Golden: So, like, Marketing Cloud has a COO, her name's Kate, and her… she's, like, the connection between product development and, like, field, basically, and is supposed to, like… and is accountable for.
+
+13:03:05 --> 13:03:07
+Zachary Yankiver: Hmm.
+
+13:03:09 --> 13:03:15
+Ben Golden: revenue numbers and shit, but sort of, you know, can… can kind of…
+
+13:03:16 --> 13:03:32
+Ben Golden: her job is to sort of make sure that, like, what we're building is effectively getting sold and, like, turning into revenue and all that sort of stuff. Uh, so, like, meeting her was very useful in general, and it's, like, cool that they have that function, and she's in Denver, she lives in Congress Park, so she's gonna, like.
+
+13:03:31 --> 13:03:32
+Zachary Yankiver: Oh, nice.
+
+13:03:32 --> 13:03:42
+Ben Golden: come over to the office and hang out with us a bit, and, like, introduce and whatnot. So, there was some useful stuff there, but so far that's kind of been it.
+
+13:03:41 --> 13:03:53
+Zachary Yankiver: Yeah, I'm sure you can always find a good opportunity, but yeah, it seems like those opportunities probably would have come up next week in New York anyways.
+
+13:03:51 --> 13:03:53
+Ben Golden: Right? Yeah.
+
+13:03:53 --> 13:03:55
+Zachary Yankiver: Oh, man.
+
+13:03:54 --> 13:03:55
+Ben Golden: I mean…
+
+13:03:55 --> 13:03:59
+Ben Golden: Maybe it makes New York a little bit more…
+
+13:03:59 --> 13:04:04
+Ben Golden: Like, expedient, if we've already met, and sort of…
+
+13:04:04 --> 13:04:07
+Ben Golden: stored that into our brains for a week, but I don't know.
+
+13:04:06 --> 13:04:09
+Zachary Yankiver: Yeah. Yeah.
+
+13:04:07 --> 13:04:13
+Ben Golden: It's a lot of money to spend to bring us out here, and a lot of distraction from, like, what we need to be doing day to day.
+
+13:04:13 --> 13:04:24
+Zachary Yankiver: Yeah, and the thing is, is like Finn popped up a bunch. So like, I know like they're really pumped about that, but I was just like, what? Like, I'm sure.
+
+13:04:24 --> 13:04:33
+Zachary Yankiver: I can, like, be level-headed about it and be like, I'm sure it's just, like, we're not part of, like, the story they're telling quite yet, but, like.
+
+13:04:34 --> 13:04:39
+Zachary Yankiver: I'm sure other people are probably freaking out.
+
+13:04:37 --> 13:04:46
+Ben Golden: Yeah. Yeah, yeah. Well, and, I mean, Finn is twice our size, both in revenue and headcount, so, like…
+
+13:04:44 --> 13:04:47
+Zachary Yankiver: Oh, really? Yeah.
+
+13:04:46 --> 13:04:48
+Ben Golden: Yeah, um…
+
+13:04:47 --> 13:04:49
+Zachary Yankiver: That's right.
+
+13:04:48 --> 13:05:03
+Ben Golden: makes a little bit of sense. Also, Fin is just, like, caught… caught some pretty high-profile publicity sort of stuff around how good they're doing with Agentic, and how they pivoted from Intercom into Fin, and all this sort of stuff. So, like, um…
+
+13:05:04 --> 13:05:11
+Ben Golden: I get why, like, they would mention them and not us, but I don't think it's anything to worry about, for sure.
+
+13:05:10 --> 13:05:11
+Zachary Yankiver: Okay.
+
+13:05:11 --> 13:05:14
+Zachary Yankiver: Have you gotten some good, like…
+
+13:05:15 --> 13:05:22
+Zachary Yankiver: Salesforce customer feedback and, like, people that are pumped to have Contentful be part of Salesforce? I don't know.
+
+13:05:21 --> 13:05:34
+Ben Golden: Um, a little bit, for sure. I mean, like, doing booth duty yesterday, honestly, the majority of people who walked up to the booth when I was doing demos were like.
+
+13:05:34 --> 13:05:54
+Ben Golden: what's a CMS? Or, like, what does Contentful do? And, like, you really had to take it back to basics. You're like, this is… this is how you edit the content, and you still have a code base that deploys the con, blah blah blah. You know, so, like, a lot of people just, like, had no fucking idea. But there's definitely a handful of people who came up to us and were like.
+
+13:05:36 --> 13:05:38
+Zachary Yankiver: Okay.
+
+13:05:48 --> 13:05:49
+Zachary Yankiver: Yeah.
+
+13:05:54 --> 13:06:10
+Ben Golden: Yeah, so I heard you guys were acquired back in July, so how is it gonna be better together? And I was like, well, that's just when they fucking announced. We actually closed two weeks ago, so we don't really know how… how we're gonna integrate yet, but we're… we're gonna figure it out, and they're like, okay, cool.
+
+13:06:07 --> 13:06:09
+Zachary Yankiver: Yeah.
+
+13:06:13 --> 13:06:15
+Zachary Yankiver: Oh, boy.
+
+13:06:14 --> 13:06:16
+Ben Golden: Yep.
+
+13:06:15 --> 13:06:23
+Zachary Yankiver: Well, at least you get to have dinner with Matt and Alex and hang out in San Francisco.
+
+13:06:22 --> 13:06:26
+Ben Golden: For sure. That was very fun.
+
+13:06:24 --> 13:06:25
+Zachary Yankiver: Yep.
+
+13:06:25 --> 13:06:32
+Zachary Yankiver: When you're staying on the company dime, it makes the cost of visiting the city a little bit more.
+
+13:06:32 --> 13:06:33
+Ben Golden: Yeah.
+
+13:06:32 --> 13:06:35
+Zachary Yankiver: Manageable.
+
+13:06:33 --> 13:06:35
+Ben Golden: Totally, totally.
+
+13:06:35 --> 13:06:39
+Zachary Yankiver: All right. Should we jump into things?
+
+13:06:37 --> 13:06:40
+Ben Golden: Yeah. Yeah, let's do it.
+
+13:06:39 --> 13:06:47
+Zachary Yankiver: I really gave some quick hitting responses already to the things you put in there.
+
+13:06:47 --> 13:06:48
+Zachary Yankiver: So.
+
+13:06:48 --> 13:06:54
+Zachary Yankiver: native piece of Contentful for Drive. I'm thinking, like.
+
+13:06:54 --> 13:07:05
+Zachary Yankiver: maybe Content Ops is the direction we do that with, and, like, improve the Content Ops agent, but also, like, maybe since adoption isn't there yet, like, we're…
+
+13:07:05 --> 13:07:17
+Zachary Yankiver: we're, like, expanding to a different opportunity that also may not hit as well, but I think there's an opportunity for sure, and I'm already working with Alex Wake on, like, what that might look like, so…
+
+13:07:17 --> 13:07:23
+Ben Golden: Yeah, yeah, I mean, I think that makes sense, like, though, like…
+
+13:07:23 --> 13:07:40
+Ben Golden: Yeah, I mean, like, if you were gonna use it via the Content Ops agent today, you'd have to, like, have it installed first, or the agent would have to tell you to go install it or something. So I feel like we could move to a world where the Content Ops agent just sort of quietly installs it for you.
+
+13:07:40 --> 13:07:41
+Ben Golden: Um…
+
+13:07:40 --> 13:07:52
+Zachary Yankiver: Exactly, and it will just, like, pop up the OAuth and be like, okay, log into your Google Drive account so we can access your documents, still give, like, the document picker, and then the rest of the, like.
+
+13:07:49 --> 13:07:51
+Ben Golden: Yep.
+
+13:07:52 --> 13:08:10
+Zachary Yankiver: workflow can be via prompting, like, okay, what content types do you want to associate this to? And, like, pick it, and then do you want to include images, yes or no? Like, all that kind of stuff could just be through the wind, you know, through the chat interface, and then it will.
+
+13:08:10 --> 13:08:12
+Zachary Yankiver: do it for them. I think the big…
+
+13:08:12 --> 13:08:19
+Zachary Yankiver: unknown is, like, what happens at the human in loop step, and how do we, like, pivot to, like, the app from there? Do we, like…
+
+13:08:19 --> 13:08:20
+Zachary Yankiver: have the app…
+
+13:08:21 --> 13:08:29
+Zachary Yankiver: Pop up for them, if they're like, okay, do you want to, like, see the results, and then make adjustments, or whatever that might be.
+
+13:08:28 --> 13:08:33
+Ben Golden: Yeah, I mean, I've definitely been, like, of the opinion that…
+
+13:08:33 --> 13:08:42
+Ben Golden: the… the, like, chat sidebar needs, like, a… some sort of pop-out, you know, so that it can become much wider. Or, like…
+
+13:08:42 --> 13:08:51
+Ben Golden: Um, you know, the… some of the content ops agent… some of the way the content ops agent works today is, like, it sort of knows what you're looking at.
+
+13:08:51 --> 13:09:03
+Ben Golden: Um, so you could potentially, like, keep that chat window open, and it could be like, I'm opening the review step for you, and then it just takes you to the app, and you're sort of doing the review step, but you still have the chat.
+
+13:09:03 --> 13:09:05
+Ben Golden: Next to it, um…
+
+13:09:05 --> 13:09:06
+Zachary Yankiver: And I…
+
+13:09:05 --> 13:09:06
+Ben Golden: And it can kind of.
+
+13:09:06 --> 13:09:10
+Ben Golden: Just be like, oh, I see you finished. Blah, blah, blah, blah.
+
+13:09:10 --> 13:09:12
+Zachary Yankiver: Yeah, and I also think…
+
+13:09:13 --> 13:09:16
+Zachary Yankiver: The review step…
+
+13:09:16 --> 13:09:21
+Zachary Yankiver: UI is fucking terrible.
+
+13:09:21 --> 13:09:33
+Zachary Yankiver: like, everyone that… every customer I've spoken to, like, most of them are just like, oh, I don't even change anything, I just, like, create the draft entries, and then, like, take it from there. And I was like, okay, but, like, if you had to, like.
+
+13:09:31 --> 13:09:32
+Ben Golden: Oh.
+
+13:09:33 --> 13:09:50
+Zachary Yankiver: move where this piece of content was mapped, or change it, what would you do? And, like, it wasn't intuitive at all, and so, like, maybe even having it pop up next to the Content Ops agent, where they can just, like, prompt the changes the way we were gonna, like.
+
+13:09:42 --> 13:09:44
+Ben Golden: Work.
+
+13:09:50 --> 13:10:01
+Zachary Yankiver: eventually do that anyways, but now, instead of, like, building our own version of that, they just use the same chat window for that. There's a big opportunity there, too.
+
+13:09:51 --> 13:09:53
+Ben Golden: Hmm.
+
+13:10:01 --> 13:10:05
+Ben Golden: Yeah, yeah, interesting. Yeah, that makes sense.
+
+13:10:03 --> 13:10:05
+Zachary Yankiver: Um…
+
+13:10:05 --> 13:10:12
+Zachary Yankiver: I'm just, like, wondering from, like, a prioritization standpoint, um, is this something that needs to go through…
+
+13:10:12 --> 13:10:14
+Zachary Yankiver: any formal process.
+
+13:10:12 --> 13:10:14
+Ben Golden: No.
+
+13:10:14 --> 13:10:16
+Ben Golden: Um, I mean…
+
+13:10:16 --> 13:10:25
+Ben Golden: Like, it needs to go through our kind of internal team process, like AIS process, eventually, when we want to do it.
+
+13:10:23 --> 13:10:26
+Zachary Yankiver: Okay, but not like BRD, PRD stuff.
+
+13:10:26 --> 13:10:39
+Ben Golden: No, no. I mean, still just under the banner of the original Drive BRD. And also, like, I'm not saying, like, we should pivot to this or anything. I think the, like, memory implementation for Drive is still more important.
+
+13:10:39 --> 13:10:47
+Zachary Yankiver: Yeah. Okay, cool. And then the other thing was, like, if we don't go via Content Ops Agent, then I would say…
+
+13:10:40 --> 13:10:41
+Ben Golden: Yeah. Okay.
+
+13:10:47 --> 13:10:52
+Zachary Yankiver: Making this a core feature, we would have to at least…
+
+13:10:52 --> 13:10:57
+Zachary Yankiver: incorporate CSV import as well.
+
+13:10:57 --> 13:10:59
+Zachary Yankiver: Before we can, like.
+
+13:11:00 --> 13:11:02
+Zachary Yankiver: Put it on like the like.
+
+13:11:02 --> 13:11:16
+Zachary Yankiver: content page, and then, like, being able to, like, have an import button, then it would be, like, via Drive or CSV, because if it's just Drive, I feel like it's gonna really frustrate the non-Google users.
+
+13:11:08 --> 13:11:10
+Ben Golden: Right.
+
+13:11:13 --> 13:11:16
+Ben Golden: Yeah, yeah.
+
+13:11:16 --> 13:11:19
+Ben Golden: Yeah, I think you would at least need to be able to, like…
+
+13:11:19 --> 13:11:26
+Ben Golden: use a PDF, of what of what is in Drive and probably CSV, and, yeah, totally agree.
+
+13:11:26 --> 13:11:31
+Zachary Yankiver: Cool. All right, so I'll just chug along in that direction then.
+
+13:11:31 --> 13:11:33
+Ben Golden: Cool, cool.
+
+13:11:32 --> 13:11:41
+Zachary Yankiver: Sweet. Um, and then… for, like, making more noise with the testimonials, I spoke with Stephanie last week, um…
+
+13:11:41 --> 13:11:44
+Zachary Yankiver: She's talking with…
+
+13:11:44 --> 13:11:49
+Zachary Yankiver: someone else at PMM, I don't know who, uh, about, like… maybe it is…
+
+13:11:49 --> 13:11:54
+Zachary Yankiver: Damn. How am I blanking on his name? Our old PMM. What's his name?
+
+13:11:54 --> 13:11:56
+Ben Golden: Oh, um…
+
+13:11:56 --> 13:11:59
+Zachary Yankiver: Are you blinking too?
+
+13:11:57 --> 13:11:59
+Ben Golden: Yeah, so…
+
+13:12:00 --> 13:12:05
+Ben Golden: I, like, fucking hung out with him last night. Avery. Avery.
+
+13:12:00 --> 13:12:02
+Zachary Yankiver: I…
+
+13:12:02 --> 13:12:17
+Zachary Yankiver: I see his face in my… Avery, there we go. Yeah, I think she was talking to Avery about, like, other opportunities, and was gonna come back to me with what they are, um, and I think, yeah, I should share those testimonials and, like…
+
+13:12:05 --> 13:12:07
+Ben Golden: Hahaha.
+
+13:12:17 --> 13:12:20
+Zachary Yankiver: Plug them in for sure. So I'll do that.
+
+13:12:20 --> 13:12:22
+Ben Golden: Cool, cool.
+
+13:12:20 --> 13:12:22
+Zachary Yankiver: Um…
+
+13:12:22 --> 13:12:26
+Zachary Yankiver: Then the Data Assemblies Management API.
+
+13:12:26 --> 13:12:33
+Zachary Yankiver: Won't be ready. I thought we were waiting on — what is it?
+
+13:12:34 --> 13:12:39
+Zachary Yankiver: Deliveries or — no, what was the — what's the new term?
+
+13:12:38 --> 13:12:40
+Ben Golden: Channels and destinations.
+
+13:12:39 --> 13:12:43
+Zachary Yankiver: Destinations, yeah, is that, like, part of it?
+
+13:12:43 --> 13:12:44
+Ben Golden: I mean…
+
+13:12:44 --> 13:12:47
+Ben Golden: Hmmm…
+
+13:12:50 --> 13:12:54
+Ben Golden: I think we only really need that for the GA4 stuff.
+
+13:12:55 --> 13:13:01
+Ben Golden: I think for translations, you just need to be able to get all the entries in an experience.
+
+13:12:56 --> 13:12:57
+Zachary Yankiver: Winner.
+
+13:13:06 --> 13:13:19
+Zachary Yankiver: Yeah, that's true. Okay. And so either way, that's just one other thing we need to track for partners to be able to contribute apps as well. And what's the target on that now? I don't think I…
+
+13:13:16 --> 13:13:17
+Ben Golden: Yep.
+
+13:13:18 --> 13:13:20
+Ben Golden: Um…
+
+13:13:19 --> 13:13:23
+Zachary Yankiver: Is it in the Slack combo? I'm just being late.
+
+13:13:21 --> 13:13:28
+Ben Golden: No, it's not. I mean, that's just, like, it links to the source code, um, but I can find it in here real quick.
+
+13:13:28 --> 13:13:32
+Ben Golden: I have to use the search.
+
+13:13:32 --> 13:13:33
+Ben Golden: Okay.
+
+13:13:34 --> 13:13:40
+Ben Golden: It's currently due date is October 23rd.
+
+13:13:41 --> 13:13:43
+Zachary Yankiver: Okay, yeah, so…
+
+13:13:43 --> 13:13:47
+Ben Golden: Yeah, so we won't… we won't have it by…
+
+13:13:43 --> 13:13:46
+Zachary Yankiver: We'll call it like post GA.
+
+13:13:46 --> 13:13:48
+Zachary Yankiver: Yeah. Okay.
+
+13:13:47 --> 13:13:50
+Ben Golden: By beta, by any means, yeah.
+
+13:13:49 --> 13:13:54
+Zachary Yankiver: Or post-beta, I meant. Okay, so like after beta, we can… And then…
+
+13:13:51 --> 13:13:53
+Ben Golden: Yeah, it was better.
+
+13:13:55 --> 13:13:57
+Zachary Yankiver: That does…
+
+13:13:57 --> 13:14:09
+Zachary Yankiver: I guess. And we're still waiting on the destination stuff to be ready for Ga. 4, which it seemed like the target was mid this month. So like now, so I should probably run that down and see where it's at.
+
+13:14:08 --> 13:14:18
+Ben Golden: The UI got pushed back a little bit, but the API is live, so I think we could start working on the GA4 app stuff anytime.
+
+13:14:18 --> 13:14:23
+Zachary Yankiver: Cool. Yeah. Sounds good. I think like my…
+
+13:14:23 --> 13:14:31
+Zachary Yankiver: My cup for the free coding time on Fridays is getting real full, right?
+
+13:14:30 --> 13:14:33
+Ben Golden: Yeah, I know, right?
+
+13:14:32 --> 13:14:38
+Zachary Yankiver: I don't like, so for example, something happened today with the um.
+
+13:14:38 --> 13:14:43
+Zachary Yankiver: Link. What? Where is it? The.
+
+13:14:43 --> 13:14:53
+Zachary Yankiver: Damn it, my brain is broken. I don't know what is going on with me. I can't think of anything today. So, Ethan is on…
+
+13:14:53 --> 13:14:58
+Zachary Yankiver: on call, and the, um, Link Checker app basically.
+
+13:14:58 --> 13:15:01
+Zachary Yankiver: For spaces that have…
+
+13:15:02 --> 13:15:07
+Zachary Yankiver: many, many, many entries with many links.
+
+13:15:07 --> 13:15:26
+Zachary Yankiver: associated to it, it's, like, it checks, like, one entry per minute, like, per second, and, like, we're talking about, like, 11,000 entries that it's going through and checking one by one, so it just, like, either crashes or takes a very long time, so I'm thinking of other ways to, like, optimize.
+
+13:15:26 --> 13:15:36
+Zachary Yankiver: what it can do. Maybe it's, like, more adding some filter capabilities, so if they want to do it on specific content types, or whatever it might be. Um…
+
+13:15:35 --> 13:15:36
+Ben Golden: Yeah.
+
+13:15:36 --> 13:15:46
+Zachary Yankiver: But that's, like, another thing that's on my plate, and, like, frustrating, because, like, Ethan was like, yeah, I've already got a lot on my plate, I can't really solve for this, and.
+
+13:15:46 --> 13:15:49
+Zachary Yankiver: Well, I don't know where I draw the line here because this is a —.
+
+13:15:49 --> 13:15:57
+Zachary Yankiver: Something that's breaking for customers, so it's technically, like, a bug support issue that we should probably solve.
+
+13:15:56 --> 13:15:58
+Ben Golden: Mm-hmm.
+
+13:15:57 --> 13:16:03
+Zachary Yankiver: But I guess in order to solve it, it's probably a feature enhancement. So it's this gray area.
+
+13:16:03 --> 13:16:04
+Ben Golden: Mm-hmm.
+
+13:16:04 --> 13:16:07
+Zachary Yankiver: Um, so yeah, I'm just like…
+
+13:16:07 --> 13:16:10
+Zachary Yankiver: Where do we land on things like that?
+
+13:16:10 --> 13:16:13
+Ben Golden: Yeah, yeah, I mean…
+
+13:16:16 --> 13:16:19
+Ben Golden: I would argue that, like…
+
+13:16:20 --> 13:16:24
+Ben Golden: Did Ethan say anything about what is on his plate?
+
+13:16:24 --> 13:16:31
+Zachary Yankiver: No, I didn't ask. I kind of was just like, I think I could probably solve this.
+
+13:16:24 --> 13:16:26
+Ben Golden: When he said that.
+
+13:16:31 --> 13:16:34
+Zachary Yankiver: On my own, and…
+
+13:16:34 --> 13:16:43
+Zachary Yankiver: I'll probably… that's what I'll work on on Friday, but um… but he just said that there's a bunch of other things that he's dealing with, and he's got minimal bandwidth.
+
+13:16:44 --> 13:16:51
+Zachary Yankiver: But he did give me some options on how to solve it, so at least he gave it some thought.
+
+13:16:51 --> 13:16:53
+Ben Golden: Yeah, I mean…
+
+13:16:53 --> 13:17:00
+Ben Golden: I don't know, I… can you send me the Slack, uh, or is it a… or is it a private conversation?
+
+13:16:58 --> 13:17:03
+Zachary Yankiver: Yeah, it's private, but I could copy and paste it. I don't care.
+
+13:17:03 --> 13:17:05
+Ben Golden: um…
+
+13:17:05 --> 13:17:19
+Ben Golden: Yeah, sure. I… I… I just, uh… I'll… I'll bring it up with Mike and the rest of the leadership team in our… the next time we meet, whenever the fuck that ends up being. Um, because, like, my thought is…
+
+13:17:19 --> 13:17:21
+Ben Golden: We really should have it.
+
+13:17:21 --> 13:17:27
+Ben Golden: We should be staffing the on-call person such that shit of this size.
+
+13:17:27 --> 13:17:35
+Ben Golden: They can pick up, like, even if it is more like a feature, or it's, like, on the line between a feature request and a bug.
+
+13:17:36 --> 13:17:39
+Zachary Yankiver: Yeah, also, like…
+
+13:17:36 --> 13:17:50
+Ben Golden: But what I'm guessing is happening is that Ethan's, like, feeling stressed about the things he has to deliver for, like, roadmap-y stuff, um, and is trying to juggle that with his, like, on-call stuff.
+
+13:17:49 --> 13:17:55
+Zachary Yankiver: Oh, because they're not 100% on the on-call anymore?
+
+13:17:50 --> 13:17:51
+Ben Golden: Which is like…
+
+13:17:51 --> 13:17:52
+Ben Golden: Understood.
+
+13:17:55 --> 13:18:00
+Zachary Yankiver: I thought that, like, when they're on call, they're off roadmap completely.
+
+13:17:58 --> 13:18:05
+Ben Golden: They should be, but I'm suspecting that's not actually happening, because I can't imagine that Ethan's, like…
+
+13:18:00 --> 13:18:01
+Zachary Yankiver: Yeah.
+
+13:18:05 --> 13:18:11
+Ben Golden: slammed with just support escalation stuff, but I could be wrong.
+
+13:18:10 --> 13:18:12
+Zachary Yankiver: Yeah, and then…
+
+13:18:11 --> 13:18:16
+Ben Golden: Maybe that's a thing to follow up and ask him before I have that conversation.
+
+13:18:16 --> 13:18:18
+Zachary Yankiver: I…
+
+13:18:16 --> 13:18:19
+Ben Golden: Just… just to have clarity.
+
+13:18:18 --> 13:18:22
+Zachary Yankiver: Um, I think he said specifically…
+
+13:18:22 --> 13:18:27
+Zachary Yankiver: There's a shit ton of other support work to do, so it is support.
+
+13:18:25 --> 13:18:27
+Ben Golden: Oh, okay.
+
+13:18:27 --> 13:18:29
+Zachary Yankiver: Um, so…
+
+13:18:29 --> 13:18:31
+Zachary Yankiver: But I also, like…
+
+13:18:31 --> 13:18:39
+Zachary Yankiver: I hate to, like, throw Ethan under the bus, and I'm not trying to do that, but if this were, like, Adrian or David.
+
+13:18:39 --> 13:18:43
+Zachary Yankiver: I feel like they would jump at this opportunity, even like.
+
+13:18:44 --> 13:18:53
+Zachary Yankiver: Like, these things have come up before, and some of the other engineers just, like, did the thing. I think even, like, Tyler Pena did that at one point, too, like…
+
+13:18:44 --> 13:18:46
+Ben Golden: Yeah, I mean, I think…
+
+13:18:52 --> 13:18:54
+Ben Golden: Yeah.
+
+13:18:54 --> 13:19:09
+Ben Golden: I think, like, if there's some, you know, P1 shit he's gotta deal with first, sure, but, like, he's on… should be on support for, like, several days, like, add it to your backlog and pick it up as soon as you can, and if you don't, hand it off to the next support person.
+
+13:19:09 --> 13:19:19
+Zachary Yankiver: Yeah, that's that's fair, too. Maybe it's just like we need to be clear about like what support should own when it comes to like apps and like.
+
+13:19:10 --> 13:19:12
+Ben Golden: That's probably what you should be doing.
+
+13:19:19 --> 13:19:29
+Zachary Yankiver: I've seen… like, there's some enhancements that, like, for example, I worked with Adrian on the content exporter, and then, like.
+
+13:19:29 --> 13:19:44
+Zachary Yankiver: he did a bunch of shit, and then there was, like, some stuff that he was like, I just don't know what you want to do from a product perspective, and I was like, okay, I'll dig in, and then I just contributed, and then I, like, we collaborated on it, but it wasn't like he just tossed it over the fence and said, like.
+
+13:19:44 --> 13:19:45
+Ben Golden: Right.
+
+13:19:44 --> 13:19:48
+Zachary Yankiver: I shouldn't handle that.
+
+13:19:48 --> 13:19:57
+Zachary Yankiver: So yeah, maybe it's just like a matter of being clear with the engineers, like what their role is when it comes to stuff like this.
+
+13:19:48 --> 13:19:49
+Ben Golden: Right.
+
+13:19:49 --> 13:19:51
+Ben Golden: Maybe…
+
+13:19:56 --> 13:20:08
+Ben Golden: Yeah, maybe the… the path here is to, like, summarize your exchange with Ethan in the Triads channel, and be like, hey, EMs and team leads.
+
+13:20:08 --> 13:20:21
+Ben Golden: can… can you give me guidance on what the expectations we've set for on-call is? Like, should Ethan be doing this? Um, or… or is he right to be pushing back in the way that he is? Like…
+
+13:20:21 --> 13:20:24
+Ben Golden: I think maybe that's the way to do it.
+
+13:20:23 --> 13:20:30
+Zachary Yankiver: Okay, and then we could have, like, a conversation as triads and figure it out. I'm okay with that. I'll do that.
+
+13:20:27 --> 13:20:28
+Ben Golden: Yeah.
+
+13:20:28 --> 13:20:29
+Ben Golden: Yes.
+
+13:20:29 --> 13:20:30
+Ben Golden: Cool.
+
+13:20:30 --> 13:20:32
+Ben Golden: Cool.
+
+13:20:31 --> 13:20:37
+Zachary Yankiver: Sweet, thanks for that. Um, the other thing that came up was, um, this, like…
+
+13:20:37 --> 13:20:42
+Zachary Yankiver: Future Architecture for Native Marketplace Apps. I don't know if you read that doc that, uh…
+
+13:20:42 --> 13:20:57
+Zachary Yankiver: I mean, it's… it's a Tyler Collins doc, so it's, like, 30 pages, um, but… but, uh, basically, the gist of it is, like, we should no longer make our internal apps that we've built.
+
+13:20:48 --> 13:20:49
+Ben Golden: Haha.
+
+13:20:58 --> 13:20:59
+Zachary Yankiver: Um…
+
+13:21:00 --> 13:21:11
+Zachary Yankiver: public, uh, because there is some, like, IP and… and other things that, um, we probably want to close off. Also, from, like, a…
+
+13:21:11 --> 13:21:21
+Zachary Yankiver: moving into the Salesforce world, that's probably the right approach anyways. Um, but when I, like, pushed back a little bit, I was just like, but what about customers that we know.
+
+13:21:21 --> 13:21:27
+Zachary Yankiver: fork our app… our apps to, like, build custom apps, like, I think that's, like, a massive value add.
+
+13:21:27 --> 13:21:28
+Ben Golden: Yep.
+
+13:21:27 --> 13:21:41
+Zachary Yankiver: that we offer for our customers, and he was like, uh, I just checked in GitHub, and, like, nobody's doing that at all. And I was like, that can't be right. So I don't know what those signals look like, but also.
+
+13:21:41 --> 13:21:44
+Zachary Yankiver: Um, I think we came to a compromise that, like.
+
+13:21:44 --> 13:21:52
+Zachary Yankiver: there will be some part of this arc of this like architecture, or some something that comes out of it where it's like.
+
+13:21:52 --> 13:22:05
+Zachary Yankiver: we have best practices and, like, skills that leverage the way these apps are built, and maybe, like, depending on what type of app they want to build, we can give them enough to go off of. So…
+
+13:22:05 --> 13:22:11
+Zachary Yankiver: I just wanted to, like, get that on your radar, make sure you're aligned with that too, and then, like…
+
+13:22:12 --> 13:22:15
+Zachary Yankiver: If I need to push back, I can.
+
+13:22:15 --> 13:22:28
+Ben Golden: Yeah, um, I mean, I… like, if there's a good reason for us to not open source a given app, like, for example, the Drive app, I mean, I think that's probably closed source already, isn't it?
+
+13:22:28 --> 13:22:33
+Zachary Yankiver: I don't think so, no. I think you could get to it from our apps repo.
+
+13:22:33 --> 13:22:42
+Zachary Yankiver: But, like, you can't access our, like, agents API repo that it also depends on in order to, like…
+
+13:22:42 --> 13:22:43
+Zachary Yankiver: Run.
+
+13:22:45 --> 13:22:50
+Ben Golden: Yeah. Oh, yeah. Drive integration. Okay.
+
+13:22:50 --> 13:22:53
+Ben Golden: Yeah, I mean…
+
+13:22:56 --> 13:23:00
+Ben Golden: Like, the drive integration, I would argue, is probably, like.
+
+13:23:01 --> 13:23:06
+Ben Golden: Reasonable to close source, and we probably should have.
+
+13:23:06 --> 13:23:08
+Ben Golden: It's like, for example, when I pull up the…
+
+13:23:09 --> 13:23:11
+Ben Golden: I'll screen share.
+
+13:23:11 --> 13:23:14
+Ben Golden: The GitHub repo for it.
+
+13:23:14 --> 13:23:21
+Ben Golden: It's like, the OAuth token is used server side in agents API solely to call like, nobody.
+
+13:23:21 --> 13:23:26
+Ben Golden: Nobody in the public world knows what the fuck Agents API is, right?
+
+13:23:25 --> 13:23:26
+Zachary Yankiver: Thank you.
+
+13:23:26 --> 13:23:36
+Ben Golden: And then processed via ingest, like, now we're revealing that we use ingest under the hood, and then token travels exclusively, but, like.
+
+13:23:36 --> 13:23:44
+Ben Golden: for… in this example, I'm totally with… with Tyler. Like, this is fucking… probably should not be open sourced.
+
+13:23:44 --> 13:23:54
+Ben Golden: But, like, if I look at instead, say, the, you know, any of the internal contribution apps, like Link Checker, or fuckin', you know…
+
+13:23:54 --> 13:23:59
+Ben Golden: The app formerly known as Closing Time. Like, any of that stuff.
+
+13:23:59 --> 13:24:03
+Ben Golden: Absolutely, we should open source it.
+
+13:24:02 --> 13:24:17
+Zachary Yankiver: Yeah, so I… that's what I was saying, is, like, maybe, like, whichever apps have IP, we should, like, manage it app by app, and he was saying that even, like, apps like utility apps staying open, um…
+
+13:24:11 --> 13:24:12
+Ben Golden: Yep.
+
+13:24:17 --> 13:24:22
+Zachary Yankiver: can expose security, vulnerability, vulnerabilities.
+
+13:24:23 --> 13:24:26
+Zachary Yankiver: So that was his kind of pushback.
+
+13:24:26 --> 13:24:31
+Ben Golden: Was he any more specific than that, or he just sort of hand-waved at security vulnerabilities?
+
+13:24:29 --> 13:24:43
+Zachary Yankiver: It's in the, it's in the thread. He was, he basically, I linked the thread in our doc, but he basically said the apps themselves can still expose security vulnerabilities, especially if we're churning them out through the feature factory model.
+
+13:24:35 --> 13:24:36
+Ben Golden: Okay.
+
+13:24:43 --> 13:24:52
+Zachary Yankiver: Security vulns can show up in the frontend-only apps by way of having insecure dependencies or handling customer data improperly.
+
+13:24:52 --> 13:25:01
+Zachary Yankiver: Leaving those security vulnerabilities out in the open source makes it easier, uh, for would-be attackers to exploit them.
+
+13:25:03 --> 13:25:09
+Ben Golden: I mean, that feels like a problem with our code review process in general.
+
+13:25:09 --> 13:25:25
+Ben Golden: I mean, like, yeah, okay, makes it easier to exploit them, but, like, if there are vulnerabilities there, even if it's not open source, we still fucked up, and we probably shouldn't just, like, close source things to, like, gloss over that responsibility that we have.
+
+13:25:18 --> 13:25:20
+Zachary Yankiver: Yeah.
+
+13:25:25 --> 13:25:27
+Ben Golden: for quality.
+
+13:25:26 --> 13:25:28
+Zachary Yankiver: Yeah.
+
+13:25:27 --> 13:25:28
+Ben Golden: Um…
+
+13:25:30 --> 13:25:37
+Zachary Yankiver: Yeah, in that same message, he talks about, like, the alternative for, like.
+
+13:25:30 --> 13:25:31
+Ben Golden: Yeah, okay.
+
+13:25:37 --> 13:25:39
+Zachary Yankiver: He'd much much rather.
+
+13:25:39 --> 13:25:50
+Zachary Yankiver: Like, have examples apps that do specific things in the app framework, and build those examples, and then we can, like, adopt a philosophy.
+
+13:25:50 --> 13:25:51
+Zachary Yankiver: We're…
+
+13:25:51 --> 13:25:57
+Zachary Yankiver: I don't know. I'm not going to, like, read it verbatim, but basically, like, that's his…
+
+13:25:55 --> 13:25:56
+Ben Golden: Yeah.
+
+13:25:58 --> 13:26:01
+Zachary Yankiver: other approach to it.
+
+13:26:01 --> 13:26:09
+Ben Golden: I mean, I stand by what I suggested in sort of the thread that preceded this thread, which is that.
+
+13:26:01 --> 13:26:03
+Zachary Yankiver: Good point.
+
+13:26:09 --> 13:26:12
+Ben Golden: We should default to open sourcing.
+
+13:26:12 --> 13:26:32
+Ben Golden: any apps that we built. If there's a good reason not to open source them, then fine, no worries. We can close source them. But, like, we should attempt to open source anything that is safe to open source. And if, like, a code review happens, and somebody's like, oh, there's a nasty vulnerability in here.
+
+13:26:32 --> 13:26:33
+Ben Golden: uh…
+
+13:26:33 --> 13:26:41
+Ben Golden: Even if we fix it, it's still sort of exposing too much information, then sure, let's close source it.
+
+13:26:41 --> 13:26:51
+Zachary Yankiver: And what about, like, the Salesforce end of it all? Like, eventually, I feel like they're gonna tell us to just close source this stuff anyways.
+
+13:26:41 --> 13:26:42
+Ben Golden: But like.
+
+13:26:55 --> 13:26:57
+Ben Golden: Why do you say that?
+
+13:26:57 --> 13:27:00
+Zachary Yankiver: Are any of their apps open source?
+
+13:27:01 --> 13:27:03
+Ben Golden: uh…
+
+13:27:04 --> 13:27:07
+Ben Golden: I have no fucking idea. I mean, they're fucking passive.
+
+13:27:05 --> 13:27:07
+Zachary Yankiver: I…
+
+13:27:07 --> 13:27:10
+Zachary Yankiver: I don't believe so.
+
+13:27:10 --> 13:27:20
+Ben Golden: I mean, I don't even know all the fucking avenues by which they might have open source software. You know what I mean? I don't think anybody could even answer that question.
+
+13:27:17 --> 13:27:19
+Zachary Yankiver: Yeah, that's fair.
+
+13:27:19 --> 13:27:21
+Zachary Yankiver: Yeah, that's fair.
+
+13:27:20 --> 13:27:22
+Ben Golden: Except maybe they're lawyers.
+
+13:27:22 --> 13:27:23
+Zachary Yankiver: Yeah.
+
+13:27:24 --> 13:27:26
+Zachary Yankiver: Okay, do you, do you…
+
+13:27:26 --> 13:27:38
+Zachary Yankiver: like, how should I or we proceed here? Like, do you want to have a conversation with Tyler? Like, I feel like I've already tried to push back, and he's pushing back on me.
+
+13:27:33 --> 13:27:34
+Ben Golden: No.
+
+13:27:38 --> 13:27:45
+Zachary Yankiver: Do I, like, put my foot down and say, like, we should keep things open source that we can? How do I, like…
+
+13:27:46 --> 13:27:49
+Zachary Yankiver: I don't know what direction to go in here.
+
+13:27:49 --> 13:27:54
+Ben Golden: I mean, it's not a hill to die on, like, uh…
+
+13:27:54 --> 13:27:57
+Ben Golden: At the end of the day…
+
+13:27:59 --> 13:28:00
+Ben Golden: like…
+
+13:28:07 --> 13:28:11
+Ben Golden: I think, I think the way in which to, like.
+
+13:28:14 --> 13:28:17
+Ben Golden: Position it is, like…
+
+13:28:17 --> 13:28:39
+Ben Golden: product would like to open source anything that we can open source, because we believe that it creates for a more vibrant you know, ecosystem like people who can build off of examples, fork our shit and and build. And like, by the way, Tyler's comments about like no one's forked it. I I guarantee you what he did is go to look if there are Github forks.
+
+13:28:39 --> 13:28:54
+Ben Golden: But that doesn't mean that someone didn't just clone the repository and then make changes and upload it to their own private repository. We can't see that. All we can see is, like, official forking, which, like, I don't care about the official forking, I just, like, I… we have heard.
+
+13:28:39 --> 13:28:40
+Zachary Yankiver: Mm-hmm.
+
+13:28:47 --> 13:28:49
+Zachary Yankiver: Yeah, exactly.
+
+13:28:54 --> 13:29:02
+Ben Golden: from customers directly that they have taken our apps and modified them for their own purposes. Um, so, like.
+
+13:28:59 --> 13:29:01
+Zachary Yankiver: Yeah.
+
+13:29:03 --> 13:29:11
+Ben Golden: Yes, we should continue to open source anything that we can, and, like, if… and, uh, anything that we are shipping…
+
+13:29:11 --> 13:29:23
+Ben Golden: any product that we are shipping, product wants to open source. If engineering wants to make a case to not open source any given thing, we're happy to listen, and we'll probably be easy to convince.
+
+13:29:23 --> 13:29:28
+Ben Golden: But it's gonna have to be a case-by-case basis, because we don't agree that we should carte blanche.
+
+13:29:28 --> 13:29:30
+Ben Golden: Closed source, everything.
+
+13:29:30 --> 13:29:37
+Zachary Yankiver: And then if the proposed new architecture still solves.
+
+13:29:38 --> 13:29:43
+Zachary Yankiver: The problem of being able to maybe not.
+
+13:29:43 --> 13:30:00
+Zachary Yankiver: fork or, like, copy the app into, like, locally, and then, like, build their own version, but maybe, like, some version of that that gives them the ability to take an existing app and, like, do their own version of it, whatever that might look like.
+
+13:30:01 --> 13:30:08
+Zachary Yankiver: Are we okay with that? I mean, I feel like we'd have to, like, put that to the test and make sure it actually does it just as well.
+
+13:30:09 --> 13:30:13
+Ben Golden: I don't I didn't follow like what proposed architecture.
+
+13:30:11 --> 13:30:22
+Zachary Yankiver: I guess it's… I mean, the doc is massive, so I need to, like, thoroughly go through it, and maybe I haven't done that yet, but I think, like, what he's saying is that, like, in his proposal, there's, like.
+
+13:30:22 --> 13:30:28
+Zachary Yankiver: a way of offering the same value without giving them the ability to access the code.
+
+13:30:28 --> 13:30:33
+Ben Golden: I mean, my understanding is he wanted to do that through examples, right?
+
+13:30:28 --> 13:30:30
+Zachary Yankiver: um…
+
+13:30:33 --> 13:30:34
+Zachary Yankiver: Yes.
+
+13:30:34 --> 13:30:39
+Ben Golden: Which, like, no. Like, that would take us more development work. So, like, no.
+
+13:30:40 --> 13:30:43
+Zachary Yankiver: Okay, okay, I appreciate…
+
+13:30:41 --> 13:30:52
+Ben Golden: So, I mean, I think, like, you can absolutely take the firm stance with him, and he can escalate to me if he wants to, that, like, we're fine with closing source.
+
+13:30:52 --> 13:31:00
+Ben Golden: apps if there's a good reason. But engineering needs to convince us for any given app that it needs to be closed source each time.
+
+13:31:00 --> 13:31:05
+Zachary Yankiver: Okay. Alright, I'll, uh, I'll respond to that, um…
+
+13:31:06 --> 13:31:07
+Ben Golden: Sure.
+
+13:31:06 --> 13:31:15
+Zachary Yankiver: And to make sure that is clear, and then if he's not happy with it, I'll send him your way.
+
+13:31:13 --> 13:31:16
+Ben Golden: Great.
+
+13:31:15 --> 13:31:20
+Zachary Yankiver: Cool. Do you have to run or do you have to?
+
+13:31:18 --> 13:31:23
+Ben Golden: Uh, no, I got a few more minutes, not many, but a few.
+
+13:31:21 --> 13:31:35
+Zachary Yankiver: Okay, um, the other bullet, I think you could just read, and I don't need to, like, dig too deep into it, just like a heads up that brand audit's kind of taken a backseat at the moment, just because I haven't had the capacity to.
+
+13:31:35 --> 13:31:43
+Zachary Yankiver: Give it more time, but maybe I should at least be like doing a little bit more discovery work whenever I do have that time.
+
+13:31:44 --> 13:31:46
+Zachary Yankiver: The only other thing is…
+
+13:31:44 --> 13:31:48
+Ben Golden: That does not surprise me. I was kind of assuming as much.
+
+13:31:47 --> 13:31:52
+Zachary Yankiver: Yeah. The only other thing, um…
+
+13:31:52 --> 13:31:54
+Zachary Yankiver: I guess…
+
+13:31:55 --> 13:32:01
+Zachary Yankiver: One, quickly, I think we're aligned on what's going on with the design grouping stuff. I, like…
+
+13:32:01 --> 13:32:06
+Zachary Yankiver: Seems like Rudolph is gonna just, like, make that call once he gets…
+
+13:32:06 --> 13:32:12
+Zachary Yankiver: The list of priorities, and we'll kind of take it from there, unless you had a side conversation with him after that?
+
+13:32:12 --> 13:32:32
+Ben Golden: I mean, he and I had a side conversation, I don't know, before, during, and after. Like, uh, I… the way I would characterize it, and he and I are definitely aligned on this, is, like, you guys should by all means continue working on design sets. If Sarah and or Stoya and Amr want to propose something.
+
+13:32:27 --> 13:32:28
+Zachary Yankiver: Mm-hmm.
+
+13:32:32 --> 13:32:38
+Ben Golden: That they think could be more valuable, then they're welcome to do so, but, like.
+
+13:32:38 --> 13:32:54
+Ben Golden: nothing should change until they make that proposal, and then Rodolphe and I agree that it is more important. And you and, you know, Mitch and whoever agree that, like, it would be a reasonable thing for your team to take on, skill set-wise and stuff.
+
+13:32:54 --> 13:32:59
+Ben Golden: Then maybe we would change direction, but I don't foresee that happening.
+
+13:32:55 --> 13:32:56
+Zachary Yankiver: Okay.
+
+13:32:59 --> 13:33:04
+Zachary Yankiver: Okay, cool. So we're pushing forward. And then finally, um…
+
+13:33:04 --> 13:33:22
+Zachary Yankiver: We just like, are I, this is more just like wanted to pick your brain on like the, the stock vesting stuff. Like I, I have no idea what to do once my stocks vest. Like do I do what? Like just looking for some guidance. Like do you, are, are you planning to just like.
+
+13:33:22 --> 13:33:33
+Zachary Yankiver: sell it immediately, because you don't want all your eggs in one basket. I don't know, you don't have to share if you're not comfortable. I'm just like, what… what do people usually do in these scenarios?
+
+13:33:32 --> 13:33:37
+Ben Golden: Yeah, I mean, um…
+
+13:33:37 --> 13:33:44
+Ben Golden: I… to be honest, I haven't made any decisions myself for what I'm gonna do with it. Um…
+
+13:33:44 --> 13:33:55
+Ben Golden: You know, you can always, of course, be watching the stock price and try to time the market and sell at highs, you know, that you assume are highs.
+
+13:33:55 --> 13:34:01
+Ben Golden: But I think that's generally an impossible thing to do.
+
+13:33:59 --> 13:34:03
+Zachary Yankiver: That's a personal gamble. Yeah.
+
+13:34:01 --> 13:34:05
+Ben Golden: Yeah. Um, I mean, I think…
+
+13:34:05 --> 13:34:22
+Ben Golden: I will… my… my general directional plan is to sell them relatively frequently. I probably won't sell them the moment that I get them. And, like, I was actually thinking somewhat idly to myself that I might wait to sell anything until January.
+
+13:34:23 --> 13:34:32
+Ben Golden: So that I… don't have to deal with the tax implications of selling stock in this calendar year. Um…
+
+13:34:32 --> 13:34:36
+Ben Golden: And then, you know, there's always, like, global volatility stuff, like…
+
+13:34:36 --> 13:34:45
+Ben Golden: is the market gonna crash because of all these energy prices and shit like that? Like, I don't fucking know, but like…
+
+13:34:42 --> 13:35:00
+Zachary Yankiver: Yeah. Okay, so it… yeah, so we're all just, like, relying on the same thing. I just didn't, like, know if there was, like, this general rule of thumb, like, maybe, like, we already have the stock purchase plan, and we've got our equity, like, maybe, like, in one… on one side, you just, like, sell your shit, and…
+
+13:35:00 --> 13:35:05
+Zachary Yankiver: And the other side, you keep it or like, what, what do you wanna do? And then like.
+
+13:35:05 --> 13:35:12
+Zachary Yankiver: Uh, yeah, so I was just… just wanted to pick your brain. I think I was thinking similarly to you. Also, like…
+
+13:35:12 --> 13:35:22
+Zachary Yankiver: I think there's a way to sell it, and then, like, pay taxes on it right when you sell it, too, but is that, like, not a good idea? I don't know.
+
+13:35:22 --> 13:35:27
+Ben Golden: Um… you… generally, you don't… you're… the…
+
+13:35:27 --> 13:35:44
+Ben Golden: financial wisdom is that you should wait until you have to pay taxes to pay them, because you could be making interest with that money, you know, for six months or whatever. Though, like, depending upon the amount of money that you're talking about, it's pretty inconsequential.
+
+13:35:35 --> 13:35:36
+Zachary Yankiver: Okay.
+
+13:35:44 --> 13:35:49
+Ben Golden: Um, two things worth mentioning to make sure you know about them. One, do you know about blackout dates?
+
+13:35:49 --> 13:35:55
+Zachary Yankiver: Yeah, but I don't know what, like, what they are specifically for us.
+
+13:35:54 --> 13:36:01
+Ben Golden: Yeah, I mean, I don't know them off the top of my head either. I don't know if they're publicly available, or if…
+
+13:36:01 --> 13:36:12
+Ben Golden: Salesforce has shared them already with us, or what that looks like, but yeah, there'll be some blackout dates, so you can plan around that. The other thing is, um, in… what the fuck do we have? E-Trade?
+
+13:36:12 --> 13:36:13
+Zachary Yankiver: Yeah.
+
+13:36:13 --> 13:36:18
+Ben Golden: Um, you can set up, like, a… I think it's called a limit order?
+
+13:36:18 --> 13:36:25
+Ben Golden: Um, which is basically, like, saying if the stock value hits this price.
+
+13:36:24 --> 13:36:26
+Zachary Yankiver: Salad.
+
+13:36:25 --> 13:36:29
+Ben Golden: Then automatically sell this amount of shares.
+
+13:36:29 --> 13:36:37
+Ben Golden: Um, and so, you can do that on the way up or the way down, right? Like, you can set… you can… if you wanna, like, sort of…
+
+13:36:37 --> 13:36:50
+Ben Golden: protect yourself a little bit. You could maybe not sell them right away, but set up a limit order that if it, like, goes below today's value, or maybe, like, $5 below today's value, or something like that, then automatically sell them.
+
+13:36:50 --> 13:36:54
+Ben Golden: And one of the cool things, I believe, about limit orders is that.
+
+13:36:54 --> 13:37:01
+Ben Golden: If you set them up when it's not a blackout period, they can still go off during a blackout period.
+
+13:37:01 --> 13:37:02
+Zachary Yankiver: Mmm.
+
+13:37:04 --> 13:37:06
+Zachary Yankiver: Got it. So is that, like…
+
+13:37:06 --> 13:37:16
+Zachary Yankiver: Under order… I don't know, also, like, I can't navigate E-Trade that well right now, because nothing has vested yet, so I don't even know, like, what we can set up.
+
+13:37:16 --> 13:37:18
+Ben Golden: Yeah, yeah.
+
+13:37:16 --> 13:37:25
+Zachary Yankiver: I guess I'll just wait and see in a few — what is it? By the end of the month, we'll get our first shares vested, and then —.
+
+13:37:25 --> 13:37:30
+Ben Golden: Yeah, my understanding is that they're monthly, so you shouldn't have to wait too long, um…
+
+13:37:25 --> 13:37:26
+Zachary Yankiver: Okay.
+
+13:37:29 --> 13:37:33
+Zachary Yankiver: Yeah, I think our next ones come in at the end of the month.
+
+13:37:34 --> 13:37:35
+Ben Golden: Nice.
+
+13:37:34 --> 13:37:35
+Zachary Yankiver: Yeah.
+
+13:37:36 --> 13:37:39
+Zachary Yankiver: Cool. Appreciate that. Sorry if it was, like…
+
+13:37:40 --> 13:37:51
+Zachary Yankiver: personal stuff to dig into. I'm just like, this is new to me, and I don't know what the best way to manage this is, and I don't want to make some dumb decision out the gate.
+
+13:37:40 --> 13:37:43
+Ben Golden: Huh? No, no, no, all good.
+
+13:37:49 --> 13:37:51
+Ben Golden: Yeah.
+
+13:37:51 --> 13:37:57
+Ben Golden: Yeah, no, totally fair, and no worries. I mean, I won't… obviously, I didn't say much, um, so…
+
+13:37:57 --> 13:37:58
+Ben Golden: uh…
+
+13:37:59 --> 13:38:01
+Ben Golden: It's totally fine.
+
+13:38:00 --> 13:38:07
+Zachary Yankiver: Cool. Well, if you don't mind, I'll keep bugging you about this stuff at Thinkific.
+
+13:38:04 --> 13:38:07
+Ben Golden: Yeah, yeah, yeah, please feel free.
+
+13:38:07 --> 13:38:17
+Zachary Yankiver: Claude could only tell me so much. And then it's also like, but I'm not a financial manager, so I don't know what…
+
+13:38:15 --> 13:38:21
+Ben Golden: Yeah, yeah, yeah. Always the, this is not financial advice.
+
+13:38:20 --> 13:38:22
+Zachary Yankiver: Yeah.
+
+13:38:21 --> 13:38:24
+Ben Golden: Um, do you know anything about David leaving?
+
+13:38:24 --> 13:38:26
+Zachary Yankiver: Ships?
+
+13:38:24 --> 13:38:27
+Ben Golden: Is there any backstory? Yeah.
+
+13:38:26 --> 13:38:28
+Zachary Yankiver: He's leaving?
+
+13:38:27 --> 13:38:30
+Ben Golden: Oh, you didn't see that message yet?
+
+13:38:30 --> 13:38:31
+Zachary Yankiver: What?
+
+13:38:31 --> 13:38:37
+Ben Golden: Yeah, in PRD Applied AI chat, Mitch said he's leaving.
+
+13:38:38 --> 13:38:40
+Ben Golden: Friday the 25th.
+
+13:38:41 --> 13:38:46
+Zachary Yankiver: I had no idea. So I so yeah.
+
+13:38:46 --> 13:38:48
+Zachary Yankiver: You knew before I did.
+
+13:38:48 --> 13:38:50
+Ben Golden: Yeah, yeah, alright, cool.
+
+13:38:51 --> 13:38:53
+Ben Golden: Alright, well, I better get back to this thing.
+
+13:38:54 --> 13:38:58
+Zachary Yankiver: Alrighty. Good luck. Have fun.
+
+13:38:56 --> 13:38:59
+Ben Golden: Thanks, man. See ya.
+
+13:38:58 --> 13:38:59
+Zachary Yankiver: Bye.

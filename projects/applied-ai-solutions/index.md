@@ -196,3 +196,19 @@
 ## Design Groups Brainstorm with Erin - 2026-09-11
 
 - [Design Groups Brainstorm with Erin](summaries/meetings/2026-09-11-design-groups-brainstorm-erin.md) - 1:1 working session (separate from the Discovery/Power Hour meetings same day) hashing out edge cases for the requirements doc: multiple simultaneous design groups per component (e.g., color group + size group) and a fixed-value-prop conflict-resolution rule; whether every group needs a strict one-to-one token prop; whether component state (hover/disabled) needs modeling at all or is fully owned by app code (open question, Zach to investigate); the "design group setup vs. theme application" conceptual distinction (echoes Andrew's recurring point); proposal to show group/variant names instead of raw token values in prop dropdowns; and Erin's "group variants" idea (nested named combinations like primary-small/primary-large under one parent group), which Zach agreed was the right direction. No final decisions — revisit next week.
+
+## GDocs App Walkthrough (Zach & Alex Wake) - 2026-09-14
+
+- [GDocs App Walkthrough (Zach & Alex Wake)](summaries/meetings/2026-09-14-gdocs-app-walkthrough-alex-wake.md) - Live tour of the Google Drive import app for Alex Wake ahead of his platform-wide learning-memory doc; import-flow walkthrough (Contentful blog entry + Pinterest help-center doc), review-stage UX gaps (view-only indicator, hover-mapping, timeout/stall on long docs, field-type-inference bug on cm/inches string fields), field-remapping-as-a-learning-signal discussion with an open legal question on storing raw doc content vs. metadata only, and a broader Content Ops agent/MCP delivery-path idea (blocked on Google OAuth + Contentful write access) reinforcing "review as a platform primitive."
+
+## Design Groups/Sets for ExO - 2026-09-16
+
+- [Design Groups/Sets for ExO](summaries/meetings/2026-09-16-design-sets-exo-discussion.md) - Cross-team level-set on Design Sets (DPP-driven token-to-prop assignment problem); confirmed not already solved elsewhere, dropped "Option B" (cross-component/brand-level sets) in favor of component-level-only scope; naming collision flagged between "design set" and "binding set"; theming explicitly deferred (template-per-theme workaround floated); prototype walkthrough; no prioritization decision made — Zach to sync with Sarah Ann Stratford on relative priority vs. Jonathan's higher-priority "inspector mode" ask.
+
+## Weekly Figma Check-in - 2026-09-16
+
+- [Weekly Figma Check-in](summaries/meetings/2026-09-16-weekly-figma-checkin.md) - Denise validated design sets at the composed-component level (hero/card token sets swapping together per brand) over atomic-button-level framing; Zach punted the Figma-to-design-sets technical matching approach to engineering; Design Sets confirmed as the higher XO priority vs. Figma Integration, but Andrew will still prep lightweight wireframes/flows (not a full prototype) for next Tuesday's Denver DPP onsite; Zach to pick up the Design Sets prototype so Andrew can focus on Figma prep; sticky-note/Moscow-style urgency-bucket feedback capture planned for the onsite.
+
+## Zach & Ben 1:1 - 2026-09-16
+
+- [Zach & Ben 1:1](summaries/meetings/2026-09-16-ben-1-1.md) - Dreamforce recap (Fin overshadowing, booth duty); Content Ops agent/Drive direction confirmed with no formal BRD needed, CSV import as a fallback prerequisite; on-call/support scoping friction (Link Checker 11k-entry timeout bug, Triads channel escalation); native marketplace apps open-source-by-default directive reaffirmed against Tyler Collins's closed-source proposal; Design Sets prioritization reconfirmed unchanged; equity/vesting planning; David leaving Sept 25.
