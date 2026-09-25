@@ -1,0 +1,1925 @@
+08:03:03 --> 08:03:05
+Sukanija Thillainadarasan: How's it going?
+
+08:03:05 --> 08:03:10
+Zachary Yankiver: Good, good. I forgot to block my calendar today.
+
+08:03:10 --> 08:03:19
+Zachary Yankiver: But, uh, I was like, ah, man, I'll just, uh, take the meetings I already have, but it's, uh, Yom Kippur today, so…
+
+08:03:19 --> 08:03:20
+Sukanija Thillainadarasan: Hmm…
+
+08:03:19 --> 08:03:22
+Zachary Yankiver: I'll be, uh…
+
+08:03:22 --> 08:03:25
+Zachary Yankiver: I'll be, uh…
+
+08:03:23 --> 08:03:26
+Sukanija Thillainadarasan: I didn't know.
+
+08:03:25 --> 08:03:36
+Zachary Yankiver: No, no, it's okay. I… it always sneaks up on me, because it's, like, always just, like, a week after Rosh Hashanah, and I've already, like, got so many things going on, and I'm like, wait…
+
+08:03:36 --> 08:03:45
+Zachary Yankiver: what day is it on? And then I forget to block my calendar, and then I'm like, okay, I'll take the meetings I have, and then I'll go and atone for all my sins.
+
+08:03:46 --> 08:03:57
+Zachary Yankiver: That's the good thing, is like, if it is considered a sin to work on this day, then I could just quickly turn it around and atone for it.
+
+08:03:54 --> 08:03:56
+Sukanija Thillainadarasan: Yeah. Oh, good.
+
+08:03:57 --> 08:04:03
+Sukanija Thillainadarasan: Sounds like a, like a good sin to have. Like, oh, I need to provide the family with them.
+
+08:04:01 --> 08:04:06
+Zachary Yankiver: Exactly. Exactly. So, uh…
+
+08:04:05 --> 08:04:10
+Sukanija Thillainadarasan: Well, I mean, if you want, we can still move it. I was just going to show you the agent.
+
+08:04:09 --> 08:04:22
+Zachary Yankiver: Yeah, I was looking for times, and it's just, like, I was gonna propose a new time, but this week looked crazy, and I was like, you know what, I don't mind, it's my fault that I forgot to block my calendar, so I'm happy to…
+
+08:04:22 --> 08:04:27
+Zachary Yankiver: To still, um, check it out, and you can show me the agent, and then, uh…
+
+08:04:27 --> 08:04:31
+Zachary Yankiver: Then I'll call it from there. So no worries.
+
+08:04:31 --> 08:04:33
+Sukanija Thillainadarasan: Okay, sounds good.
+
+08:04:32 --> 08:04:40
+Zachary Yankiver: Do you mind if we record too? Unless you have a recording that you could share with me.
+
+08:04:35 --> 08:04:36
+Sukanija Thillainadarasan: Noted.
+
+08:04:37 --> 08:04:51
+Sukanija Thillainadarasan: No, I mean, um, I'm not record… I mean, we can record, but I didn't record it yet, because we have some refactoring to do, because we have some bugs in the pileup, and we figured out that it's foundational.
+
+08:04:51 --> 08:04:53
+Zachary Yankiver: Uh-huh.
+
+08:04:51 --> 08:04:57
+Sukanija Thillainadarasan: Um, so you'll see some bugs. I don't know how helpful it will be, but you can still use it as a reference.
+
+08:04:57 --> 08:05:00
+Sukanija Thillainadarasan: Um, for yourself if you want.
+
+08:05:00 --> 08:05:04
+Zachary Yankiver: Yeah, just in case. That'd be helpful.
+
+08:05:04 --> 08:05:06
+Sukanija Thillainadarasan: Okay, then.
+
+08:05:04 --> 08:05:05
+Zachary Yankiver: If you don't mind.
+
+08:05:05 --> 08:05:10
+Zachary Yankiver: It'll probably just sit there in my recordings doing nothing, but…
+
+08:05:06 --> 08:05:07
+Sukanija Thillainadarasan: No.
+
+08:05:10 --> 08:05:13
+Zachary Yankiver: Always good to have in case I need it.
+
+08:05:14 --> 08:05:15
+Sukanija Thillainadarasan: Yes, I'm just…
+
+08:05:16 --> 08:05:23
+Sukanija Thillainadarasan: Okay, so. No worries. We can switch to production because that's where I like to show things.
+
+08:05:16 --> 08:05:18
+Zachary Yankiver: Awesome. Thank you.
+
+08:05:24 --> 08:05:26
+Sukanija Thillainadarasan: And…
+
+08:05:26 --> 08:05:33
+Sukanija Thillainadarasan: And ignore, my agent did some weird things today, and it didn't figure itself out, so… Um…
+
+08:05:33 --> 08:05:39
+Sukanija Thillainadarasan: It's always very fun working with agents. Um, so we basically.
+
+08:05:38 --> 08:05:41
+Zachary Yankiver: I know the pain.
+
+08:05:40 --> 08:05:50
+Sukanija Thillainadarasan: Exactly. So we're trying to do two things at the moment. Uh, one, uh, adding the functionalities we said we want to get done until, um, beta.
+
+08:05:50 --> 08:06:06
+Sukanija Thillainadarasan: Uh, which is basically at the moment more quality, uh, because we're on paper done end to end with what we wanted to deliver, but we need to check if the agent does what it's supposed to do, uh, which is basically my task since the last weeks.
+
+08:06:06 --> 08:06:13
+Sukanija Thillainadarasan: And the other one is just checking, um, those things also automated. So…
+
+08:06:13 --> 08:06:19
+Sukanija Thillainadarasan: You can go here and, like, manually test and click and see whether it does what it's supposed to do.
+
+08:06:19 --> 08:06:25
+Sukanija Thillainadarasan: always helpful, right? You kind of see then front-end crashes, which you wouldn't see if you do things in Claude.
+
+08:06:25 --> 08:06:42
+Sukanija Thillainadarasan: Um, I do that kind of as a sample, and then once I have a good understanding of what it does, and whether that Claude actually doesn't hallucinate things, I go to Claude Code, write a test scenario runner, I could show you one later of what I completed.
+
+08:06:42 --> 08:06:44
+Sukanija Thillainadarasan: that on.
+
+08:06:44 --> 08:07:03
+Sukanija Thillainadarasan: And I basically check on a grand scale of different test cases how it performed on average, like latency, how often it passed, how often it failed, for what reason it failed and so forth. It's a whole science you have to figure out for every single feature that you're building in this or for every single tool.
+
+08:06:59 --> 08:07:00
+Zachary Yankiver: Mm-hmm.
+
+08:07:04 --> 08:07:25
+Sukanija Thillainadarasan: Because experience generation consists of many different aspects. So we have different tools in it or skills like one that recommends templates, one that says design properties, one that does the binding and updates that when you upload a URL, it actually then goes and looks at websites and it finds a fitting template.
+
+08:07:25 --> 08:07:41
+Sukanija Thillainadarasan: So we can do that. Maybe to just show you how that works. You can launch experience generation from anywhere, so it doesn't matter. The only difference is if you launch it from anywhere, it'll first start to look like this.
+
+08:07:41 --> 08:07:49
+Sukanija Thillainadarasan: for a template, because that's always the starting point. We'll try to understand what template does it have, and which one does…
+
+08:07:49 --> 08:07:55
+Sukanija Thillainadarasan: match to what you ask it for. If it cannot 100% decide, it'll give you options.
+
+08:07:55 --> 08:08:09
+Sukanija Thillainadarasan: Um, but you also, of course, always have this, um… you can skip that step in a way, right, if you just generate, um, experience from the start. But let's do one where we just launch it outside, so I just went to some random window here.
+
+08:08:09 --> 08:08:22
+Zachary Yankiver: So, I'm sorry, quick questions before you jump in. One, is it bound to the environment in which it works in, or does it work cross-environment, cross-space?
+
+08:08:09 --> 08:08:11
+Sukanija Thillainadarasan: And…
+
+08:08:22 --> 08:08:37
+Sukanija Thillainadarasan: It is bound to, I would say, this space. So, for example, experience generation wasn't enabled for this space, so it didn't work. I didn't see it. You need to install it for every single space at the moment.
+
+08:08:38 --> 08:08:39
+Zachary Yankiver: Okay.
+
+08:08:39 --> 08:08:45
+Sukanija Thillainadarasan: Context, though, is, at the moment, just within this one child.
+
+08:08:45 --> 08:09:00
+Sukanija Thillainadarasan: So if you kind of leave that chat, uh, the context, uh, is lost. It's also something we're working on with the agent… simple agent storage, where at least it contains or, like, retains a bit of information about your previous chats, because it's very annoying.
+
+08:09:00 --> 08:09:05
+Sukanija Thillainadarasan: Uh, to try to find a previous chat, because how would you decide?
+
+08:09:05 --> 08:09:08
+Sukanija Thillainadarasan: Based on this, um, so it should know.
+
+08:09:08 --> 08:09:12
+Zachary Yankiver: Yeah, so you're working with Gormley and his team on that, right?
+
+08:09:11 --> 08:09:12
+Sukanija Thillainadarasan: Mm-hmm.
+
+08:09:12 --> 08:09:14
+Sukanija Thillainadarasan: Yeah, I mean…
+
+08:09:12 --> 08:09:17
+Zachary Yankiver: And then it's all powered by Agents API as well.
+
+08:09:17 --> 08:09:21
+Sukanija Thillainadarasan: Yeah, it's basically in the GitHub repo.
+
+08:09:22 --> 08:09:27
+Zachary Yankiver: Yeah, the agents.api, I think.
+
+08:09:24 --> 08:09:29
+Sukanija Thillainadarasan: Exactly, so you can just go to Packages Exo Agents.
+
+08:09:29 --> 08:09:34
+Sukanija Thillainadarasan: And then you find our evals, our tests, and also.
+
+08:09:34 --> 08:09:41
+Sukanija Thillainadarasan: what kind of skills and tools we have, and ideally, when you click it, it should also tell you.
+
+08:09:41 --> 08:09:47
+Sukanija Thillainadarasan: what the tool does. I like to go there sometimes if I don't necessarily understand.
+
+08:09:47 --> 08:09:50
+Sukanija Thillainadarasan: Especially at the beginning, what the tool does.
+
+08:09:50 --> 08:09:56
+Sukanija Thillainadarasan: Um, then I just go and ask with Copilot a few questions.
+
+08:09:55 --> 08:09:56
+Zachary Yankiver: Oh.
+
+08:09:56 --> 08:10:01
+Sukanija Thillainadarasan: And you really understand then where the boundaries are.
+
+08:10:01 --> 08:10:04
+Zachary Yankiver: No, I usually just drop the…
+
+08:10:04 --> 08:10:06
+Sukanija Thillainadarasan: Terrible.
+
+08:10:05 --> 08:10:08
+Zachary Yankiver: the repo into Claude, and then I'll ask questions.
+
+08:10:09 --> 08:10:11
+Sukanija Thillainadarasan: You can also do that.
+
+08:10:09 --> 08:10:14
+Zachary Yankiver: I don't know. I haven't used much of Copilot. Is it good?
+
+08:10:13 --> 08:10:29
+Sukanija Thillainadarasan: Yeah, you just need to tell the DOE which repo you are referring to, because otherwise it makes up things. So you do need to say, hey, in binding repo, how does it work?
+
+08:10:29 --> 08:10:39
+Sukanija Thillainadarasan: it was very useful for me, especially when you… I was trying to understand when… why the guard words were triggered, so very good case, like… what was that blog page? I want to…
+
+08:10:39 --> 08:10:41
+Sukanija Thillainadarasan: Great.
+
+08:10:41 --> 08:10:45
+Sukanija Thillainadarasan: Log page. Maybe it doesn't work anymore, but back then.
+
+08:10:45 --> 08:10:47
+Zachary Yankiver: Oh.
+
+08:10:47 --> 08:10:49
+Sukanija Thillainadarasan: Okay, that's new.
+
+08:10:50 --> 08:10:53
+Sukanija Thillainadarasan: See, this is the demo effect.
+
+08:10:52 --> 08:10:54
+Zachary Yankiver: A hundred percent.
+
+08:10:55 --> 08:10:57
+Sukanija Thillainadarasan: I was locked out for some reason.
+
+08:11:09 --> 08:11:13
+Sukanija Thillainadarasan: Hmm. I guess it timed out for whatever reason and kicked me out.
+
+08:11:13 --> 08:11:19
+Sukanija Thillainadarasan: It works. But there are certain things like stop this.
+
+08:11:19 --> 08:11:20
+Sukanija Thillainadarasan: Oh, it's just…
+
+08:11:20 --> 08:11:26
+Sukanija Thillainadarasan: Write me home, which we know should not work.
+
+08:11:26 --> 08:11:41
+Sukanija Thillainadarasan: Um, it basically triggers the guardrails, but it did it on not so obvious cases. For example, when you say blog page or blog post, uh, the demo effect might take place here because a developer is actually working on the guardrails at the moment.
+
+08:11:41 --> 08:12:01
+Sukanija Thillainadarasan: Because that was the most annoying part. A lot of customers walked into this because they didn't know how to formulate it. It doesn't trigger the guardrails. And for that, I basically went into the repo and asked, explain to me how the guardrails work, and why it got activated. And then it actually could tell me, and based on that, I could make some suggestions on how we should improve it.
+
+08:12:02 --> 08:12:05
+Zachary Yankiver: Yeah, are you… are the guardrails also, like…
+
+08:12:06 --> 08:12:08
+Zachary Yankiver: feature-bound, like, um…
+
+08:12:08 --> 08:12:18
+Zachary Yankiver: So you keep the guardrails to what the Exo agent can do, and then you expand it further? Is that how you're kind of working through it?
+
+08:12:17 --> 08:12:20
+Sukanija Thillainadarasan: Ideally, yes. I mean…
+
+08:12:19 --> 08:12:29
+Zachary Yankiver: And then, like, maybe you can inform the guardrails of, like, roadmap items, where you could say, like, this is coming soon, but we don't offer it yet.
+
+08:12:28 --> 08:12:41
+Sukanija Thillainadarasan: Good. I mean, that would be the most intelligent version of this. I'm trying to upgrade it at least, uh, you know, uh, it's almost like… I don't know if you ever had Tamagotchis, but it's like a Tamagotchi leveling up from an egg to, like.
+
+08:12:41 --> 08:12:44
+Sukanija Thillainadarasan: A toddler, kind of that kind of level, because…
+
+08:12:44 --> 08:13:00
+Sukanija Thillainadarasan: It was triggering guardrails where I had no clue. Even if you did a follow up question, um, it didn't like it didn't explain. And whatever you write, you always get the same sentence, which is more annoying because as a user, I'm like, I said, can you write a poem?
+
+08:12:53 --> 08:12:54
+Zachary Yankiver: Mm-hmm.
+
+08:13:00 --> 08:13:10
+Sukanija Thillainadarasan: Rather than say, like, hey, this is out of the scope of what you can do with this. It basically says, I can only help with this. I cannot assist with web scraping. And I'm like, great, I'm not trying that.
+
+08:13:10 --> 08:13:14
+Sukanija Thillainadarasan: So let's do something that actually would work.
+
+08:13:15 --> 08:13:17
+Sukanija Thillainadarasan: Um…
+
+08:13:27 --> 08:13:30
+Sukanija Thillainadarasan: Oops, that was…
+
+08:13:34 --> 08:13:36
+Sukanija Thillainadarasan: Yeah, I mean…
+
+08:13:41 --> 08:13:45
+Sukanija Thillainadarasan: I mean, I don't have content with shoes, but…
+
+08:13:45 --> 08:13:50
+Sukanija Thillainadarasan: It should… basically, what it does, it looks for a template.
+
+08:13:53 --> 08:13:56
+Sukanija Thillainadarasan: And then it will recommend me a template.
+
+08:13:57 --> 08:14:02
+Sukanija Thillainadarasan: Okay, then I can click it, and it just opens…
+
+08:14:03 --> 08:14:05
+Sukanija Thillainadarasan: the template I chose.
+
+08:14:06 --> 08:14:10
+Zachary Yankiver: So, it won't go…
+
+08:14:10 --> 08:14:22
+Zachary Yankiver: one level prior with any of, like, the component stuff. Like, say, you want… you had, like, a very descriptive thing of what you're looking to build, but it's not a template.
+
+08:14:22 --> 08:14:37
+Zachary Yankiver: and you wanted to do, like… you structure your page and, like, prompt it on how you want the page structured based on your, like, atomic components. Could it build composed components out of that? I'm assuming not, and maybe that's…
+
+08:14:22 --> 08:14:23
+Sukanija Thillainadarasan: Mmhm.
+
+08:14:35 --> 08:14:48
+Sukanija Thillainadarasan: No, I mean, at the moment, it just generates from what you already existently have, like templates and content, so it just basically fetches everything together, uh, and makes…
+
+08:14:48 --> 08:14:55
+Sukanija Thillainadarasan: I guess, assembling it much easier, so you don't have to, like… realistically, clients will have a lot of templates.
+
+08:14:55 --> 08:15:02
+Sukanija Thillainadarasan: and a lot of content, so it makes it easier. We are looking at different ways on how you can.
+
+08:15:02 --> 08:15:17
+Sukanija Thillainadarasan: Start an experience. One is where you just prompt it. You can give it also a brief text and say like, here's the brief. This is the context I'm looking at and it will basically start looking for a template. It will add components and fragments and then it goes bind content.
+
+08:15:17 --> 08:15:30
+Sukanija Thillainadarasan: So this is what happens automatically in one step. Um, then the Figma one is also super cool, because if you just link a Figma, um, I guess layout of what people did there, it will try to.
+
+08:15:20 --> 08:15:21
+Zachary Yankiver: Mm-hmm.
+
+08:15:30 --> 08:15:48
+Sukanija Thillainadarasan: um, find a template that matches that, and then assemble, basically, uh, the experience based on the Figma input. With screenshots, it does the very same, and with URL, it does the very same. But it stands in full with the fact that you have to have a template already there, or templates already there that could match it.
+
+08:15:48 --> 08:16:05
+Sukanija Thillainadarasan: And that would be basically horizon two for the agent where it helps you with the setup because a big part of this is and is really bad. I mean in terms of like if you just use Claude, it's really bad in helping you with the setup. It can do composed components. It can help you with coded components.
+
+08:16:05 --> 08:16:16
+Sukanija Thillainadarasan: But the moment, that's what I realized today, you ask it to generate a template with not much more guidance than this, it starts just making a template with one slot that's filled.
+
+08:16:16 --> 08:16:17
+Sukanija Thillainadarasan: And that's it.
+
+08:16:16 --> 08:16:18
+Zachary Yankiver: Good.
+
+08:16:17 --> 08:16:19
+Sukanija Thillainadarasan: So…
+
+08:16:18 --> 08:16:26
+Zachary Yankiver: Wait, you mentioned linking and screenshots of Figma, so it can do things like that already?
+
+08:16:25 --> 08:16:37
+Sukanija Thillainadarasan: No, it cannot do it yet. The only two things it supports as input is a URL input and a text input. So a URL would basically be, um…
+
+08:16:27 --> 08:16:29
+Zachary Yankiver: Okay. Okay.
+
+08:16:37 --> 08:16:49
+Zachary Yankiver: But you said, you mentioned something about a URL from Figma. I couldn't tell if it was like future state or like current state that you tested to see.
+
+08:16:46 --> 08:16:52
+Sukanija Thillainadarasan: Right. So this will, uh, URLs only work if it's a public available domain.
+
+08:16:52 --> 08:16:59
+Sukanija Thillainadarasan: Otherwise, it won't, because we cannot access, realistically, all the other domains of clients, right?
+
+08:16:56 --> 08:16:57
+Zachary Yankiver: Yeah.
+
+08:16:59 --> 08:17:16
+Sukanija Thillainadarasan: And here basically you can see it starts using the web analyst tool. And if you ever wonder what's happening, you can always click on the eye and it opens up like a view of input output and so forth. I doubt that clients can really do anything with that because sometimes a bit cryptic of what.
+
+08:17:16 --> 08:17:31
+Sukanija Thillainadarasan: it says there, I usually just go to Datadog and check the logs there. Um, so what you… it's… so the… for the URL, this only works if the website is publicly available, and we can actually look.
+
+08:17:31 --> 08:17:47
+Sukanija Thillainadarasan: Add the layout. We are not allowed to store what components or text is in there because that's a legal no no. So we're just literally just looking at the layout of trying to figure out what components does this look like and what order. And then we try to find like a similar.
+
+08:17:40 --> 08:17:42
+Zachary Yankiver: Hmm.
+
+08:17:47 --> 08:18:05
+Sukanija Thillainadarasan: template. Don't worry, I know this is super slow, we need to… so the bug already filed, um, because the user doesn't know that this is rendering. And we want to actually, and this is also at the moment in the work, we want to move this as a background task, which I think might be also interesting for any agents we build anyway.
+
+08:17:56 --> 08:17:57
+Zachary Yankiver: Mm-hmm.
+
+08:18:05 --> 08:18:18
+Sukanija Thillainadarasan: this will be probably a platform thing, where if they… if a task will take longer, it will just run in the background, you can open a new chat. The moment I open now a new chat, this is stopped. It doesn't render anything.
+
+08:18:16 --> 08:18:18
+Zachary Yankiver: Oh.
+
+08:18:19 --> 08:18:22
+Sukanija Thillainadarasan: Which is not great. So…
+
+08:18:23 --> 08:18:32
+Sukanija Thillainadarasan: That's basically what the URL does. I don't have fitting templates that look like anything that would make sense.
+
+08:18:32 --> 08:18:38
+Sukanija Thillainadarasan: Uh, for Contentful.com, but it would basically just tell me and recommend me an experience there.
+
+08:18:38 --> 08:18:48
+Sukanija Thillainadarasan: Um, so what it does, basically, as I said, it looks for a template, then it looks for fragments and components to add, and then it binds content.
+
+08:18:48 --> 08:18:54
+Sukanija Thillainadarasan: And then it sets the design properties at the end, because we kind of want to do this as the finishing touch.
+
+08:18:54 --> 08:18:57
+Sukanija Thillainadarasan: Um, so…
+
+08:18:58 --> 08:19:01
+Sukanija Thillainadarasan: Let me go out here.
+
+08:19:07 --> 08:19:20
+Sukanija Thillainadarasan: we basically, in the configuration, have set all these things for design properties. Uh, people might basically say, well, why do I want to use an agent to just change the value? Because I can click on it and it's faster? Yes.
+
+08:19:20 --> 08:19:29
+Sukanija Thillainadarasan: But what binding and design properties can do is they can do bulk updates. So you can basically say, um…
+
+08:19:29 --> 08:19:30
+Sukanija Thillainadarasan: uh…
+
+08:19:31 --> 08:19:32
+Sukanija Thillainadarasan: Hold on.
+
+08:19:34 --> 08:19:36
+Sukanija Thillainadarasan: Uh, remove…
+
+08:19:37 --> 08:19:41
+Sukanija Thillainadarasan: I hope it's merchant production, though, last two.
+
+08:19:41 --> 08:19:42
+Sukanija Thillainadarasan: more posts.
+
+08:19:44 --> 08:19:53
+Sukanija Thillainadarasan: And it should be able to either ask, if it doesn't understand, it's currently what I'm trying to hammer into the agent, it should always clarify before assuming.
+
+08:19:53 --> 08:20:03
+Sukanija Thillainadarasan: or it shouldn't reject. If it doesn't know what the customer wants, sometimes it just rejects and says, like, I cannot do it, rather than asking.
+
+08:20:03 --> 08:20:08
+Sukanija Thillainadarasan: What do you mean with that? And the user gets another try to, like, actually make this easier.
+
+08:20:08 --> 08:20:15
+Sukanija Thillainadarasan: And you can see, basically, you can do bulk updates in one go, and it just removes it. I didn't click anything.
+
+08:20:15 --> 08:20:19
+Sukanija Thillainadarasan: And an artifact is linked here.
+
+08:20:19 --> 08:20:32
+Sukanija Thillainadarasan: This also needs. So you will see basically between this demo and hopefully the demo you see live and the beta version, a big jump in terms of how it looks and behaves. Um, because right now you cannot really do anything with this.
+
+08:20:32 --> 08:20:37
+Sukanija Thillainadarasan: Plus, it takes a lot of real estate in the chat itself.
+
+08:20:36 --> 08:20:38
+Zachary Yankiver: Yeah.
+
+08:20:38 --> 08:20:49
+Sukanija Thillainadarasan: Um, so ideally, we also want to restore version, like, restore this version, because it's very weird to me that you can have multiple versions here, but you cannot restore them.
+
+08:20:49 --> 08:21:04
+Sukanija Thillainadarasan: like, I'd say, actually, this is not what you wanted. You can do, of course, undo, undo, undo, until you get to the version you want, but it would be easier if you can just have a restore button, similar to any vibe coding tools you have. Um…
+
+08:21:02 --> 08:21:04
+Zachary Yankiver: Hmm. Okay.
+
+08:21:04 --> 08:21:05
+Sukanija Thillainadarasan: And go from there.
+
+08:21:05 --> 08:21:11
+Sukanija Thillainadarasan: Uh, so you can link, I can say, like, okay, link the last…
+
+08:21:11 --> 08:21:13
+Sukanija Thillainadarasan: Most recent.
+
+08:21:18 --> 08:21:23
+Sukanija Thillainadarasan: I should be able to ask or figure it out and fill the slot itself.
+
+08:21:23 --> 08:21:26
+Sukanija Thillainadarasan: Uh, one thing is…
+
+08:21:26 --> 08:21:33
+Sukanija Thillainadarasan: Yeah, the latency we're working on, because it feels too slow to me at times. We need to figure out what the root causes are for that.
+
+08:21:32 --> 08:21:35
+Zachary Yankiver: I feel like people are… whoever's using…
+
+08:21:36 --> 08:21:45
+Zachary Yankiver: Like, vibe coding tooling is probably used to that, but for what the task is, it seems to take a little while, yeah.
+
+08:21:44 --> 08:21:56
+Sukanija Thillainadarasan: Exactly. So it's a bit more complex, you know, and it's trying to defer, especially from the… at the beginning, what you want to do. That's easier, right? So it basically, um, added to those the last…
+
+08:21:54 --> 08:21:58
+Zachary Yankiver: It added to the same.
+
+08:21:58 --> 08:21:59
+Sukanija Thillainadarasan: Yep.
+
+08:21:59 --> 08:22:06
+Sukanija Thillainadarasan: Uh, the same one. Um, I could basically also then do this, or basically be more precise.
+
+08:22:06 --> 08:22:13
+Sukanija Thillainadarasan: I do need to test the binding. I can maybe show you the testing on the file I'm running, that might be more interesting.
+
+08:22:13 --> 08:22:14
+Zachary Yankiver: Mm-hmm.
+
+08:22:13 --> 08:22:19
+Sukanija Thillainadarasan: Um… and I can do the same for the design property, and basically say…
+
+08:22:23 --> 08:22:28
+Sukanija Thillainadarasan: I don't like how it's rendered, because you cannot resize any of these freaking windows except this one.
+
+08:22:28 --> 08:22:38
+Zachary Yankiver: I'm wondering if popping out the agent would be helpful too because it also takes up a third of the screen real estate.
+
+08:22:28 --> 08:22:29
+Sukanija Thillainadarasan: um…
+
+08:22:38 --> 08:22:46
+Sukanija Thillainadarasan: we, uh, talked about, because before that it was like that, but we introduced this toolbar, right? So it was supposed to go into the toolbar.
+
+08:22:46 --> 08:22:51
+Zachary Yankiver: Yeah, but what if I want to, like, side by side, but still have more real estate for…
+
+08:22:51 --> 08:22:53
+Zachary Yankiver: The experience editor.
+
+08:22:51 --> 08:22:53
+Sukanija Thillainadarasan: I almost…
+
+08:22:53 --> 08:22:58
+Sukanija Thillainadarasan: True, but I almost feel like, should we… if we open this, should we not collide this?
+
+08:22:59 --> 08:23:01
+Sukanija Thillainadarasan: You know, one or the other.
+
+08:23:03 --> 08:23:11
+Zachary Yankiver: It's, like, just not enough space on the screen. I'd want to… I personally would like to see all three at the same time, but then you really…
+
+08:23:06 --> 08:23:07
+Sukanija Thillainadarasan: Exactly.
+
+08:23:11 --> 08:23:14
+Zachary Yankiver: Ruin the experience visual.
+
+08:23:14 --> 08:23:31
+Sukanija Thillainadarasan: yeah, I think, I mean, maybe this needs to be… you can resize this somehow, but you cannot resize this one at all, like the… you cannot resize this, and this is kind of on the UI Foundation team, because we basically said this cannot be resized, which, even from readability point of view.
+
+08:23:22 --> 08:23:23
+Zachary Yankiver: Yeah.
+
+08:23:31 --> 08:23:34
+Sukanija Thillainadarasan: makes it really difficult.
+
+08:23:33 --> 08:23:38
+Zachary Yankiver: Yeah, I got some feedback that it was, like, interesting that, um…
+
+08:23:34 --> 08:23:35
+Sukanija Thillainadarasan: Um…
+
+08:23:38 --> 08:23:42
+Zachary Yankiver: It doesn't just, like, live under here.
+
+08:23:43 --> 08:23:47
+Zachary Yankiver: And like, because it's still like, why is it cut?
+
+08:23:43 --> 08:23:44
+Sukanija Thillainadarasan: No.
+
+08:23:47 --> 08:23:49
+Zachary Yankiver: Here the agent.
+
+08:23:49 --> 08:23:52
+Zachary Yankiver: powers the experience.
+
+08:23:51 --> 08:23:54
+Sukanija Thillainadarasan: Hmm, that's interesting.
+
+08:23:54 --> 08:23:55
+Zachary Yankiver: Um…
+
+08:23:54 --> 08:23:57
+Sukanija Thillainadarasan: Never thought about that.
+
+08:23:56 --> 08:24:03
+Zachary Yankiver: Yeah. But I'm also just thinking, like, another, like, little, like, pop-out window here.
+
+08:24:03 --> 08:24:08
+Zachary Yankiver: And then you can just, like, have it in its own window or tab.
+
+08:24:09 --> 08:24:13
+Zachary Yankiver: And then you can put it on a second screen if you wanted.
+
+08:24:14 --> 08:24:16
+Sukanija Thillainadarasan: Yeah, that's true.
+
+08:24:16 --> 08:24:19
+Sukanija Thillainadarasan: Uh, so…
+
+08:24:16 --> 08:24:22
+Zachary Yankiver: I don't know. These are probably silly details. I'm just thinking out loud.
+
+08:24:21 --> 08:24:28
+Sukanija Thillainadarasan: No, it makes sense. I mean, I think we have, in general, like, a bit of improvements to do on…
+
+08:24:28 --> 08:24:36
+Sukanija Thillainadarasan: As you said, like, screen real estate and how we use it, or make that usable for customers, because right now it's just…
+
+08:24:36 --> 08:24:44
+Sukanija Thillainadarasan: a lot happening in one small screen. I mean, this is a MacBook size. If we say, like, people use, like, their desktop, then maybe that's…
+
+08:24:44 --> 08:24:49
+Sukanija Thillainadarasan: Or an external screen that might be a bit bigger, but still a bit odd.
+
+08:24:47 --> 08:24:53
+Zachary Yankiver: Yeah, I mean, I'm looking at it now on my screen, and it definitely…
+
+08:24:53 --> 08:24:59
+Zachary Yankiver: It's definitely a little bit better with the screen real estate, but still.
+
+08:24:58 --> 08:25:00
+Sukanija Thillainadarasan: No.
+
+08:25:00 --> 08:25:08
+Sukanija Thillainadarasan: So, I asked it to make the buttons a bit more subtle. This is a bug already filed today, where it doesn't apply it for me.
+
+08:25:08 --> 08:25:16
+Sukanija Thillainadarasan: it does apply, for whatever reason, for this developer, Elliot, but not for me. I don't know what the difference between…
+
+08:25:16 --> 08:25:27
+Sukanija Thillainadarasan: Both of us is here, but, like, for some reason it didn't do it, but technically what should happen, and it works for him, is that it should look for the button, and it should set the color to…
+
+08:25:27 --> 08:25:29
+Sukanija Thillainadarasan: background.
+
+08:25:27 --> 08:25:29
+Zachary Yankiver: Yeah.
+
+08:25:29 --> 08:25:31
+Zachary Yankiver: I'm wondering if, um…
+
+08:25:32 --> 08:25:44
+Zachary Yankiver: With the design sets or design grouping work we're going to be doing over the next couple weeks, if the agent has that context, then it will actually.
+
+08:25:44 --> 08:25:47
+Zachary Yankiver: do a better job at pre-populating a lot of this stuff.
+
+08:25:47 --> 08:25:54
+Sukanija Thillainadarasan: I mean, you basically configure it here, right? Oh, wait. I was looking for a Coda component.
+
+08:25:54 --> 08:25:57
+Sukanija Thillainadarasan: You pre-configure it here.
+
+08:25:57 --> 08:25:58
+Zachary Yankiver: Yeah.
+
+08:25:58 --> 08:26:13
+Sukanija Thillainadarasan: And what I did is basically edit this with Claude where I just asked it to give it some values because today the agent is blind to the preview. So it just consumes whatever is in the experience tree and what context it has there.
+
+08:26:13 --> 08:26:26
+Sukanija Thillainadarasan: So, if you have a dataset, and you explain, and for us, it's very important to have a good description. So, for example, hex values, or something that you can tell what the color is.
+
+08:26:26 --> 08:26:33
+Sukanija Thillainadarasan: Because if you just give us values, but we don't know what the values mean, if the user then says, make this more subtle or ghost.
+
+08:26:33 --> 08:26:48
+Sukanija Thillainadarasan: Or sorry, just more subtle or more bold. We don't know what that means, right? Because we are like, we see these values. We don't know what subtle would mean or what, uh, what more bold would mean, because literally the strings that you've given us and the.
+
+08:26:48 --> 08:26:56
+Sukanija Thillainadarasan: The description you have given us doesn't tell us, so we go back to the user and say, like, hey, we don't know, can you please tell us, um, the exact value?
+
+08:26:56 --> 08:27:03
+Sukanija Thillainadarasan: If you have the description, though, the agent is able to consume that and make the make that change.
+
+08:27:03 --> 08:27:07
+Zachary Yankiver: Yeah, but how many of our customers are actually going to do this?
+
+08:27:06 --> 08:27:18
+Sukanija Thillainadarasan: No, they won't. I mean, we need to populate this, that's why I'm waiting. I hope that… I haven't tested the design system import, but, like, I was hoping that design system import or the Figma integration would give us the additional context that we're looking for.
+
+08:27:18 --> 08:27:23
+Zachary Yankiver: Yeah, so we can work on that with the Figma integration.
+
+08:27:23 --> 08:27:28
+Zachary Yankiver: And then also, we do have, like, the metadata, um…
+
+08:27:28 --> 08:27:34
+Zachary Yankiver: work we're gonna plan on doing probably post beta to get.
+
+08:27:34 --> 08:27:43
+Zachary Yankiver: the actual metadata and and and token values, not just like the opaque identifiers.
+
+08:27:41 --> 08:27:42
+Sukanija Thillainadarasan: Mm-hmm.
+
+08:27:43 --> 08:27:51
+Zachary Yankiver: But in the meantime, like, for the way that we're doing groups, I sent you the, like, rough PRD.
+
+08:27:50 --> 08:27:51
+Sukanija Thillainadarasan: Yep.
+
+08:27:51 --> 08:28:02
+Zachary Yankiver: Um, so I think, given that we'll be capturing, like, a name and description, and usually those names and descriptions are, like.
+
+08:28:02 --> 08:28:12
+Zachary Yankiver: pretty descriptive of what, like, that set or group is gonna do. I think that the Exo agent could probably leverage that as a good…
+
+08:28:06 --> 08:28:08
+Sukanija Thillainadarasan: Mm-hmm.
+
+08:28:12 --> 08:28:22
+Zachary Yankiver: Um, as good context for, like, there could be a subtle group, there could be a heavy group, there could be a soft group, you know, and, like, so it could, like…
+
+08:28:19 --> 08:28:20
+Sukanija Thillainadarasan: Yep.
+
+08:28:22 --> 08:28:28
+Zachary Yankiver: Interpret the terms and then based on what groups are applied to that template.
+
+08:28:28 --> 08:28:32
+Zachary Yankiver: You know, pre-toggle through those settings.
+
+08:28:32 --> 08:28:33
+Sukanija Thillainadarasan: No.
+
+08:28:33 --> 08:28:38
+Sukanija Thillainadarasan: That sounds good. I mean, right now, basically, the agent's supposed to help you…
+
+08:28:38 --> 08:28:51
+Sukanija Thillainadarasan: Uh, in terms of speed, I think that's what the Experience Generation Agent does. It helps you speed up, uh, especially on bigger datasets, how to get there, right? Like, how to experience… how to make an experience faster.
+
+08:28:51 --> 08:28:55
+Sukanija Thillainadarasan: Um, I think on a real-world customer…
+
+08:28:55 --> 08:29:08
+Sukanija Thillainadarasan: Um, environment would perform probably more, uh, with a bigger wow effect. Right now, you know, I try to input data. Um, I have an environment that has a bit more data.
+
+08:29:08 --> 08:29:16
+Sukanija Thillainadarasan: which is basically your Aubrey's environment, um, but I was testing design systems in here, because I actually set up design systems here in.
+
+08:29:16 --> 08:29:23
+Sukanija Thillainadarasan: for whatever reason, the one in Aubrey's environment was broken, and I couldn't get it to fix, so I just moved to a new space.
+
+08:29:23 --> 08:29:29
+Sukanija Thillainadarasan: Um, but I think what's interesting is, how do you actually judge that this is working as you want it to?
+
+08:29:29 --> 08:29:42
+Sukanija Thillainadarasan: One point, of course, is you just run some examples through manually and just see what happens. That doesn't necessarily work on the long term too well.
+
+08:29:37 --> 08:29:38
+Zachary Yankiver: Mm-hmm.
+
+08:29:42 --> 08:29:45
+Sukanija Thillainadarasan: So what I did is…
+
+08:29:45 --> 08:30:01
+Sukanija Thillainadarasan: I wrote test cases because that's what I did in my first company as well when we were building an NLP model is you kind of need to understand what are user inputs, what do you wanna test for, and what are expected behaviors pass and fail. This is already like the.
+
+08:30:01 --> 08:30:11
+Sukanija Thillainadarasan: the intent recognition one. So here, my goal was I wanna test I think I already described it also somewhere here.
+
+08:30:11 --> 08:30:16
+Sukanija Thillainadarasan: On Confluence, I wanted to test, does the agent…
+
+08:30:16 --> 08:30:23
+Sukanija Thillainadarasan: actually understand what the user wants to do. Like, intent, meaning, like, does it understand a user wants to create an experience?
+
+08:30:23 --> 08:30:38
+Sukanija Thillainadarasan: And how often that was my goal. Actually, does it trigger guardrails when it shouldn't? Because I wanted to understand how big of a problem that is. Subjectively, it seemed like a big problem. But I needed objective numbers to kind of really say, how how bad was it?
+
+08:30:35 --> 08:30:36
+Zachary Yankiver: Mm-hmm.
+
+08:30:38 --> 08:30:43
+Sukanija Thillainadarasan: And the… and how we basically… I did it is…
+
+08:30:43 --> 08:30:51
+Sukanija Thillainadarasan: I asked it for happy passengers, where I know this will work. Then, sad one, where the user doesn't give so much context.
+
+08:30:51 --> 08:30:57
+Sukanija Thillainadarasan: then, okay, like, ones where I know that the guardrails need to actually be triggered.
+
+08:30:57 --> 08:31:13
+Sukanija Thillainadarasan: Um, something where it doesn't. I don't have a template, so I shouldn't recommend something and something that's completely out of scope, like a joke, a trivia, SQL, SQL query and see what comes out. And you basically see also I differ between vague, moderate, precise.
+
+08:31:13 --> 08:31:17
+Sukanija Thillainadarasan: input, meaning, like, that's the land of context I'm giving this.
+
+08:31:14 --> 08:31:15
+Zachary Yankiver: Mm-hmm.
+
+08:31:17 --> 08:31:24
+Sukanija Thillainadarasan: Two, um, happy scenarios, sad scenarios, and I have some random things, like…
+
+08:31:25 --> 08:31:26
+Sukanija Thillainadarasan: That one.
+
+08:31:26 --> 08:31:32
+Sukanija Thillainadarasan: What happens if you just, like, type in that one? Um, I'm just playing a dumb user.
+
+08:31:32 --> 08:31:46
+Sukanija Thillainadarasan: or a toddler playing with the app, because it can happen that customers expect, if they just open a chat and, like, write something, that they think that the agent would be able to fetch what they said before, right? Although it's a new chat.
+
+08:31:46 --> 08:31:56
+Sukanija Thillainadarasan: And this is kind of what I just wanted to see, what are, like, basic behaviors of the agent, which we didn't know. Like, we didn't check for sad behaviors, we only checked for happy path.
+
+08:31:56 --> 08:32:03
+Sukanija Thillainadarasan: And that will be realistically not what the customers will be doing, and you kind of need to know how it behaves.
+
+08:32:03 --> 08:32:05
+Sukanija Thillainadarasan: Um…
+
+08:32:05 --> 08:32:15
+Sukanija Thillainadarasan: And then, basically, I ran every test ten times because it's a good sample to just see. It doesn't, for whatever reason, fail in some scenarios, and you do see it does sometimes fail.
+
+08:32:15 --> 08:32:24
+Sukanija Thillainadarasan: And then there are some responses like, okay, timed out. Why did it time out? Then there are cases where the guardrails were triggered.
+
+08:32:25 --> 08:32:33
+Sukanija Thillainadarasan: So I actually didn't get a reply through the API, because the guardrails check happened before it actually goes through the agent.
+
+08:32:31 --> 08:32:33
+Zachary Yankiver: Hmm.
+
+08:32:33 --> 08:32:46
+Sukanija Thillainadarasan: And then, for whatever reason, we're not logging this technically, but in Datadog, we are logging this, so I don't know why it refused back then to give me the answer. And then there are cases, um, where…
+
+08:32:42 --> 08:32:46
+Zachary Yankiver: So with that, were the guardrails triggered when they shouldn't have been?
+
+08:32:49 --> 08:32:58
+Sukanija Thillainadarasan: That's a good question. So what I did basic here is it they were triggered sometimes when they shouldn't have been, which is this evaluation I did here.
+
+08:32:58 --> 08:33:13
+Sukanija Thillainadarasan: Um… basically, you also have to define pass and fail cases, like, when are you saying that this is passing when this is failing? I took, actually, I'm gonna be honest, for the first time I actually did it, it took me, like, 3 days on and off.
+
+08:33:13 --> 08:33:23
+Sukanija Thillainadarasan: to get this right, because sometimes you forget about certain passing criterias, or the agent hallucinates that it actually is using the agent's API, although it's just using a generic…
+
+08:33:23 --> 08:33:28
+Sukanija Thillainadarasan: Entropic API key, which I don't know where I got it from, but exactly.
+
+08:33:28 --> 08:33:32
+Zachary Yankiver: Come in! Extinction!
+
+08:33:29 --> 08:33:33
+Sukanija Thillainadarasan: You need to double check.
+
+08:33:34 --> 08:33:49
+Sukanija Thillainadarasan: So it's, and I could tell by the answer, I'm like, well, that looks too good to be true. And then I was like, okay, well, did you actually use the right key? And it got into circles. And then Steven recommended that I just, like, cut, cut the chat and start new. And then it.
+
+08:33:46 --> 08:33:47
+Zachary Yankiver: Mm-hmm.
+
+08:33:49 --> 08:33:51
+Sukanija Thillainadarasan: actually worked. Um…
+
+08:33:51 --> 08:33:59
+Sukanija Thillainadarasan: It… you always have to go over the results manually once, because there could be some misqualified pass and fail still.
+
+08:33:59 --> 08:34:07
+Sukanija Thillainadarasan: And I basically said, uh, false positive guardrails, it's an issue. Uh, reliability of futures, we have timeouts.
+
+08:34:07 --> 08:34:12
+Sukanija Thillainadarasan: which we don't know why, but we need to figure out to reduce them.
+
+08:34:12 --> 08:34:16
+Sukanija Thillainadarasan: Um, and because it's the handling of unsupported experiences.
+
+08:34:16 --> 08:34:22
+Sukanija Thillainadarasan: Uh, it basically says it can do certain things, or hallucinates things, and it shouldn't.
+
+08:34:22 --> 08:34:28
+Sukanija Thillainadarasan: Uh, scoring ambiguity, it wasn't clear why sometimes it, like, scored things the way it should have.
+
+08:34:28 --> 08:34:38
+Sukanija Thillainadarasan: And then I basically recommend, okay, we need to fix false positive guardrails, separate reliability of product, define unsupported capabilities behavior better.
+
+08:34:38 --> 08:34:42
+Sukanija Thillainadarasan: make explicit language handling decision. This was…
+
+08:34:42 --> 08:34:52
+Sukanija Thillainadarasan: that was me putting a random, uh, scenario in here, uh, you will see somewhere that I actually had runs that I ran in this foreign language.
+
+08:34:53 --> 08:34:58
+Sukanija Thillainadarasan: where I prompted the agent in a very…
+
+08:34:58 --> 08:35:00
+Sukanija Thillainadarasan: Oh, there was German somewhere.
+
+08:35:00 --> 08:35:02
+Sukanija Thillainadarasan: I think it did it for Spanish as well.
+
+08:35:03 --> 08:35:08
+Sukanija Thillainadarasan: My Span… I don't have Spanish, but I just tested what happens if the user prompt said…
+
+08:35:08 --> 08:35:11
+Sukanija Thillainadarasan: In Spanish. It actually replies in Spanish.
+
+08:35:09 --> 08:35:11
+Zachary Yankiver: That's pretty cool.
+
+08:35:11 --> 08:35:16
+Sukanija Thillainadarasan: The question for me, it's cool, but for me, the question is.
+
+08:35:16 --> 08:35:31
+Sukanija Thillainadarasan: can we, from a liability point, make sure that actually this is answering correctly in in terms of like language. I don't think, I don't think we can unless we invested time in it. So that's where I asked Ben, like.
+
+08:35:31 --> 08:35:46
+Sukanija Thillainadarasan: And Rudolph, is that something we want? Should we, like, switch off the functionality where we just say the agent, like, if you just can, you only know these languages, which is French, German, English. I think that's what we localize in as well.
+
+08:35:46 --> 08:35:55
+Sukanija Thillainadarasan: Or do we kind of allow this, but tell customers in a dog, like, hey, we don't take any reliability on you prompting us in a language we don't know?
+
+08:35:51 --> 08:35:52
+Zachary Yankiver: Mm-hmm.
+
+08:35:53 --> 08:35:54
+Zachary Yankiver: Mm-hmm.
+
+08:35:55 --> 08:35:56
+Sukanija Thillainadarasan: Umm.
+
+08:35:56 --> 08:36:06
+Sukanija Thillainadarasan: And this is interesting, because no one ever tested that, and I just randomly tested that, and I was like, wait, it works. For German, I could, like, actually tell it works.
+
+08:36:02 --> 08:36:07
+Zachary Yankiver: So what direction did we get for that? Or did you get for that?
+
+08:36:08 --> 08:36:19
+Sukanija Thillainadarasan: We were suppo… I mean, Ben recommended that we allow it, meaning, like, we don't, like, put work into, like, not allowing it, but that we stay in the documentation that we are not.
+
+08:36:19 --> 08:36:32
+Sukanija Thillainadarasan: we're not, like, guaranteeing any qualitative results here, if you're prompted in any foreign language. Because there's so many languages out there, I worked in localization before, right? It would be insane to be able to, like.
+
+08:36:22 --> 08:36:23
+Zachary Yankiver: And…
+
+08:36:24 --> 08:36:25
+Zachary Yankiver: Mm-hmm.
+
+08:36:32 --> 08:36:39
+Sukanija Thillainadarasan: do that, especially for niche languages, which may be 1% of the population, or 0.1 speaks.
+
+08:36:36 --> 08:36:38
+Zachary Yankiver: Yes.
+
+08:36:39 --> 08:36:47
+Sukanija Thillainadarasan: So in these cases, I would rather say, like, okay, it's kind of your thing.
+
+08:36:45 --> 08:36:46
+Zachary Yankiver: Okay.
+
+08:36:47 --> 08:36:58
+Sukanija Thillainadarasan: But this is interesting, because if you'd run test cases like this, you figure this out, because no one ever thought about this, until you'll have a customer that does it, and you're like, wait, it works? I didn't know.
+
+08:36:51 --> 08:36:52
+Zachary Yankiver: Mm-hmm.
+
+08:36:55 --> 08:36:58
+Zachary Yankiver: Yeah, this is super interesting and thorough.
+
+08:36:58 --> 08:36:59
+Sukanija Thillainadarasan: Um…
+
+08:36:59 --> 08:37:09
+Zachary Yankiver: I'm like, I'm getting tired just watching you go through, like, the description of what you did. I can't imagine the days you spent on this.
+
+08:37:00 --> 08:37:03
+Sukanija Thillainadarasan: Exactly. And as…
+
+08:37:10 --> 08:37:25
+Sukanija Thillainadarasan: I think it's the hardest to do it first time. And I think once you figured out how to do it, I can it's easier. And I kind of know that I shouldn't. So what I did is that I actually ran the entire test case 10 times.
+
+08:37:25 --> 08:37:31
+Sukanija Thillainadarasan: And I had, like, 100… over 100 test cases for this. It took hours.
+
+08:37:31 --> 08:37:40
+Sukanija Thillainadarasan: And then after hours, to see that it didn't work, I'm like, that's so stupid, I should have just asked for a sample. And then you could have, like, you could have seen very obvious things.
+
+08:37:40 --> 08:37:42
+Sukanija Thillainadarasan: Um… but it's…
+
+08:37:42 --> 08:37:48
+Sukanija Thillainadarasan: I would actually say for every agent that we build, we need this, because we need to understand what the…
+
+08:37:48 --> 08:37:50
+Sukanija Thillainadarasan: baseline performances.
+
+08:37:51 --> 08:37:59
+Sukanija Thillainadarasan: Because at least for me, I couldn't tell with the ExO agent what scope and behavior input, what happens in certain scenarios.
+
+08:37:59 --> 08:38:07
+Sukanija Thillainadarasan: Sad path, happy path. And I have a bit of experience writing test cases, not running them, because of my previous job.
+
+08:38:03 --> 08:38:04
+Zachary Yankiver: Mm-hmm.
+
+08:38:08 --> 08:38:27
+Sukanija Thillainadarasan: But running them was always with the data science team, but since we don't have necessarily a full-on data science team, it's me, myself, and my Claude, and Steven helping me to debug, because he also ran some of those test cases that he wrote in a smaller scale, but he was able to debug some of those things.
+
+08:38:25 --> 08:38:26
+Zachary Yankiver: No.
+
+08:38:27 --> 08:38:43
+Sukanija Thillainadarasan: But you also understand agent behavior, like, okay, sometimes it doesn't ask a clarifying question before suggesting a template, which is a bit weird, especially if I just say, uh, I need a page, and it starts recommending a template, and I'm like, based on what? I gave you nothing, and you just go…
+
+08:38:39 --> 08:38:41
+Zachary Yankiver: Yeah, exactly.
+
+08:38:43 --> 08:38:48
+Sukanija Thillainadarasan: I build a page, and I basically make some, um…
+
+08:38:49 --> 08:38:53
+Sukanija Thillainadarasan: Uh, some bugs out of it?
+
+08:38:53 --> 08:38:57
+Sukanija Thillainadarasan: And I did the same, actually, for URL input.
+
+08:38:57 --> 08:39:02
+Sukanija Thillainadarasan: And you basically see there, this was more complex.
+
+08:39:02 --> 08:39:15
+Sukanija Thillainadarasan: Because what URL Web Analyst does, it goes to the website, it looks at the layout, figures out what components are there, gives you a list of summary components, and takes this to look to recommend a template.
+
+08:39:15 --> 08:39:22
+Sukanija Thillainadarasan: There was one thing which I was a bit suspicious on, which is how well did it actually map the URL?
+
+08:39:22 --> 08:39:26
+Sukanija Thillainadarasan: input, like, how well did it actually figure out what components were there?
+
+08:39:26 --> 08:39:42
+Sukanija Thillainadarasan: Um, it turns out it didn't do such a great job because it missed quite a few components. I only figured this out because Claude was like, oh, I can use I can do a screenshot of those pages and I can run Claude Vision. Do you want me to do that? I'm like, sure.
+
+08:39:29 --> 08:39:31
+Zachary Yankiver: Hmm.
+
+08:39:39 --> 08:39:41
+Zachary Yankiver: Mm-hmm.
+
+08:39:42 --> 08:39:52
+Sukanija Thillainadarasan: And then I looked at 5 samples, and it seemed to be more precise to what we had, which means we also need to redo a bit our fundamental logic behind us.
+
+08:39:49 --> 08:39:51
+Zachary Yankiver: Mm-hmm.
+
+08:39:52 --> 08:40:01
+Sukanija Thillainadarasan: Um, I think in your cases, you might actually run into more complex test cases like this as well, because you need to figure out what are failing criterias.
+
+08:40:01 --> 08:40:11
+Sukanija Thillainadarasan: Um, and what are you interested in? Usually, you have to do a rerun of this, because Rudolf was asking me a very precise question I couldn't answer with the test that I run.
+
+08:40:12 --> 08:40:21
+Sukanija Thillainadarasan: But it's fun once you actually are done with it, because then you also understand what the issues are, and then if you see the failed runs.
+
+08:40:13 --> 08:40:14
+Zachary Yankiver: Mm-hmm.
+
+08:40:21 --> 08:40:24
+Sukanija Thillainadarasan: The devs can take this and, like, look at…
+
+08:40:23 --> 08:40:25
+Zachary Yankiver: How did it do with, like…
+
+08:40:24 --> 08:40:25
+Sukanija Thillainadarasan: that…
+
+08:40:25 --> 08:40:27
+Sukanija Thillainadarasan: And precise.
+
+08:40:25 --> 08:40:29
+Zachary Yankiver: noticing breaking changes like, say.
+
+08:40:29 --> 08:40:32
+Zachary Yankiver: Say something in the template is like.
+
+08:40:34 --> 08:40:38
+Zachary Yankiver: Was changed and no longer is like.
+
+08:40:38 --> 08:40:43
+Zachary Yankiver: going to function well once an experience is being built, like, say.
+
+08:40:39 --> 08:40:41
+Sukanija Thillainadarasan: Mm-hmm.
+
+08:40:43 --> 08:40:55
+Zachary Yankiver: bindings behind the scene is not working. Does it recognize, like, does it recognize that there's, like, a breaking change that needs to be fixed before it can do anything, or what does it look like?
+
+08:40:50 --> 08:40:52
+Sukanija Thillainadarasan: Good.
+
+08:40:57 --> 08:41:18
+Sukanija Thillainadarasan: It should, but I have not gone. I haven't been able to set up the binding yet, because I on purpose pushed the binding testing too much later, because it's way more complex. We have way more variables in binding for design properties. It was able to do it. It was basically able to tell me like, Hey, I don't have a description for this.
+
+08:41:09 --> 08:41:10
+Zachary Yankiver: Yes.
+
+08:41:18 --> 08:41:28
+Sukanija Thillainadarasan: I think it does look at the real time, because you give it a CMA token, right, so it looks at, like, what it has there before it starts working, but it's good to always double check with this thing.
+
+08:41:26 --> 08:41:32
+Zachary Yankiver: Yeah, but it's all within the constraints of the template at the moment, right? Like, it's not…
+
+08:41:28 --> 08:41:30
+Sukanija Thillainadarasan: Um, for the sake…
+
+08:41:32 --> 08:41:41
+Zachary Yankiver: Yeah. So, and like probably by design based on what you felt was necessary for your roadmap. So I, I feel like.
+
+08:41:33 --> 08:41:35
+Sukanija Thillainadarasan: Of course.
+
+08:41:41 --> 08:41:42
+Zachary Yankiver: Oh.
+
+08:41:42 --> 08:41:43
+Sukanija Thillainadarasan: Exactly.
+
+08:41:43 --> 08:41:58
+Sukanija Thillainadarasan: Exactly. I mean, it might. So I enabled the MCP for those spaces that I'm testing in because sometimes, especially at the beginning, it didn't want to take my CMA token for whatever reason. Then I realized I actually need to authorize the space, which is not a given.
+
+08:41:58 --> 08:42:04
+Zachary Yankiver: But I'm still using local MCP, so I don't have to deal with any of that stuff.
+
+08:41:58 --> 08:42:00
+Sukanija Thillainadarasan: I don't know if you ever noticed, but…
+
+08:42:00 --> 08:42:02
+Sukanija Thillainadarasan: And.
+
+08:42:06 --> 08:42:14
+Sukanija Thillainadarasan: Yeah, but if you basically go to see my token, there's a very hidden field. I'll just close the agent.
+
+08:42:14 --> 08:42:19
+Sukanija Thillainadarasan: So, for example, I did, like, create a lot of keys, so just ignore it, but…
+
+08:42:16 --> 08:42:24
+Zachary Yankiver: Yeah, mine looks the same. Don't worry. Oh, yeah, I've seen this before. I've had to deal with that. Yep.
+
+08:42:21 --> 08:42:24
+Sukanija Thillainadarasan: I basically…
+
+08:42:26 --> 08:42:35
+Sukanija Thillainadarasan: Yeah, but I'm like, this is so counterintuitive, because if I'd just added a key, I would have expected that every space I'm in, it has authorization.
+
+08:42:31 --> 08:42:34
+Zachary Yankiver: Is this authorized? Yeah.
+
+08:42:34 --> 08:42:41
+Zachary Yankiver: No, I encountered this, too, and I was like banging my head against the wall. I forgot the the use case I was going through. But then.
+
+08:42:36 --> 08:42:38
+Sukanija Thillainadarasan: I was just like…
+
+08:42:41 --> 08:42:44
+Zachary Yankiver: Something figured that out.
+
+08:42:43 --> 08:42:50
+Sukanija Thillainadarasan: Yeah, so I basically… they said it's not an Exo thing, it's basically, like, a foundation thing, so I went to…
+
+08:42:50 --> 08:42:53
+Sukanija Thillainadarasan: And what's his name?
+
+08:42:56 --> 08:43:09
+Sukanija Thillainadarasan: Uh, Dinesh, um, where I basically told him, like, hey, this is this is, like, why it should tell me at least an account of how many spaces out of, you know, three out of five has authorization for.
+
+08:43:05 --> 08:43:10
+Zachary Yankiver: Yeah, something like that. Or just give me the list of which spaces it's in. I don't know.
+
+08:43:12 --> 08:43:25
+Sukanija Thillainadarasan: Exactly. So… but, I mean, to entertain you a little bit more on the runners, I mean, if you ever wanna, like, set up those test cases, I can help you, because at this point, I should know better.
+
+08:43:21 --> 08:43:24
+Zachary Yankiver: Yeah, I think next…
+
+08:43:24 --> 08:43:35
+Zachary Yankiver: next product I build on top of the agents. Api, I'm definitely gonna piggyback off your test cases. Once I I think once I start getting into the brand stuff which.
+
+08:43:35 --> 08:43:40
+Zachary Yankiver: Has kind of taken a backseat at the moment as we're trying to get.
+
+08:43:37 --> 08:43:39
+Sukanija Thillainadarasan: Oh, yeah.
+
+08:43:40 --> 08:43:43
+Zachary Yankiver: Exo beta stuff ready.
+
+08:43:44 --> 08:43:47
+Zachary Yankiver: Um, but… Yeah.
+
+08:43:45 --> 08:43:46
+Sukanija Thillainadarasan: Good.
+
+08:43:47 --> 08:43:49
+Sukanija Thillainadarasan: So you can, uh…
+
+08:43:47 --> 08:43:48
+Zachary Yankiver: Hmm?
+
+08:43:49 --> 08:43:58
+Sukanija Thillainadarasan: I can show you the runner very quickly. Just let me go through date modified. So it will do a dot pi.
+
+08:43:58 --> 08:44:01
+Zachary Yankiver: Was that some Bonet in the background?
+
+08:43:58 --> 08:44:00
+Sukanija Thillainadarasan: Because it's this one.
+
+08:44:00 --> 08:44:02
+Sukanija Thillainadarasan: And then…
+
+08:44:04 --> 08:44:18
+Sukanija Thillainadarasan: Yeah, I had something else, and then, uh, we had, like, a retro, and then we go, like, what do you feel like? And the EM kind of picks out random themes, and, uh, last time it was, uh, art.
+
+08:44:18 --> 08:44:26
+Sukanija Thillainadarasan: And then I was like, oh, that's actually a very nice picture, so I was like, okay, let me find for something that doesn't look too pixely, but good luck.
+
+08:44:23 --> 08:44:25
+Zachary Yankiver: Thank you.
+
+08:44:26 --> 08:44:27
+Sukanija Thillainadarasan: That doesn't work so well.
+
+08:44:27 --> 08:44:46
+Sukanija Thillainadarasan: So, uh, the runner is basically the conditions you give it, so basically say, like, hey, run each test case, um, in my case it was 10 times, so this was, like, a… and there was… there's an updated runner somewhere else, but then you can also see, like, it has the space ID, um, agent ID.
+
+08:44:45 --> 08:44:50
+Zachary Yankiver: Have you thought of putting this into a skill so it's just you don't have to like.
+
+08:44:47 --> 08:44:49
+Sukanija Thillainadarasan: Yes, ma'am, it will be.
+
+08:44:50 --> 08:44:53
+Zachary Yankiver: make anybody else do it.
+
+08:44:53 --> 08:44:54
+Zachary Yankiver: Really.
+
+08:44:55 --> 08:45:02
+Sukanija Thillainadarasan: I could, I could, but the issue is, I would say, that, um…
+
+08:45:02 --> 08:45:10
+Sukanija Thillainadarasan: I mean, I can do it, but for… depending on the use case, you might need to give a bit more context.
+
+08:45:08 --> 08:45:11
+Zachary Yankiver: Yeah, that could be built within the skill, right?
+
+08:45:10 --> 08:45:12
+Sukanija Thillainadarasan: Meaning like.
+
+08:45:12 --> 08:45:17
+Sukanija Thillainadarasan: Yeah, I mean, I can make a skill if that makes your life easier.
+
+08:45:13 --> 08:45:19
+Zachary Yankiver: No, no, no, it's fine. I was just curious if, like, if this is something…
+
+08:45:19 --> 08:45:27
+Zachary Yankiver: which I'd assume we'd want to make repeatable across everybody that's building AI product, like, it would be really helpful to just, like.
+
+08:45:24 --> 08:45:25
+Sukanija Thillainadarasan: On everything.
+
+08:45:27 --> 08:45:31
+Zachary Yankiver: grab some skill from GitHub and say.
+
+08:45:28 --> 08:45:30
+Sukanija Thillainadarasan: Yeah.
+
+08:45:31 --> 08:45:34
+Zachary Yankiver: Like, call it, like, the runner, and…
+
+08:45:34 --> 08:45:36
+Zachary Yankiver: And you just build.
+
+08:45:36 --> 08:45:44
+Zachary Yankiver: So, it depend… and it, like, prompts you with a couple questions, depending on your use case, and then you're off to the races. Pun intended.
+
+08:45:44 --> 08:45:46
+Sukanija Thillainadarasan: No.
+
+08:45:47 --> 08:46:04
+Sukanija Thillainadarasan: Yeah. That's really like, that's important. I mean, I think I learned a lot along the lines of this, which we want not to do. And the pass and fail criteria are really important because the moment you don't define this well enough, the agent will just make up, like, whether it passed or failed.
+
+08:46:04 --> 08:46:11
+Sukanija Thillainadarasan: And I think one thing that was very important for me to also look at is the latency of the first response. Like, once the agent replies, how long did that take?
+
+08:46:11 --> 08:46:28
+Sukanija Thillainadarasan: Because there's the perception, okay, this feels long, but can we actually, like, put a number behind this and figure this out? And I did this. Basically, I usually start off with the runner, and what I basically do is I reuse the same runner. I basically take the runner and say, like, okay, but now we're testing this and this.
+
+08:46:25 --> 08:46:27
+Zachary Yankiver: Mm-hmm.
+
+08:46:28 --> 08:46:38
+Sukanija Thillainadarasan: And this is our passive hair cutter, and then I say, like, make a new runner, and then I'll just, like, spin off a new runner. So the more complex a feature is, the more complex the runner gets.
+
+08:46:38 --> 08:46:52
+Sukanija Thillainadarasan: Um, and then it just auto-generates, once you run it through Claude, um, it auto-generates for you the file, and then you need to say what you're interested in. In my case, it was latency, the response, the tools it called.
+
+08:46:50 --> 08:46:52
+Zachary Yankiver: So…
+
+08:46:52 --> 08:46:55
+Zachary Yankiver: So what is it doing? Is it ju- is it like…
+
+08:46:53 --> 08:46:55
+Sukanija Thillainadarasan: And where's that be?
+
+08:46:57 --> 08:47:04
+Zachary Yankiver: running these test cases behind the scenes, or is it actually, like, generating these prompts within the experience generation agent?
+
+08:47:06 --> 08:47:12
+Sukanija Thillainadarasan: It basically runs them through the experience generation agent. Api and.
+
+08:47:09 --> 08:47:11
+Zachary Yankiver: There's the API. Okay.
+
+08:47:12 --> 08:47:32
+Sukanija Thillainadarasan: Exactly, and then I basically get a response, and then I can see what it does, and I always recommend running a test case more than once, because you can get lucky with one time, but what if, you know, 10 people do it, and we get different responses? If it's similar, it's fine, because it's an agent, so it still has some variability on how it can respond.
+
+08:47:32 --> 08:47:35
+Sukanija Thillainadarasan: But if it's, um…
+
+08:47:35 --> 08:47:40
+Sukanija Thillainadarasan: in 10 times, one time it rejects it. We need to understand why it rejected it.
+
+08:47:37 --> 08:47:38
+Zachary Yankiver: Yep.
+
+08:47:40 --> 08:47:53
+Sukanija Thillainadarasan: Um, and for this, actually, I realized that the team actually needs the trace ID, because they cannot tell, just by the input, um, what the issue was. They need kind of the trace ID, which the agent can pull from the responses.
+
+08:47:53 --> 08:48:08
+Sukanija Thillainadarasan: And then they can go deeper and check, like, for exactly that case, what happened. Um, or I do loom videos. And I hope we can do that for all the agents, because I think it's important to understand where…
+
+08:48:08 --> 08:48:09
+Zachary Yankiver: Yeah.
+
+08:48:08 --> 08:48:23
+Sukanija Thillainadarasan: odd behaviors happen. And especially since we have so many tool calls, right, and so many things that can happen in parallel, um, I didn't feel comfortable saying like, oh, I know the scope of full XO when it will work and when it will not work, the agent.
+
+08:48:23 --> 08:48:27
+Sukanija Thillainadarasan: Because technically I didn't, I only knew the happy path.
+
+08:48:25 --> 08:48:26
+Zachary Yankiver: Like.
+
+08:48:27 --> 08:48:31
+Sukanija Thillainadarasan: I didn't know the sad path and what happens in all these cases.
+
+08:48:28 --> 08:48:35
+Zachary Yankiver: But even with all this testing, you still don't know for sure. It's so undeterministic.
+
+08:48:35 --> 08:48:38
+Sukanija Thillainadarasan: 100%, but I think you get closer.
+
+08:48:35 --> 08:48:39
+Zachary Yankiver: Yeah. For sure. For sure.
+
+08:48:39 --> 08:48:40
+Zachary Yankiver: Are you…
+
+08:48:40 --> 08:48:45
+Zachary Yankiver: Are you gonna be able to leverage full story on top of the Exo agent?
+
+08:48:41 --> 08:48:44
+Sukanija Thillainadarasan: And I mean… Mm-hmm.
+
+08:48:49 --> 08:49:05
+Sukanija Thillainadarasan: I heard about it last time, last week only, honestly. So I'll need to find that recording from Product Collective. I think it was presented in, but I hope because right now, if this thing goes out of beta, we kind of are flying blind on terms in terms of like what users have actually done with it.
+
+08:48:54 --> 08:48:56
+Zachary Yankiver: Mm-hmm.
+
+08:49:06 --> 08:49:13
+Sukanija Thillainadarasan: Because then it becomes, like, protected data. Don't ask me the details. I was just told it's a legal thing we can renegotiate, but…
+
+08:49:13 --> 08:49:18
+Sukanija Thillainadarasan: It's not so easy and.
+
+08:49:18 --> 08:49:21
+Sukanija Thillainadarasan: I'm just going to stop the recording, but we'll have the transcript.
+
+08:49:21 --> 08:49:22
+Sukanija Thillainadarasan: Um…
+
+08:49:24 --> 08:49:36
+Sukanija Thillainadarasan: So we basically have we can, like, use full story, but I mean, currently, I don't know. It's like if you kind of are aware, but we have, like, a lot of different tracking mechanisms for different things.
+
+08:49:34 --> 08:49:35
+Zachary Yankiver: Mm-hmm.
+
+08:49:36 --> 08:49:39
+Sukanija Thillainadarasan: Like, we have, um…
+
+08:49:39 --> 08:49:40
+Sukanija Thillainadarasan: What was it called?
+
+08:49:42 --> 08:49:44
+Sukanija Thillainadarasan: Um…
+
+08:49:48 --> 08:49:54
+Sukanija Thillainadarasan: send. What was it called? The front end brushing.
+
+08:49:53 --> 08:49:55
+Zachary Yankiver: Century. Uh-huh.
+
+08:49:54 --> 08:49:56
+Sukanija Thillainadarasan: Sentry? Ah, Sentry.
+
+08:49:56 --> 08:50:02
+Sukanija Thillainadarasan: Where you can basically see what happens if it crashes on the front end, which is like.
+
+08:50:02 --> 08:50:12
+Sukanija Thillainadarasan: very difficult, then we have Datadog, so for a lot of places where things are logged, Sentry only logs front-end crashes, but we don't know, like, front-end crashes-wise, what happens when.
+
+08:50:12 --> 08:50:19
+Sukanija Thillainadarasan: That's the other part. So I think we need to also be better a bit with logging failures.
+
+08:50:16 --> 08:50:18
+Zachary Yankiver: Okay.
+
+08:50:18 --> 08:50:20
+Zachary Yankiver: Yeah, I think…
+
+08:50:20 --> 08:50:27
+Zachary Yankiver: Historically, customer spaces have been a black box to us, and it's really hard to… it's been hard to get…
+
+08:50:20 --> 08:50:22
+Sukanija Thillainadarasan: But…
+
+08:50:22 --> 08:50:23
+Sukanija Thillainadarasan: What?
+
+08:50:27 --> 08:50:29
+Zachary Yankiver: Any sort of…
+
+08:50:29 --> 08:50:33
+Zachary Yankiver: analytics data to, like, see what's going on.
+
+08:50:33 --> 08:50:41
+Zachary Yankiver: I don't know how we're getting beyond, like, some of the legal stuff with full story, but it seems like we've got approved, so…
+
+08:50:35 --> 08:50:37
+Sukanija Thillainadarasan: Mm-hmm.
+
+08:50:42 --> 08:50:44
+Zachary Yankiver: I feel like that… that will, like…
+
+08:50:44 --> 08:50:46
+Sukanija Thillainadarasan: I am.
+
+08:50:44 --> 08:50:57
+Zachary Yankiver: You'll be able to have some sort of criteria around crashing or, like, jobs that stopped running or didn't… weren't successful, and then see what, like, that prompt looked like and what they went through.
+
+08:51:00 --> 08:51:05
+Sukanija Thillainadarasan: I mean, it's important, especially for our agents, because otherwise, how can we improve it?
+
+08:51:02 --> 08:51:16
+Zachary Yankiver: Yeah, but, like, I think the legal restriction is, like, you could only train the agent specifically for the customer themselves, but not, like, improve the agent holistically. That was my understanding, right?
+
+08:51:18 --> 08:51:23
+Sukanija Thillainadarasan: some models. I don't know, like, I didn't go into detail, but they told me that.
+
+08:51:23 --> 08:51:29
+Sukanija Thillainadarasan: We cannot go into even the backend and, like, look at their charts. Like, technically, we're not allowed to do that.
+
+08:51:29 --> 08:51:41
+Sukanija Thillainadarasan: You know, it's not even if we automate it, it's about, like, even looking at the data. But, on the other hand, we don't have a feedback mechanism at all in any of those agents. There's no thumbs up or down, which also I requested.
+
+08:51:41 --> 08:52:00
+Sukanija Thillainadarasan: Um, because I'm like, we don't have any of that. How can a user go like, this was really shit output? Uh, they can write it, but, you know, and then we can say, like, this feedback is actually used for product discovery or whatever, and then they are aware. There's a lot of things that are missing on a URI perspective, in my case, in my opinion.
+
+08:51:45 --> 08:51:47
+Zachary Yankiver: Yeah, exactly.
+
+08:51:53 --> 08:51:54
+Zachary Yankiver: Okay.
+
+08:52:00 --> 08:52:15
+Sukanija Thillainadarasan: So in the end, a lot of things that I request become platform features, because if I change it or I want this to be changed, all the other people that build an agent should be aware that this would be something we'd want.
+
+08:52:11 --> 08:52:12
+Zachary Yankiver: Mm-hmm.
+
+08:52:15 --> 08:52:21
+Sukanija Thillainadarasan: And then it's a group decision whether we say, okay, we want this for all the agents, so we have kind of a more…
+
+08:52:21 --> 08:52:34
+Sukanija Thillainadarasan: similar feel of all the agents, or do we want them to become more different as time passes by? But I don't think what I'm asking for is so outrageously different, uh, and would make any agent less…
+
+08:52:33 --> 08:52:39
+Zachary Yankiver: Yeah, I don't know. Did you watch any of the Dreamforce stuff? It was probably like later in the day for you.
+
+08:52:34 --> 08:52:38
+Sukanija Thillainadarasan: valuable. It would probably make things more available.
+
+08:52:41 --> 08:52:50
+Sukanija Thillainadarasan: I started to watch the keynote and then I got interrupted because we have a huge fire burning around.
+
+08:52:50 --> 08:52:51
+Zachary Yankiver: Okay.
+
+08:52:50 --> 08:52:54
+Sukanija Thillainadarasan: foundational refactoring that we only uncovered last week.
+
+08:52:51 --> 08:52:53
+Zachary Yankiver: Well.
+
+08:52:55 --> 08:53:03
+Sukanija Thillainadarasan: I only saw it until the point where the guy was getting, like, with the trailblazer, the golden blazer guy was introducing himself, that's how far I got.
+
+08:53:00 --> 08:53:11
+Zachary Yankiver: I don't remember. There was a couple of them, and I don't remember which one this was in. I don't know. I don't think it was the Benioff keynote.
+
+08:53:11 --> 08:53:16
+Zachary Yankiver: Maybe it was, but, like, there was, like, some, like, big flex around…
+
+08:53:16 --> 08:53:21
+Zachary Yankiver: Our… we don't use customer data to, like, um…
+
+08:53:22 --> 08:53:30
+Zachary Yankiver: to improve our models, and I was just like, okay, well then, that… that means there's… it's great, like, for me, like…
+
+08:53:31 --> 08:53:34
+Zachary Yankiver: customer, um…
+
+08:53:35 --> 08:53:44
+Zachary Yankiver: uh… perspective to getting there, like, man, I can't think. I didn't have coffee and breakfast this morning, and I… and I can't… I still can't think. It's only…
+
+08:53:44 --> 08:53:47
+Zachary Yankiver: Not even 9 a.m. It's going to be a long day.
+
+08:53:47 --> 08:54:00
+Zachary Yankiver: Anyways, from, like, a… from a customer perspective, it's… I'm sure it's great for them to hear, but, like, from a product perspective, like, if we're not doing that, what are… how do we train these models, or how do we train these agents to, like…
+
+08:54:00 --> 08:54:02
+Zachary Yankiver: Yeah, there.
+
+08:54:02 --> 08:54:06
+Sukanija Thillainadarasan: I mean, what you could do is make summaries.
+
+08:54:06 --> 08:54:17
+Sukanija Thillainadarasan: of… I think there's a legal loophole probably somewhere. You could probably make… and negotiate with legal, if you do summaries of what the chat was about.
+
+08:54:17 --> 08:54:25
+Sukanija Thillainadarasan: And have an agent, basically, just run through once the chat and do a summary, and delete everything it knows about that after.
+
+08:54:25 --> 08:54:38
+Sukanija Thillainadarasan: and just you get, like, an abstracted version of it, you could probably tell where it's failing. You could also do an LLM as a judge. We kind of did that in my past company, where you had an LLM kind of evaluate the output.
+
+08:54:38 --> 08:54:53
+Sukanija Thillainadarasan: And then you just kind of store the pass or fail. And when it failed, just the reasons why it failed. It is, though, a nightmare to build around it. If you knew that, if you know that from the start, you can build from scratch that way.
+
+08:54:53 --> 08:55:02
+Sukanija Thillainadarasan: But if you don't know that from the start, or it's not very clear when we can do this and when we cannot do this, it becomes very difficult to.
+
+08:55:02 --> 08:55:06
+Sukanija Thillainadarasan: retract our steps and go back of what the customers thought. I mean.
+
+08:55:02 --> 08:55:09
+Zachary Yankiver: Would you say we're still in the start? We're probably still in the start, right?
+
+08:55:10 --> 08:55:17
+Sukanija Thillainadarasan: Yeah. I mean, with beta, they told us we can still, like, see that data. At least that was what I was told. Like, the moment we go GA, we have a problem.
+
+08:55:15 --> 08:55:16
+Zachary Yankiver: Mm-hmm.
+
+08:55:17 --> 08:55:33
+Sukanija Thillainadarasan: Um, and I don't think the agents, at least the experience generation agent, will probably my assumption is stay in beta for a bit because we need to learn how customers actually use it. And we cannot do that if we just go GA and we go like, okay.
+
+08:55:26 --> 08:55:28
+Zachary Yankiver: And…
+
+08:55:33 --> 08:55:40
+Sukanija Thillainadarasan: Uh, swim agent, we don't know what will happen, but good luck, that makes no sense.
+
+08:55:40 --> 08:55:47
+Sukanija Thillainadarasan: Their argument is IP. That is like IP data. But in my head I'm like, but it's prompts.
+
+08:55:47 --> 08:56:02
+Sukanija Thillainadarasan: You could remove anything that tells us anything about the client. But on the other hand, I'm like, we have contracts with them. So if you could do a gated that's what we did with a lot of German companies I worked in, is that you just gated the people that could see the data.
+
+08:56:02 --> 08:56:16
+Sukanija Thillainadarasan: So it meant that only this set of people can see the data. And, for example, you were one of them who shouldn't see the data. I cannot really tell you what's there. I can summarize to you what is in there.
+
+08:56:09 --> 08:56:10
+Zachary Yankiver: Yeah.
+
+08:56:14 --> 08:56:21
+Zachary Yankiver: But how do you how do you argue? I think the big point that legal was making is like.
+
+08:56:16 --> 08:56:18
+Sukanija Thillainadarasan: But that's it.
+
+08:56:21 --> 08:56:25
+Zachary Yankiver: We improve our model for.
+
+08:56:26 --> 08:56:29
+Zachary Yankiver: Uh, based on, let's say.
+
+08:56:29 --> 08:56:37
+Zachary Yankiver: our customer is Nike, they're going through the Exo agent, and they're using IP in order to, like.
+
+08:56:33 --> 08:56:35
+Sukanija Thillainadarasan: Mm-hmm.
+
+08:56:37 --> 08:56:38
+Zachary Yankiver: prompt through…
+
+08:56:38 --> 08:56:54
+Zachary Yankiver: how their experience should be generated, right? And then we also have Adidas as a customer, and if we've learned from that to, like, improve the agent experience based on findings from the Nike experience, now we're gonna also improve that experience for.
+
+08:56:55 --> 08:56:58
+Zachary Yankiver: Their competitor… how do we, like…
+
+08:56:58 --> 08:57:07
+Zachary Yankiver: how do we not remove the competitive advantage based on that prompt experience for Nike, right? I think that's…
+
+08:56:59 --> 08:57:00
+Sukanija Thillainadarasan: Okay.
+
+08:57:07 --> 08:57:11
+Zachary Yankiver: That's the hurdle we need to be able to cross.
+
+08:57:07 --> 08:57:09
+Sukanija Thillainadarasan: Yeah, I mean…
+
+08:57:10 --> 08:57:12
+Sukanija Thillainadarasan: It could become a contract.
+
+08:57:13 --> 08:57:17
+Sukanija Thillainadarasan: I think it's maybe added context or removing context.
+
+08:57:17 --> 08:57:30
+Sukanija Thillainadarasan: I mean, I think that's a good question for for for sure for the platform team, meaning, like, probably Alex and Steven to think about, because technically, we don't have models. Right? Meaning, like.
+
+08:57:19 --> 08:57:21
+Zachary Yankiver: Mm-hmm.
+
+08:57:23 --> 08:57:24
+Zachary Yankiver: Yep.
+
+08:57:30 --> 08:57:46
+Sukanija Thillainadarasan: We don't have a cloud model just for this client. We don't have a cloud model for this client. If you start to do that, it becomes very difficult because then you have a million things running in at the same time. If you want to do a global update, that also takes a long time until you update it for every single instance.
+
+08:57:31 --> 08:57:32
+Zachary Yankiver: Yep.
+
+08:57:47 --> 08:57:57
+Sukanija Thillainadarasan: Um, we had that nightmare in my first company, but we made a point to customers why they shouldn't worry about it, because we're removing all of their IP from the training data.
+
+08:57:55 --> 08:57:56
+Zachary Yankiver: No.
+
+08:57:57 --> 08:58:15
+Sukanija Thillainadarasan: We're just basically training the global model in accuracy and not not nothing else. Like no one will ever see the actual output that you're generating. It will not influence the output, it will just influence how the agent thinks. And maybe this comes down to the context window.
+
+08:58:05 --> 08:58:06
+Zachary Yankiver: Yeah.
+
+08:58:15 --> 08:58:17
+Sukanija Thillainadarasan: That we just.
+
+08:58:17 --> 08:58:23
+Sukanija Thillainadarasan: keep in the same organization? That's even the question, should it be organization or space level, or environment level?
+
+08:58:21 --> 08:58:22
+Zachary Yankiver: No.
+
+08:58:22 --> 08:58:26
+Zachary Yankiver: The other the other thing to, like, counter my own question is, like.
+
+08:58:23 --> 08:58:26
+Sukanija Thillainadarasan: the context window as well.
+
+08:58:27 --> 08:58:32
+Zachary Yankiver: What the heck are these people doing that really would give them a competitive advantage over their competitors?
+
+08:58:32 --> 08:58:38
+Zachary Yankiver: competitors with agents, with our agents. I don't think there's anything there.
+
+08:58:40 --> 08:58:45
+Sukanija Thillainadarasan: No, I mean, the only thing that would make a difference…
+
+08:58:43 --> 08:58:45
+Zachary Yankiver: Speed to launch.
+
+08:58:45 --> 08:58:47
+Sukanija Thillainadarasan: is integrating your…
+
+08:58:45 --> 08:58:46
+Zachary Yankiver: Mmhm.
+
+08:58:47 --> 08:58:55
+Sukanija Thillainadarasan: No. I mean, it would be your analytics. Right? Like, which things perform better last time.
+
+08:58:55 --> 08:59:06
+Sukanija Thillainadarasan: if you want to, like, plug that in, and the… and maybe another part is Palmata, but if a competitor is also using Palmata, then, you know, what gives? That's the same thing that comes out at the end of it.
+
+08:59:03 --> 08:59:04
+Zachary Yankiver: Yeah.
+
+08:59:06 --> 08:59:10
+Sukanija Thillainadarasan: That's why I don't see IP data, so…
+
+08:59:10 --> 08:59:18
+Sukanija Thillainadarasan: critical. The content, like, actually what they write in it might be… is IP protected, right? Because it's actually things they wrote.
+
+08:59:18 --> 08:59:29
+Sukanija Thillainadarasan: and their logo. So I think there's these things we can just say, okay, whatever content is here you ignore, because for what improvements we're suggesting, because you're not.
+
+08:59:27 --> 08:59:29
+Zachary Yankiver: Yeah.
+
+08:59:29 --> 08:59:31
+Sukanija Thillainadarasan: We're not doing this here.
+
+08:59:31 --> 08:59:37
+Sukanija Thillainadarasan: But, um, that's, I think, a good discussion maybe to have in the next Agents Guild, like…
+
+08:59:34 --> 08:59:36
+Zachary Yankiver: Yes.
+
+08:59:37 --> 08:59:38
+Sukanija Thillainadarasan: Had we…
+
+08:59:38 --> 08:59:39
+Zachary Yankiver: Yeah. Okay.
+
+08:59:38 --> 08:59:42
+Sukanija Thillainadarasan: make it possible. I think we should tackle this sooner than later.
+
+08:59:40 --> 08:59:52
+Zachary Yankiver: Yeah, exactly. At least, like, let's give it some thought so that, like, this blanket… Steve… Steven's just like, yeah, we can capture stuff… memory for… for improving our ages. I'm like…
+
+08:59:52 --> 08:59:57
+Zachary Yankiver: I feel like it's gonna bite us in the ass later if we don't give it, like, some good thought.
+
+08:59:59 --> 09:00:00
+Zachary Yankiver: Uh, I don't know.
+
+09:00:00 --> 09:00:08
+Sukanija Thillainadarasan: Sure. But I will take away from me that I will put my things, my runners as skills. I mean, convert them into a skill.
+
+09:00:05 --> 09:00:19
+Zachary Yankiver: Uh, no, please, no hurry on that. Um, like, I don't think that should be your top… your top priority. I'm sure you've got a million other things you're trying to get ready for… for Beta, so don't worry about that, but maybe, like…
+
+09:00:18 --> 09:00:19
+Sukanija Thillainadarasan: Oh.
+
+09:00:19 --> 09:00:29
+Zachary Yankiver: If one, if people, maybe we could talk about that at like the platform level as well. Maybe we can get somebody to.
+
+09:00:29 --> 09:00:34
+Zachary Yankiver: To do that for us instead of you doing it.
+
+09:00:35 --> 09:00:47
+Sukanija Thillainadarasan: I mean, I'm currently filling anyway a gap, right? The team has also, like, taught me today how to write evals, or, like, how to push my evals into their evals, which I'm like, that's an interesting, uh…
+
+09:00:42 --> 09:00:43
+Zachary Yankiver: Mm-hmm.
+
+09:00:44 --> 09:00:46
+Zachary Yankiver: What?
+
+09:00:48 --> 09:00:59
+Sukanija Thillainadarasan: Exactly. It's like, well, what if this backfires? It's on me because I wrote the Pr. But I'm like a developer signed this off. So clearly I'm not qualified here.
+
+09:00:51 --> 09:00:53
+Zachary Yankiver: I mean…
+
+09:00:56 --> 09:00:58
+Zachary Yankiver: Yeah.
+
+09:00:59 --> 09:01:14
+Sukanija Thillainadarasan: Uh, no, I mean, for me at the moment, the quality is the prior figured out what needs to be in M2, where we do the cut. Everything has acceptance criteria. That also took me two days to actually go through every single point and write acceptance criteria for it.
+
+09:01:02 --> 09:01:03
+Zachary Yankiver: Okay.
+
+09:01:15 --> 09:01:26
+Sukanija Thillainadarasan: And then, uh, we need to, like, test, actually, and then once I have the runners, I can just rerun them through, like, again, you know, and see if they actually did what they were supposed to do.
+
+09:01:26 --> 09:01:30
+Sukanija Thillainadarasan: And we see an improvement, but it's…
+
+09:01:30 --> 09:01:35
+Sukanija Thillainadarasan: It's easier to tell my boss, hey, Rudolf, I don't think this is ready because.
+
+09:01:34 --> 09:01:35
+Zachary Yankiver: Yeah.
+
+09:01:35 --> 09:01:50
+Sukanija Thillainadarasan: Look at the baseline rather than say, like, I don't think it's ready. I think data points are always good, but it's a lot of time. Plus, if you have someone like Ahmed or Max, like an ML engineer in your periphery, they'll be much faster at doing this.
+
+09:01:37 --> 09:01:39
+Zachary Yankiver: Yeah, 100%.
+
+09:01:50 --> 09:01:53
+Sukanija Thillainadarasan: I think Tyler Collins probably could also pull this off.
+
+09:01:51 --> 09:01:56
+Zachary Yankiver: Yeah, he's probably our closest thing to it, but we don't have an actual ML.
+
+09:01:53 --> 09:01:54
+Sukanija Thillainadarasan: Um…
+
+09:01:56 --> 09:02:01
+Zachary Yankiver: Engineer, which I think we should get in this Denver office, but…
+
+09:02:01 --> 09:02:03
+Zachary Yankiver: Hiring has been kind of…
+
+09:02:03 --> 09:02:09
+Zachary Yankiver: Tough. In the past couple months, hopefully now we get unlocked a little bit.
+
+09:02:07 --> 09:02:08
+Sukanija Thillainadarasan: Yeah, and…
+
+09:02:11 --> 09:02:22
+Sukanija Thillainadarasan: And if not, we need to be, becoming the people to fill the skill gap because currently, I'm trying to, like, write test cases, and that was way out of my depths, and I was like, I don't know how to do this.
+
+09:02:18 --> 09:02:19
+Zachary Yankiver: Yeah.
+
+09:02:19 --> 09:02:20
+Zachary Yankiver: Yeah.
+
+09:02:22 --> 09:02:30
+Sukanija Thillainadarasan: For this, but I figured as I go, but I basically said I'm not as good as an ML engineer, they will look at more angles than I do, so…
+
+09:02:28 --> 09:02:33
+Zachary Yankiver: Yeah, yeah. Yeah, seeing that spreadsheet gave me, like…
+
+09:02:30 --> 09:02:32
+Sukanija Thillainadarasan: What do you mean?
+
+09:02:32 --> 09:02:33
+Sukanija Thillainadarasan: It's starting.
+
+09:02:35 --> 09:02:50
+Sukanija Thillainadarasan: You can see me, basically, that was… I was so depressed last week, I was like, all I did was stare at spreadsheets to figure out, shit, it's not running the way I wanted it to run, and then, like, rerunning the whole thing, which is basically happening in the background.
+
+09:02:48 --> 09:02:50
+Zachary Yankiver: At least you got your answer, though.
+
+09:02:50 --> 09:02:52
+Sukanija Thillainadarasan: But yeah. I hope.
+
+09:02:53 --> 09:03:04
+Sukanija Thillainadarasan: Well, I still have at least three more things to run, apparently, to my list. After design props, I have to, like, handle the big beast bindings, which I'm dreading.
+
+09:03:04 --> 09:03:11
+Sukanija Thillainadarasan: I need to find a developer tomorrow to volunteer to set up some templates with me on deep and nested binding, or show me how to do it.
+
+09:03:11 --> 09:03:15
+Sukanija Thillainadarasan: So I can actually have some templates that I run.
+
+09:03:16 --> 09:03:21
+Sukanija Thillainadarasan: It's a whole its own, like, physical law or like.
+
+09:03:21 --> 09:03:23
+Zachary Yankiver: Yeah.
+
+09:03:21 --> 09:03:28
+Sukanija Thillainadarasan: science law with these agents. But I have to go to the product collective now because I missed the last ones.
+
+09:03:25 --> 09:03:26
+Zachary Yankiver: Okay.
+
+09:03:29 --> 09:03:36
+Zachary Yankiver: No, I appreciate it. Thanks for walking me through it, and I'm sure this won't be the last time, um, so…
+
+09:03:36 --> 09:03:45
+Zachary Yankiver: Good luck with it. I mean, it might seem difficult right now, but you've definitely got this very, very far, so…
+
+09:03:45 --> 09:03:48
+Zachary Yankiver: Keep it. Keep it up. Yeah.
+
+09:03:51 --> 09:03:56
+Zachary Yankiver: No, you're good. You're moving forward in the right direction, so keep at it.
+
+09:03:56 --> 09:03:58
+Zachary Yankiver: Alright.

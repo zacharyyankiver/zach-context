@@ -1,0 +1,797 @@
+10:01:08 --> 10:01:10
+Bill Timpe: Hey, good morning, Zach.
+
+10:01:10 --> 10:01:12
+Zachary Yankiver: Hey, Bill!
+
+10:01:12 --> 10:01:14
+Bill Timpe: How are you doing?
+
+10:01:12 --> 10:01:14
+Zachary Yankiver: How's it going?
+
+10:01:14 --> 10:01:15
+Bill Timpe: Good, good.
+
+10:01:16 --> 10:01:19
+Zachary Yankiver: Appreciate you making the time.
+
+10:01:19 --> 10:01:24
+Bill Timpe: Yeah, no problem. I think my manager and our head of digital.
+
+10:01:24 --> 10:01:27
+Bill Timpe: Uh, services might be joining as well, too.
+
+10:01:27 --> 10:01:33
+Zachary Yankiver: Awesome. I was scrambling this morning to get the app working.
+
+10:01:33 --> 10:01:35
+Zachary Yankiver: Uh, I've been trying to…
+
+10:01:36 --> 10:01:40
+Zachary Yankiver: have it work through OAuth, and been working on that, and then…
+
+10:01:40 --> 10:01:54
+Zachary Yankiver: prior to that, it was working on a personal access token, um, and just to, like, validate some of the UI, and then I had to, like, switch it back, and it took some time, so…
+
+10:01:53 --> 10:01:55
+Bill Timpe: Okay, well…
+
+10:01:54 --> 10:02:08
+Zachary Yankiver: So I just got it connected and up and running, but uh… I'm… I'm a little concerned it might not work exactly the way I want, but at least I could walk you through some of the features and functionality, and then we can…
+
+10:01:58 --> 10:02:00
+Bill Timpe: Cool.
+
+10:02:08 --> 10:02:10
+Zachary Yankiver: You know, talk through…
+
+10:02:10 --> 10:02:12
+Zachary Yankiver: What makes sense, but uh…
+
+10:02:12 --> 10:02:18
+Zachary Yankiver: But yeah, appreciate it. Have you had a chance to use some more of the Drive integration app?
+
+10:02:13 --> 10:02:14
+Bill Timpe: Cool.
+
+10:02:18 --> 10:02:22
+Bill Timpe: Uh, you know, I haven't. I've been trying to get the team to use it a little bit more.
+
+10:02:22 --> 10:02:26
+Bill Timpe: And we literally the like.
+
+10:02:26 --> 10:02:29
+Bill Timpe: The blocker where we find the, um…
+
+10:02:29 --> 10:02:36
+Bill Timpe: Like, it's internal. We've been waiting for a large, like, block of content to drop that we need to create.
+
+10:02:36 --> 10:02:45
+Bill Timpe: And we just have teams that aren't delivering that right now. So we haven't, like, revisited the drive as much as I wanted to, but…
+
+10:02:45 --> 10:02:46
+Zachary Yankiver: That's fine.
+
+10:02:45 --> 10:02:47
+Bill Timpe: I'm hopeful that in the future we will.
+
+10:02:47 --> 10:02:56
+Zachary Yankiver: Yeah, we're definitely digging into some of these larger document formats and avoiding that timeout issue.
+
+10:02:56 --> 10:03:05
+Zachary Yankiver: So, we'll see. That's, like, our agent platform team kind of owns that decision, so I'm negotiating with them. Um…
+
+10:03:05 --> 10:03:12
+Zachary Yankiver: But I'm… like, my… the last possible thing is just to, like…
+
+10:03:12 --> 10:03:22
+Zachary Yankiver: You can make the document smaller and do multiple if you have to, but I'm trying to avoid that. I want to keep you all working in the way you're working now, so…
+
+10:03:21 --> 10:03:33
+Bill Timpe: Yeah, and I think that's definitely, like, a workaround, but as you said, it's, like, another step to add, essentially, and, like, then someone's gotta manage doing that, and yeah.
+
+10:03:29 --> 10:03:30
+Zachary Yankiver: Yeah, and then…
+
+10:03:33 --> 10:03:39
+Zachary Yankiver: And then that defeats the whole purpose. We're trying to remove steps, not add steps.
+
+10:03:37 --> 10:03:44
+Bill Timpe: Yeah, or, like, use what's existing as documents, not have to modify in any sort of way.
+
+10:03:43 --> 10:03:53
+Zachary Yankiver: Yeah, yeah. So hopefully we can sort through that fairly soon. I'll keep you posted on that.
+
+10:03:44 --> 10:03:46
+Bill Timpe: Totally get it.
+
+10:03:52 --> 10:03:53
+Bill Timpe: Cool.
+
+10:03:54 --> 10:03:57
+Bill Timpe: And then Rachel just joined.
+
+10:03:57 --> 10:03:59
+Bill Timpe: Hey? Good morning, Rachel.
+
+10:03:57 --> 10:03:59
+Zachary Yankiver: Hi, Rachel.
+
+10:03:59 --> 10:04:02
+Rachel Rosin (she/her): Hey. Nice to meet you.
+
+10:04:02 --> 10:04:05
+Zachary Yankiver: Nice to meet you too. Thanks for joining.
+
+10:04:05 --> 10:04:06
+Rachel Rosin (she/her): Okay.
+
+10:04:07 --> 10:04:10
+Bill Timpe: Um, so, Zach, if you wanna just…
+
+10:04:10 --> 10:04:25
+Bill Timpe: Was that showing me their Asana connector for Contemple? So thanks for joining, Rachel. I think it's just some good information for you, or you can see you've been a little more involved along the way with.
+
+10:04:15 --> 10:04:16
+Rachel Rosin (she/her): Cool.
+
+10:04:26 --> 10:04:32
+Bill Timpe: Oh, who's that company we're trying to work on the, like, Asana and Contentful integration with?
+
+10:04:33 --> 10:04:34
+Bill Timpe: Like a year ago.
+
+10:04:36 --> 10:04:37
+Rachel Rosin (she/her): Altuto.
+
+10:04:37 --> 10:04:39
+Bill Timpe: Altuto. Okay.
+
+10:04:39 --> 10:04:42
+Rachel Rosin (she/her): That was the recall throwback.
+
+10:04:40 --> 10:04:45
+Bill Timpe: Yeah. That was tough. I had no idea.
+
+10:04:43 --> 10:04:45
+Zachary Yankiver: Okay.
+
+10:04:45 --> 10:04:57
+Bill Timpe: but so just hoping you can, you know, if you have any additional perspectives on what Zach's doing and what he's been working on, um, you know, just in the partnership spirit of us at Contentful might be useful.
+
+10:04:56 --> 10:05:11
+Zachary Yankiver: Yeah, yeah, appreciate you joining. I'll give you just a quick intro. So I'm a product manager at Contentful. I own the marketplace, but also I'm on the Applied AI Solutions team.
+
+10:05:11 --> 10:05:20
+Zachary Yankiver: I took on a solo kind of vibe coding project to build out an Asana integration, since we didn't have the capacity, but we had a…
+
+10:05:20 --> 10:05:38
+Zachary Yankiver: a lot of signals for it. Um, so I wanted to get something up and running and out the door. Uh, but the signals that we got were just, like, we want to integrate with Asana, and not much more detail, and I'm trying to get customers to give me more there.
+
+10:05:38 --> 10:05:53
+Zachary Yankiver: But, uh, luckily, I had a call with Bill a couple weeks ago regarding another app we delivered, and mentioned this, and was hoping maybe y'all can give me some pointers, some feedback, maybe suggestions on what this app could do that could, uh.
+
+10:05:53 --> 10:06:13
+Zachary Yankiver: make the integration a lot more useful for customers, so I was gonna demo what I have so far. Fingers crossed it does what I want it to do. Um, I was telling Bill, um, we're trying to leverage OAuth for, like, authentication to make it a little bit more secure, so you'd have to go through, like, the OAuth flow in order.
+
+10:06:02 --> 10:06:04
+Rachel Rosin (she/her): Okay.
+
+10:06:13 --> 10:06:24
+Zachary Yankiver: to, like, log into Asana and integrate. Um, uh, and so I've been working on… that's probably, like, the heaviest lift that I've been working on, and uh…
+
+10:06:15 --> 10:06:17
+Rachel Rosin (she/her): Got it.
+
+10:06:24 --> 10:06:39
+Zachary Yankiver: while doing that, I… I lost my connection with Asana with… via the personal access token, so now I'm gonna… kinda had to shuffle back, and hopefully the connection still works, so, um… I'll, uh… I just, like, got it up and running.
+
+10:06:39 --> 10:06:54
+Zachary Yankiver: 5 minutes before this call, so hopefully… hopefully it looks good, um, and I could walk you through some of these features, but if not, I could at least, like, talk through what we're thinking, theoretically, um, and then looking for just some… some feedback.
+
+10:06:54 --> 10:07:05
+Zachary Yankiver: potential other opportunity for features to include that would be really beneficial for our, um, our joint customers. And then, finally, after the fact, um.
+
+10:07:05 --> 10:07:15
+Zachary Yankiver: Wanted to see if there was anyone on your partnership side that we can, like, connect with, um, so that when we launch this, maybe we can kind of…
+
+10:07:15 --> 10:07:32
+Zachary Yankiver: go to market together with some shared story here that could be really exciting, and we have a, um, Adam Weinstein on our side who handles, um, these types of, like, integration partners that I would want to, like, have somebody connect with, and maybe he's already pursuing it, I've already mentioned it to him, so…
+
+10:07:32 --> 10:07:36
+Zachary Yankiver: If you had just, like, a name or something, or if it was…
+
+10:07:36 --> 10:07:42
+Zachary Yankiver: one of you, um, that would be helpful, too. Um, so let me jump into… do you have any questions before I get started?
+
+10:07:46 --> 10:08:01
+Zachary Yankiver: Awesome. Alright, so very, very messy configuration screen right now, just because of what I mentioned. We were trying to do some OAuth integration prior, uh, or right now, and I had to go back to the prior functionality of.
+
+10:08:01 --> 10:08:16
+Zachary Yankiver: connecting via personal access token, so I wouldn't be too concerned with that. But then, from there, um, this… this part of the configuration is, like, what are the content types you want this app to live on, and where, like, which.
+
+10:08:16 --> 10:08:26
+Zachary Yankiver: content types do you want to integrate with Asana, and then, uh, picking out your, like, workspace and project, and you can select multiple projects as well.
+
+10:08:26 --> 10:08:42
+Zachary Yankiver: And then this kind of relates to this kind of test space that I created where it has a little… has a bunch of tasks that I've already kind of tested the integration with, as well as some, like, statuses for.
+
+10:08:42 --> 10:08:45
+Zachary Yankiver: For the tasks…
+
+10:08:45 --> 10:08:57
+Zachary Yankiver: So, once you've set this configuration up and saved it, when you get into your content itself… oops, sorry, the new nav here is still throwing me off. Um…
+
+10:08:57 --> 10:09:04
+Zachary Yankiver: Once you do that, you get into a entry, and…
+
+10:09:04 --> 10:09:09
+Zachary Yankiver: Once you've already connected, you can manage the task via the sidebar.
+
+10:09:09 --> 10:09:12
+Zachary Yankiver: Um, and so…
+
+10:09:12 --> 10:09:25
+Zachary Yankiver: I can open this up, and I can see the description that gets passed over to Asana. I could change this, um, or I can add a comment, so…
+
+10:09:25 --> 10:09:29
+Zachary Yankiver: that comment, and I can say.
+
+10:09:29 --> 10:09:36
+Zachary Yankiver: More information or whatever we wanted to do, and I can save, add the comment.
+
+10:09:37 --> 10:09:44
+Zachary Yankiver: Um, save the description. I could probably combo those into one button. Um, oh!
+
+10:09:44 --> 10:09:47
+Zachary Yankiver: Yeah, it's telling me…
+
+10:09:47 --> 10:09:54
+Zachary Yankiver: Yeah, that's what I feared, the integration is not set up. But basically, at the end of that…
+
+10:09:47 --> 10:09:48
+Rachel Rosin (she/her): It's great.
+
+10:09:49 --> 10:09:50
+Bill Timpe: Yeah.
+
+10:09:54 --> 10:10:07
+Zachary Yankiver: um, you would see the description updated here, and then you could see I already tested this before, so I just need to get that, um, connection set back up, but then you would see, like.
+
+10:10:07 --> 10:10:09
+Zachary Yankiver: the comments in here. So that's, like…
+
+10:10:10 --> 10:10:24
+Zachary Yankiver: the most basic functionality of kind of relaying information. If somebody's working in Contentful and wants to update something in Asana, or vice versa, they would see that here. Um, but the… but the…
+
+10:10:24 --> 10:10:39
+Zachary Yankiver: really exciting thing is using our new, uh, app actions via automations, where now you can set up… let me see one that's, like, already built. Okay, so you could set up an…
+
+10:10:39 --> 10:10:54
+Zachary Yankiver: an automation here, so, like, when a new entry is created, it can trigger an action to, like, create a task in Asana and drop it in Asana. Um, also, we can say, like.
+
+10:10:54 --> 10:11:00
+Zachary Yankiver: We can do things like when an entry is moved from, like, draft to…
+
+10:11:00 --> 10:11:11
+Zachary Yankiver: published, something can be triggered in Asana, um, and then, uh, one feature I haven't built yet that I would assume is probably helpful is, like.
+
+10:11:12 --> 10:11:26
+Zachary Yankiver: tying in the Asana status and the… based on what happens in Contentful. So maybe you want to, like, on publish, move it to done or something like that.
+
+10:11:24 --> 10:11:26
+Rachel Rosin (she/her): Yeah.
+
+10:11:26 --> 10:11:37
+Zachary Yankiver: and then the other… the other thing that I haven't added yet that… that I think would be helpful is, like, in the task… or in the entry itself.
+
+10:11:37 --> 10:11:39
+Zachary Yankiver: Based on the, like…
+
+10:11:39 --> 10:11:52
+Zachary Yankiver: status, maybe there… we can… we can do, like, a status… another status field here, um, that… that aligns with the status that's in here, so whether it's in…
+
+10:11:45 --> 10:11:47
+Rachel Rosin (she/her): Mm-hmm.
+
+10:11:52 --> 10:12:06
+Zachary Yankiver: in progress or done, and then if that status is changed on the entry, it changes in Asana. So those are the kind of key features I'm… I… we look to deliver with this.
+
+10:12:06 --> 10:12:11
+Zachary Yankiver: Are there any other, maybe, like, I'm kind of focused in on the task…
+
+10:12:11 --> 10:12:19
+Zachary Yankiver: Uh, part, maybe there's something deeper Asana knowledge that I don't have that maybe is worth.
+
+10:12:12 --> 10:12:13
+Rachel Rosin (she/her): Yep.
+
+10:12:19 --> 10:12:22
+Zachary Yankiver: exploring with an integration.
+
+10:12:22 --> 10:12:38
+Bill Timpe: So, for me, Zach, I think the, like, the connection to the status field will be really, like, beneficial, because then in Asana, that can also trigger rules or, like, actions that can help either, like, assign reviewers or can help, like.
+
+10:12:38 --> 10:12:42
+Bill Timpe: triage what's been published into, like.
+
+10:12:42 --> 10:12:57
+Bill Timpe: a content library, uh, project or something like that. So, um, I think, like, a big opportunity there is also thinking about, like, what custom fields can be created in Asana that can, like, kick off workflows within Asana in order to, like.
+
+10:12:56 --> 10:12:58
+Zachary Yankiver: Mm-hmm.
+
+10:12:57 --> 10:13:03
+Bill Timpe: keep people within the apps that they want to work in. Um, one, like…
+
+10:13:03 --> 10:13:12
+Bill Timpe: One speed bump we encounter a lot is just getting people to move from one app to another in order to, like, review things or see things.
+
+10:13:12 --> 10:13:23
+Bill Timpe: Um, so, like, while we do have a preview environment that makes things pretty easy for QA, it's still a little, like, hurdle to get people moving from Asana into a different app.
+
+10:13:22 --> 10:13:24
+Zachary Yankiver: Mm-hmm.
+
+10:13:23 --> 10:13:41
+Bill Timpe: So I'm trying to think if there's, like, opportunities there to, like, inform people or bring more information into Asana or, like, from Contentful, um, just in order to, like, give people further context before, like, having to jump into a preview link or just.
+
+10:13:41 --> 10:13:44
+Bill Timpe: Like, make those additional…
+
+10:13:44 --> 10:13:46
+Bill Timpe: Step for review.
+
+10:13:46 --> 10:13:51
+Zachary Yankiver: Well, I was just logged in, and now it decides.
+
+10:13:51 --> 10:13:56
+Zachary Yankiver: Turned to log me out. Okay, I was just trying to pull up the…
+
+10:13:56 --> 10:13:57
+Zachary Yankiver: Um…
+
+10:13:57 --> 10:14:06
+Zachary Yankiver: that modal and see what other pieces of information — where is this? Here we go.
+
+10:14:06 --> 10:14:08
+Bill Timpe: I do say it really.
+
+10:14:06 --> 10:14:08
+Zachary Yankiver: Uh, what other…
+
+10:14:08 --> 10:14:18
+Zachary Yankiver: Pieces of information would be helpful in that modal to transfer from Contentful and into Asana.
+
+10:14:18 --> 10:14:21
+Zachary Yankiver: So here, let me just go back to the app.
+
+10:14:22 --> 10:14:33
+Bill Timpe: Um, if there was a way to pull the, like, nested URL, or nested page where content is, that might also help, like, um…
+
+10:14:33 --> 10:14:36
+Bill Timpe: with just information sharing back into Asana.
+
+10:14:37 --> 10:14:44
+Zachary Yankiver: So like the slug or what do you mean by the nest? Okay, so.
+
+10:14:41 --> 10:14:42
+Bill Timpe: Yeah.
+
+10:14:43 --> 10:14:51
+Bill Timpe: If you're, like… so this would be, like, a page component, but if there are nested components beneath it that are being worked on.
+
+10:14:50 --> 10:14:52
+Zachary Yankiver: Oh, like a…
+
+10:14:51 --> 10:14:52
+Bill Timpe: If, like.
+
+10:14:52 --> 10:15:02
+Bill Timpe: The top level could be pulled and brought in, so that way it's, like, very clearly tracked, um, the, like, where work is being done.
+
+10:14:52 --> 10:14:53
+Zachary Yankiver: Mm-hmm.
+
+10:15:02 --> 10:15:04
+Bill Timpe: That could also be helpful.
+
+10:15:03 --> 10:15:16
+Zachary Yankiver: So, like, looking at the, like, reference tree, basically, and being able to see, like, the other entries that are also being worked on via this task in Asana.
+
+10:15:14 --> 10:15:22
+Bill Timpe: Yeah, or even the, like, top-level entry where whatever's being worked on will actually live on the front-facing website.
+
+10:15:22 --> 10:15:29
+Zachary Yankiver: Okay, yeah, that's helpful. Um, I'm wondering if that's something we want to do via the, like.
+
+10:15:29 --> 10:15:40
+Zachary Yankiver: configuration and, like, decide… maybe they can decide, like, what fields within an entry make sense to share over to Asana.
+
+10:15:40 --> 10:15:46
+Zachary Yankiver: And like if we want to include some of the reference material as well. So.
+
+10:15:45 --> 10:15:54
+Bill Timpe: That could be part of maybe a workflow too within Contentful. So that way, like, if you kick off a certain workflow, it shares certain information maybe.
+
+10:15:45 --> 10:15:47
+Rachel Rosin (she/her): Yeah.
+
+10:15:54 --> 10:16:06
+Zachary Yankiver: Yeah, yeah, I think that should be able to come out of the box with the app actions built on top of this. So if you wanted to build a workflow with an automation that says.
+
+10:16:06 --> 10:16:08
+Zachary Yankiver: Um, based on…
+
+10:16:08 --> 10:16:22
+Zachary Yankiver: you know, moving or, like, editing this entry, pass over these fields, um, like, on update or something like that to the Asana task.
+
+10:16:22 --> 10:16:24
+Bill Timpe: Yeah, something.
+
+10:16:22 --> 10:16:24
+Rachel Rosin (she/her): Yeah, like…
+
+10:16:24 --> 10:16:25
+Bill Timpe: Federator.
+
+10:16:25 --> 10:16:32
+Rachel Rosin (she/her): I was going to say, yeah, like a perfect example would be like if someone updates a taxonomy value, like we want to know about it.
+
+10:16:32 --> 10:16:40
+Zachary Yankiver: Mm-hmm. Okay. Okay, so, like, on update, send field that's updated to…
+
+10:16:41 --> 10:16:46
+Zachary Yankiver: As, like, a comment, or as a added description to the task?
+
+10:16:46 --> 10:16:56
+Bill Timpe: Or even possibly, have you looked at, like, creating new tasks from Contentful? Because it might be worthwhile, like, in that case.
+
+10:16:56 --> 10:16:58
+Bill Timpe: As a notification system back.
+
+10:16:58 --> 10:17:13
+Bill Timpe: Like, if someone creates a new taxonomy, it should go through a review process to make sure it's aligned with, like, business objectives. So, possibly, when new entry is created of a certain type, then it creates a new task in Asana that's, like, prepped and ready for, like, business.
+
+10:17:13 --> 10:17:23
+Zachary Yankiver: I've already… yeah, I've already tested that automation, that works. So, on creation of a new entry, we can create a new task in Asana.
+
+10:17:13 --> 10:17:15
+Bill Timpe: stakeholder review.
+
+10:17:17 --> 10:17:19
+Bill Timpe: Bye.
+
+10:17:23 --> 10:17:30
+Bill Timpe: Yeah, we've also sort of along the QA line since I think there's a lot of value there.
+
+10:17:30 --> 10:17:43
+Bill Timpe: We also tried to use workflows to, like, manage our QA process a little better, but the, like, connection between Contentful and Asana, as far as, like, information sharing.
+
+10:17:43 --> 10:17:50
+Bill Timpe: didn't work out very well for us. So, like, if there is more granularity around the steps.
+
+10:17:50 --> 10:17:56
+Bill Timpe: Uh, with a workflow in order to, like, trigger those actions inside of Asana for QA.
+
+10:17:56 --> 10:17:59
+Bill Timpe: Like, I think there's a lot of value there for that.
+
+10:17:58 --> 10:18:07
+Zachary Yankiver: Yeah, I can dig it, like, so… so would you say, like, upon creating an entry.
+
+10:18:08 --> 10:18:12
+Zachary Yankiver: There's… is there, like, some other…
+
+10:18:12 --> 10:18:18
+Zachary Yankiver: like, subtask or something that would need to be created in Asana or something like that.
+
+10:18:18 --> 10:18:29
+Bill Timpe: That could be. Like, if you look at it from the Asana side, we could have certain rules that trigger based on what section a task is placed in or created in.
+
+10:18:29 --> 10:18:46
+Bill Timpe: So if, like, a new task is created in the incoming from Contentful, it could trigger the creation of a subtask that is specifically, like, QA that is then assigned to someone, even, like, given a date, so it automatically gets created into, like, their pipeline of work to be done.
+
+10:18:46 --> 10:18:58
+Zachary Yankiver: Got it, got it. Would you think it's best to create that other automation in Asana, or would it be helpful to try and configure that from Contentful?
+
+10:18:59 --> 10:19:01
+Bill Timpe: I…
+
+10:19:01 --> 10:19:02
+Bill Timpe: I kind of…
+
+10:19:01 --> 10:19:02
+Rachel Rosin (she/her): I'm…
+
+10:19:02 --> 10:19:03
+Bill Timpe: Go ahead.
+
+10:19:03 --> 10:19:05
+Rachel Rosin (she/her): I would say let.
+
+10:19:05 --> 10:19:08
+Rachel Rosin (she/her): People can figure in a sauna.
+
+10:19:08 --> 10:19:26
+Rachel Rosin (she/her): Because what I'm thinking is, yeah, if you're looking at this from, like, an integration point of view, the level of customization that any customer could do within Asana is going to be wildly different. So, you try to plan for too much automation in Contentful, like, the delta to getting it into their environment might be…
+
+10:19:19 --> 10:19:20
+Zachary Yankiver: Yeah.
+
+10:19:26 --> 10:19:28
+Rachel Rosin (she/her): Different for each use case.
+
+10:19:28 --> 10:19:36
+Zachary Yankiver: Yeah, 100%. That's what I assumed. I just didn't want to make that full assumption.
+
+10:19:36 --> 10:19:42
+Zachary Yankiver: on trigger… like, on creation of Contentful Entry, maybe, like.
+
+10:19:42 --> 10:19:46
+Zachary Yankiver: The automation is place it into one of these, like.
+
+10:19:46 --> 10:19:58
+Zachary Yankiver: statuses, and then based on what status it's in, then they can set up an automation in Asana to, say, create subtask. Um, but I could look into, like.
+
+10:19:59 --> 10:20:04
+Zachary Yankiver: Automatically creating a subtask, too, if that's helpful.
+
+10:20:05 --> 10:20:09
+Rachel Rosin (she/her): I think that could be helpful, yeah, as, like, the creation of the subtask.
+
+10:20:10 --> 10:20:19
+Rachel Rosin (she/her): Yeah, I think it's helpful, and then that enough is, like, a good enough trigger for any other customization within Asana, once it's available.
+
+10:20:19 --> 10:20:20
+Zachary Yankiver: Mm-hmm.
+
+10:20:19 --> 10:20:25
+Rachel Rosin (she/her): Um, and then the only other thing to explore would be, yeah, just, like, in your setup is…
+
+10:20:25 --> 10:20:30
+Rachel Rosin (she/her): the capability to do, like, custom field mapping. Um…
+
+10:20:30 --> 10:20:38
+Rachel Rosin (she/her): Because that might be something, yeah, when you're creating a task is like to have an option of.
+
+10:20:31 --> 10:20:33
+Zachary Yankiver: So, like…
+
+10:20:38 --> 10:20:42
+Rachel Rosin (she/her): You know, setting a custom field, like, maybe…
+
+10:20:42 --> 10:20:45
+Rachel Rosin (she/her): A workflow status or something, yeah.
+
+10:20:42 --> 10:20:43
+Bill Timpe: Like that.
+
+10:20:45 --> 10:20:47
+Bill Timpe: Yeah, the custom field is…
+
+10:20:45 --> 10:20:50
+Zachary Yankiver: Okay, so I don't have them here, but if I did…
+
+10:20:47 --> 10:20:49
+Rachel Rosin (she/her): Oh.
+
+10:20:50 --> 10:20:55
+Rachel Rosin (she/her): Yeah, like, if you did have custom fields on this task, yeah, like, you would see them.
+
+10:20:55 --> 10:20:57
+Bill Timpe: Shouldn't.
+
+10:20:55 --> 10:21:00
+Rachel Rosin (she/her): above project details or test case. Yeah.
+
+10:20:57 --> 10:21:00
+Bill Timpe: Shouldn't test case here?
+
+10:21:00 --> 10:21:01
+Bill Timpe: Yeah, okay.
+
+10:21:01 --> 10:21:03
+Zachary Yankiver: I'm sorry?
+
+10:21:03 --> 10:21:11
+Bill Timpe: Uh, on the project level, you have test case as a custom field. Um, so if you clo… yeah, let me…
+
+10:21:12 --> 10:21:16
+Bill Timpe: That column of test case? Yeah. That's a custom field.
+
+10:21:13 --> 10:21:14
+Zachary Yankiver: Got this.
+
+10:21:16 --> 10:21:23
+Zachary Yankiver: Got it. So being able to map a field in an entry to a custom field in Asana?
+
+10:21:23 --> 10:21:33
+Bill Timpe: Yeah, that's also really valuable for, like, not only triggering rules, but also, like, sorting information for, like, our portfolios or, like, leveling up things.
+
+10:21:33 --> 10:21:38
+Zachary Yankiver: So what would be, like, a common use case there?
+
+10:21:38 --> 10:21:51
+Bill Timpe: We use custom fields internally mainly for, like, organizing projects or adding, like, sortable information that otherwise, like, wouldn't be found within a description.
+
+10:21:51 --> 10:21:56
+Bill Timpe: So, it looks like for a test case, it's sort of a, um…
+
+10:21:56 --> 10:21:58
+Bill Timpe: Like status field?
+
+10:21:58 --> 10:21:59
+Zachary Yankiver: Yes.
+
+10:21:58 --> 10:22:04
+Bill Timpe: Um, so we do also have, like, custom fields we'll use for some projects that are a status field.
+
+10:22:04 --> 10:22:09
+Zachary Yankiver: Got it. So if I added some sort of status field in the entry…
+
+10:22:09 --> 10:22:14
+Zachary Yankiver: And then based on that, updating the…
+
+10:22:14 --> 10:22:21
+Zachary Yankiver: this status field in the custom field, that would be helpful.
+
+10:22:20 --> 10:22:35
+Bill Timpe: Yeah, that's like another way users will, like, trigger a lot of automations and actions inside of Asana. And I'll say, I think, like, with the AI we're building into the tool, that's gonna become more valuable as, like, a field.
+
+10:22:35 --> 10:22:41
+Bill Timpe: to reference or draw information from at like a larger organization perspective.
+
+10:22:41 --> 10:22:49
+Zachary Yankiver: Got it. And if I had to do this iteratively, would you say the current functionality I have would be like.
+
+10:22:49 --> 10:23:00
+Zachary Yankiver: Good enough to solve most use cases, and then some of these new features we talked about would be, like, a nice to… like, a nice to add on after the fact, like, from a prioritization standpoint.
+
+10:23:00 --> 10:23:10
+Bill Timpe: I think so. I think the biggest thing is, like, not only creating new fields, but also updating existing ones. Because that's, like, probably…
+
+10:23:07 --> 10:23:09
+Zachary Yankiver: Mm-mm.
+
+10:23:10 --> 10:23:20
+Bill Timpe: I don't know if you've run into difficulties with that, but that would be, like, I think the most important thing would be the updating versus creating new.
+
+10:23:20 --> 10:23:24
+Zachary Yankiver: Yeah, no, I was able to update the description, which is…
+
+10:23:25 --> 10:23:37
+Zachary Yankiver: you know, I can update that. Um, so I guess maybe updating, like, assignee, due date, dependencies, all those other fields as well, those existing fields.
+
+10:23:37 --> 10:23:39
+Bill Timpe: If that can be.
+
+10:23:37 --> 10:23:45
+Rachel Rosin (she/her): And then I would, yeah, like, comments also, too, because, yeah, and that helps, yeah, just…
+
+10:23:41 --> 10:23:42
+Zachary Yankiver: Yeah.
+
+10:23:45 --> 10:23:51
+Rachel Rosin (she/her): create more records of stuff that like AI can be trained to read as history.
+
+10:23:51 --> 10:23:53
+Zachary Yankiver: Awesome.
+
+10:23:53 --> 10:24:04
+Zachary Yankiver: Okay, no, this is super helpful. I'm hoping to get something out next month, so I'll be spending some significant time on it.
+
+10:24:04 --> 10:24:20
+Zachary Yankiver: But I think this gives me exactly what I need. I, like, besides the OAuth piece, I think those are some good features that we'll want to deliver with it, and I'll, uh… I'll try to get them all in, but I think I have a good idea of, like, cutoff there.
+
+10:24:21 --> 10:24:23
+Bill Timpe: Cool, Zach. It's looking good.
+
+10:24:23 --> 10:24:34
+Zachary Yankiver: Oh, thank you. Yeah, I wish I got the integration to actually work. It would have been cool to see that, but unfortunately, it took me a minute.
+
+10:24:31 --> 10:24:33
+Bill Timpe: Yeah.
+
+10:24:33 --> 10:24:36
+Rachel Rosin (she/her): It's always when you've got eyes on it, yeah.
+
+10:24:35 --> 10:24:47
+Zachary Yankiver: Exactly, exactly. But if you're open to it, when I feel like I'm in a decent place, could I, like, email you a video and… or something like that, and you guys can give me some, like, additional feedback?
+
+10:24:47 --> 10:24:49
+Bill Timpe: Yeah, definitely.
+
+10:24:50 --> 10:25:07
+Zachary Yankiver: Awesome. All right, well, I'll give you all back some time here, um, and I'll let you know if I have any follow-ups, but this has been really helpful. I just want to make sure that what we're delivering will be valuable, so don't, like, just, like, assuming what the features and functionality should be.
+
+10:25:07 --> 10:25:13
+Zachary Yankiver: Um, so glad to speak to the Asana experts and hear directly from you.
+
+10:25:13 --> 10:25:18
+Rachel Rosin (she/her): Yeah. This is cool. This is exciting to see.
+
+10:25:13 --> 10:25:15
+Bill Timpe: Cool. Yeah.
+
+10:25:16 --> 10:25:18
+Bill Timpe: Yeah. Thanks for sharing it.
+
+10:25:17 --> 10:25:23
+Zachary Yankiver: Oh, and if you do have the name for who manages partnerships, that'd be great to share.
+
+10:25:22 --> 10:25:23
+Rachel Rosin (she/her): Um, I don't know.
+
+10:25:25 --> 10:25:29
+Rachel Rosin (she/her): Let me look. Yeah, it's Tony Lamb.
+
+10:25:30 --> 10:25:31
+Rachel Rosin (she/her): Oh.
+
+10:25:30 --> 10:25:36
+Jessie Xu: Just out of curiosity, do you imagine this is something that is living on the Contentful marketplace?
+
+10:25:36 --> 10:25:37
+Zachary Yankiver: Yes.
+
+10:25:37 --> 10:25:39
+Rachel Rosin (she/her): Yeah, yeah, for sure. Could be.
+
+10:25:37 --> 10:25:39
+Jessie Xu: Okay.
+
+10:25:39 --> 10:25:46
+Jessie Xu: Is this something that would also live on the Asana app marketplace, if you guys have something for that?
+
+10:25:47 --> 10:25:49
+Zachary Yankiver: We don't… we wouldn't…
+
+10:25:47 --> 10:25:49
+Rachel Rosin (she/her): The… yeah.
+
+10:25:49 --> 10:25:50
+Rachel Rosin (she/her): Oh.
+
+10:25:49 --> 10:26:01
+Zachary Yankiver: we wouldn't require an Asana Marketplace app for this to work. Sometimes with our integrations, we need, like, the two-way connection, but for this, I don't think we'll need that. But if…
+
+10:26:01 --> 10:26:12
+Zachary Yankiver: If it makes sense to put something on the Asana Marketplace as, like, a shared opportunity, we can think about that. I just… that might cause some confusion for users.
+
+10:26:12 --> 10:26:18
+Rachel Rosin (she/her): Yeah, okay. Um, but yeah, we do have an app marketplace, if… yeah.
+
+10:26:18 --> 10:26:29
+Rachel Rosin (she/her): if stars align. Um, and then I just shared in the chat, um, Tony Lamb is the, um, head of the, uh, partner development, um.
+
+10:26:29 --> 10:26:33
+Rachel Rosin (she/her): Uh, account management, uh, for our product team for integrations.
+
+10:26:33 --> 10:26:44
+Zachary Yankiver: Perfect. Thank you so much. Yeah, I'll share that with Adam, and like I said, I think he's already been trying to reach out, so maybe he already spoke with Tony, but I'll double check.
+
+10:26:43 --> 10:26:58
+Rachel Rosin (she/her): Yeah, and if not, let me know and we can like double tap too, because I think in particular also our product teams are very focused on functionality for marketers in particular. So this is a great use case and integration for that.
+
+10:26:54 --> 10:26:56
+Zachary Yankiver: Mm-hmm.
+
+10:26:58 --> 10:27:02
+Rachel Rosin (she/her): Um, so… yeah, we can definitely get eyes on it.
+
+10:26:58 --> 10:27:00
+Zachary Yankiver: There we go.
+
+10:27:02 --> 10:27:10
+Zachary Yankiver: Perfect. Sounds great. Well, thank you so much again. Really appreciate it and hope to chat soon.
+
+10:27:09 --> 10:27:11
+Rachel Rosin (she/her): Sounds good. Thanks.
+
+10:27:10 --> 10:27:12
+Jessie Xu: Thanks, guys.
+
+10:27:11 --> 10:27:13
+Bill Timpe: Oh, bye.

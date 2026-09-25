@@ -1,0 +1,719 @@
+14:32:43 --> 14:32:59
+Andrew Westgard: done that many a time, like, twice today, so you're not… Um, cool. I wanted to… to give a review before I'm off. I have tried my… my best to leave it in a good spot. I can do some edits on Wednesday before.
+
+14:32:59 --> 14:33:00
+Andrew Westgard: But…
+
+14:33:00 --> 14:33:11
+Andrew Westgard: I've been collaborating a lot with Tyler, running through ideas, because he's right there. Um, this should be fairly aligned. I think there might be some updates.
+
+14:33:11 --> 14:33:18
+Andrew Westgard: I'm working on, like, sets that have been nested within Compose components and things like that, where that might be a little bit…
+
+14:33:18 --> 14:33:27
+Andrew Westgard: Not fully aligned with this at the moment. There might be some complexities there, but overall, I think the… the, um…
+
+14:33:30 --> 14:33:36
+Andrew Westgard: The vision and the thing fits the problem and is scalable to do.
+
+14:33:37 --> 14:33:41
+Andrew Westgard: what we're… what we're asking, uh, to do. So…
+
+14:33:41 --> 14:33:43
+Andrew Westgard: Um…
+
+14:33:43 --> 14:33:45
+Andrew Westgard: Design sets.
+
+14:33:45 --> 14:33:47
+Andrew Westgard: Yep, this is the right one.
+
+14:33:47 --> 14:33:59
+Andrew Westgard: We are… I'm gonna start with the customer value, right? We want to provide, kind of, governance from a design perspective to make the, uh…
+
+14:33:59 --> 14:34:13
+Andrew Westgard: To allow the marketer to have a far easier time selecting design values, properties, visual treatments of components and composed components, et cetera, while making experiences.
+
+14:34:13 --> 14:34:26
+Andrew Westgard: reducing the list of tokens to select, all that good jazz. Um, I think while also maintaining some flexibility from, like, a creative perspective, and I think that this…
+
+14:34:26 --> 14:34:31
+Andrew Westgard: Where we're going fits that that that problem value or that that filled.
+
+14:34:32 --> 14:34:37
+Andrew Westgard: Yeah, my words are escaping me.
+
+14:34:37 --> 14:34:40
+Andrew Westgard: How I've been thinking about this and then discussing it with Emily.
+
+14:34:40 --> 14:34:55
+Andrew Westgard: when you're applying, sets should probably be done very similar to a designer workflow, kind of starting from the ground up, right? So, like, if I want to provide really strict governance, I would want to maybe start at the button level, creating a… a…
+
+14:34:55 --> 14:35:09
+Andrew Westgard: a set for buttons, so here we're adding design sets as a… as a separate tab. Um, we're gonna create a set, we're gonna call the set primary. This is gonna be the butt, uh, primary…
+
+14:35:10 --> 14:35:12
+Zachary Yankiver: So I think…
+
+14:35:10 --> 14:35:13
+Andrew Westgard: button variant.
+
+14:35:12 --> 14:35:13
+Zachary Yankiver: This button.
+
+14:35:13 --> 14:35:17
+Zachary Yankiver: Is this button, uh, composed, or… or…
+
+14:35:16 --> 14:35:19
+Andrew Westgard: This is a Coda component. So this would be like…
+
+14:35:17 --> 14:35:19
+Zachary Yankiver: Yeah, but…
+
+14:35:19 --> 14:35:28
+Zachary Yankiver: So I think what… based on the solution, maybe I'm, like, not up to date on the RFC, but last I understood was…
+
+14:35:28 --> 14:35:38
+Zachary Yankiver: we wouldn't set anything at the, like, lowest level. The groups would only be at the composed component level, but I'm not… I'm not sure.
+
+14:35:37 --> 14:35:41
+Andrew Westgard: Oh, okay, then I guess this could…
+
+14:35:41 --> 14:35:44
+Andrew Westgard: It might need some slight variation.
+
+14:35:44 --> 14:35:50
+Zachary Yankiver: I mean, I think it'll get the point across either way for the, like, purpose.
+
+14:35:44 --> 14:35:47
+Andrew Westgard: But I thought we could apply it.
+
+14:35:48 --> 14:35:50
+Andrew Westgard: But I also have this.
+
+14:35:50 --> 14:36:02
+Andrew Westgard: I have this at the Compose level, um, as well. So it's at the button, and then the Compose. I'm working at, like, a section. I think it will be very similar. Um, it should be scalable, very…
+
+14:35:52 --> 14:35:54
+Zachary Yankiver: Okay.
+
+14:36:02 --> 14:36:17
+Andrew Westgard: similarly up to… to that level. Templates, like, we're talking about… we're kind of limiting it to, like, what Aaron showed, of, like, a three-card layout, where you select… like, I want this to be my emphasized, right? Like, that's kind of where I am imagining, like.
+
+14:36:17 --> 14:36:18
+Andrew Westgard: this…
+
+14:36:18 --> 14:36:22
+Andrew Westgard: Work, like, stops, kind of? Like, you could start…
+
+14:36:22 --> 14:36:38
+Andrew Westgard: I guess you could maybe go full page level if you put in a lot of work. Anyways, I'll just walk through it. You create, for the sake of this demo, you create a primary button variant because you're not bringing in the variant prop. You have your just background color.
+
+14:36:38 --> 14:36:42
+Andrew Westgard: All that kind of jazz. So we select our…
+
+14:36:42 --> 14:36:59
+Andrew Westgard: Our tokens for say button primary border color is going to also be primary. Our color text color is going to be white. You could also add a size variant, et cetera. But for this sake, we're adding a primary variant.
+
+14:36:59 --> 14:37:10
+Andrew Westgard: updating size at this moment. So now this set has been applied to the button. Now we're going to make a, we're going to start making a set to our hero.
+
+14:37:10 --> 14:37:16
+Andrew Westgard: Hero, of course, is a composite component. It has all this stuff in it.
+
+14:37:16 --> 14:37:19
+Andrew Westgard: For sake of this, we're gonna make…
+
+14:37:19 --> 14:37:24
+Andrew Westgard: I'll make two just for… might take a minute, but we're gonna make a…
+
+14:37:24 --> 14:37:27
+Andrew Westgard: Default variant for this, so…
+
+14:37:27 --> 14:37:36
+Andrew Westgard: Call this, like, default styling, style of basic hero. For the description, our background color is going to be white.
+
+14:37:36 --> 14:37:46
+Andrew Westgard: Our title color is going to be black, our description color is also going to be black, and we are going to.
+
+14:37:46 --> 14:37:59
+Andrew Westgard: assign both the buttons to be the primary variant. So we are saying, like, okay, for this hero default, we are going to make sure that it's only using a primary button.
+
+14:37:59 --> 14:38:13
+Andrew Westgard: style, right? That's the set that we're applying, right? We're not gonna let a marketer select the button color here, we're just going to say, like, this is the set variant. Again, I know you mentioned you might not do this, so then you would set.
+
+14:38:13 --> 14:38:25
+Andrew Westgard: probably hear the button background color as well. Um, I just thought, like, if you assigned a child set, it would make the most sense to bring in those sets as a…
+
+14:38:16 --> 14:38:18
+Zachary Yankiver: Yeah, so…
+
+14:38:25 --> 14:38:26
+Andrew Westgard: Um…
+
+14:38:26 --> 14:38:36
+Zachary Yankiver: Yeah, I agree. I think that was, like, the original idea here. I think, like, again, I think it's fine to get the point across, but, um…
+
+14:38:28 --> 14:38:29
+Andrew Westgard: Preset.
+
+14:38:34 --> 14:38:36
+Andrew Westgard: Yep.
+
+14:38:36 --> 14:38:46
+Zachary Yankiver: One thing that we might need to change, and again, doesn't have to be prior to this meeting, but, uh, just generally, is, like.
+
+14:38:47 --> 14:38:54
+Zachary Yankiver: Understanding the visual of, like, what it would look like to create these multiple sets…
+
+14:38:54 --> 14:39:03
+Zachary Yankiver: Across all the components and props at this composed component level, so right now, like, you have button…
+
+14:38:58 --> 14:38:59
+Andrew Westgard: I…
+
+14:39:03 --> 14:39:17
+Zachary Yankiver: as childs, but… as children? As childs? Um, as children, but, like, also, if they wanted to, like, create a button set that… sorry, you're navigating away, I need to go back and…
+
+14:39:16 --> 14:39:18
+Andrew Westgard: Oh, sorry, my bad.
+
+14:39:21 --> 14:39:22
+Zachary Yankiver: No.
+
+14:39:23 --> 14:39:29
+Zachary Yankiver: So here, when you create a design set, when you select create a design set, like.
+
+14:39:26 --> 14:39:28
+Andrew Westgard: Yeah.
+
+14:39:29 --> 14:39:32
+Zachary Yankiver: Button isn't even shown.
+
+14:39:32 --> 14:39:35
+Zachary Yankiver: Besides, as a child, right?
+
+14:39:36 --> 14:39:38
+Andrew Westgard: Yeah.
+
+14:39:38 --> 14:39:40
+Zachary Yankiver: So, like…
+
+14:39:38 --> 14:39:40
+Andrew Westgard: It would be a…
+
+14:39:40 --> 14:39:41
+Zachary Yankiver: So, like, what if…
+
+14:39:41 --> 14:39:46
+Zachary Yankiver: And even if we were to follow this path of, like, creating…
+
+14:39:46 --> 14:39:53
+Zachary Yankiver: Um, sets at the, like, lowest level component. What if, like…
+
+14:39:53 --> 14:40:07
+Zachary Yankiver: they didn't want to use primary or secondary, but wanted to, like, incorporate button… some sort of button style within, like, a larger set across this whole composed component. Now there's, like, no way to see that, and I think, like.
+
+14:40:06 --> 14:40:11
+Andrew Westgard: Like, so, like, can you give me an example of when that might, like, you mean, like.
+
+14:40:10 --> 14:40:17
+Zachary Yankiver: So, like, scroll to the, like, to the top, like, what were the… so, what were the… close this? Sorry.
+
+14:40:18 --> 14:40:24
+Zachary Yankiver: So you had a default. What if, like, button for default wasn't primary?
+
+14:40:24 --> 14:40:26
+Andrew Westgard: Then you would go in and…
+
+14:40:24 --> 14:40:26
+Zachary Yankiver: or any other.
+
+14:40:26 --> 14:40:30
+Zachary Yankiver: do it at the button level, right? But I think…
+
+14:40:27 --> 14:40:28
+Andrew Westgard: You would…
+
+14:40:28 --> 14:40:33
+Andrew Westgard: You would go to the button level and make that change.
+
+14:40:30 --> 14:40:35
+Zachary Yankiver: But I think the solution… but I think that the solution…
+
+14:40:36 --> 14:40:40
+Zachary Yankiver: Like, the whole issue was this whole, like, nested tree…
+
+14:40:41 --> 14:40:50
+Zachary Yankiver: And, like, storing that and, like, would have required some additional infrastructure work, so the goal was instead of…
+
+14:40:50 --> 14:41:02
+Zachary Yankiver: instead of having to set those sets at the lowest level component, it would be, like, only at the composed. And so now you… so now, like.
+
+14:40:57 --> 14:40:59
+Andrew Westgard: Gonna set it at the…
+
+14:41:04 --> 14:41:05
+Zachary Yankiver: Umm.
+
+14:41:06 --> 14:41:18
+Zachary Yankiver: there, there is that, like, default where you now will get all your components and then props underneath, and then you'd have to, like, do it across all. And so, like, I hear…
+
+14:41:15 --> 14:41:29
+Andrew Westgard: So you would see button, and then you would apply the primary styling at the composed level rather than configuring. You can have a set primary for button at the coded level, maybe.
+
+14:41:29 --> 14:41:31
+Andrew Westgard: Depending.
+
+14:41:32 --> 14:41:37
+Andrew Westgard: But you can't… that won't translate upwards in a…
+
+14:41:37 --> 14:41:38
+Andrew Westgard: a.
+
+14:41:40 --> 14:41:42
+Andrew Westgard: Like that.
+
+14:41:41 --> 14:41:44
+Zachary Yankiver: In a composed component.
+
+14:41:42 --> 14:41:46
+Andrew Westgard: I'm gonna compose. It won't translate up.
+
+14:41:45 --> 14:41:47
+Zachary Yankiver: Yes.
+
+14:41:47 --> 14:41:52
+Andrew Westgard: Okay. Alright, so that would take a little bit of change. I was looking at it…
+
+14:41:50 --> 14:42:05
+Zachary Yankiver: Yeah, and again, I don't think it's, like, you're about to head out, and then, what, you get back on Tuesday, and then our meeting is on Wednesday, so I don't think you'll have time to, like, solve for that now, but I do think that…
+
+14:42:05 --> 14:42:13
+Zachary Yankiver: like, what does this sidebar look like when you are going through every single prop for every single component? And, like, how do we, like…
+
+14:42:13 --> 14:42:20
+Zachary Yankiver: make it less overwhelming is a challenge, I'm sure.
+
+14:42:15 --> 14:42:16
+Andrew Westgard: From…
+
+14:42:16 --> 14:42:18
+Andrew Westgard: From talking?
+
+14:42:20 --> 14:42:22
+Andrew Westgard: From talking to Tyler.
+
+14:42:22 --> 14:42:28
+Andrew Westgard: There was this idea of, like, this might be able to be done.
+
+14:42:28 --> 14:42:38
+Andrew Westgard: if the properties for a composed component, if the background colors have been hoisted. And so then we could…
+
+14:42:38 --> 14:42:41
+Andrew Westgard: If you… if the… if the…
+
+14:42:41 --> 14:42:56
+Andrew Westgard: this is where I'm… might be a little bit confusing, but, like, if we're able to hoist the lower-level properties up, then a design set, right, we can apply a button, the style.
+
+14:42:56 --> 14:43:03
+Andrew Westgard: sets that have been applied at the lower-level components in something like this. It might not be.
+
+14:43:03 --> 14:43:05
+Andrew Westgard: the same, but…
+
+14:43:05 --> 14:43:07
+Andrew Westgard: In a…
+
+14:43:08 --> 14:43:14
+Andrew Westgard: in a way that that would sort of mimic this sort of functionality. I'll have to…
+
+14:43:15 --> 14:43:30
+Andrew Westgard: Talk about it, and reviewing, like, with Emma, like, this sort of idea made sense from a designer governance perspective, as, like, I'm going through, and I want to enforce things, like, I want to build the smallest block up.
+
+14:43:30 --> 14:43:31
+Andrew Westgard: um…
+
+14:43:31 --> 14:43:37
+Zachary Yankiver: Yeah, I agree, and I think that's what we need to work towards. I just think, uh, based on, like, the…
+
+14:43:35 --> 14:43:36
+Andrew Westgard: Cool.
+
+14:43:37 --> 14:43:38
+Zachary Yankiver: the.
+
+14:43:38 --> 14:43:42
+Zachary Yankiver: beta scope and like what was possible.
+
+14:43:40 --> 14:43:42
+Andrew Westgard: This might not be the…
+
+14:43:42 --> 14:43:45
+Zachary Yankiver: It might not be possible at that, at…
+
+14:43:43 --> 14:43:44
+Andrew Westgard: Cool.
+
+14:43:45 --> 14:43:49
+Zachary Yankiver: Not at the moment, but like future state, most likely.
+
+14:43:48 --> 14:43:49
+Andrew Westgard: Cool.
+
+14:43:49 --> 14:43:52
+Andrew Westgard: Alright. Cool. I'll just go through what I have.
+
+14:43:50 --> 14:43:56
+Zachary Yankiver: But I do like, after the sets are created, that visual is really nice to, like, see…
+
+14:43:56 --> 14:44:02
+Zachary Yankiver: what was applied in like a bigger picture. So that's cool.
+
+14:44:01 --> 14:44:18
+Andrew Westgard: Yeah, so you have here, and then you go into your template where you can, you know, create a template. This is just basically just has a hero, and this is where I say I'm managing my sets. I want my marketer to be able to use a default or an inverse. Also, for here, I could also have, like.
+
+14:44:18 --> 14:44:33
+Andrew Westgard: the size, if I want, like, a smaller, more compact hero, right? Then I can add that, and of course, if they're not conflicting, we can apply both at the experience level. So now we go into the experiences, we are able to see that we have, like.
+
+14:44:33 --> 14:44:39
+Andrew Westgard: I'm mocking preview, just a hero, and we can apply the default.
+
+14:44:39 --> 14:44:46
+Andrew Westgard: style or the inverse style. I got to get rid of this. This was a Claude. I mentioned what I wanted to do eventually, but.
+
+14:44:47 --> 14:44:50
+Andrew Westgard: That's… I'll remove that.
+
+14:44:47 --> 14:44:54
+Zachary Yankiver: Yeah, this is like… this is the value, though, so I wanna… this one, I wanna make sure it's looking good. I mean…
+
+14:44:50 --> 14:44:52
+Andrew Westgard: Yep.
+
+14:44:54 --> 14:44:58
+Zachary Yankiver: What was the inverse and default were the two options?
+
+14:44:56 --> 14:44:58
+Andrew Westgard: Yep.
+
+14:44:58 --> 14:45:01
+Andrew Westgard: Yep. So it has, like, there's the primary button. Yep.
+
+14:44:58 --> 14:45:00
+Zachary Yankiver: Right. Those were the two sets.
+
+14:45:02 --> 14:45:05
+Zachary Yankiver: And then combine another set. What is that?
+
+14:45:04 --> 14:45:13
+Andrew Westgard: This would be, like… that's… I have to remove that. That was a Claude injection from a part of the conversation I added too much.
+
+14:45:09 --> 14:45:19
+Zachary Yankiver: Oh, is that, like, for, like, a… like, if you had a set that dealt with style and a set that dealt with style? Uh, size, yeah. Yeah, that makes sense.
+
+14:45:13 --> 14:45:15
+Andrew Westgard: Size.
+
+14:45:18 --> 14:45:22
+Andrew Westgard: Yes, I don't know if this is the pattern we want to go.
+
+14:45:23 --> 14:45:26
+Andrew Westgard: Like this, it could be…
+
+14:45:23 --> 14:45:25
+Zachary Yankiver: Yeah, maybe it's, like…
+
+14:45:26 --> 14:45:31
+Zachary Yankiver: Yeah, yeah, I'll let you figure that one out, that's your area of expertise, those…
+
+14:45:29 --> 14:45:30
+Andrew Westgard: Yep.
+
+14:45:31 --> 14:45:34
+Andrew Westgard: But, yeah, default style…
+
+14:45:31 --> 14:45:33
+Zachary Yankiver: Those are not fun.
+
+14:45:34 --> 14:45:37
+Zachary Yankiver: And then inverse. Okay, cool.
+
+14:45:36 --> 14:45:51
+Andrew Westgard: Yeah. And then you could apply this. And what I want to show, which I will try to show, is something that Amr mentioned, right? What if you have a section where, like, I was trying to demo, like, in Figma, right, I might have, like, this is just me making up a…
+
+14:45:51 --> 14:45:59
+Andrew Westgard: a session with what I have, right? You have a, like, a default cell section, but maybe, like, you would want.
+
+14:45:59 --> 14:46:03
+Andrew Westgard: Like I emphasize and emphasize changes like.
+
+14:46:04 --> 14:46:19
+Andrew Westgard: for the sake… I'll just show this, like, the sake of argument, like, emphasize section might change the button color, or the button set to primary, but we're gonna leave open the background color to a set of approved things, so the marketer could, like.
+
+14:46:19 --> 14:46:21
+Andrew Westgard: Make it purple to, like…
+
+14:46:21 --> 14:46:31
+Andrew Westgard: break up if you have, like, four sections, right? You can create sets that, like, have more flexibility by maybe controlling a layout, controlling.
+
+14:46:31 --> 14:46:42
+Andrew Westgard: the color of a button, controlling the size of text, but not the background color. That property is left open to provide a little bit of flexibility to the marketer by approved.
+
+14:46:43 --> 14:46:45
+Andrew Westgard: Brought like the the preselected.
+
+14:46:45 --> 14:46:50
+Andrew Westgard: workflow that we have with, like, back… with background tokens, right? Like…
+
+14:46:50 --> 14:46:54
+Andrew Westgard: If I'm bringing that point across.
+
+14:46:55 --> 14:46:56
+Zachary Yankiver: Yeah.
+
+14:46:59 --> 14:47:00
+Zachary Yankiver: Cool.
+
+14:47:01 --> 14:47:03
+Zachary Yankiver: Alright, yeah, I would say just, like…
+
+14:47:04 --> 14:47:06
+Zachary Yankiver: Keep in mind that…
+
+14:47:06 --> 14:47:20
+Zachary Yankiver: technical limitation, um, we can confirm with Tyler, with the Tylers, uh, or Tyler and Jared, at least. Um, but I'm pretty sure that's the direction the RFC went in, unless there was some, like.
+
+14:47:20 --> 14:47:23
+Zachary Yankiver: Something new that came up.
+
+14:47:22 --> 14:47:28
+Andrew Westgard: You'll have to assign all of the child elements at the set level for a composed component.
+
+14:47:29 --> 14:47:31
+Andrew Westgard: not allowing the…
+
+14:47:32 --> 14:47:36
+Andrew Westgard: sub-component predefined sets to come through. Yep.
+
+14:47:33 --> 14:47:40
+Zachary Yankiver: Yeah, so at the coded component level, we're not going to be creating sets.
+
+14:47:41 --> 14:47:43
+Zachary Yankiver: The only thing is…
+
+14:47:43 --> 14:47:45
+Zachary Yankiver: What a… yeah.
+
+14:47:45 --> 14:47:50
+Zachary Yankiver: I think I had… I had a little bit of issue with that, because, like…
+
+14:47:53 --> 14:47:57
+Zachary Yankiver: What if you just want button to have a bunch of variants?
+
+14:47:57 --> 14:47:59
+Zachary Yankiver: And, like…
+
+14:48:00 --> 14:48:05
+Zachary Yankiver: You want them to have that standalone outside of being used in a composed component.
+
+14:48:06 --> 14:48:07
+Zachary Yankiver: um…
+
+14:48:06 --> 14:48:08
+Andrew Westgard: Yep.
+
+14:48:08 --> 14:48:13
+Andrew Westgard: Because then we are, if you're using your button just as, like, a thing in a page.
+
+14:48:14 --> 14:48:17
+Andrew Westgard: It's still the same.
+
+14:48:17 --> 14:48:22
+Andrew Westgard: Unless you have variant as an enum that you are bringing in.
+
+14:48:23 --> 14:48:25
+Zachary Yankiver: Yeah.
+
+14:48:25 --> 14:48:33
+Zachary Yankiver: I'll give that some more thought, and if I have to, I'll try. I've been trying to push back on that already, but.
+
+14:48:33 --> 14:48:38
+Zachary Yankiver: If it has to just be a future iteration, then that's what it has to be.
+
+14:48:37 --> 14:48:43
+Andrew Westgard: I thought I've been also very clear that I want coding component sets, but um…
+
+14:48:41 --> 14:48:48
+Zachary Yankiver: Yeah, I think it's more of, like, a solution limitation as opposed, like, and timing limitation.
+
+14:48:48 --> 14:49:00
+Andrew Westgard: I still think there's value in being able to do it at the Compose level, but it would be really cool if we could do it… if we could bring in sets. I think there's also, like, more complexity in a UI perspective of, like, okay.
+
+14:48:55 --> 14:48:56
+Zachary Yankiver: Damn.
+
+14:49:00 --> 14:49:05
+Andrew Westgard: I have my… my… my primary set. How do I get back?
+
+14:49:05 --> 14:49:10
+Andrew Westgard: to my… like, could I remove… could I just, like…
+
+14:49:10 --> 14:49:24
+Andrew Westgard: ignore sets for the creation of a Compose component, if I maybe don't want to go back and make an orange button for a Halloween theme, right? Could I just go in and make that at the Compose level? But…
+
+14:49:24 --> 14:49:32
+Andrew Westgard: I don't know, that just depends on how governed do we want, like, how really narrow, like, do we want this to be?
+
+14:49:29 --> 14:49:31
+Zachary Yankiver: Yeah.
+
+14:49:32 --> 14:49:34
+Zachary Yankiver: Yeah.
+
+14:49:34 --> 14:49:41
+Zachary Yankiver: Okay, um, prototype looks good. Is that… can you share the link with me so that I can…
+
+14:49:39 --> 14:49:41
+Andrew Westgard: Should be in the…
+
+14:49:41 --> 14:49:45
+Andrew Westgard: Yeah, it's in the GitHub repo as well, but I will send it to you right now.
+
+14:49:45 --> 14:49:49
+Zachary Yankiver: Just, yeah, the link to the Vercel.
+
+14:49:48 --> 14:49:50
+Andrew Westgard: Yeah.
+
+14:49:49 --> 14:49:51
+Zachary Yankiver: Bridge.
+
+14:49:51 --> 14:49:56
+Zachary Yankiver: Just to make sure before we wrap up that I can.
+
+14:49:56 --> 14:50:04
+Zachary Yankiver: So, and does it only work with those components that you were demoing? So I should stick to button and hero?
+
+14:50:01 --> 14:50:02
+Andrew Westgard: Um… no.
+
+14:50:03 --> 14:50:19
+Andrew Westgard: You should stick to button in here. I think I have played around with other, like I think the ones that Aaron had configured, like card, you could attempt to do it. It does allow you to make a set with the properties that exist.
+
+14:50:19 --> 14:50:25
+Andrew Westgard: For card, I would probably stick to button, hero, and…
+
+14:50:25 --> 14:50:33
+Andrew Westgard: the template for that, to kind of… for the story, because that's the only workflow that I've fully tested. Um…
+
+14:50:32 --> 14:50:34
+Zachary Yankiver: Okay.
+
+14:50:34 --> 14:50:38
+Zachary Yankiver: Alright, and so it's Hero Basic is the one?
+
+14:50:37 --> 14:50:48
+Andrew Westgard: Yep, so it's button, hero basic, template, hero basic template. I think you can also demo it with button as well.
+
+14:50:48 --> 14:51:01
+Andrew Westgard: No, button, I think, is broken. I think button is… button template is broken, but hero basic template, and then you go to experiences, blog, hero test. I just named it something weird, but…
+
+14:50:48 --> 14:50:50
+Zachary Yankiver: Okay.
+
+14:50:52 --> 14:50:54
+Zachary Yankiver: Alright.
+
+14:51:00 --> 14:51:02
+Zachary Yankiver: All right, I'll stick to that path.
+
+14:51:02 --> 14:51:04
+Zachary Yankiver: Sounds good.
+
+14:51:05 --> 14:51:14
+Zachary Yankiver: Sweet. Thanks, man. Appreciate it. Appreciate you, you know, getting it all put together prior to taking some time off. You going somewhere nice?
+
+14:51:07 --> 14:51:08
+Andrew Westgard: Yeah.
+
+14:51:14 --> 14:51:19
+Andrew Westgard: Going to Minnesota to hang out with my family and see some friends.
+
+14:51:18 --> 14:51:20
+Zachary Yankiver: Minnesota.
+
+14:51:19 --> 14:51:21
+Andrew Westgard: Minnesota.
+
+14:51:20 --> 14:51:22
+Zachary Yankiver: Oh, jeez.
+
+14:51:24 --> 14:51:26
+Zachary Yankiver: Alright, well, and…
+
+14:51:24 --> 14:51:28
+Andrew Westgard: So not super exciting, but fun nevertheless.
+
+14:51:28 --> 14:51:36
+Zachary Yankiver: Yeah, family and friends is always nice. I mean, not always. Family can be crazy sometimes, but friends are always fun.
+
+14:51:30 --> 14:51:32
+Andrew Westgard: Yeah.
+
+14:51:34 --> 14:51:44
+Andrew Westgard: No, my mom bought a… bought a… my girlfriend had concert tickets to go with me and my mom and my super fun aunts, so we're gonna go there, and then I'm gonna go see some college friends, so…
+
+14:51:42 --> 14:51:44
+Zachary Yankiver: What are you gonna see?
+
+14:51:44 --> 14:51:55
+Andrew Westgard: Country artist Joe D. Messina, um, so, like, a very, like, 40-, 50-year-old women, like, country, like, Midwestern concert, which is always gonna be really fun.
+
+14:51:47 --> 14:51:48
+Zachary Yankiver: Mm-hmm.
+
+14:51:55 --> 14:51:57
+Andrew Westgard: But, yeah.
+
+14:51:56 --> 14:51:57
+Zachary Yankiver: Nice.
+
+14:51:57 --> 14:52:00
+Zachary Yankiver: Yeah, country's the one genre that I'm not.
+
+14:52:00 --> 14:52:03
+Zachary Yankiver: very familiar with.
+
+14:52:03 --> 14:52:05
+Andrew Westgard: Super fair.
+
+14:52:03 --> 14:52:05
+Zachary Yankiver: What?
+
+14:52:05 --> 14:52:06
+Zachary Yankiver: Okay.
+
+14:52:06 --> 14:52:10
+Zachary Yankiver: Yeah, I feel like you need to be raised on a country to like country.
+
+14:52:10 --> 14:52:20
+Andrew Westgard: Yeah, yeah, I like, like, a whole host of music, and Country's one of them that, like, I get made fun of for liking, but, but…
+
+14:52:20 --> 14:52:28
+Zachary Yankiver: I mean, I respect the talent, I respect the artistry, like, I think there's a lot of poetry involved that I really like, but uh…
+
+14:52:28 --> 14:52:30
+Zachary Yankiver: Just never got into it. It was never my vibe.
+
+14:52:29 --> 14:52:31
+Andrew Westgard: Super fair.
+
+14:52:31 --> 14:52:38
+Zachary Yankiver: Well, enjoy the trip, enjoy being with the fam, and uh, we'll see you next week.
+
+14:52:31 --> 14:52:32
+Andrew Westgard: Yep.
+
+14:52:35 --> 14:52:36
+Andrew Westgard: Thank you.

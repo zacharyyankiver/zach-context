@@ -212,3 +212,15 @@
 ## Zach & Ben 1:1 - 2026-09-16
 
 - [Zach & Ben 1:1](summaries/meetings/2026-09-16-ben-1-1.md) - Dreamforce recap (Fin overshadowing, booth duty); Content Ops agent/Drive direction confirmed with no formal BRD needed, CSV import as a fallback prerequisite; on-call/support scoping friction (Link Checker 11k-entry timeout bug, Triads channel escalation); native marketplace apps open-source-by-default directive reaffirmed against Tyler Collins's closed-source proposal; Design Sets prioritization reconfirmed unchanged; equity/vesting planning; David leaving Sept 25.
+
+## ExO Agent Demo and Testing - 2026-09-21
+
+- [ExO Agent Demo and Testing](summaries/meetings/2026-09-21-exo-agent-demo-testing.md) - Sukanija Thillainadarasan demoed the Experience Generation Agent (template recommendation, URL/text generation, bulk design-property updates, binding) and walked through her 100+-case, 10x-run test-runner methodology; surfaced live bugs (guardrail false positives, no rollback, UI resizing limits, background-task interruption) and a substantive legal/data-privacy debate over using customer prompt data to improve agents, plus staffing gaps (no ML engineer).
+
+## ExO Deep Dive feat. Marc Mueller - 2026-09-23
+
+- [ExO Deep Dive feat. Marc Mueller](summaries/meetings/2026-09-23-exo-deep-dive-marc-mueller.md) - Live-demo technical deep dive on public/private properties, property/parameter merging, deep and nested binding, collections/loopers, queries, external content references (cross-space, native external, custom external), and channels/destinations routing; Zach surfaced DPP feedback (including MYOB) that design properties should default to private rather than public.
+
+## Design Sets Prototype Review — Zach / Andrew - 2026-09-24
+
+- [Design Sets Prototype Review — Zach / Andrew](summaries/meetings/2026-09-24-design-sets-andrew-zach.md) - Andrew Westgard walked through his Design Sets prototype ahead of the Denver DPP onsite; surfaced an RFC scope mismatch (coded- vs. composed-component-level sets), a UX visibility gap for child-component styling within composed-level sets, and Andrew's post-beta "hoisting" idea to mimic nested-set functionality without full infrastructure cost.

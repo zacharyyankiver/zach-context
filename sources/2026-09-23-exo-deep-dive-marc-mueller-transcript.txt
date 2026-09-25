@@ -1,0 +1,1928 @@
+10:33:42 --> 10:33:46
+DEN Zuni: So, the idea really is…
+
+10:33:46 --> 10:33:51
+DEN Zuni: I mean, it's called… it's called a deep dive session, after all.
+
+10:33:51 --> 10:34:07
+DEN Zuni: So we'll see if we can get a bit deeper or explore some sort of things that maybe not all of you have been able to, to have a chance to play around with in Exo. So I have this agenda for 10.
+
+10:34:07 --> 10:34:21
+DEN Zuni: kind of topics that I want to cover. We'll see if we get around to all of them. Um, but just to kind of run through, the idea is that we'll cover public versus private properties. That means, like, content properties, design properties.
+
+10:34:21 --> 10:34:35
+DEN Zuni: as well as slots. And then, uh, I want to talk about the concept of merging properties, deep binding in, like, the whole pre-binding world, uh, the concept of nested binding.
+
+10:34:35 --> 10:34:44
+DEN Zuni: As well as, uh, merging parameters when you use, uh, like, when you build Compose components and templates.
+
+10:34:44 --> 10:34:56
+DEN Zuni: The concept of collections and then binding to multi reference fields as well as this idea of queries, which is like the first kind of step towards dynamic experiences.
+
+10:34:56 --> 10:35:07
+DEN Zuni: And then binding to external content, which is something that, uh, we only recently have… have, um, kind of… it's still behind a feature flag, but I think it's still cool to show.
+
+10:35:07 --> 10:35:19
+DEN Zuni: And then, same goes for channels and destinations, which is also something new, but definitely interesting to learn about, since I think it'll play a big role in the adoption of Excel.
+
+10:35:19 --> 10:35:23
+DEN Zuni: So that's kind of it. I'll say…
+
+10:35:23 --> 10:35:37
+DEN Zuni: maybe just a disclaimer that there's still a lot changing, I guess, so some of what I'll tell you today may be different in a couple of weeks, especially as we get closer to the beta. I think that a lot of stuff will be still moving around.
+
+10:35:37 --> 10:35:42
+DEN Zuni: Hopefully not too much, but maybe some of the nuances for sure.
+
+10:35:42 --> 10:35:48
+DEN Zuni: And yeah, also, if you have any questions at any time, feel free to ask.
+
+10:35:48 --> 10:35:56
+DEN Zuni: I've tried to make these topics kind of atomic, so even if you get lost, hopefully I can pick you back up in the next topic.
+
+10:35:56 --> 10:36:07
+DEN Zuni: And also, if there's something you want to clarify, we can also do that later. I'll be in the office here in Denver for tomorrow and Friday as well.
+
+10:36:07 --> 10:36:16
+DEN Zuni: So just find my desk. I'm sitting… wherever Tyler is sitting, I'm close to him, so you can find me there and ask me if you have any further questions.
+
+10:36:17 --> 10:36:22
+DEN Zuni: So before we jump further.
+
+10:36:22 --> 10:36:29
+DEN Zuni: Can I just do… just, like, out of curiosity, um, I guess for folks here, and then also if…
+
+10:36:29 --> 10:36:40
+DEN Zuni: those online, if you want to just in the chat. What's, um, if we could do, like, a temperature check on people's understanding of all of these.
+
+10:36:40 --> 10:36:51
+DEN Zuni: complicated words on the screen. We're on, like, a scale of 1 to 10, 1 being no knowledge at all, and 10 being, like, pretty darn knowledgeable. Where do… where do people feel?
+
+10:36:51 --> 10:36:54
+DEN Zuni: Uh, just kind of off the rip.
+
+10:36:55 --> 10:36:58
+DEN Zuni: Yeah, let's hold up numbers, that'd be good.
+
+10:36:59 --> 10:37:08
+DEN Zuni: So there's, like, 3s and 4s in the room, 5s, some 5s, 6s in the chat, 1.5. Nice. Okay.
+
+10:37:08 --> 10:37:24
+DEN Zuni: Okay. Yeah, okay. So it's a pretty mixed crowd. I'll say I hope that people have at least seen the editors, uh, and I'll assume that's what a 3 kind of means, is having kind of seen some components and maybe an experience. Um, so hopefully…
+
+10:37:24 --> 10:37:29
+DEN Zuni: That's enough to kind of follow along most of these topics.
+
+10:37:29 --> 10:37:31
+DEN Zuni: Um…
+
+10:37:31 --> 10:37:32
+DEN Zuni: Yeah.
+
+10:37:32 --> 10:37:47
+DEN Zuni: Yeah, I just thought that that might be helpful. And as you go through things, the level of detail and explaining certain terms. But yeah. That's fair. Take it away. Cool. Let's kick it off with this idea of public and private properties.
+
+10:37:48 --> 10:37:49
+DEN Zuni: Um…
+
+10:37:50 --> 10:38:00
+DEN Zuni: Hopefully we all know about kind of the difference between coded and composed components as a refresher coded components.
+
+10:38:00 --> 10:38:20
+DEN Zuni: just need are like a 1 to one mapping with your code base base, whereas composed components live in our platform. And so at the level of a composed component, there's also this idea that you can make a choice around whether something is public or private. And so we can just take a look at that by creating a little example coded component.
+
+10:38:20 --> 10:38:24
+DEN Zuni: And giving it, for example, a content property.
+
+10:38:24 --> 10:38:35
+DEN Zuni: classic title, which is of type string. We'll not deal too much with the whole required and not required for now. But let's just save that.
+
+10:38:35 --> 10:38:54
+DEN Zuni: or actually, let's make one that is optional and one that is required. So maybe we'll make a description that's not required, but the title is required, because that can demonstrate, kind of, how these things behave at a composed level. So this is, kind of, a basic coded component. I just have two content properties.
+
+10:38:54 --> 10:38:59
+DEN Zuni: And so now when I create a composed component.
+
+10:38:59 --> 10:39:03
+DEN Zuni: I'll just name it Compose for simplicity's sake.
+
+10:39:03 --> 10:39:18
+DEN Zuni: We can see that composed components also have this idea of content and design properties, and you can already see this says public. And essentially all that that means is that wherever this composed component is used.
+
+10:39:18 --> 10:39:27
+DEN Zuni: Only the public properties will be available to whatever place that's being used in, be it another component or a template.
+
+10:39:28 --> 10:39:40
+DEN Zuni: And so, if I take this example component that we just created and drop it in, we'll see. I now have, in this composed component, a single public.
+
+10:39:40 --> 10:39:44
+DEN Zuni: property, a content property, which is the title.
+
+10:39:44 --> 10:39:53
+DEN Zuni: Now, where did the description go, you might ask? Uh, and that is one of the kind of behaviors as it stands right now, which I'll also say is kind of…
+
+10:39:53 --> 10:39:57
+DEN Zuni: questionable. I believe it should be a bit different, but…
+
+10:39:57 --> 10:40:12
+DEN Zuni: By default, any optional content property is made private. And so if I click into this component, I'll see there's actually the description here as a private content property.
+
+10:40:12 --> 10:40:21
+DEN Zuni: And so either here or here via this Manage Properties menu, I'm able to, like, decide whether or not I want to make that public.
+
+10:40:21 --> 10:40:29
+DEN Zuni: Um, and so… just to demonstrate what that does even further, is I might create another component…
+
+10:40:30 --> 10:40:32
+DEN Zuni: Compose Level 2.
+
+10:40:33 --> 10:40:48
+DEN Zuni: And if I now drop that composed component in here, well, that description isn't even available to me anymore because at the composed component level, I've decided I don't want to like lift it up further.
+
+10:40:48 --> 10:41:03
+DEN Zuni: And this same concept exists for content properties, design properties, as well as slots, uh, which we can take a look at in a second, but I think the main thing to take away there is that.
+
+10:41:03 --> 10:41:05
+DEN Zuni: What this allows for you to do.
+
+10:41:06 --> 10:41:12
+DEN Zuni: Is essentially guardrail or, like, narrow down the options that you will have at the next level.
+
+10:41:13 --> 10:41:22
+DEN Zuni: I personally think that for content properties, you'll most likely want most of them at each level.
+
+10:41:22 --> 10:41:26
+DEN Zuni: I guess depending on how flexible your components are.
+
+10:41:26 --> 10:41:31
+DEN Zuni: But design properties are a use case where.
+
+10:41:31 --> 10:41:35
+DEN Zuni: That kind of becomes more…
+
+10:41:35 --> 10:41:36
+DEN Zuni: Oh.
+
+10:41:36 --> 10:41:38
+DEN Zuni: Classic.
+
+10:41:38 --> 10:41:41
+DEN Zuni: That kind of becomes more…
+
+10:41:41 --> 10:41:43
+DEN Zuni: Tangible, maybe, because…
+
+10:41:43 --> 10:41:50
+DEN Zuni: what I can show is that design properties, let's say size.
+
+10:41:50 --> 10:41:53
+DEN Zuni: I need to switch to the US keyboard.
+
+10:41:53 --> 10:42:01
+DEN Zuni: I will maybe have, like, small, and I'll have medium, and I'll have large.
+
+10:42:01 --> 10:42:17
+DEN Zuni: And so also here I can define like the default value essentially. But by default, these are the three options that size now has. And so I have a couple options for how I want to expose that further.
+
+10:42:17 --> 10:42:19
+DEN Zuni: So, if I…
+
+10:42:20 --> 10:42:35
+DEN Zuni: drag an example again, and go to this design tab, we now see that size by default is a public property, which means that wherever this Compose component is used, I'll have access to size. If I drop this Compose component into an experience.
+
+10:42:35 --> 10:42:51
+DEN Zuni: That'll give whoever is creating that experience the choice of what size to pick. And we can see that the default size is medium. However, at this composed component level, I can decide that actually in the context of this component.
+
+10:42:51 --> 10:43:12
+DEN Zuni: I want large to be the default, for example. So even though if I use the example component somewhere else, it'll be medium. But I've decided for this specific case, I want it to be large. And actually, I'll take it a step further and say, I don't even want small to be an option anymore. So I can kind of narrow down.
+
+10:43:12 --> 10:43:17
+DEN Zuni: which options are being exposed further up the tree. Right?
+
+10:43:17 --> 10:43:35
+DEN Zuni: Um, or I can even say, well, actually, I don't want size to be an option at the next level, but I want to make the decision that it's always going to be large, so I can make this a private property, which we can see here. It's now marked as private, and the selection is.
+
+10:43:35 --> 10:43:36
+DEN Zuni: Large.
+
+10:43:36 --> 10:43:43
+DEN Zuni: And essentially, all that that means is I've now made the design decision for this specific, like.
+
+10:43:43 --> 10:43:45
+DEN Zuni: Composed component.
+
+10:43:45 --> 10:44:00
+DEN Zuni: And I'm not giving that flexibility to whoever's creating the experience. So probably not the metaphor that we would want to use when talking to marketers, but this all feels very similar to, like, composing objects in, like, Go or something.
+
+10:44:00 --> 10:44:04
+DEN Zuni: We're not as familiar with Go, but…
+
+10:44:02 --> 10:44:03
+Jonathan Stoye: Alba.
+
+10:44:03 --> 10:44:06
+Jonathan Stoye: As stated in the thread, yeah.
+
+10:44:06 --> 10:44:08
+DEN Zuni: Oh.
+
+10:44:06 --> 10:44:11
+Jonathan Stoye: Java is the same thing, you know, with explicitly public attributes.
+
+10:44:15 --> 10:44:24
+DEN Zuni: Yeah, I'd say so. And so that's really the…
+
+10:44:25 --> 10:44:42
+DEN Zuni: I don't know. That concept I think is quite important to understand. And I think what we're still figuring out right now is whether design properties should be public by default or private by default and similar for content properties. Should they by default always be public or private?
+
+10:44:42 --> 10:44:48
+DEN Zuni: Currently, content properties are only public by default if they're required. They're optional, they're not.
+
+10:44:48 --> 10:44:49
+DEN Zuni: Josh.
+
+10:44:50 --> 10:45:03
+Josh Lewis: Yeah, I was just curious, and you may have said this at the beginning, but, um, I missed it, or… and you kind of mentioned it at the end, like, making the decision for someone making the experience, but can we connect this, like, to, like, the customer and, like.
+
+10:44:51 --> 10:44:52
+DEN Zuni: Goodbye.
+
+10:45:01 --> 10:45:02
+DEN Zuni: Oh.
+
+10:45:03 --> 10:45:11
+Josh Lewis: What… like, why we need the public and private, um, properties here versus, like, just, like, what they do.
+
+10:45:11 --> 10:45:26
+DEN Zuni: Sure. So, I mean, maybe even this design property is a good way of showing it. So if I now save this, I've made it public again, right? So size is now public, and I have the choice between small, medium, and large, but I've decided it'll be large by default.
+
+10:45:27 --> 10:45:44
+DEN Zuni: So just to kind of show that, I'll create a basic example experience based on this empty page template, which is just a slot, so I can put anything into here, and I might actually show this debugger. So this is gonna just show what this experience response is in the API.
+
+10:45:44 --> 10:45:59
+DEN Zuni: And so what I can see right now is there's nothing in here. The nodes are empty. And so if I put this composed component in, now I'll see that actually what gets rendered is the example component.
+
+10:45:59 --> 10:46:07
+DEN Zuni: Which is the coded component used within that composed component. And I can also see that this size value is large.
+
+10:46:07 --> 10:46:20
+DEN Zuni: And now, here, in the design tab, I have the choice to say, actually, I want small to be the value, and now we can see it's small, right?
+
+10:46:20 --> 10:46:26
+DEN Zuni: But if I were to go back to that component.
+
+10:46:26 --> 10:46:37
+DEN Zuni: And now decide, well, actually, uh, the design property size is gonna be private, and I'll make it default back to medium.
+
+10:46:37 --> 10:46:41
+DEN Zuni: And I go back to the experience.
+
+10:46:41 --> 10:46:44
+DEN Zuni: See actually how that changes the.
+
+10:46:44 --> 10:46:46
+DEN Zuni: Experience.
+
+10:46:46 --> 10:46:50
+DEN Zuni: We'll see now the value is medium.
+
+10:46:50 --> 10:47:00
+DEN Zuni: And in the design tab, I no longer have that choice to make, right? And so it's really about making that, like, opinionated choice so that.
+
+10:47:00 --> 10:47:08
+DEN Zuni: not every design property needs to be an option that whoever's creating the experience can pick from. Um…
+
+10:47:08 --> 10:47:12
+DEN Zuni: Yeah, does that answer the question or?
+
+10:47:12 --> 10:47:24
+DEN Zuni: The term you may see in customer-facing comms is governance. Like, that's what we say when we talk to customers about this, so designers can.
+
+10:47:24 --> 10:47:34
+DEN Zuni: create guardrails of governance such that their editorial team can't create any experience they want. They can create experiences.
+
+10:47:34 --> 10:47:35
+DEN Zuni: with…
+
+10:47:35 --> 10:47:51
+DEN Zuni: predefined bounds that a designer who's adhering to their brand guidelines kind of sets for them. And there's also the whole agent story as well, where you can start to have, like, the ability to say it's allowed to change X, Y, and Z, but not…
+
+10:47:51 --> 10:47:56
+DEN Zuni: these sets of properties that we want to be this no matter what. Right.
+
+10:47:56 --> 10:48:12
+DEN Zuni: Oh, one thing to add, this capability is also really useful for multi-brand use cases, because we have customers that manage multiple brands in one space, and then some have, like, multi-space architecture, but, like, for example, you could have a button that can be blue or purple, and you might use that button in template A.
+
+10:48:12 --> 10:48:21
+DEN Zuni: and it can only be blue in template A because it's for a specific brand, and it can only be purple in template B because it's for another brand.
+
+10:48:21 --> 10:48:38
+Jonathan Stoye: the way that you would usually do this is that you have your base atomic button, right, that can do all of those things, but then this button is not available to the marketer, actually, right? You can even hide individual components in the future by governance, right? But you can wrap them in, as Emily said, Brent A button.
+
+10:48:38 --> 10:48:53
+Jonathan Stoye: primary, and then have a subset of the possible options for the button. And for brand B, the button is a different subset of those options, right? So what you saw here today, where you manipulate the atomic component itself, maybe not necessarily the use case.
+
+10:48:53 --> 10:48:59
+Jonathan Stoye: But, you know, wrapping components that only expose a subset of that is probably a use case as more valuable.
+
+10:49:01 --> 10:49:06
+DEN Zuni: Yeah, I think that's super valuable. I've also…
+
+10:49:06 --> 10:49:09
+DEN Zuni: seen, like, or I've discussed…
+
+10:49:09 --> 10:49:36
+DEN Zuni: The sort of layout components, for example, that we may recommend customers use, and one of the things we've kind of been narrowing in on is maybe you want to provide a layout component like a flex, which is super flexible, has like 10 different design properties, but then you can make more opinionated versions of that by wrapping it in a composed component and only exposing some of those design values so that when you give it to maybe a non-technical persona.
+
+10:49:36 --> 10:49:47
+DEN Zuni: they only have, like, 3 basic choices to make and don't need to understand how Flex works under the hood. Um, so yeah, that's what it can also be useful for.
+
+10:49:48 --> 10:49:50
+DEN Zuni: So, let's…
+
+10:49:49 --> 10:49:50
+Zachary Yankiver: um…
+
+10:49:50 --> 10:49:51
+DEN Zuni: Yep.
+
+10:49:51 --> 10:49:53
+Zachary Yankiver: Sorry, uh, just…
+
+10:49:53 --> 10:50:07
+Zachary Yankiver: Quickly, a topic that is top of mind for this group and that has come up from Design Partner Program is the default to public as opposed to private. Can you… does anybody on the call know the…
+
+10:50:07 --> 10:50:12
+Zachary Yankiver: reason for that default and why that decision was made.
+
+10:50:12 --> 10:50:15
+Jonathan Stoye: Yeah. Um…
+
+10:50:15 --> 10:50:31
+Jonathan Stoye: We could have done it either way, right? In the end, you have to make a decision. That is part of the decision here, right? But the second part of this is as well, the tendency is to have a lot of those things and we want it to be…
+
+10:50:20 --> 10:50:22
+Zachary Yankiver: Oh, okay.
+
+10:50:27 --> 10:50:28
+Zachary Yankiver: Okay.
+
+10:50:31 --> 10:50:42
+Jonathan Stoye: more on the sparse side and not expose all of those things on default. And then you're… as we hoist those things through the levels, eventually your market has 15, 20, 30 different design.
+
+10:50:42 --> 10:50:58
+Jonathan Stoye: Um, properties to, to deal with. We wanted to be like, hey, let's opt into exposing this in the end to your end customer, aka your marketer, um, instead of opting in, opting out of it, right? Because if each of the components you have, he has five.
+
+10:50:58 --> 10:51:13
+Jonathan Stoye: or three design properties, and then the next wrapping one has two or three components with each three design properties, you already, you know, start multiplying these, and it becomes very convoluted very fast. That being said, though.
+
+10:51:13 --> 10:51:21
+Jonathan Stoye: It was just an opinionated way to get started, and if we realize customers don't like it, there might be an option to say, like, hey, you can…
+
+10:51:21 --> 10:51:27
+Jonathan Stoye: configure that to behave differently if you want to. But, you know, not for now, at least.
+
+10:51:27 --> 10:51:42
+Zachary Yankiver: Yeah, just for context, a few DPP customers, including MYOB, have asked for the default to be private. So we can have some follow-up conversations there, but wanted to…
+
+10:51:42 --> 10:51:45
+Zachary Yankiver: to understand the background on that decision.
+
+10:51:43 --> 10:51:44
+DEN Zuni: What it's called.
+
+10:51:45 --> 10:51:48
+Jonathan Stoye: But the defect should be private right now.
+
+10:51:47 --> 10:51:49
+DEN Zuni: Yeah, they asked for it to be…
+
+10:51:48 --> 10:51:51
+Zachary Yankiver: Sorry to default.
+
+10:51:50 --> 10:51:52
+Jonathan Stoye: To be public.
+
+10:51:51 --> 10:52:06
+DEN Zuni: No, no, Zach is right. Zach is right. The default for design properties is that they are public. And MYOB, as well as other partners, and also yesterday in the DPP Plus session, we heard similar things like that. The default should be private for design properties.
+
+10:51:53 --> 10:51:54
+Jonathan Stoye: Okay.
+
+10:51:55 --> 10:51:56
+Zachary Yankiver: Yeah.
+
+10:52:06 --> 10:52:20
+DEN Zuni: Um, what is default… sorry, what is private by default is content properties, which… That's what… Exactly. I feel the same way. Um, so we should definitely follow up on that.
+
+10:52:13 --> 10:52:14
+Jonathan Stoye: Right.
+
+10:52:21 --> 10:52:26
+Jonathan Stoye: Yeah, sorry, I mixed that up. I thought we discussed that, but we obviously didn't.
+
+10:52:26 --> 10:52:27
+DEN Zuni: Thank you.
+
+10:52:26 --> 10:52:30
+Zachary Yankiver: You got to be confused too. Okay.
+
+10:52:28 --> 10:52:30
+DEN Zuni: I have to be…
+
+10:52:31 --> 10:52:32
+Zachary Yankiver: Okay.
+
+10:52:32 --> 10:52:42
+DEN Zuni: Cool. Um, yeah, I want to briefly touch on another thing just before we move off of the properties, is the ability to kind of merge.
+
+10:52:42 --> 10:52:45
+DEN Zuni: properties. Um…
+
+10:52:45 --> 10:52:59
+DEN Zuni: So, for example, if I take another one of these examples… so now I have just two of the example components underneath one another, and you can see these little arrows here, which allow… and maybe I'll rename this just to make it…
+
+10:52:59 --> 10:53:11
+DEN Zuni: Easier to follow. So we can see now this little tag shows that example two is where this title is coming from. And via this merge arrow, I could now merge these two.
+
+10:53:11 --> 10:53:13
+DEN Zuni: Properties.
+
+10:53:13 --> 10:53:15
+DEN Zuni: together into one.
+
+10:53:15 --> 10:53:26
+DEN Zuni: And so now, I essentially just have a single title prop that provides both, uh, like, values, for example, and example 2.
+
+10:53:26 --> 10:53:41
+DEN Zuni: I think for the content properties, I haven't yet seen, like, a very compelling use case for that. But, uh, for design properties, that could be more useful. So, for example, we have…
+
+10:53:41 --> 10:54:00
+DEN Zuni: the size, which I'll bring back, uh, and make public. So now we have size for example 1 and example 2, but I want to make only one decision about size, and it should affect both components, so I can merge those two things together, and now I have a single size property that will determine the value of.
+
+10:54:00 --> 10:54:05
+DEN Zuni: both underlying components.
+
+10:54:07 --> 10:54:14
+DEN Zuni: that's kind of mainly what I wanted to show, because I do think that this, like, merging can get…
+
+10:54:14 --> 10:54:23
+DEN Zuni: Quite complex, but it also allows you to ultimately make less, or allow for less decision-making at the experience level, because…
+
+10:54:23 --> 10:54:31
+DEN Zuni: defining one size will just determine, uh, everything, and I think this could also become, um…
+
+10:54:31 --> 10:54:47
+DEN Zuni: important as you guys work on, like, the design sets, for example. Hey, Marc, quick question. When you merge something on the experience side, I just can't remember, does it collapse into one selection, or can you expand it to see the sub-selections? It's just one. Okay.
+
+10:54:47 --> 10:54:50
+DEN Zuni: So, I think I can show that here.
+
+10:54:51 --> 10:55:06
+DEN Zuni: So now I have this one size value, and we can see in the tree that there's two components, right? So there's this example and this example, and they're currently both medium, and I'll select large, and then what we'll see is that both of those values are now large.
+
+10:55:06 --> 10:55:09
+DEN Zuni: Right? Even though I just made one selection.
+
+10:55:12 --> 10:55:14
+DEN Zuni: Cool.
+
+10:55:14 --> 10:55:15
+DEN Zuni: And then…
+
+10:55:14 --> 10:55:26
+Jonathan Stoye: Our use case for this, right, is easy, that you have a component where there's multiple text items in, for example, and you want them all to be aligned without having to specifically select them, right? Like, in terms of use case, that's the idea.
+
+10:55:26 --> 10:55:27
+DEN Zuni: Yep.
+
+10:55:27 --> 10:55:32
+DEN Zuni: Yeah, or also, like, if you have maybe color or, um…
+
+10:55:32 --> 10:55:37
+DEN Zuni: or other kind of visual things that apply to a whole composed thing.
+
+10:55:37 --> 10:55:41
+Jonathan Stoye: So if you think about a hero section, for example, otherwise you would need to…
+
+10:55:41 --> 10:55:48
+Jonathan Stoye: Change the color for each of the individual pieces of text in there yourself, and that would kind of be tedious.
+
+10:55:48 --> 10:55:53
+Jonathan Stoye: And again, the design sets will be very interesting here in the combination.
+
+10:55:55 --> 10:56:12
+DEN Zuni: So let's start talking a bit about binding. I know it can be a rabbit hole that we could spend a bunch of time on, so I'll try to focus specifically on two areas, this idea of deep binding as well as nested binding.
+
+10:56:12 --> 10:56:22
+DEN Zuni: So, I have this promo card component, uh, which has an image source, a title, a description, a rich description, and this link CTA.
+
+10:56:22 --> 10:56:36
+DEN Zuni: Um, and in the bindings tab is where we create parameters, and I'll select a source, maybe I'll select the speaker, so this… or maybe I'll show the content model just before getting into this.
+
+10:56:36 --> 10:56:43
+DEN Zuni: I essentially have an event, a session, a speaker, a track, and a venue, so this is kind of like a…
+
+10:56:43 --> 10:56:47
+DEN Zuni: Like a conference sort of content model you might have.
+
+10:56:47 --> 10:56:51
+DEN Zuni: And if we look at the speaker, for example.
+
+10:56:51 --> 10:57:06
+DEN Zuni: It's a very basic thing, just a couple of text field and a photo, but then other things reference one another. So, for example, every session has a speaker, or multiple speakers, as well as belongs to a track.
+
+10:57:06 --> 10:57:08
+DEN Zuni: Right?
+
+10:57:08 --> 10:57:15
+DEN Zuni: So what I'll actually do in that case is just try to bind this promo card to…
+
+10:57:15 --> 10:57:24
+DEN Zuni: a maybe actually a track just so I can set up showing nested binding.
+
+10:57:24 --> 10:57:33
+DEN Zuni: But I'll create this binding and select the name of the track, for example, as well as the description of the track.
+
+10:57:33 --> 10:57:38
+DEN Zuni: very basic bindings. And then…
+
+10:57:38 --> 10:57:53
+DEN Zuni: I'll say this and just to see what I guess happens at the experience level is I can drop that. Let's remove this composed component and drop in that promo card and bind a track.
+
+10:57:54 --> 10:57:59
+DEN Zuni: Like design. We can actually look at what this looks like.
+
+10:57:59 --> 10:58:07
+DEN Zuni: Uh, rendered. So now the content of design is being mapped into that promo card component that's in my codebase.
+
+10:58:07 --> 10:58:09
+DEN Zuni: But let's…
+
+10:58:09 --> 10:58:22
+DEN Zuni: take this a step further and explore how deep binding kind of works. So there, I just selected top-level fields, but what if I wanted to select the track values from.
+
+10:58:22 --> 10:58:28
+DEN Zuni: another content type, so what if I wanted to also be able to show track information from.
+
+10:58:28 --> 10:58:39
+DEN Zuni: the session. So every session belongs to a track, and so when I bind to session, I can now see I need these title and description fields.
+
+10:58:39 --> 10:58:51
+DEN Zuni: what I'll see is these are the fields of session, and track is a reference, right? So every session has a track, and so I'm able to access the fields of the track.
+
+10:58:51 --> 10:58:59
+DEN Zuni: and provide a name and description by binding to that reference directly. Which means that…
+
+10:58:59 --> 10:59:12
+DEN Zuni: if I save this, now I have a single parameter that can accept either a track or a session, and so what that means in the experience is I've currently bound a track.
+
+10:59:12 --> 10:59:15
+DEN Zuni: But I can now also bind to…
+
+10:59:15 --> 10:59:31
+DEN Zuni: a session. So this interfaces that explain themselves, I would assume relates to design. And by selecting it, we now get the information of the track that that session is referencing, right? So we can look at this entry.
+
+10:59:31 --> 10:59:48
+DEN Zuni: And see that the design track is here. And so we're pulling information from, like, this referenced content. And that can go three levels deep in the UI and essentially infinitely deep via the API.
+
+10:59:48 --> 11:00:00
+DEN Zuni: And it makes, like, the binding really powerful, especially for, um… content models where there is a lot of referencing, because you can really, like, pull out information from, like…
+
+11:00:00 --> 11:00:04
+DEN Zuni: deeply nested references.
+
+11:00:04 --> 11:00:08
+DEN Zuni: Is there any questions about that?
+
+11:00:11 --> 11:00:13
+DEN Zuni: No.
+
+11:00:13 --> 11:00:23
+DEN Zuni: So then maybe what I'll also show is this idea of nested binding, which can be a bit confusing.
+
+11:00:23 --> 11:00:28
+DEN Zuni: But to do that, I'll just keep this track.
+
+11:00:28 --> 11:00:32
+DEN Zuni: And, uh, binding, so now…
+
+11:00:32 --> 11:00:45
+DEN Zuni: let's remember that the promo card understands how to deal with a track content type. So if I put an entry of track into promo card, it'll know what to do, like, which fields to pick.
+
+11:00:46 --> 11:00:52
+DEN Zuni: And if we now try building a template for like a session details, for example.
+
+11:00:52 --> 11:00:55
+DEN Zuni: Which I'll make composed.
+
+11:00:55 --> 11:01:02
+DEN Zuni: I can drop in a heading, for example, and then I'll put this promo card below it.
+
+11:01:02 --> 11:01:09
+DEN Zuni: And let me expose the title of heading and keep the promo card as is.
+
+11:01:09 --> 11:01:19
+DEN Zuni: And I want this to be session details, but the promo card needs to render my track details. So, rather than redefining.
+
+11:01:19 --> 11:01:28
+DEN Zuni: what fields of the promo card get mapped, I can create a parameter for the session.
+
+11:01:28 --> 11:01:44
+DEN Zuni: And I can map the title of the set, like this heading to the title of the session. And we'll see this like inherited sort of view here where it's essentially saying, well, this promo card already has binding set up.
+
+11:01:44 --> 11:01:47
+DEN Zuni: And I can select that binding set.
+
+11:01:47 --> 11:02:03
+DEN Zuni: And now I can either take this or I can, yeah, I can bind to this reference of track, but rather than like deeply selecting which fields I want to bind to what, because the track reference in session is of type track.
+
+11:02:03 --> 11:02:08
+DEN Zuni: And the promo card knows what to do with a track entry.
+
+11:02:08 --> 11:02:25
+DEN Zuni: I can just say, okay, whatever reference is in there, I'll pass it into the promo card and it'll figure out how to pull the fields it needs to pull. And so I'm, I don't have to redefine the, the like bindings for the promo card every time I use it.
+
+11:02:25 --> 11:02:34
+DEN Zuni: But because I've already taught it how to deal with track, I can make use of that here. And that is called nested binding.
+
+11:02:36 --> 11:02:38
+DEN Zuni: Is there any questions about that?
+
+11:02:40 --> 11:02:44
+Jonathan Stoye: Can you tell me what the difference is between the bindings and why we need to have both?
+
+11:02:46 --> 11:02:52
+DEN Zuni: Why we need to have both? I mean, this is more for, like, if I…
+
+11:02:52 --> 11:02:56
+DEN Zuni: really have that sort of…
+
+11:02:56 --> 11:02:57
+DEN Zuni: like.
+
+11:02:57 --> 11:03:00
+DEN Zuni: clear content model, where, like.
+
+11:03:00 --> 11:03:07
+DEN Zuni: I specifically am using this promo card component, for example, only for track.
+
+11:03:07 --> 11:03:22
+DEN Zuni: Then I don't need to set that up every time again. And especially when you're building maybe a bigger template that has a bunch of these components that all already know individually how to bind to certain content types, I don't need to reset that up every time.
+
+11:03:22 --> 11:03:27
+DEN Zuni: And also, the alternative would be that rather than binding it…
+
+11:03:27 --> 11:03:29
+DEN Zuni: Directly.
+
+11:03:29 --> 11:03:34
+DEN Zuni: Well, actually, let me show what happens. So let's create a new experience from this.
+
+11:03:34 --> 11:03:39
+DEN Zuni: And we'll see that we only, um…
+
+11:03:39 --> 11:03:41
+DEN Zuni: Session.
+
+11:03:41 --> 11:03:44
+DEN Zuni: We only need to select one…
+
+11:03:44 --> 11:03:50
+DEN Zuni: content entry. Right? So we have this title and don't mind the styling.
+
+11:03:50 --> 11:04:03
+DEN Zuni: I'll select this session, Product Decisions in the Age of AI, and that'll populate the title, and this is the track details, right? I've only had to select that single, um, session.
+
+11:04:03 --> 11:04:15
+DEN Zuni: If I didn't have that nested binding, there's two other ways that I could have made that same, like, behavior possible, but they are slightly different.
+
+11:04:15 --> 11:04:25
+DEN Zuni: So one way would have been for me to, rather than use this sort of nested binding, I could…
+
+11:04:25 --> 11:04:27
+DEN Zuni: Let's see.
+
+11:04:27 --> 11:04:33
+DEN Zuni: Can't actually unselect it, but I can override it, I guess. So I can pull up…
+
+11:04:33 --> 11:04:34
+DEN Zuni: this…
+
+11:04:34 --> 11:04:36
+DEN Zuni: Oh.
+
+11:04:36 --> 11:04:55
+DEN Zuni: So, this is, like, I've now essentially said I want the binding that's set up in the promo card to, like, be hoisted up or bubbled up. So, essentially, whatever binding was available at the promo card level is now available wherever the session detail… or, like, for the session details template.
+
+11:04:55 --> 11:05:05
+DEN Zuni: But now I still need to map to the title. Um, so I need to set up a second parameter, which takes the title of the session.
+
+11:05:06 --> 11:05:13
+DEN Zuni: And maps it, because the promo card will expose track as an entry to pick from.
+
+11:05:13 --> 11:05:24
+DEN Zuni: Whereas I want the title of the session. So now I have these two parameters, which, if we go to the experience, means that I need to pick individually.
+
+11:05:24 --> 11:05:26
+DEN Zuni: a track.
+
+11:05:26 --> 11:05:39
+DEN Zuni: insane. I may have, like, messed it up earlier. Let me recreate this. So I'll pull up that, and add a parameter for session, map it to title. And that should work.
+
+11:05:40 --> 11:05:41
+DEN Zuni: So…
+
+11:05:42 --> 11:05:45
+DEN Zuni: I will need to select two entries.
+
+11:05:45 --> 11:05:49
+DEN Zuni: I'll need to select an entry for…
+
+11:05:49 --> 11:06:10
+DEN Zuni: the track design, for example, and I'll need to select a session to populate the title. But so now there's a disconnect because I'm not using that referenced content. This gives me flexibility at the experience level to essentially orchestrate whatever I want to pull data from together.
+
+11:06:10 --> 11:06:19
+DEN Zuni: But if I have already set up that reference in order to, like, make, like… because I know that there's a relationship between the session and the track.
+
+11:06:19 --> 11:06:25
+DEN Zuni: I'm not using that. So the third way to go about it.
+
+11:06:26 --> 11:06:27
+DEN Zuni: is…
+
+11:06:28 --> 11:06:35
+DEN Zuni: by using the deep binding that we saw earlier, where rather than reusing the underlying.
+
+11:06:35 --> 11:06:36
+DEN Zuni: Um…
+
+11:06:36 --> 11:06:38
+DEN Zuni: the underlying, like.
+
+11:06:39 --> 11:06:45
+DEN Zuni: Reference, and passing that into the pre-existing binding that the promo card knows about.
+
+11:06:45 --> 11:06:51
+DEN Zuni: I can actually go here and say, detach the promo card from…
+
+11:06:51 --> 11:07:05
+DEN Zuni: uh, it's, like, type reference, and if I now manage these properties, I can bring back, like, the title and description of the promo card as, um, these public-facing properties.
+
+11:07:05 --> 11:07:08
+DEN Zuni: I'll rename this one to heading.
+
+11:07:09 --> 11:07:24
+DEN Zuni: And now when I set up a binding for session, I don't see that like inherited thing from the promo card, but rather I can pick all of these fields again individually from session. So I'll take the title and then I'll deeply.
+
+11:07:24 --> 11:07:29
+DEN Zuni: Uh, like, bind to the name of the track.
+
+11:07:29 --> 11:07:31
+DEN Zuni: and the description of the track.
+
+11:07:31 --> 11:07:35
+DEN Zuni: And that'll get me back to, like, this single parameter.
+
+11:07:35 --> 11:07:44
+DEN Zuni: But I had to, like, reset it up, right? I had to detach, and I had to, like, select all of the fields again, which the nested binding…
+
+11:07:44 --> 11:07:48
+DEN Zuni: does for me, like, I wouldn't have to do that.
+
+11:07:48 --> 11:07:49
+Jonathan Stoye: Maybe.
+
+11:07:49 --> 11:07:58
+Jonathan Stoye: like, this can be overwhelming to see all of those different binding methods, and you might ask yourself, like, why would I need this, you know, or why do I need all of them?
+
+11:07:58 --> 11:08:06
+Jonathan Stoye: there are use cases for this. You can probably build experiences, and I've built experiences completely without using any of the advanced binding methods.
+
+11:08:06 --> 11:08:18
+Jonathan Stoye: But, right, we might have customers who have certain content models for good reasons, and we want to obviously accommodate for the different use cases as well.
+
+11:08:18 --> 11:08:28
+Jonathan Stoye: I have to say, though, while we designed those different binding methods, many of them are based on what we learned from Studio back then, and many of you have learned from Studio as well.
+
+11:08:28 --> 11:08:39
+Jonathan Stoye: Uh, and some of them are obviously, like, we don't have concrete use cases yet for them, because we have only, like, a handful of customers, but we know that, uh, customers will run into this sooner or later anyway.
+
+11:08:39 --> 11:08:43
+Jonathan Stoye: So, like, if you have the feeling, like, why would I need this and that right now?
+
+11:08:42 --> 11:08:44
+DEN Zuni: Let's see.
+
+11:08:43 --> 11:08:54
+Jonathan Stoye: You know, that is a valid feeling to have at this point in time, and before you get your hands on it and have actually played around with it, it might not be as obvious at times, because the whole binding topic is a little bit…
+
+11:08:45 --> 11:08:46
+DEN Zuni: Let's see.
+
+11:08:55 --> 11:08:59
+Jonathan Stoye: You know, it's a little bit complicated in the sense of like.
+
+11:08:59 --> 11:09:01
+Jonathan Stoye: Getting into the weeds of the needs.
+
+11:09:07 --> 11:09:08
+DEN Zuni: Cool.
+
+11:09:07 --> 11:09:11
+Jonathan Stoye: Unless you all feel this is super obvious and you love it.
+
+11:09:11 --> 11:09:13
+Jonathan Stoye: You know, which I leave.
+
+11:09:11 --> 11:09:14
+DEN Zuni: No, that was good clarification.
+
+11:09:14 --> 11:09:18
+DEN Zuni: Yeah. Thanks for the good color there. My my goal.
+
+11:09:17 --> 11:09:19
+Jonathan Stoye: You know, it's like you don't have to feel stu.
+
+11:09:19 --> 11:09:32
+DEN Zuni: Yeah, yeah. My goal to, like, torment everyone for the next year is to, like, add additional binding methods. The worst form of torture. Yeah, I know.
+
+11:09:34 --> 11:09:42
+DEN Zuni: All right. The next topic that I had on my list is merging parameters.
+
+11:09:42 --> 11:09:55
+DEN Zuni: maybe also not the best, uh, like, most realistic example, but I'll show it as such. Let me remove, essentially, all the things from this.
+
+11:09:55 --> 11:09:56
+DEN Zuni: Um…
+
+11:09:56 --> 11:10:01
+DEN Zuni: this template, and just have, like, 3 promo cards.
+
+11:10:02 --> 11:10:06
+DEN Zuni: And so now I have those 3 promo cards sitting on top of each other.
+
+11:10:06 --> 11:10:18
+DEN Zuni: And one of the methods I showed before, as well, is I can just kind of inherit whatever binding kind of parameters were set up for promo card, and expose them one level up.
+
+11:10:18 --> 11:10:23
+DEN Zuni: So I can do that for each of these promo cards.
+
+11:10:24 --> 11:10:29
+DEN Zuni: Which you can see is kind of confusing because now I have parameter one, parameter two.
+
+11:10:29 --> 11:10:33
+DEN Zuni: I'll call this Procore 1.
+
+11:10:35 --> 11:10:38
+DEN Zuni: Carl, Carl, who? And Carl Cart.
+
+11:10:41 --> 11:10:42
+DEN Zuni: Three.
+
+11:10:42 --> 11:10:44
+DEN Zuni: And I'll save this.
+
+11:10:44 --> 11:10:49
+DEN Zuni: And we'll see what that experience looks like.
+
+11:10:50 --> 11:10:53
+DEN Zuni: So now we have three of these.
+
+11:10:53 --> 11:10:56
+DEN Zuni: Cards stacked on top of each other.
+
+11:10:56 --> 11:10:59
+DEN Zuni: And I can now select engineering track.
+
+11:11:00 --> 11:11:04
+DEN Zuni: the design track, and the…
+
+11:11:04 --> 11:11:05
+DEN Zuni: Product track?
+
+11:11:05 --> 11:11:17
+DEN Zuni: And now I've essentially assigned content to each of these. But what if I wanted, for whatever reason, all of them to show the same content?
+
+11:11:17 --> 11:11:26
+DEN Zuni: I showed, like, merging content properties earlier, but in this case, I could just merge the…
+
+11:11:27 --> 11:11:29
+DEN Zuni: Uh, parameters.
+
+11:11:29 --> 11:11:34
+DEN Zuni: So in here I can select that these parameters should be merged.
+
+11:11:34 --> 11:11:45
+DEN Zuni: And by the way, the reason that these guys are, like, hanging around is because of the way that we manage in the API, um, data assemblies.
+
+11:11:45 --> 11:11:58
+DEN Zuni: or, like, yeah, the data assembly essentially still has those parameters hanging around, because I had previously saved this template, and those were… were there, which is why I need to remove them here.
+
+11:11:58 --> 11:12:01
+DEN Zuni: And now I've merged them all into one.
+
+11:12:01 --> 11:12:09
+DEN Zuni: So I'll just rename this to promo card content. You can see that all of these three promo cards, and again, if I rename…
+
+11:12:09 --> 11:12:11
+DEN Zuni: these guys.
+
+11:12:11 --> 11:12:18
+DEN Zuni: That'll be easier because it like shows which which ones are like being grouped together.
+
+11:12:18 --> 11:12:24
+DEN Zuni: So now we see in here, one, two, and three, they're all assigned to this single parameter.
+
+11:12:24 --> 11:12:27
+DEN Zuni: And so if I save that…
+
+11:12:28 --> 11:12:33
+DEN Zuni: Okay, it doesn't like it.
+
+11:12:33 --> 11:12:39
+DEN Zuni: Let me retry bringing these up and merging them together.
+
+11:12:41 --> 11:12:44
+DEN Zuni: All right, let's try that.
+
+11:12:46 --> 11:12:52
+DEN Zuni: So I have, yeah, now I have this single parameter. And if we look at that experience.
+
+11:12:52 --> 11:12:57
+DEN Zuni: I now will select only, or it'll only show this one input.
+
+11:12:57 --> 11:13:03
+DEN Zuni: And when I select design, for example, it applies to all of them.
+
+11:13:03 --> 11:13:05
+DEN Zuni: Uh, and so…
+
+11:13:05 --> 11:13:19
+DEN Zuni: This is maybe not the best example, but if you imagine, like, a product detail page, for example, where you may have different components all coming together in one template, and each of those components knows.
+
+11:13:19 --> 11:13:23
+DEN Zuni: Like, it expects product details.
+
+11:13:23 --> 11:13:38
+DEN Zuni: Then, rather than having to remap to my entire experience, I can just bring up the bindings of each component and merge them all together, and then at the top level, I would only need to assign a single product, and it would populate the entire template.
+
+11:13:40 --> 11:13:43
+DEN Zuni: Any questions about that?
+
+11:13:46 --> 11:13:48
+DEN Zuni: Makes sense.
+
+11:13:49 --> 11:13:50
+DEN Zuni: Cool.
+
+11:13:50 --> 11:14:05
+DEN Zuni: Then let's talk about collections. So, so far we've only really mapped to like individual fields and we've done like every time I've added a single component and then bound to it.
+
+11:14:06 --> 11:14:22
+DEN Zuni: And what collections enables, it's essentially a content property type, which is an array of objects. And so that can map to either a multi reference field.
+
+11:14:22 --> 11:14:36
+DEN Zuni: In your content model, or it can map to what we're calling queries, which is, like, a dynamic way to fetch all entries of a content type and just, like, map the content of that list.
+
+11:14:36 --> 11:14:39
+DEN Zuni: to a collection property.
+
+11:14:39 --> 11:14:44
+DEN Zuni: And so there's kind of two ways that you can create collections.
+
+11:14:44 --> 11:14:49
+DEN Zuni: Either by having a coded component.
+
+11:14:49 --> 11:14:54
+DEN Zuni: So, let me reuse that example component I created.
+
+11:14:54 --> 11:14:57
+DEN Zuni: So I can create this items.
+
+11:14:57 --> 11:15:04
+DEN Zuni: content property, for example, and we can see that we have a couple of options here. We have…
+
+11:15:04 --> 11:15:15
+DEN Zuni: JSON, and we have collection. And JSON binds just one-to-one mapping to, um, a JSON field in your entry.
+
+11:15:15 --> 11:15:24
+DEN Zuni: But a collection is this kind of array, and that will map to, like, multi-reference fields. And so…
+
+11:15:24 --> 11:15:30
+DEN Zuni: When I create that, I now see this action to add to a collection.
+
+11:15:30 --> 11:15:37
+DEN Zuni: And I'll do that here. I'll just do a title and a description, but this time inside of.
+
+11:15:37 --> 11:15:50
+DEN Zuni: that collection. And so this is defining the object that is within that array. So now I have an array of objects where each object has a title and a description.
+
+11:15:51 --> 11:15:53
+DEN Zuni: And…
+
+11:15:53 --> 11:15:56
+DEN Zuni: Now I could see that in the binding.
+
+11:15:56 --> 11:16:00
+DEN Zuni: When I select, for example.
+
+11:16:00 --> 11:16:02
+DEN Zuni: Um…
+
+11:16:02 --> 11:16:12
+DEN Zuni: What did we have? We had a session has multiple speakers. So maybe I'll have the title of the session, the summary of the session.
+
+11:16:12 --> 11:16:28
+DEN Zuni: And now I can see speakers is this like many references field. And when I select that, I can now map to the speaker items essentially and say, well, I want the name and the description.
+
+11:16:29 --> 11:16:32
+DEN Zuni: Or like the biography of that speaker.
+
+11:16:33 --> 11:16:42
+DEN Zuni: And that is how you map to multi reference fields. And I can show that in the experience or in like this example experience.
+
+11:16:44 --> 11:16:46
+DEN Zuni: Uh…
+
+11:16:46 --> 11:16:49
+DEN Zuni: Let me bring…
+
+11:16:49 --> 11:16:51
+DEN Zuni: The example component back in.
+
+11:16:51 --> 11:17:00
+DEN Zuni: I'll show the debugger again. And if I select this session product decisions, then…
+
+11:17:00 --> 11:17:03
+DEN Zuni: We can see in here…
+
+11:17:03 --> 11:17:20
+DEN Zuni: That there's two items because there's two speakers. And so this is that array of objects. And since this is a coded component, the way you would actually work with that data is in your code, you would have to deal with that array.
+
+11:17:21 --> 11:17:31
+DEN Zuni: Um, and so there is another way to get a collection property without having to handle that in your code, and that is called a looper.
+
+11:17:32 --> 11:17:39
+DEN Zuni: So let's go back to that template that we created for session details.
+
+11:17:39 --> 11:17:43
+DEN Zuni: And so maybe I would like to…
+
+11:17:43 --> 11:17:46
+DEN Zuni: Let me just clean this up.
+
+11:17:46 --> 11:17:49
+DEN Zuni: Maybe I want to have a…
+
+11:17:49 --> 11:18:04
+DEN Zuni: heading for the session, and I want to have a paragraph, and maybe that lives in a Flex component, so that I can put some space between it.
+
+11:18:04 --> 11:18:11
+DEN Zuni: So I'll decide that the gap, yeah, that's fine. I'll make it a column direction.
+
+11:18:12 --> 11:18:15
+DEN Zuni: And then…
+
+11:18:15 --> 11:18:16
+DEN Zuni: Cool.
+
+11:18:16 --> 11:18:20
+DEN Zuni: What was the… oh, it still has this binding.
+
+11:18:20 --> 11:18:35
+DEN Zuni: And I'll expose the title and make this the description. And now I want to have a list of the speakers of that session. So what I'll do is I will take this looper note.
+
+11:18:36 --> 11:18:46
+DEN Zuni: Or actually, I'll take a columns component, which is another, like, layout component I have that just, like, put stuff into columns. And…
+
+11:18:46 --> 11:19:09
+DEN Zuni: I'll add this looper. And you can see now in the properties tab that this collection property was like auto created by this looper. And this warning tells us, well, there must be some fields in this collection. And the way we get fields into the collection is by dropping a component into this looper.
+
+11:19:09 --> 11:19:13
+DEN Zuni: So we can take, for example, a…
+
+11:19:15 --> 11:19:21
+DEN Zuni: Let's take, what do we have? A media text column.
+
+11:19:22 --> 11:19:24
+DEN Zuni: in here.
+
+11:19:24 --> 11:19:38
+DEN Zuni: And when we manage the properties, we can expose more fields, like an image and a description, and now that collection has picked up the fields of that media text column, and essentially turned the flat list.
+
+11:19:38 --> 11:19:47
+DEN Zuni: of properties into this collection that we can now bind to multi-reference fields or queries, which I'll show in a second.
+
+11:19:47 --> 11:19:55
+DEN Zuni: And so now we have this more elaborate template, I guess, and we can set up this parameter.
+
+11:19:55 --> 11:19:57
+DEN Zuni: For a session…
+
+11:19:58 --> 11:20:04
+DEN Zuni: Set the title, set the description, and now map to the speakers where the image.
+
+11:20:04 --> 11:20:14
+DEN Zuni: We can see we're doing some deep binding here inside of a collection binding. So I'm pulling up the URL from the media.
+
+11:20:14 --> 11:20:18
+DEN Zuni: I'm setting a name and that short biography.
+
+11:20:18 --> 11:20:23
+DEN Zuni: And maybe what I'll do as well is just set this to two columns.
+
+11:20:23 --> 11:20:24
+DEN Zuni: Oops.
+
+11:20:25 --> 11:20:28
+DEN Zuni: Like that. And I'll save that template.
+
+11:20:29 --> 11:20:35
+DEN Zuni: And we'll see what happens at the experience level. Oh, this is the wrong one.
+
+11:20:37 --> 11:20:41
+DEN Zuni: So now I have this experience. Let's load that up.
+
+11:20:41 --> 11:20:46
+DEN Zuni: And I can assign that to a session.
+
+11:20:46 --> 11:20:56
+DEN Zuni: And now we can see that content gets populated in based on the speakers. There's two speakers, so it shows them both.
+
+11:20:56 --> 11:21:01
+DEN Zuni: And we have the description and the title of the session.
+
+11:21:03 --> 11:21:06
+DEN Zuni: Does that make sense?
+
+11:21:06 --> 11:21:23
+DEN Zuni: Can you clarify when you would use a loop versus, like, collections? Sure. So if you want to, like, handle in your code the array on your own, because maybe you want to do something with each of those items, or, like.
+
+11:21:23 --> 11:21:30
+DEN Zuni: whatever, manipulate them, transform them, that's where you would use collections in your Coded component.
+
+11:21:30 --> 11:21:47
+DEN Zuni: But what the looper really enables is that you don't need to have an extra component in your code base for dealing with a list of those things. So what I previously had was I had the media text column, and then I would have a separate component called media text columns, which would handle.
+
+11:21:47 --> 11:21:49
+DEN Zuni: the mapping of that.
+
+11:21:49 --> 11:22:01
+DEN Zuni: But now with loopers, I can build that as a composed component. And so there's less code I need to maintain in my code base because the platform takes care of that for you.
+
+11:22:01 --> 11:22:06
+DEN Zuni: Can you show how that materializes in the API response?
+
+11:22:07 --> 11:22:08
+DEN Zuni: Sure.
+
+11:22:10 --> 11:22:13
+DEN Zuni: So in here, we'll see that…
+
+11:22:13 --> 11:22:27
+DEN Zuni: like, what we always will get in the API is just the most… like, just the coded components, right? So we have that heading, which has the title of the thing, we have the paragraph.
+
+11:22:27 --> 11:22:36
+DEN Zuni: And then we'll see here, we have that columns component, which has a slot called children, and in there, we now have.
+
+11:22:36 --> 11:22:56
+DEN Zuni: three or sorry, two components, each of which is that media text column and it has that content. So the looper itself never shows up in the response. It's purely at the platform. So what you get is exactly what you would want to render. Your code doesn't need to understand the looper either.
+
+11:23:00 --> 11:23:12
+DEN Zuni: Cool. So then I… It kind of moves the for loop out of the code and… Exactly. Exactly. So now the renderer…
+
+11:23:12 --> 11:23:13
+DEN Zuni: can be…
+
+11:23:13 --> 11:23:21
+DEN Zuni: dumb. All it has to take is the API response, and if you've registered those base coded components… Yep.
+
+11:23:21 --> 11:23:38
+DEN Zuni: if that base coded component shows up 16 times in the response with different bits of content, it's… it doesn't have to understand that that's the same component 16 times, it just has to render it. Yeah, it would basically be the same thing as having a React component that's designed to populate another subcomponent a number of times.
+
+11:23:38 --> 11:23:42
+DEN Zuni: Yeah. Yeah. Except that's a big camera. Yep.
+
+11:23:42 --> 11:23:51
+DEN Zuni: Pretty cool. Do we have, like, a recommended approach? Because I've seen in design systems that they usually have this outer component.
+
+11:23:51 --> 11:23:52
+DEN Zuni: Robert.
+
+11:23:52 --> 11:23:55
+DEN Zuni: Yeah. What do you mean? Like a.
+
+11:23:55 --> 11:24:12
+DEN Zuni: component, and then a component that it loops through. It seems like, because, you know, a lot of design systems weren't built for Exo. It sounds like they already have in the design system a component that's doing something similar to a looper.
+
+11:24:12 --> 11:24:17
+DEN Zuni: Oh, okay. I mean, what I've done now is, like, I'll wrap…
+
+11:24:17 --> 11:24:32
+DEN Zuni: the looper in some sort of layouting component, just to, like, lay that out. That's why I added this columns component, for example, and then that can deal with any number of things and display it in, like, this column format.
+
+11:24:33 --> 11:24:34
+DEN Zuni: Um…
+
+11:24:34 --> 11:24:50
+DEN Zuni: Yeah, so that, I guess, in general, like, the whole layouting is something that we recommend right now that customers set up if they don't already have, like, Forma36 does have Flex and Box and these sort of.
+
+11:24:50 --> 11:24:56
+DEN Zuni: components that you can use for that, but we've also talked to some design partners that don't have those things.
+
+11:24:56 --> 11:25:06
+DEN Zuni: And especially customers that maybe were used to Studio providing that for free, were like, okay, now where are those components? And it's like, yeah, you kind of have to bring them yourself.
+
+11:25:06 --> 11:25:21
+DEN Zuni: Um, but… It is a little, like, funny to me that we, like, provide the looper, but we're, like, we don't provide a container. But, like, I don't know. Well, that's because the looper is just at the API level, right? Okay. Yeah.
+
+11:25:22 --> 11:25:28
+DEN Zuni: Yeah, I guess the container actually means something. Right. Yeah.
+
+11:25:28 --> 11:25:36
+DEN Zuni: A partner mentioned that yesterday. They're like, why don't we get like a container for free? Yeah.
+
+11:25:36 --> 11:25:53
+DEN Zuni: And that's the answer, right is because it needs to exist in your code as well. So it has to translate to a div. Yeah, we're not gonna like presume that you then have to go match it. Yeah. And like historically, with studio, which did provide, I believe, like 10 components out of the box.
+
+11:25:53 --> 11:26:11
+DEN Zuni: those lived in the SDK, which meant two things. One, in order to use Studio, you needed to use the SDK. And two, maintaining that SDK and providing that SDK for other frameworks was more complicated on our end, right? So, taking that complexity out.
+
+11:26:11 --> 11:26:21
+DEN Zuni: means that, A, to use Exo, the SDK is an optional thing, and you can also fully, like, self-roll your Exo if you want.
+
+11:26:21 --> 11:26:38
+DEN Zuni: And B, I guess working, like having the SDK supported in different frameworks should be more easy than it was in the case of Studio. Chase and Lisa can speak to this more authoritatively, but as I understand it, the layer required to add additional frameworks in is separate.
+
+11:26:38 --> 11:26:48
+DEN Zuni: It's much thinner than it used to be in the past, and we already are supporting three frameworks for the SDK.
+
+11:26:49 --> 11:26:57
+DEN Zuni: And even when, like, the concept of collection and looper came to be, we were like, do we need to do anything in the rendering SDK?
+
+11:26:57 --> 11:27:12
+DEN Zuni: We didn't. It was just, it's in the API response. So it just like automatically handles it. So a lot of lessons were learned from studio for sure. And it's glad, it's cool to see that we're actually taking those lessons and applying them rather than just.
+
+11:27:12 --> 11:27:27
+DEN Zuni: not acting on. Um, yeah, so I want to show this idea of queries. So if we look at my content, I have a total of, I believe, 4 speakers, and so what if I just want to list them all?
+
+11:27:27 --> 11:27:40
+DEN Zuni: And that's what queries enables us to do. So I could create a… let's just create a component. I composed, like, speaker list.
+
+11:27:40 --> 11:27:46
+DEN Zuni: And I guess similarly, I'll use the columns component and this looper.
+
+11:27:47 --> 11:27:49
+DEN Zuni: And I'll put that, um…
+
+11:27:49 --> 11:27:57
+DEN Zuni: Was it media text column in there? And maybe bring that image and description back.
+
+11:27:57 --> 11:28:10
+DEN Zuni: But so now, rather than creating a parameter as we previously did, there's this option to create a query parameter. And as the description says, it allows you to dynamically render a collection of items.
+
+11:28:10 --> 11:28:27
+DEN Zuni: So, what I'll do is I'll select not whatever content type is referencing the speaker, but I'll just say I want all of the speakers. And in this query tab, we can see that we can then limit the amount of speakers we want, so maybe I only want.
+
+11:28:27 --> 11:28:33
+DEN Zuni: Three. And they are sorted by published at and ordered descendingly.
+
+11:28:34 --> 11:28:41
+DEN Zuni: Let's see if the feature flag is on. Yes, it is. So, this is currently not released for design partners, but…
+
+11:28:41 --> 11:28:56
+DEN Zuni: Or yet, but I can then select between these pre-existing fields. So first published at ID published at unpublished versions. We're providing out of the box, but any eligible sortable field.
+
+11:28:56 --> 11:29:13
+DEN Zuni: At that, in that content type, we can also order by. So I can order by the name or the job title, or if I have a number field, for example, or a date field, I could order by those as well. I'll just leave it at, or maybe let's do name, see what happens and do ascending.
+
+11:29:13 --> 11:29:18
+DEN Zuni: Uh, and then also, I'll show this, um, so by default.
+
+11:29:18 --> 11:29:25
+DEN Zuni: Similarly to, like, public and private concept with, uh, like, parameters.
+
+11:29:25 --> 11:29:40
+DEN Zuni: The query is by default locked. So whatever decision I make here, whenever I use this component, that's what it's going to be. It's going to be three speakers sorted by name. But I can also unlock this, which will allow.
+
+11:29:40 --> 11:29:52
+DEN Zuni: whoever is, like, using this component at an experience level to override these things and say, well, actually, I want 4, or I want 6, or I want to actually sort it by something else.
+
+11:29:52 --> 11:30:00
+DEN Zuni: So again, we're like giving flexibility versus making that decision on behalf of whoever is using it.
+
+11:30:01 --> 11:30:12
+DEN Zuni: Uh, and then similarly to the collection binding, uh, that we showed earlier, here I just need to select some values, uh, for…
+
+11:30:12 --> 11:30:16
+DEN Zuni: are based on this speaker content type.
+
+11:30:16 --> 11:30:20
+DEN Zuni: Let's leave this unlocked and keep this as is.
+
+11:30:20 --> 11:30:26
+DEN Zuni: And save that. And head back to maybe this.
+
+11:30:26 --> 11:30:29
+DEN Zuni: Example experience.
+
+11:30:29 --> 11:30:37
+DEN Zuni: So I'll bring back up the visual preview for now, and we'll drop in the speaker list.
+
+11:30:37 --> 11:30:48
+DEN Zuni: And now, just like that, I didn't have to select anything, because this shows we're just getting 3 speakers by name, and you can see they're sorted by name.
+
+11:30:48 --> 11:30:57
+DEN Zuni: Uh, and because I had that unlocked, I can actually edit this sort of configuration and say, well, actually, I do wanna…
+
+11:30:58 --> 11:31:13
+DEN Zuni: order by job title. Well, we don't see the job title. I guess we don't see any of the other things. But I can do, like, published at descending, and I only want two of them, and I'll save that, and just like that, that kind of updates, right?
+
+11:31:13 --> 11:31:14
+DEN Zuni: Um…
+
+11:31:14 --> 11:31:22
+DEN Zuni: Yes, Emily. To like exclude something too like let's say you have a bunch of different.
+
+11:31:22 --> 11:31:49
+DEN Zuni: So that's also going to be there, I believe, by the beta is this ability to, in addition to that query, apply filters on top of it. Exactly. So the use case is like, well, I only want posts from this author, for example, or I only want to show the values that have this where the number field is less than 100 or something. Right? So that is also currently in the works.
+
+11:31:49 --> 11:31:55
+DEN Zuni: To give you even more flexibility about how you're querying that content.
+
+11:31:56 --> 11:32:05
+DEN Zuni: But yeah, this is like the first step into this sort of dynamic experience where I don't even have to select anything.
+
+11:32:05 --> 11:32:19
+DEN Zuni: but if I were to create another speaker, they would just appear here without me having to republish that experience or anything, and so, um, really letting the content work for you, I guess.
+
+11:32:19 --> 11:32:25
+DEN Zuni: Um, and not having to update the experience every time that you make a change to your content.
+
+11:32:26 --> 11:32:30
+DEN Zuni: Any questions? Question here.
+
+11:32:30 --> 11:32:40
+DEN Zuni: I feel like similar to other questions around, like, best practices and recommendations, because I feel like the other way was driven by… I have an entry, and I add the references, right?
+
+11:32:40 --> 11:32:42
+DEN Zuni: And this is, like…
+
+11:32:42 --> 11:32:58
+DEN Zuni: I have a bunch of things in my content type. I'm pulling them. When would you use one versus the other? I think the obvious example is curation versus I just want this list of things.
+
+11:32:58 --> 11:33:01
+DEN Zuni: There is also the use case of full.
+
+11:33:01 --> 11:33:03
+DEN Zuni: I maybe don't want…
+
+11:33:03 --> 11:33:23
+DEN Zuni: like, maybe related posts is something that I've curated through references, right? And so even the order in which I've referenced those matters, and I want that order to be what is shown. Whereas with these, like, queries, if I just want latest posts, for example, I would query.
+
+11:33:23 --> 11:33:39
+DEN Zuni: the post based on, like, first published ad, for example, and then I would get that for free. And so, yeah, that's kind of the most basic example, I think, of this curated approach versus… It's like, for examples of when you would use one versus the other.
+
+11:33:40 --> 11:33:43
+DEN Zuni: Cool. Any other questions?
+
+11:33:43 --> 11:33:44
+DEN Zuni: About that.
+
+11:33:46 --> 11:33:59
+Josh Lewis: Yeah. Sorry. I was just going to mention, and this might be more of a call out for Bethany. Is this a dynamic experience with this query print, or is this still considered a static experience?
+
+11:33:46 --> 11:33:48
+DEN Zuni: All right.
+
+11:33:59 --> 11:34:18
+DEN Zuni: That's a great question, and I can actually show a part of that. So, theoretically, this is still… well, it depends on your definition, because it's dynamic in the fact that the content is not static, because as you add and publish more content, the experience will update without you acting on it.
+
+11:34:18 --> 11:34:35
+DEN Zuni: However, what we are considering dynamic is something that you can manipulate through the API. So I showed that I can change the item count and the sorting here. And we can see at the bottom here, there's this enable dynamic checkbox.
+
+11:34:35 --> 11:34:48
+DEN Zuni: And what that does is it essentially just says, okay, let me do this via the API ad hoc. So rather than me defining it right now, these are now the default values.
+
+11:34:48 --> 11:34:58
+DEN Zuni: But if I pass these kind of query parameters to my to the Api call I can on request.
+
+11:34:58 --> 11:35:26
+DEN Zuni: change dynamically what I want to show. Okay? So like it, depending on a bunch of contextual triggers that are in your web app, for example, alter what parameters get. Exactly. So if I want to have a little toggle in my web app that changes the order of things, I could do that and just pass another value to the Api and get the experience back in that order. Hypothetically, you could have like a search bar that puts in a query term that you.
+
+11:35:26 --> 11:35:28
+DEN Zuni: use there. Yes.
+
+11:35:28 --> 11:35:45
+DEN Zuni: Uh, which that will only be available once we have the additional filtering, where then you can filter and pull a value from the query params into your filter kind of configuration. Um, but yes, that, that ultimately should be possible.
+
+11:35:47 --> 11:35:58
+Josh Lewis: Yeah, I guess… so that's… this is good to know, because if this is still considered a static experience, because I'm working on the translations for static experiences right now, and knowing that.
+
+11:35:47 --> 11:35:48
+DEN Zuni: And yeah.
+
+11:35:58 --> 11:36:04
+Josh Lewis: If you add something to this collection, it can just populate without…
+
+11:36:04 --> 11:36:17
+Josh Lewis: having to, like, republish the experience, that makes me think, like, how are we gonna translate that kind of stuff? Like, dynamic experiences aside, like, just for a static experience, like, that's an interesting problem.
+
+11:36:06 --> 11:36:08
+DEN Zuni: Yeah. Okay.
+
+11:36:17 --> 11:36:19
+Josh Lewis: Umm.
+
+11:36:19 --> 11:36:21
+Josh Lewis: That we'll have to figure out.
+
+11:36:21 --> 11:36:28
+DEN Zuni: Yeah, I mean, I guess there's kind of, like, two levels of dynamic. One is just the fact that, like.
+
+11:36:28 --> 11:36:35
+DEN Zuni: Even this is dynamic, because you're… the content will change as you add stuff.
+
+11:36:35 --> 11:36:51
+DEN Zuni: But the, like, yeah, what we're so far calling dynamic is whatever means that you can pass parameters to the API request and get a different response every time, or, like, whatever you put in can result in a different response.
+
+11:36:51 --> 11:36:57
+DEN Zuni: And the real like meat of dynamic experiences, which is like.
+
+11:36:57 --> 11:37:10
+DEN Zuni: close, I guess, is being able to say, rather than this, like, dynamic list, I want, like, to pass the speaker slug, for example, and get…
+
+11:37:10 --> 11:37:16
+DEN Zuni: The experience based on the speaker that matches that slug.
+
+11:37:16 --> 11:37:30
+DEN Zuni: Or, like, product details, or, like, product slug. And so I can have one experience that works for all of my entries, rather than having to create a new experience for every entry of that content type.
+
+11:37:18 --> 11:37:20
+Josh Lewis: Hmm.
+
+11:37:32 --> 11:37:33
+Josh Lewis: Makes sense.
+
+11:37:35 --> 11:37:50
+DEN Zuni: Awesome. I have two more things. One is binding to external content. So that also is still feature flagged. But maybe I'll jump over to another space to show that.
+
+11:37:50 --> 11:37:54
+DEN Zuni: So this will be kind of…
+
+11:37:54 --> 11:38:05
+DEN Zuni: three different things, or the three things we consider external is, uh, cross-based content, native external references, and custom external references.
+
+11:38:06 --> 11:38:21
+DEN Zuni: And so far, what we've built is support for cross-space references and native external references. And custom external references are yet to be completed, but should be soon as well.
+
+11:38:22 --> 11:38:33
+DEN Zuni: So, for this little example, I have a content model for a, like, media blog for movies and series.
+
+11:38:33 --> 11:38:40
+DEN Zuni: And so we can see that, um, I have this actor details, um…
+
+11:38:40 --> 11:38:45
+DEN Zuni: Content type, which references an actor.
+
+11:38:45 --> 11:38:54
+DEN Zuni: from a different space, which is called movies, as well as it has a multi-reference field that can reference both.
+
+11:38:54 --> 11:39:06
+DEN Zuni: movies and series, where movies and series each live in different spaces as well. And so, what I can do is… let's create a…
+
+11:39:06 --> 11:39:09
+DEN Zuni: their details template.
+
+11:39:11 --> 11:39:17
+DEN Zuni: Where I might actually check my little cheat sheet on the side here.
+
+11:39:17 --> 11:39:20
+DEN Zuni: Uh-huh.
+
+11:39:20 --> 11:39:23
+DEN Zuni: What was it? Is it…
+
+11:39:24 --> 11:39:30
+DEN Zuni: You're not seeing what I'm seeing, sorry. I'm just pulling up the tree that I need to build here.
+
+11:39:30 --> 11:39:45
+DEN Zuni: So let me pull in a section and I'll have this flex just to have the image of the actor and their name. So I'll pull in an image.
+
+11:39:46 --> 11:39:51
+DEN Zuni: And I'll pull in a paragraph.
+
+11:39:51 --> 11:39:55
+DEN Zuni: Or no, I'll pull in, sorry, I'll pull in a page title.
+
+11:39:56 --> 11:40:03
+DEN Zuni: And then I have this media text columns, which uses a looper under the hood.
+
+11:40:04 --> 11:40:20
+DEN Zuni: and we can see we have all of these. Do we have? Yeah, we have everything we need. And so now let's set up bindings for the actor details, and we'll use a couple of concepts.
+
+11:40:20 --> 11:40:26
+DEN Zuni: That we are actually the media text columns. I want to.
+
+11:40:26 --> 11:40:30
+DEN Zuni: Oops, I want to detach these guys.
+
+11:40:30 --> 11:40:52
+DEN Zuni: So now let's add a parameter for the actor details and take for the image source. I can now select the actor reference. And now this actor is actually coming. These are fields of a content type in a different space, but I'm able to select them as if they were in my space.
+
+11:40:53 --> 11:41:09
+DEN Zuni: And I can take the image URL. And now what we'll see here is I have this little thing that shows, well, actually actor is coming from a different space and the movie's environment just to kind of show me that this is cross space content.
+
+11:41:10 --> 11:41:16
+DEN Zuni: For the page title, I have…
+
+11:41:16 --> 11:41:18
+DEN Zuni: A category.
+
+11:41:18 --> 11:41:20
+DEN Zuni: Why do I have that?
+
+11:41:22 --> 11:41:28
+DEN Zuni: Let me see, what was the… well, I want the actor…
+
+11:41:28 --> 11:41:32
+DEN Zuni: Maybe I should also detach this. I'm not sure what I did there.
+
+11:41:32 --> 11:41:34
+DEN Zuni: Uh…
+
+11:41:36 --> 11:41:39
+DEN Zuni: Let's see. I'll just grab their name.
+
+11:41:43 --> 11:41:45
+DEN Zuni: Let me… okay.
+
+11:41:46 --> 11:41:51
+DEN Zuni: Sorry about that. I haven't rehearsed this part as much.
+
+11:41:51 --> 11:42:06
+DEN Zuni: Um, so I want the actor's name, and I want the actor's, like, biography. And so now I'm pulling all of this content from this, like, external, uh, or this cross-space content type, and then for media.
+
+11:42:06 --> 11:42:24
+DEN Zuni: I can see that now I have a collection that's bound to a multi-reference field that can accept two different content types, and both of them are coming from different spaces. So this one is coming from this demo space movies environment, and this one is coming from Marc Sandbox series environment.
+
+11:42:24 --> 11:42:35
+DEN Zuni: And so for each of them, I now need to map for all of the fields that are in this collection that comes from media text columns. So I'll have the title of the movie.
+
+11:42:35 --> 11:42:42
+DEN Zuni: And I'll have the poster thing, and I'll have maybe the blurb.
+
+11:42:42 --> 11:42:46
+DEN Zuni: And I think I'll leave the eyebrow.
+
+11:42:46 --> 11:42:47
+DEN Zuni: Uh, empty.
+
+11:42:48 --> 11:42:55
+DEN Zuni: And so for series, we can see that, like, this has seasons, whereas the movie doesn't. It has, like…
+
+11:42:55 --> 11:43:05
+DEN Zuni: a release date and a release year, but the series has episodes and seasons. So you can see, like, we're pulling from these different sources, but we're mapping.
+
+11:43:05 --> 11:43:15
+DEN Zuni: Uh, for each of them, so that depending on whether it's a movie or a series, we know which fields to pull from for the same content properties.
+
+11:43:15 --> 11:43:22
+DEN Zuni: And so here, again, I have a poster, and I have this blurb. So let's…
+
+11:43:22 --> 11:43:24
+DEN Zuni: See what happens.
+
+11:43:24 --> 11:43:26
+DEN Zuni: Uh…
+
+11:43:26 --> 11:43:32
+DEN Zuni: Let me just check this. Seems good. And this image.
+
+11:43:32 --> 11:43:34
+DEN Zuni: Make AD.
+
+11:43:34 --> 11:43:35
+DEN Zuni: Cool.
+
+11:43:36 --> 11:43:42
+DEN Zuni: Save that. And so let's create an experience from that.
+
+11:43:42 --> 11:43:45
+DEN Zuni: Actor details template.
+
+11:43:45 --> 11:43:49
+DEN Zuni: And now I can pull in a parameter.
+
+11:43:49 --> 11:43:52
+DEN Zuni: Uh, for… let's do…
+
+11:43:52 --> 11:43:58
+DEN Zuni: Lily James, because I know she has a couple of things. Um, and…
+
+11:43:58 --> 11:44:09
+DEN Zuni: just like that, we're essentially pulling from different spaces content into a single experience. The image, uh, and the name and the description of the actor.
+
+11:44:09 --> 11:44:20
+DEN Zuni: But, like, this movie comes from the same space as this, and these series come from a completely different space, and we're pulling all of that into the same experience. And if we look at that entry…
+
+11:44:20 --> 11:44:24
+DEN Zuni: This is how it's set up. It's all just references.
+
+11:44:25 --> 11:44:29
+DEN Zuni: So that's, uh, crawl space.
+
+11:44:31 --> 11:44:34
+DEN Zuni: And I have another example.
+
+11:44:34 --> 11:44:49
+DEN Zuni: for native external references. So, here, I have a content model with characters and episodes and locations, because I found this Rick and Morty API.
+
+11:44:49 --> 11:44:58
+DEN Zuni: With the help of ChatGPT. And so I've essentially built an app.
+
+11:44:58 --> 11:45:06
+DEN Zuni: That is the Rick and Morty API app. And so through that app, I have, uh.
+
+11:45:06 --> 11:45:13
+DEN Zuni: Three external sources, or, like, these resources, character, location, and episode, which come from these three different.
+
+11:45:13 --> 11:45:30
+DEN Zuni: API like GraphQL queries. And so by doing that, if I look at my content, I have, for example, the character Morty, which is getting that character information through the native external reference.
+
+11:45:30 --> 11:45:34
+DEN Zuni: And would you look at that? It's a cross-space content type for their voice actor.
+
+11:45:34 --> 11:45:44
+DEN Zuni: And so we can now build a template that will give me character details.
+
+11:45:44 --> 11:45:51
+DEN Zuni: And pull together cross-space and native external reference content into the same thing, or into the same experience.
+
+11:45:51 --> 11:45:56
+DEN Zuni: So let's do that by making this character.
+
+11:45:56 --> 11:45:58
+DEN Zuni: else.
+
+11:45:59 --> 11:46:01
+DEN Zuni: Um, template.
+
+11:46:01 --> 11:46:06
+DEN Zuni: So… I'll have my cheat sheet for this guy real quick.
+
+11:46:07 --> 11:46:18
+DEN Zuni: So this one should be simpler. I have a section again just for the layouting purposes. And then I have this page title with image.
+
+11:46:18 --> 11:46:22
+DEN Zuni: And I have media text columns again.
+
+11:46:22 --> 11:46:26
+DEN Zuni: And I want to expose this like.
+
+11:46:27 --> 11:46:30
+DEN Zuni: These things from the page title.
+
+11:46:30 --> 11:46:39
+DEN Zuni: Cool. So essentially I just have an image source, a title, a description and this collection from the media text columns.
+
+11:46:39 --> 11:46:41
+DEN Zuni: Um, cool.
+
+11:46:41 --> 11:46:47
+DEN Zuni: And then I am gonna set this up again for character.
+
+11:46:47 --> 11:46:51
+DEN Zuni: And so the image source, so we, again, we see this reference field.
+
+11:46:51 --> 11:47:07
+DEN Zuni: And so where before we were then just seeing the ref, like the fields of that content type in another space, what we're seeing now is just the fields of the like GraphQL schema of that.
+
+11:47:07 --> 11:47:15
+DEN Zuni: API. Right? Because we have it in our GraphQL schema through the, like, native external reference.
+
+11:47:16 --> 11:47:32
+DEN Zuni: And so I can select the image of that character, and we can now see here that, again, similarly to with the cross-space, where we, like, indicated that it's coming from somewhere else, here we see that this content comes from an app.
+
+11:47:32 --> 11:47:48
+DEN Zuni: and which app is providing that character entity. We can get the name of that character and then maybe for the description we want to include actually the voice actor's name.
+
+11:47:48 --> 11:48:03
+DEN Zuni: And so now we're combining native external reference and cross-space content into one. And we can even deep bind into a collection in the character to get all of the episodes that that character is in.
+
+11:48:03 --> 11:48:19
+DEN Zuni: And we can say the name of the episode as well as we can put the actual episode number in the eyebrow and use the date that it aired as the description.
+
+11:48:20 --> 11:48:27
+DEN Zuni: So we could save that and now create an experience from that template.
+
+11:48:28 --> 11:48:32
+DEN Zuni: And let's then select.
+
+11:48:32 --> 11:48:35
+DEN Zuni: A character.
+
+11:48:35 --> 11:48:47
+DEN Zuni: Like Morty. And just like that, we're bringing together all of that content from external sources, cross space, all into one.
+
+11:48:47 --> 11:48:49
+DEN Zuni: And, uh…
+
+11:48:49 --> 11:48:50
+DEN Zuni: Yeah.
+
+11:48:50 --> 11:49:12
+DEN Zuni: can select like Beth, for example, and it shows that there's different episodes. We're like weeks away from releasing this into private preview mode. Probably I've so we can. No, no, it's weeks, because we like the final missing piece of the deliverable is the custom external references which would include support for the shopify app, for example. Yeah.
+
+11:49:12 --> 11:49:35
+DEN Zuni: I have heard that we're thinking about making a release just for cross space and native external. So we get it to design partners sooner because the complication with custom external references is we have this management GraphQL schema that hasn't been extended to include the schema for custom external references. And that's what squad one is currently working on doing.
+
+11:49:35 --> 11:49:40
+DEN Zuni: But it should be like two sprints away.
+
+11:49:41 --> 11:49:46
+DEN Zuni: Any questions about binding to external content?
+
+11:49:50 --> 11:49:55
+DEN Zuni: Nope. Pretty cool. Yeah. It's very slick.
+
+11:49:54 --> 11:50:09
+Josh Lewis: Yeah. My one question is not related to Exo. It's just how are we going to translate this? That's something that Bethany and I can talk about later. But wow, it's really, really cool and also very complicated. So very cool.
+
+11:50:11 --> 11:50:18
+DEN Zuni: Yeah, I think this, like, along with… when you take into consideration, like, this…
+
+11:50:18 --> 11:50:34
+DEN Zuni: taking content from external sources, dynamic experiences, which another thing that we're working on is, like, conditional rendering in the tree, and, like, combining all of those things together, like, it becomes very powerful, and you can bring together a lot of different.
+
+11:50:34 --> 11:50:41
+DEN Zuni: sources of content and take action based on whether or not that exists, and so on. So…
+
+11:50:41 --> 11:50:57
+DEN Zuni: Yeah, final thing I want to show, which I won't really have like a demo to show, but just to show you that it's like coming soon because it's also something that came up in the design partner program.
+
+11:50:57 --> 11:51:01
+DEN Zuni: Uh, I might actually go back to the…
+
+11:51:01 --> 11:51:17
+DEN Zuni: I'll stay here. So in the settings, if you have the correct feature flag, you now see in your environment settings a destinations option. And so this is what we're calling channels and destinations.
+
+11:51:17 --> 11:51:20
+DEN Zuni: One of the big questions.
+
+11:51:20 --> 11:51:32
+DEN Zuni: with Exo is like, well, okay, I have all of these experiences, and, uh, they have an ID, so how am I gonna, like, get the right experience in, um…
+
+11:51:32 --> 11:51:46
+DEN Zuni: the, like, how can I find that experience when I'm building my website? And so that's what channels and destination aims to solve. Specifically, destinations, I can show you, we can create…
+
+11:51:46 --> 11:51:51
+DEN Zuni: one, which is like example.com.
+
+11:51:52 --> 11:51:54
+DEN Zuni: And so in here.
+
+11:51:54 --> 11:51:58
+DEN Zuni: Let's see if this even works.
+
+11:51:59 --> 11:52:14
+DEN Zuni: It did work. We can now create this routing setup that is similar to what you maybe know from Next.js's folder routing structure.
+
+11:52:15 --> 11:52:27
+DEN Zuni: And so I can add these, like, nodes to my destination, and these can be one of three things that can be an experience, a redirect, or a folder. And so, I guess what…
+
+11:52:27 --> 11:52:31
+DEN Zuni: Maybe let's focus on redirect the experience first.
+
+11:52:31 --> 11:52:38
+DEN Zuni: So I can say maybe the home page, which, if I leave the path empty, is just slash.
+
+11:52:38 --> 11:52:40
+DEN Zuni: I'll create that.
+
+11:52:41 --> 11:52:46
+DEN Zuni: And now I can assign an experience to that route.
+
+11:52:46 --> 11:52:48
+DEN Zuni: And so…
+
+11:52:48 --> 11:52:51
+DEN Zuni: I can put, uh…
+
+11:52:51 --> 11:52:53
+DEN Zuni: Wait, why am I seeing these?
+
+11:52:55 --> 11:52:59
+DEN Zuni: Confused why I'm not seeing the ones in my…
+
+11:53:00 --> 11:53:02
+DEN Zuni: In my thing.
+
+11:53:03 --> 11:53:05
+DEN Zuni: Interesting.
+
+11:53:05 --> 11:53:06
+DEN Zuni: I've…
+
+11:53:06 --> 11:53:09
+DEN Zuni: To be frank, not played around with this much.
+
+11:53:09 --> 11:53:19
+DEN Zuni: But, yeah, we can assign an experience, and now, when… rather than requesting an experience by its ID directly in the XDA, you will request…
+
+11:53:19 --> 11:53:25
+DEN Zuni: a, like, channel, and pass in your, like, slug, or, like, slash.
+
+11:53:25 --> 11:53:29
+DEN Zuni: And get the experience back that is assigned to this.
+
+11:53:29 --> 11:53:40
+DEN Zuni: And so, the other thing that will be coming as part of, like, the dynamic experiences is that you'll, like, be able to request slash blog slash…
+
+11:53:40 --> 11:53:52
+DEN Zuni: some slug, and it will just return the correct experience to you. Um, and then the other thing that this allows for is, like, you can have a…
+
+11:53:52 --> 11:54:00
+DEN Zuni: Uh, site… what is it? Sitemap you can generate based on this, if you've, like, set it up, uh, properly.
+
+11:54:00 --> 11:54:04
+DEN Zuni: And you also saw that there's like…
+
+11:54:04 --> 11:54:24
+DEN Zuni: redirects as well. So we will, in the platform, like, support essentially three zero one redirects, for example, where if you request the API, we'll return the correct HTTP status based on what you've set up here. And so this is another example of where we're taking stuff that maybe previously you had to have in your code fully handled.
+
+11:54:24 --> 11:54:32
+DEN Zuni: And bringing it to the platform and also allowing for a cleaner way to get the experience that you're looking for.
+
+11:54:32 --> 11:54:42
+DEN Zuni: And so, if you are, like, fully committed to Exo, maybe your code is just your components and a single route that is, like, a catch-all.
+
+11:54:42 --> 11:54:53
+DEN Zuni: And you pass that to, uh, our API and render whatever experience we give back, and your whole website now lives, uh, or is fully powered by Excel.
+
+11:54:55 --> 11:55:06
+DEN Zuni: Yeah, a little. What is this site map gonna do specifically? Is it gonna, like, compare the customer code to what we have here to find the gaps, or… Uh, I think the site map is primarily for, like, SEO purposes.
+
+11:55:06 --> 11:55:08
+DEN Zuni: Same.
+
+11:55:12 --> 11:55:24
+DEN Zuni: A little more color on the experience. Okay, Mitch gave me a look. On the experience mapping part of this, like.
+
+11:55:25 --> 11:55:28
+DEN Zuni: a big, um…
+
+11:55:28 --> 11:55:37
+DEN Zuni: goal, I guess, of Exo and, like, Contentful generally is, like, allowing the different roles to be a little bit more independent in what they're doing.
+
+11:55:37 --> 11:55:39
+DEN Zuni: And…
+
+11:55:39 --> 11:55:41
+DEN Zuni: without this.
+
+11:55:42 --> 11:55:45
+DEN Zuni: A marketer could create an experience.
+
+11:55:45 --> 11:56:07
+DEN Zuni: But the developer rendering it would still have to know exactly what experience they created in order to get the ID for it to then say, go get me that experience by ID and then allow me to render it. Or some complicated like get all of the experiences and then filter by some name or something like that. So this basically forces the web app to handle the mapping logic between.
+
+11:56:07 --> 11:56:20
+DEN Zuni: like, what the route is and what the experience is, whereas this starts to move it more into our domain of handling that, yep. We're currently in the, um, SDK working on supporting.
+
+11:56:20 --> 11:56:27
+DEN Zuni: Um, channels and destinations, so… because, yeah, current state is that you have to pass in the specific experience ID.
+
+11:56:27 --> 11:56:29
+DEN Zuni: And it's not even, like…
+
+11:56:30 --> 11:56:40
+DEN Zuni: a slug, either. It's just like a base. Yeah, yeah, uid, whatever. Yep, yeah, actually, the latest version of the Sdk.
+
+11:56:40 --> 11:56:42
+DEN Zuni: supports.
+
+11:56:42 --> 11:56:59
+DEN Zuni: supports destinations now. I'm working on the sitemap support and stuff next, so… Nice. Yeah, so for this, like, the API is already available for design partners, so they can already play around with it, which is also why, like, the SDK supporting it is super helpful, because it just gives them access to using that.
+
+11:56:59 --> 11:57:10
+DEN Zuni: Um, but the UI itself, as you can tell, is still in development, uh, and it'll be a couple more weeks before that's available to design partners.
+
+11:57:11 --> 11:57:24
+DEN Zuni: Cool. That does it. For the agenda that I had. So I'll end on. Any final questions? But I'll also say.
+
+11:57:24 --> 11:57:43
+DEN Zuni: I will be here for the rest of the week, so if you want to come find me, ask me a question, or also use this, like, Prod Exo Experts channel to ask questions, because that's a good place to, like, get answers if you're maybe not in one of the, like, core devs.
+
+11:57:43 --> 11:58:00
+DEN Zuni: channel, you can also reach out there. Uh, and then if you do play around with it more, please provide any feedback you have on your experience in this Exo feedback channel. It's been cool seeing that ramp up as more and more people get their hands on it and just provide feedback and.
+
+11:58:00 --> 11:58:08
+DEN Zuni: It'll really help us determine what are the things we want to address sooner than later.
+
+11:58:09 --> 11:58:18
+DEN Zuni: Nice job, Marc. Thanks for this. Appreciate it. I think this is a really good context for folks that are working on intersecting pieces.
+
+11:58:19 --> 11:58:21
+DEN Zuni: Stop.
