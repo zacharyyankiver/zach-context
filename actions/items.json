@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "next_id": 146,
+  "next_id": 156,
   "items": [
     {
       "id": "A0002",
@@ -1862,6 +1862,136 @@
       "notes": "",
       "created_at": "2026-09-25",
       "updated_at": "2026-09-25"
+    },
+    {
+      "id": "A0146",
+      "title": "Build a problem-first call script/agenda for DPP Design Sets discovery conversations",
+      "status": "todo",
+      "owner": "Zachary Yankiver",
+      "project": "applied-ai-solutions",
+      "category": "ExO",
+      "priority": "high",
+      "source": "/Users/zachary.yankiver/personal-context/projects/applied-ai-solutions/summaries/meetings/2026-10-26-design-sets-prototyping.md",
+      "notes": "",
+      "created_at": "2026-11-01",
+      "updated_at": "2026-11-01"
+    },
+    {
+      "id": "A0147",
+      "title": "Schedule Salesforce Customer Zero Design Sets session, then book DPP customers who raised the token pain point",
+      "status": "todo",
+      "owner": "Zachary Yankiver",
+      "project": "applied-ai-solutions",
+      "category": "ExO",
+      "priority": "high",
+      "source": "/Users/zachary.yankiver/personal-context/projects/applied-ai-solutions/summaries/meetings/2026-10-26-design-sets-prototyping.md",
+      "notes": "",
+      "created_at": "2026-11-01",
+      "updated_at": "2026-11-01"
+    },
+    {
+      "id": "A0148",
+      "title": "Set up time with Andrew (~Thursday) to review Design Sets prototype progress and his larger-picture ideas",
+      "status": "todo",
+      "owner": "Zachary Yankiver",
+      "project": "applied-ai-solutions",
+      "category": "ExO",
+      "priority": "medium",
+      "source": "/Users/zachary.yankiver/personal-context/projects/applied-ai-solutions/summaries/meetings/2026-10-26-design-sets-prototyping.md",
+      "notes": "",
+      "created_at": "2026-11-01",
+      "updated_at": "2026-11-01"
+    },
+    {
+      "id": "A0149",
+      "title": "Prototype a DSI skill layered on top of the current CLI/agent flow (default: Friday)",
+      "status": "todo",
+      "owner": "Zachary Yankiver",
+      "project": "applied-ai-solutions",
+      "category": "Design System Import",
+      "priority": "high",
+      "source": "/Users/zachary.yankiver/personal-context/projects/applied-ai-solutions/summaries/meetings/2026-10-28-weekly-figma-checkin.md",
+      "notes": "",
+      "created_at": "2026-11-01",
+      "updated_at": "2026-11-01"
+    },
+    {
+      "id": "A0150",
+      "title": "Figure out the CMA-token handoff pattern for the LLM-driven DSI skill",
+      "status": "todo",
+      "owner": "Zachary Yankiver",
+      "project": "applied-ai-solutions",
+      "category": "Design System Import",
+      "priority": "medium",
+      "source": "/Users/zachary.yankiver/personal-context/projects/applied-ai-solutions/summaries/meetings/2026-10-28-weekly-figma-checkin.md",
+      "notes": "",
+      "created_at": "2026-11-01",
+      "updated_at": "2026-11-01"
+    },
+    {
+      "id": "A0151",
+      "title": "Ask Denise for help booking DPP customers for Design Sets discovery calls",
+      "status": "todo",
+      "owner": "Zachary Yankiver",
+      "project": "applied-ai-solutions",
+      "category": "ExO",
+      "priority": "medium",
+      "source": "/Users/zachary.yankiver/personal-context/projects/applied-ai-solutions/summaries/meetings/2026-10-28-weekly-figma-checkin.md",
+      "notes": "",
+      "created_at": "2026-11-01",
+      "updated_at": "2026-11-01"
+    },
+    {
+      "id": "A0152",
+      "title": "Create (or have Luke create) a demo video of Luke's SFCC connector app by end of week",
+      "status": "todo",
+      "owner": "Zachary Yankiver",
+      "project": "salesforce-integrations",
+      "category": "research",
+      "priority": "high",
+      "source": "/Users/zachary.yankiver/personal-context/projects/salesforce-integrations/summaries/meetings/2026-10-27-sfcc-connector-improvements.md",
+      "notes": "",
+      "created_at": "2026-11-01",
+      "updated_at": "2026-11-01"
+    },
+    {
+      "id": "A0153",
+      "title": "Dig into the partner community / ISV org for deeper data on SFCC integration performance",
+      "status": "todo",
+      "owner": "Zachary Yankiver",
+      "project": "salesforce-integrations",
+      "category": "research",
+      "priority": "medium",
+      "source": "/Users/zachary.yankiver/personal-context/projects/salesforce-integrations/summaries/meetings/2026-10-27-sfcc-connector-improvements.md",
+      "notes": "",
+      "created_at": "2026-11-01",
+      "updated_at": "2026-11-01"
+    },
+    {
+      "id": "A0154",
+      "title": "Research the Amplience connector and share findings with James O'Brien",
+      "status": "todo",
+      "owner": "Zachary Yankiver",
+      "project": "salesforce-integrations",
+      "category": "research",
+      "priority": "low",
+      "source": "/Users/zachary.yankiver/personal-context/projects/salesforce-integrations/summaries/meetings/2026-10-27-sfcc-connector-improvements.md",
+      "notes": "",
+      "created_at": "2026-11-01",
+      "updated_at": "2026-11-01"
+    },
+    {
+      "id": "A0155",
+      "title": "Tell Deborah/James when Luke's app and PMM relaunch timing are ready so they can set up a Luke deep-dive",
+      "status": "todo",
+      "owner": "Zachary Yankiver",
+      "project": "salesforce-integrations",
+      "category": "ops",
+      "priority": "medium",
+      "source": "/Users/zachary.yankiver/personal-context/projects/salesforce-integrations/summaries/meetings/2026-10-27-sfcc-connector-improvements.md",
+      "notes": "",
+      "created_at": "2026-11-01",
+      "updated_at": "2026-11-01"
     }
   ]
 }

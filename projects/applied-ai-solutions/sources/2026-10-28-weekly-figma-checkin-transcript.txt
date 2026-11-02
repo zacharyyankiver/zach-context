@@ -1,0 +1,1001 @@
+13:31:32 --> 13:31:36
+Denise Stokowski: No, I was supposed to finish in November.
+
+13:31:34 --> 13:31:36
+Andrew Westgard: Yes.
+
+13:31:36 --> 13:31:45
+Denise Stokowski: So, Ben was like, if you don't want to talk about it, it's okay, but did you get an email from Salesforce?
+
+13:31:45 --> 13:31:50
+Denise Stokowski: Yeah, it's good news! Okay, I got a job!
+
+13:31:50 --> 13:31:53
+Zachary Yankiver: Nice. So you're sticking around.
+
+13:31:52 --> 13:31:56
+Denise Stokowski: Sticking around, you're stuck with me for…
+
+13:31:56 --> 13:32:00
+Denise Stokowski: indeterminate future. So, yeah.
+
+13:31:58 --> 13:32:00
+Zachary Yankiver: Perfect.
+
+13:32:00 --> 13:32:03
+Denise Stokowski: So I'm very happy about that, yeah.
+
+13:32:04 --> 13:32:11
+Denise Stokowski: From what I understand from Carl, like, we as an org stay pretty intact.
+
+13:32:04 --> 13:32:06
+Andrew Westgard: That's awesome.
+
+13:32:12 --> 13:32:13
+Denise Stokowski: For at least.
+
+13:32:14 --> 13:32:19
+Denise Stokowski: some undefined period of time, but uh… so that's, I think, good too.
+
+13:32:20 --> 13:32:22
+Denise Stokowski: Could be very…
+
+13:32:20 --> 13:32:26
+Andrew Westgard: I was sad to hear about Stephanie, though. Zach, the news you gave.
+
+13:32:23 --> 13:32:27
+Denise Stokowski: Yeah, seriously. Yeah.
+
+13:32:27 --> 13:32:30
+Zachary Yankiver: I feel like that was just a poor call.
+
+13:32:30 --> 13:32:32
+Andrew Westgard: Yeah.
+
+13:32:31 --> 13:32:36
+Zachary Yankiver: Very poor call. Like, she came from Salesforce, I feel like.
+
+13:32:35 --> 13:32:36
+Denise Stokowski: Yeah.
+
+13:32:36 --> 13:32:45
+Zachary Yankiver: I feel like, if anything, she would have been a massive asset to that team to, like, help onboard them with the Salesforce way of doing things.
+
+13:32:43 --> 13:32:45
+Denise Stokowski: Yeah…
+
+13:32:45 --> 13:32:47
+Denise Stokowski: Yeah, totally.
+
+13:32:47 --> 13:32:49
+Andrew Westgard: That was weird.
+
+13:32:48 --> 13:32:53
+Denise Stokowski: And it's not clear to me, Toli, I was asking, um…
+
+13:32:49 --> 13:32:50
+Zachary Yankiver: Okay.
+
+13:32:53 --> 13:32:59
+Denise Stokowski: I forgot to ask Mark, or we ran out of time, because I don't really know exactly where product marketing…
+
+13:32:59 --> 13:33:06
+Denise Stokowski: lives in, like, the product orgs of Salesforce. They're more in marketing, right? Like, we are here.
+
+13:33:06 --> 13:33:07
+Zachary Yankiver: Yeah.
+
+13:33:06 --> 13:33:08
+Denise Stokowski: So…
+
+13:33:08 --> 13:33:15
+Zachary Yankiver: Yeah, I think so. And apparently it was just like a last in, first out situation, unfortunately.
+
+13:33:08 --> 13:33:10
+Denise Stokowski: Yeah.
+
+13:33:13 --> 13:33:15
+Denise Stokowski: Oh.
+
+13:33:15 --> 13:33:16
+Denise Stokowski: Yeah.
+
+13:33:16 --> 13:33:20
+Denise Stokowski: Those are always the scariest, because, like…
+
+13:33:20 --> 13:33:28
+Denise Stokowski: Like, nobody knows enough about them to, like, fight or whatever. Like, it's hard when you're going through these, um…
+
+13:33:29 --> 13:33:35
+Denise Stokowski: I've just… I've been, like, more recently more on the Salesforce end of the deal.
+
+13:33:35 --> 13:33:49
+Denise Stokowski: Like, you're there trying to figure out people's fate, but you have to rely a ton on the input from whatever the management team on the other side you're working with, because you don't know the people.
+
+13:33:35 --> 13:33:36
+Zachary Yankiver: Yeah.
+
+13:33:49 --> 13:33:53
+Denise Stokowski: Like, they're just names on a page to you, right?
+
+13:33:52 --> 13:33:54
+Zachary Yankiver: Let me do that.
+
+13:33:53 --> 13:33:55
+Denise Stokowski: Yeah, um…
+
+13:33:55 --> 13:33:58
+Denise Stokowski: Um, okay.
+
+13:33:58 --> 13:34:07
+Denise Stokowski: So maybe, Zach, to catch you up, I don't know if you had a chance to touch base with Andrew, what we kind of talked about last week a little bit.
+
+13:34:07 --> 13:34:10
+Denise Stokowski: But there were…
+
+13:34:10 --> 13:34:13
+Denise Stokowski: Kind of just seeing…
+
+13:34:14 --> 13:34:18
+Denise Stokowski: more how things are developing. I guess I was, like.
+
+13:34:18 --> 13:34:27
+Denise Stokowski: definitely influenced by how Salesforce marketing went about their, kind of, POCs that they did, and how, kind of.
+
+13:34:27 --> 13:34:30
+Denise Stokowski: Age and forward they were.
+
+13:34:30 --> 13:34:34
+Denise Stokowski: In everything, I was kind of.
+
+13:34:34 --> 13:34:41
+Denise Stokowski: what Andrew and I talked about a little bit, and then Scott had his thing that he put out there, um…
+
+13:34:41 --> 13:34:45
+Denise Stokowski: I don't know if you saw that, Zach. He did like a…
+
+13:34:45 --> 13:34:51
+Denise Stokowski: demo of, um… he built some POC for some…
+
+13:34:51 --> 13:35:07
+Denise Stokowski: I'm not sure of the intended purpose of it yet. I think, Zach, you are probably on the blacklist or whatever. I'm just adding you so I don't feel like it's only me.
+
+13:35:07 --> 13:35:09
+Zachary Yankiver: Not my first time.
+
+13:35:08 --> 13:35:11
+Denise Stokowski: But…
+
+13:35:09 --> 13:35:15
+Zachary Yankiver: I get blacklisted sometimes. It's fine. No hard feelings.
+
+13:35:11 --> 13:35:27
+Denise Stokowski: Yeah, so anyway, what was cool about it, though, there were some elements that were pretty cool. Like, he took a Figma component, and he, like, kind of had it work, like, generate the coded component, and.
+
+13:35:27 --> 13:35:34
+Denise Stokowski: get that component in the XO, and also allow, um…
+
+13:35:34 --> 13:35:39
+Denise Stokowski: Figma to pull an XO component and put it in its…
+
+13:35:39 --> 13:35:42
+Denise Stokowski: like structure. So there were some interest.
+
+13:35:40 --> 13:35:43
+Zachary Yankiver: So he's still working on this?
+
+13:35:43 --> 13:35:50
+Denise Stokowski: I asked what the purpose was, Zach, and I have gotten, like, crickets as a response, so I'm not…
+
+13:35:49 --> 13:35:51
+Andrew Westgard: I am…
+
+13:35:51 --> 13:35:54
+Andrew Westgard: Fairly certain that was done.
+
+13:35:54 --> 13:36:01
+Andrew Westgard: as a exploration for his Figma widget to see how XO.
+
+13:36:01 --> 13:36:06
+Andrew Westgard: was working with Figma. I don't think he was intending to…
+
+13:36:06 --> 13:36:11
+Andrew Westgard: build it, but just knowing how Scott just sort of…
+
+13:36:11 --> 13:36:22
+Andrew Westgard: tinkers, and then comes up with stuff. I would assume he was trying to figure out something for the CIA-owned widget, and ended up building this thing that.
+
+13:36:22 --> 13:36:24
+Denise Stokowski: No.
+
+13:36:22 --> 13:36:26
+Andrew Westgard: he wanted to share. That's my guess of what happened.
+
+13:36:25 --> 13:36:40
+Denise Stokowski: Yeah, but what I liked about it, I did like the idea of like tying like the whole triangle together thinking. So what it got me thinking about primarily is that, and maybe I should have been here anyway, is sort of like.
+
+13:36:40 --> 13:36:54
+Denise Stokowski: an agent-first kind of workflow that we start with, with a way, like, in the UI to kind of validate sort of what's going on. It also got me…
+
+13:36:54 --> 13:37:05
+Denise Stokowski: Um, he's got these comments, again, about our idiosyncratic whatever tokens and component thing, which I still don't understand.
+
+13:37:05 --> 13:37:07
+Denise Stokowski: But, um…
+
+13:37:07 --> 13:37:18
+Denise Stokowski: It got me thinking a lot more about, like, for the integration, like, taking a much stronger agent first.
+
+13:37:19 --> 13:37:23
+Denise Stokowski: approach to figuring it out.
+
+13:37:23 --> 13:37:34
+Denise Stokowski: Right? Um, there was other… the one, like… and I… actually, you weren't there, Andrew, at the… I think you didn't sit down with Andrew and I, where we… we went through with…
+
+13:37:34 --> 13:37:39
+Denise Stokowski: one of the partners that was at the Denver session.
+
+13:37:39 --> 13:37:54
+Denise Stokowski: Um, we sat with them, and they showed us, like, actually this tool they had built to go from a website, effectively, to Figma, to Contentful, to, like, build, like, the whole thing.
+
+13:37:54 --> 13:38:12
+Denise Stokowski: Right? So, it was kind of like, I want to get Contentful stood up, here's my website, it worked on. So, I just kind of, maybe, what I would say, the net-net of it is, like, trying to go way more, figure out the agent workflow.
+
+13:38:12 --> 13:38:17
+Denise Stokowski: First, and then figure out, like… so a little bit flipping…
+
+13:38:18 --> 13:38:20
+Denise Stokowski: I mean, we've talked about it, but…
+
+13:38:18 --> 13:38:23
+Zachary Yankiver: Yeah, I'm on board with that. I see a lot of value there.
+
+13:38:20 --> 13:38:22
+Denise Stokowski: Yeah.
+
+13:38:24 --> 13:38:40
+Zachary Yankiver: Um, I even, like, would take it a step further and be… and, like, take the stance of, if we're going to take the agent approach, then I almost wouldn't want it to be, like, a Contentful in our UI agent, but more of, like, a…
+
+13:38:40 --> 13:38:44
+Denise Stokowski: Like a skill. Like skills. Yeah. Totally.
+
+13:38:41 --> 13:39:02
+Zachary Yankiver: A skill. Yeah, yeah, exactly. And and just like, do it in your own Llm. Wherever you work. And my 1st thought is, I'm trying to wrap the design system import into a skill. I haven't had a chance yet, but I told the team I would take a 1st stab at it, and since, like behind the scenes, it uses our agent platform.
+
+13:38:54 --> 13:38:56
+Denise Stokowski: Okay.
+
+13:39:02 --> 13:39:05
+Zachary Yankiver: Um, so, like, some of our…
+
+13:39:07 --> 13:39:10
+Zachary Yankiver: how do I want to put it? Some of our, like…
+
+13:39:10 --> 13:39:14
+Zachary Yankiver: Intellectual property is still very much.
+
+13:39:14 --> 13:39:26
+Zachary Yankiver: protected, because behind the scenes, it's still using our agent workflow, um, and, like, things that we've done, but it's… it'll just, like, call to that and enable the workflow… the, like…
+
+13:39:26 --> 13:39:32
+Zachary Yankiver: the user to go through the workflow instead of via CLI, but just via a…
+
+13:39:32 --> 13:39:35
+Zachary Yankiver: you know, interaction with an LLM. So I think, like.
+
+13:39:36 --> 13:39:48
+Zachary Yankiver: that's, like, the foundation, and then, like, step two could be, like, how do we pair this with pulling some sort of document, or linking to a Figma doc… document, and then saying, okay.
+
+13:39:45 --> 13:39:47
+Denise Stokowski: Right.
+
+13:39:48 --> 13:39:59
+Zachary Yankiver: Given these are the new components we want to pull into EXO, and your understanding of EXO component structure, and props, and how we assign tokens…
+
+13:39:58 --> 13:40:00
+Denise Stokowski: Exactly.
+
+13:39:59 --> 13:40:15
+Zachary Yankiver: Now, layer that in, so it's just gonna be, like, an import flow of… create a component from Figma, maybe create a PR that can be pushed to whatever front-end code base with that component, and then create…
+
+13:40:02 --> 13:40:03
+Denise Stokowski: Yes.
+
+13:40:10 --> 13:40:12
+Denise Stokowski: Yep.
+
+13:40:12 --> 13:40:14
+Denise Stokowski: That's right, yeah.
+
+13:40:15 --> 13:40:23
+Zachary Yankiver: the actual component in EXO. I think, like, that could be an interesting workflow. Yeah.
+
+13:40:18 --> 13:40:19
+Denise Stokowski: Excel.
+
+13:40:19 --> 13:40:22
+Denise Stokowski: Yeah, exactly. Exactly.
+
+13:40:22 --> 13:40:34
+Denise Stokowski: Exactly what I was thinking. Like, fine, if you have your own, like, coding component skill, maybe we're like, hey, and here's, like, additional stuff, like…
+
+13:40:24 --> 13:40:27
+Andrew Westgard: I don't think we should rule. Yeah.
+
+13:40:34 --> 13:40:38
+Denise Stokowski: That agent should know about for…
+
+13:40:38 --> 13:40:50
+Denise Stokowski: most value to, like, XO. Like, there's something where maybe we're not taking over that side of the triangle completely, but we're inserting ourselves a little bit more.
+
+13:40:50 --> 13:40:53
+Denise Stokowski: into that triangle.
+
+13:40:52 --> 13:41:02
+Andrew Westgard: Yeah, we have the design system context, we have the Contentful context, we have the Figma context, we could also have a cloud prototype, a cloud design prototype.
+
+13:41:02 --> 13:41:14
+Andrew Westgard: something you build in Codex, whatever you have, you have all this stuff, and it feeds in, we generate new components, we adjust your system, we do whatever we can.
+
+13:41:03 --> 13:41:04
+Denise Stokowski: Yeah.
+
+13:41:04 --> 13:41:06
+Denise Stokowski: Yeah.
+
+13:41:13 --> 13:41:14
+Denise Stokowski: Yeah.
+
+13:41:14 --> 13:41:22
+Andrew Westgard: we meet designers where they are, and go through the design system import. Uh, yeah, I think that's a good idea. I do think, like, I think maybe this…
+
+13:41:15 --> 13:41:17
+Denise Stokowski: Yeah. Okay.
+
+13:41:20 --> 13:41:35
+Denise Stokowski: And I think it doesn't decrease like we still want like the template use cases and those kind of things. I guess I've just kind of opened my mind up a little bit as like maybe there's more that ties into the design system import piece.
+
+13:41:25 --> 13:41:27
+Andrew Westgard: Yeah.
+
+13:41:35 --> 13:41:51
+Denise Stokowski: than maybe what I was considering. The other motivator, maybe Zach, in my thought process, is one of the Salesforce teams. It was, like, the home page team, so I know there's, like, 9 hours of recordings, but um…
+
+13:41:51 --> 13:42:05
+Denise Stokowski: the home page team, because they have more bespoke and creative things they have to do, right? Because that's where people really kind of get more creative and are allowed to be more creative with.
+
+13:42:05 --> 13:42:14
+Denise Stokowski: the visuals and how they present things. So they're more often potentially going to be maybe creating new components.
+
+13:42:14 --> 13:42:15
+Denise Stokowski: Right.
+
+13:42:15 --> 13:42:22
+Denise Stokowski: And so they had done a workflow, instead of starting with Figma, they started with Claude or whatever, but the same idea, like…
+
+13:42:22 --> 13:42:30
+Denise Stokowski: design… they were working with Claude… it wasn't clear to me that it was Claude Design or just Claude, it sort of may be irrelevant.
+
+13:42:30 --> 13:42:46
+Denise Stokowski: But they worked with Claude to like build out this new kind of visual component. And then they were able to take that and via their agent kind of use the design import tool, get the component into Excel.
+
+13:42:46 --> 13:43:00
+Denise Stokowski: Right? So, it was kind of like this all kind of AI agent-driven workflow to land with, here's this component in XO, right? And then they talked about.
+
+13:43:00 --> 13:43:13
+Denise Stokowski: To scale that, it would also need to go through a pipeline they have of making sure accessibility, they have kind of, like, agents that check those elements.
+
+13:43:13 --> 13:43:20
+Denise Stokowski: of a component before, kind of, it can be officially used. So it just got me thinking of…
+
+13:43:21 --> 13:43:33
+Denise Stokowski: how do we play, like, a key role in that overall cycle? And in that case, for a homepage, it's just more… it's frequent enough that they wanna…
+
+13:43:33 --> 13:43:38
+Denise Stokowski: Figure out how to operationalize that at more scale.
+
+13:43:38 --> 13:43:40
+Denise Stokowski: So…
+
+13:43:40 --> 13:43:50
+Denise Stokowski: So it sounds like, conceptually, you're in line with that. What I… what I can do… I don't know if there's stuff you've worked on already on the DSI side, Zach, but…
+
+13:43:50 --> 13:43:56
+Denise Stokowski: What I wanted to do was kind of revisit the PRD with that kind of framing.
+
+13:43:56 --> 13:43:58
+Denise Stokowski: And just kind of.
+
+13:43:58 --> 13:44:02
+Denise Stokowski: At least propose, like, an alternate version.
+
+13:44:02 --> 13:44:04
+Zachary Yankiver: Yeah.
+
+13:44:02 --> 13:44:11
+Denise Stokowski: of kind of how we approach it. And Rodolf mentioned to me that we didn't have much time to talk about it. He was in a call.
+
+13:44:11 --> 13:44:18
+Denise Stokowski: uh, today or yesterday on where Figma came up as a key question, again, just for…
+
+13:44:18 --> 13:44:21
+Denise Stokowski: that cycle.
+
+13:44:19 --> 13:44:25
+Zachary Yankiver: Yeah, I feel like this is a path that, like, is pretty…
+
+13:44:25 --> 13:44:26
+Zachary Yankiver: I mean…
+
+13:44:26 --> 13:44:37
+Zachary Yankiver: very minimal to zero lift from an engineering standpoint, definitely a little bit heavier lift on our end to at least, like, put a prototype together. Like, we could probably.
+
+13:44:30 --> 13:44:32
+Denise Stokowski: Yeah.
+
+13:44:36 --> 13:44:37
+Denise Stokowski: Yeah.
+
+13:44:37 --> 13:44:46
+Zachary Yankiver: leverage some sort of Figma design, whether we want to build one from scratch or something that exists. And then.
+
+13:44:45 --> 13:44:52
+Denise Stokowski: Well, and Figma has that Figma to code stuff. Can we use that yet? I never got a response when I…
+
+13:44:46 --> 13:44:47
+Zachary Yankiver: Bye.
+
+13:44:49 --> 13:44:52
+Zachary Yankiver: Probably, I don't know, I'll have to…
+
+13:44:50 --> 13:44:51
+Andrew Westgard: It's…
+
+13:44:52 --> 13:44:56
+Andrew Westgard: It's there. I haven't played a.
+
+13:44:52 --> 13:44:54
+Zachary Yankiver: I have to look into it.
+
+13:44:54 --> 13:44:59
+Denise Stokowski: Like the code, what did they call it, a material layer or something of code?
+
+13:44:57 --> 13:45:10
+Andrew Westgard: The code layer does exist. I've been meaning to play around with it. I have not. I'll probably watch some tutorials, but it's there.
+
+13:45:05 --> 13:45:07
+Denise Stokowski: Okay.
+
+13:45:10 --> 13:45:14
+Andrew Westgard: I'm a little confused by it, not gonna lie.
+
+13:45:11 --> 13:45:22
+Denise Stokowski: I mean, we don't have to start there, like, we can do it outside of… because I think it doesn't have to be the Figma thing, but, like, obviously, Figma being a core source of.
+
+13:45:22 --> 13:45:30
+Denise Stokowski: Design for, like, a lot of our customers, and maybe it'll fade over time, but at least…
+
+13:45:30 --> 13:45:35
+Denise Stokowski: In this day, this is… they have market share, right, too.
+
+13:45:33 --> 13:45:35
+Andrew Westgard: Yep.
+
+13:45:35 --> 13:45:41
+Denise Stokowski: for people who are maybe not as like AI-open as I am.
+
+13:45:41 --> 13:45:43
+Denise Stokowski: Some customers are.
+
+13:45:43 --> 13:45:51
+Andrew Westgard: Yeah, I don't think it's going to go away in entirety. I think it might move away from being design system source of truth.
+
+13:45:51 --> 13:45:58
+Andrew Westgard: but I think it'll still be there, or some sort of visual canvas thing. So I think it's important to…
+
+13:45:57 --> 13:45:58
+Denise Stokowski: Yeah.
+
+13:45:58 --> 13:45:59
+Denise Stokowski: Yes.
+
+13:45:58 --> 13:46:00
+Andrew Westgard: To keep this, yeah.
+
+13:46:01 --> 13:46:02
+Andrew Westgard: Um…
+
+13:46:01 --> 13:46:06
+Denise Stokowski: Great. So you're right. I mean, Zach, we can do, like, a lot of…
+
+13:46:03 --> 13:46:05
+Andrew Westgard: Yeah.
+
+13:46:06 --> 13:46:14
+Denise Stokowski: we could do a prototype without necessarily needing a lot of engineering help with that.
+
+13:46:14 --> 13:46:15
+Denise Stokowski: Yeah.
+
+13:46:14 --> 13:46:16
+Zachary Yankiver: Yep.
+
+13:46:19 --> 13:46:22
+Denise Stokowski: Are there any other, um…
+
+13:46:22 --> 13:46:31
+Denise Stokowski: I was just curious, and maybe we haven't gotten a lot, because I haven't heard a lot, there hasn't been too much around design system…
+
+13:46:31 --> 13:46:37
+Denise Stokowski: import, right? And lately, in terms of gaps or anything like that, correct?
+
+13:46:37 --> 13:46:43
+Zachary Yankiver: Yeah, not much, just the design set stuff that Andrew and I are working on.
+
+13:46:41 --> 13:46:43
+Denise Stokowski: Yeah.
+
+13:46:43 --> 13:46:47
+Zachary Yankiver: That, uh, I might… I might need, uh, your help.
+
+13:46:47 --> 13:47:04
+Zachary Yankiver: with getting some of the DPP customers on a call, but, um, we're putting together our case right now, and, like, trying to figure out how we want to frame, uh, these conversations. The, like, high-level idea is, like, similar to what we did with Snap, but.
+
+13:47:04 --> 13:47:21
+Zachary Yankiver: without leading the witness too much by, like, saying, we recognize this as a pain point, um, and there's multiple paths we could take, but what, like, what would be your ideal path to solving for this? Um, because the goal we're looking for is to just.
+
+13:47:21 --> 13:47:23
+Zachary Yankiver: help define.
+
+13:47:23 --> 13:47:27
+Zachary Yankiver: Do we want to be opinionated about how customers.
+
+13:47:27 --> 13:47:29
+Zachary Yankiver: um…
+
+13:47:29 --> 13:47:38
+Zachary Yankiver: code is structured and and like making like cause. Technically, they can build out their components in code.
+
+13:47:38 --> 13:47:40
+Zachary Yankiver: In a way, in which…
+
+13:47:40 --> 13:47:45
+Zachary Yankiver: There are variant props, and then design sets are not even necessary.
+
+13:47:42 --> 13:47:44
+Denise Stokowski: Yep.
+
+13:47:44 --> 13:47:46
+Denise Stokowski: Yep.
+
+13:47:45 --> 13:47:51
+Zachary Yankiver: So, would they prefer to take that approach and do the heavy upfront lifting, and then…
+
+13:47:51 --> 13:47:52
+Zachary Yankiver: you know.
+
+13:47:53 --> 13:48:00
+Zachary Yankiver: With that, going forward, a little bit more involvement from the developer persona to, like.
+
+13:47:59 --> 13:48:01
+Denise Stokowski: Right.
+
+13:48:00 --> 13:48:17
+Zachary Yankiver: each component, making sure it's built in that way to be pulled into EXO, or do they want to give more freedom to the designer persona to, like, go and structure these and build them in EXO? They both have pros and cons, and they both have trade-offs. I think, like.
+
+13:48:11 --> 13:48:12
+Denise Stokowski: Yeah.
+
+13:48:15 --> 13:48:17
+Denise Stokowski: Yeah.
+
+13:48:18 --> 13:48:24
+Zachary Yankiver: If we give the UI and the ability to structure these things in EXO, then, like.
+
+13:48:24 --> 13:48:38
+Zachary Yankiver: If they ever decide they want to shift to a more mature code base to incorporate these variant props, going backwards is going to be a pain.
+
+13:48:38 --> 13:48:48
+Zachary Yankiver: Um, it's because now all the, like, every front end that's published in production is now going to be.
+
+13:48:40 --> 13:48:41
+Denise Stokowski: Mmm.
+
+13:48:48 --> 13:48:54
+Zachary Yankiver: Tied to your design set. So now how do you like untangle that and then reassign it to the correct.
+
+13:48:54 --> 13:49:03
+Zachary Yankiver: component props in your code, so that's, like, the big downside there, but again, like, the whole win with Exo is, like.
+
+13:48:57 --> 13:48:58
+Denise Stokowski: Yeah.
+
+13:49:03 --> 13:49:04
+Denise Stokowski: Yeah.
+
+13:49:03 --> 13:49:10
+Zachary Yankiver: Pulling out the developer persona as much as you can, and giving that flexibility to your designers and marketers.
+
+13:49:05 --> 13:49:06
+Denise Stokowski: Right.
+
+13:49:08 --> 13:49:12
+Denise Stokowski: Yeah, like, what are the… I mean, I feel like that's the biggest…
+
+13:49:13 --> 13:49:20
+Denise Stokowski: is one of the biggest, like, what are the recommended practices in that arena? Um…
+
+13:49:20 --> 13:49:24
+Denise Stokowski: that's still TBD, it even came up, we had a call with, um…
+
+13:49:24 --> 13:49:37
+Denise Stokowski: Envoy and Tandem, who's kind of re-engaged, and that was kind of a key thing Mike wanted to face, like, we're gonna want to decide, like, what level of atomic.
+
+13:49:37 --> 13:49:48
+Denise Stokowski: um, components, we want to allow, like, the Tandem team to build, and where they need the most flexibility to kind of create.
+
+13:49:48 --> 13:49:58
+Denise Stokowski: maybe slightly new variants. I shouldn't use the word variant, but like slightly new layouts of what they've got.
+
+13:49:58 --> 13:50:00
+Denise Stokowski: Right. Umm.
+
+13:49:59 --> 13:50:00
+Zachary Yankiver: No.
+
+13:50:00 --> 13:50:07
+Denise Stokowski: So I think in a lot of cases, we're seeing people, at least in DPP, experiment in both.
+
+13:50:00 --> 13:50:02
+Zachary Yankiver: Nearly.
+
+13:50:07 --> 13:50:24
+Denise Stokowski: Right? I mean, I would say the Salesforce team tried to do composition when they could, but sometimes it just made sense with the complexity to code it. Right? Like, the composition itself was so complicated that it was faster to.
+
+13:50:09 --> 13:50:10
+Zachary Yankiver: Yeah. Okay.
+
+13:50:19 --> 13:50:21
+Zachary Yankiver: Yeah.
+
+13:50:25 --> 13:50:26
+Denise Stokowski: Coded.
+
+13:50:25 --> 13:50:29
+Zachary Yankiver: Yeah, I think it's also comes down to just, like.
+
+13:50:30 --> 13:50:39
+Zachary Yankiver: organizational preference on flexibility, right? Like, some companies, like, they don't want to give that flexibility, and therefore, like…
+
+13:50:34 --> 13:50:35
+Denise Stokowski: Yes.
+
+13:50:39 --> 13:50:47
+Zachary Yankiver: You probably want to lock it down in code and then just have those options for designers and marketers.
+
+13:50:43 --> 13:50:45
+Denise Stokowski: Yeah.
+
+13:50:45 --> 13:50:52
+Denise Stokowski: And also, like, what's the frequency of these variations? What is the nature of these variations? Like…
+
+13:50:50 --> 13:50:51
+Zachary Yankiver: Yep.
+
+13:50:51 --> 13:51:02
+Zachary Yankiver: Yeah, I almost feel like we have to, like, offer both solutions and let a customer pick, but I know there's also, like, been pushback about not being opinionated enough.
+
+13:50:52 --> 13:50:54
+Denise Stokowski: I think all those.
+
+13:51:02 --> 13:51:12
+Zachary Yankiver: Um, but I feel like this is so variable, for lack of a better word, to, like, whatever a customer wants to be able to do.
+
+13:51:03 --> 13:51:04
+Denise Stokowski: Yeah.
+
+13:51:06 --> 13:51:08
+Denise Stokowski: Yeah.
+
+13:51:10 --> 13:51:16
+Denise Stokowski: And I think this is like, I think where I've narrowed it down to, I think this is one of like.
+
+13:51:16 --> 13:51:23
+Denise Stokowski: Scott's big hang-ups with, like, the idea of components in…
+
+13:51:23 --> 13:51:33
+Denise Stokowski: And so the fact that we give a Compose component, like, some ability to choose, like, I think for him.
+
+13:51:33 --> 13:51:41
+Denise Stokowski: in the purest world that violates design system controls, like…
+
+13:51:41 --> 13:51:43
+Denise Stokowski: I think that's one of his big…
+
+13:51:43 --> 13:51:45
+Denise Stokowski: Push back.
+
+13:51:43 --> 13:51:55
+Andrew Westgard: centralized governance is… is… is a big piece. As a design system, at its perfect world, is a very centralized, opinionated thing, and we're starting to pull it apart.
+
+13:51:46 --> 13:51:47
+Denise Stokowski: Yeah.
+
+13:51:48 --> 13:51:50
+Denise Stokowski: But I mean, I think that…
+
+13:51:50 --> 13:51:52
+Denise Stokowski: Yeah.
+
+13:51:52 --> 13:51:55
+Denise Stokowski: Yeah. And I was like, are you just getting…
+
+13:51:55 --> 13:52:03
+Denise Stokowski: Yeah, and I wonder if sometimes you're just getting hung up on the fact that we called it that versus, like, what we're actually doing.
+
+13:52:02 --> 13:52:04
+Zachary Yankiver: No.
+
+13:52:03 --> 13:52:18
+Denise Stokowski: You know what I mean like. But but I do think so. The homepage one might be. I I referred. I can't remember whether I sent you the link, Andrew, but maybe I will make sure I do, because that one's kind of an interesting one in this.
+
+13:52:17 --> 13:52:18
+Andrew Westgard: I haven't.
+
+13:52:18 --> 13:52:19
+Denise Stokowski: space.
+
+13:52:19 --> 13:52:28
+Andrew Westgard: I don't think you sent me a link to the meeting, but I kind of get the… you remember we had… we talked about… yeah, it's a very interesting… yeah.
+
+13:52:19 --> 13:52:21
+Denise Stokowski: Okay.
+
+13:52:25 --> 13:52:30
+Denise Stokowski: Yeah, we talked about it, yeah, for sure. Um…
+
+13:52:30 --> 13:52:46
+Denise Stokowski: but it kind of speaks to a little bit of this. The other thing maybe I'll share, because I was trying to form some opinion, like, where could we start customers on this? What do you compose? What do you code? Zach, that.
+
+13:52:46 --> 13:52:51
+Denise Stokowski: topic I did with Claude, like, draft a document.
+
+13:52:51 --> 13:52:54
+Denise Stokowski: to start to.
+
+13:52:54 --> 13:53:01
+Denise Stokowski: At least highlight things that would kind of drive you into code kind of almost off the bat, because we just…
+
+13:53:01 --> 13:53:08
+Denise Stokowski: don't like we don't handle. We don't do anything in Xo for an interactive component.
+
+13:53:08 --> 13:53:24
+Denise Stokowski: Like you have to handle that. So if you've a highly interactive component, you probably don't even want to try to compose it because we don't have any understanding of that kind of state.
+
+13:53:24 --> 13:53:30
+Denise Stokowski: Right? So I drafted a doc I'll share with you to take a look at, um…
+
+13:53:30 --> 13:53:34
+Denise Stokowski: Because I do think we do need some.
+
+13:53:34 --> 13:53:48
+Denise Stokowski: opinion guidance without, like, forcing people completely down one path or the other, but what are maybe some things you should consider would for sure drive you in a maybe composition versus code?
+
+13:53:50 --> 13:53:53
+Denise Stokowski: So that might be a starting point.
+
+13:53:54 --> 13:53:56
+Andrew Westgard: It's a great idea.
+
+13:53:59 --> 13:54:01
+Denise Stokowski: Cool. So…
+
+13:54:02 --> 13:54:13
+Denise Stokowski: Anything else? So next step is I will work on the, like, a new draft of the PRD, and then Andrew, I think you and I can work on, like, the prototype side of things.
+
+13:54:12 --> 13:54:14
+Andrew Westgard: It's okay. Yeah.
+
+13:54:13 --> 13:54:14
+Denise Stokowski: Yeah.
+
+13:54:14 --> 13:54:21
+Denise Stokowski: And Zach, as you get time to work on the skills side.
+
+13:54:22 --> 13:54:23
+Zachary Yankiver: But…
+
+13:54:22 --> 13:54:23
+Denise Stokowski: Um…
+
+13:54:24 --> 13:54:29
+Denise Stokowski: for design system, that would be helpful input.
+
+13:54:28 --> 13:54:36
+Zachary Yankiver: Yeah, I'm I'm gonna take a stab at it. I'm like defaulting to Friday if I don't have time at all. So the week.
+
+13:54:34 --> 13:54:35
+Denise Stokowski: Yeah.
+
+13:54:36 --> 13:54:37
+Denise Stokowski: Yeah.
+
+13:54:38 --> 13:54:45
+Zachary Yankiver: And that's when I was going to start digging into it and seeing if I could just layer on.
+
+13:54:45 --> 13:54:51
+Zachary Yankiver: Basically, layer a skill on top of our current.
+
+13:54:51 --> 13:54:52
+Zachary Yankiver: um…
+
+13:54:51 --> 13:54:52
+Denise Stokowski: Yeah.
+
+13:54:52 --> 13:54:55
+Zachary Yankiver: CLI flow, the only, like…
+
+13:54:53 --> 13:54:55
+Denise Stokowski: Yep.
+
+13:54:55 --> 13:55:01
+Zachary Yankiver: big gap and concern that I have is there needs to be a way to, like.
+
+13:55:01 --> 13:55:07
+Zachary Yankiver: offer a CMA token, and I don't know if you can just, like, give that to your LLM.
+
+13:55:07 --> 13:55:10
+Zachary Yankiver: So I got it. I might have to like.
+
+13:55:10 --> 13:55:11
+Zachary Yankiver: figure that out.
+
+13:55:10 --> 13:55:18
+Denise Stokowski: I… Yeah, I had a little trouble trying to do that. I was trying to do that with some of the…
+
+13:55:18 --> 13:55:25
+Denise Stokowski: But it might be that I just wasn't pulling the right token or whatever 'cause I just had trouble.
+
+13:55:26 --> 13:55:31
+Denise Stokowski: Um, in certain environments, be able to use it. Um, so…
+
+13:55:30 --> 13:55:33
+Zachary Yankiver: Yeah, you can…
+
+13:55:31 --> 13:55:34
+Denise Stokowski: There's definitely something there, but…
+
+13:55:33 --> 13:55:36
+Zachary Yankiver: Yeah, I usually just end up…
+
+13:55:37 --> 13:55:39
+Zachary Yankiver: um…
+
+13:55:40 --> 13:55:47
+Zachary Yankiver: just assigning another one, but I think just, like, storing it in your environment, and then…
+
+13:55:47 --> 13:55:50
+Zachary Yankiver: Claude being able to use it or whatever your LLM that you're.
+
+13:55:49 --> 13:55:55
+Denise Stokowski: That's what I was trying to do, but I kept getting, like, I'm not authorized, like, I don't know if I was pulling the wrong…
+
+13:55:55 --> 13:55:58
+Zachary Yankiver: Yeah. I'll have to…
+
+13:55:56 --> 13:55:59
+Denise Stokowski: Token, or there's some… yeah.
+
+13:55:58 --> 13:56:01
+Zachary Yankiver: I'll have to have a conversation here.
+
+13:55:59 --> 13:56:11
+Denise Stokowski: That was probably, like, a detail, like, if I had enough time, I would figure it out, but I was like, dang, you just want it to work so you can work on the interesting stuff versus, like, authorization.
+
+13:56:03 --> 13:56:04
+Zachary Yankiver: Yeah.
+
+13:56:07 --> 13:56:08
+Zachary Yankiver: Yeah.
+
+13:56:09 --> 13:56:13
+Zachary Yankiver: Yeah, I mean, I don't see a problem with like.
+
+13:56:15 --> 13:56:34
+Zachary Yankiver: triggering some sort of, like, CLI command via, like, the workflow in the skill, where it's like, okay, at this point, you need to, like, assign a CMA token, so go and, like, do this in your CLI and then come back. Maybe, like, as long as, like, the whole flow is not in the CLI, then we open the door to, like, more.
+
+13:56:26 --> 13:56:27
+Denise Stokowski: Yeah.
+
+13:56:31 --> 13:56:32
+Denise Stokowski: Yeah.
+
+13:56:33 --> 13:56:35
+Denise Stokowski: Yeah.
+
+13:56:34 --> 13:56:36
+Zachary Yankiver: Personas, but, like…
+
+13:56:36 --> 13:56:40
+Zachary Yankiver: I'll see what I can do. I'll give it a shot.
+
+13:56:38 --> 13:56:41
+Denise Stokowski: Yeah, see if you… I was…
+
+13:56:41 --> 13:56:48
+Denise Stokowski: struggling on that when I was trying to do it just direct all with Claude, but…
+
+13:56:48 --> 13:56:53
+Denise Stokowski: Even though Claude was telling me I could do it a certain way, it didn't seem to be working.
+
+13:56:53 --> 13:56:55
+Zachary Yankiver: No.
+
+13:56:54 --> 13:56:57
+Denise Stokowski: But, yeah, as you figure that out, that would be…
+
+13:56:57 --> 13:56:59
+Denise Stokowski: Awesome.
+
+13:56:59 --> 13:57:03
+Denise Stokowski: Cool. And just so you know, we have a meeting.
+
+13:56:59 --> 13:57:01
+Zachary Yankiver: Sounds good.
+
+13:57:03 --> 13:57:16
+Denise Stokowski: kind of related more to the Dsi side. But I think like my feeling is, you know, given how well resourced the Salesforce web team is, and that they have a lot of.
+
+13:57:16 --> 13:57:19
+Denise Stokowski: Devs, we should leverage that.
+
+13:57:19 --> 13:57:22
+Denise Stokowski: group as much as possible, so I think…
+
+13:57:22 --> 13:57:29
+Denise Stokowski: We have a meeting with them tomorrow, and I think Zach, we had an ask on there for DSI.
+
+13:57:28 --> 13:57:30
+Zachary Yankiver: Okay.
+
+13:57:29 --> 13:57:43
+Denise Stokowski: you know, feedback might be more broadly. They can even share with us what kind of agent instructions or AI instructions they did, because they did most of their setup via.
+
+13:57:43 --> 13:57:45
+Denise Stokowski: Um, AI.
+
+13:57:47 --> 13:57:49
+Zachary Yankiver: Okay. Yeah.
+
+13:57:48 --> 13:57:49
+Denise Stokowski: Sound.
+
+13:57:49 --> 13:57:54
+Zachary Yankiver: Just relay whatever, or if you want to pull me in, feel free to.
+
+13:57:49 --> 13:57:51
+Denise Stokowski: I'll let you know.
+
+13:57:53 --> 13:58:02
+Denise Stokowski: Yeah, I think tomorrow we're gonna just say, hey, here's categories of asset we have, which design system.
+
+13:58:02 --> 13:58:15
+Denise Stokowski: kind of component building was one of them. So what we're asking is, like, maybe they have specific contacts that are interested in going a little deeper with us in those topics, and then we'll bring.
+
+13:58:15 --> 13:58:19
+Denise Stokowski: the appropriate SME, you know, kind of person of…
+
+13:58:19 --> 13:58:29
+Denise Stokowski: most interested in from our side, so there could be a different call with a group of people. Zach, you could be on, and you don't have to be on, like, the other ones, kind of thing.
+
+13:58:30 --> 13:58:31
+Zachary Yankiver: Sounds good.
+
+13:58:30 --> 13:58:31
+Denise Stokowski: So…
+
+13:58:31 --> 13:58:33
+Denise Stokowski: Alright, cool.
+
+13:58:34 --> 13:58:35
+Zachary Yankiver: Alrighty.

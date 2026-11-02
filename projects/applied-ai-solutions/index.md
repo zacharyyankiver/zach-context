@@ -224,3 +224,11 @@
 ## Design Sets Prototype Review — Zach / Andrew - 2026-09-24
 
 - [Design Sets Prototype Review — Zach / Andrew](summaries/meetings/2026-09-24-design-sets-andrew-zach.md) - Andrew Westgard walked through his Design Sets prototype ahead of the Denver DPP onsite; surfaced an RFC scope mismatch (coded- vs. composed-component-level sets), a UX visibility gap for child-component styling within composed-level sets, and Andrew's post-beta "hoisting" idea to mimic nested-set functionality without full infrastructure cost.
+
+## Design Sets Prototyping Strategy - 2026-10-26 (estimated)
+
+- [Design Sets Prototyping Strategy](summaries/meetings/2026-10-26-design-sets-prototyping.md) - Divide-and-conquer to build the Design Sets case: Andrew builds UI-driven Sets + code-first variant prototypes, Tyler writes a variant-readiness dev doc with effort estimate, Zach scripts and books DPP + Salesforce Customer Zero calls; discovery reframed problem-first ("what's your ideal solution?"); Snap's real ask was token renaming; Andrew's composed-component "true variant"/code-gen idea and a customer conversion skill rejected; ExO reaffirmed as flexibility-first.
+
+## Weekly Figma Check-in - 2026-10-28 (estimated)
+
+- [Weekly Figma Check-in](summaries/meetings/2026-10-28-weekly-figma-checkin.md) - Denise proposes agent-first Figma Integration; Zach pushes for a skill in the customer's own LLM, starting by wrapping DSI over the existing CLI/Agent Platform flow, later Figma doc → front-end PR → XO component; Salesforce homepage team's Claude→DSI→XO workflow and accessibility-check pipeline as inspiration; CMA-token handoff open problem; Denise redrafting PRD and sharing compose-vs-code guidance; Design Sets code-first vs. designer-first trade-off recapped.

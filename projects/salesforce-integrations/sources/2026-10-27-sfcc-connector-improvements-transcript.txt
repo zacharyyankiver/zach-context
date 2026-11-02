@@ -1,0 +1,791 @@
+11:02:34 --> 11:02:38
+BER Liskov: Have a chat with Alex. A quick chat with Alex.
+
+11:02:36 --> 11:02:38
+Deborah Herzberg: Yeah.
+
+11:02:38 --> 11:02:42
+BER Liskov: Send him an email, CC Alex, and then…
+
+11:02:42 --> 11:02:49
+BER Liskov: add him on Slack, I just send an email. For me, there's a sense of urgency, actually, yeah, that's the…
+
+11:02:49 --> 11:02:55
+Deborah Herzberg: I'm not the only one. James also has an error on his contract, so…
+
+11:02:51 --> 11:02:58
+BER Liskov: Yeah, it's, I mean, obviously that's fine, but then, then, then you say, hey, let's, let's figure that out, yeah, okay.
+
+11:02:59 --> 11:03:00
+Deborah Herzberg: But…
+
+11:02:59 --> 11:03:00
+James O'Brien: Hi, guys.
+
+11:03:00 --> 11:03:01
+BER Liskov: Hey…
+
+11:03:00 --> 11:03:05
+Deborah Herzberg: We're just general talking about this week.
+
+11:03:04 --> 11:03:07
+BER Liskov: Contracts, my favorite topic these days.
+
+11:03:07 --> 11:03:09
+James O'Brien: Uh, yes, right.
+
+11:03:07 --> 11:03:14
+BER Liskov: Hey, what's your offer? Tell me more what you offer. I don't know, I'm your manager, but I don't know what your offer is. T.
+
+11:03:10 --> 11:03:11
+Deborah Herzberg: Okay.
+
+11:03:12 --> 11:03:13
+James O'Brien: Oh.
+
+11:03:12 --> 11:03:18
+Deborah Herzberg: Exactly. Me asking James today. So what title have you been given?
+
+11:03:15 --> 11:03:16
+BER Liskov: It's…
+
+11:03:17 --> 11:03:18
+BER Liskov: That's…
+
+11:03:18 --> 11:03:19
+Zachary Yankiver: Go ahead.
+
+11:03:19 --> 11:03:23
+BER Liskov: It's… I don't know, but yeah.
+
+11:03:21 --> 11:03:24
+Zachary Yankiver: Senior Vice President, right, James?
+
+11:03:23 --> 11:03:25
+James O'Brien: Yeah, right up there, yeah.
+
+11:03:25 --> 11:03:40
+BER Liskov: Capes! Reporting for duty, my friend! I don't know, it's… I think it can all be fixed, but it's just… I don't know. It's… yeah, it doesn't feel like we're the… it feels like we're the first company, to be honest. I think it's…
+
+11:03:25 --> 11:03:28
+James O'Brien: A couple leap, leapfrogging.
+
+11:03:28 --> 11:03:30
+James O'Brien: Yeah.
+
+11:03:41 --> 11:03:43
+BER Liskov: Ah, let's see…
+
+11:03:42 --> 11:03:48
+Deborah Herzberg: I'm glad you feel the same, but thank you for taking the time in there for what is a very…
+
+11:03:49 --> 11:03:55
+Deborah Herzberg: chaotic, busy, complicated week to talk to us about this SFC^C Connector.
+
+11:03:53 --> 11:03:54
+BER Liskov: Thank you.
+
+11:03:55 --> 11:04:06
+Deborah Herzberg: I'm gonna let James drive on this one, mostly because he's the one who's been gathering all the insights, um, but, um, yeah, we appreciate you guys taking the time. James, why don't you…
+
+11:04:06 --> 11:04:09
+Deborah Herzberg: Lauren Chess, so we can have that discussion.
+
+11:04:07 --> 11:04:08
+James O'Brien: Sure.
+
+11:04:08 --> 11:04:17
+James O'Brien: Yeah, thanks, uh, Zach, for jumping on a call with us. I mean, uh, myself, Deborah, and Karsten are on a work stream with…
+
+11:04:17 --> 11:04:33
+James O'Brien: Alongside the team, we're doing some early discovery and we just wanted to make sure that we were feeding what we were hearing with SEs and CSMs to you because we understand that you're doing quite a bit of work with.
+
+11:04:33 --> 11:04:48
+James O'Brien: is it Luke on their side, um, in improving not only Contentful's SFC^C Connector, but then Luke is vice versa, trying to improve the Connector on their side into Contentful. So, um, it sounds like.
+
+11:04:48 --> 11:05:01
+James O'Brien: based on what we're hearing from SEs and CSMs, you're kind of fairly on top of the things we're hearing? Is… is that kind of… that's kind of a fair assessment? Yeah, I saw you read through the doc, yeah.
+
+11:05:01 --> 11:05:16
+Zachary Yankiver: Yeah, yeah. So in my response to you in that thread, looks like we've touched on most of it with what we've merged recently. I'm sure there's still some gaps that we can kind of tick off. I don't know.
+
+11:05:15 --> 11:05:17
+BER Liskov: Okay.
+
+11:05:16 --> 11:05:22
+Zachary Yankiver: I gotta look back at the doc, but, like, I don't know if there was, like, prioritization or, like…
+
+11:05:22 --> 11:05:38
+James O'Brien: I would treat the findings as very early. We're just beginning to have conversations with CSMs and SEs, and we anticipate, you know, having some joint customer interviews where we're going to get some richer findings from this.
+
+11:05:38 --> 11:05:55
+James O'Brien: So I see this is very much not like, this is a one and done thing. We've done discovery. These are the the improvements to the SFCething Connector that we've heard. This is probably going to be a frequent thing. And if you're aligned to it as we go through further conversations.
+
+11:05:55 --> 11:06:06
+James O'Brien: we can continue feeding back so you kind of hear it more in real time. It… it… like, what… what are you… in terms of, like, the SFCαC Connect, where is your head at of…
+
+11:06:06 --> 11:06:14
+James O'Brien: like, where your next steps are with it, working with Luke, um… are you in discovery mode? Where are we at?
+
+11:06:10 --> 11:06:12
+Zachary Yankiver: So…
+
+11:06:13 --> 11:06:23
+Zachary Yankiver: Yeah, I think, like, Luke just took a stab at, like, understanding the app gaps, and then worked with him on getting those.
+
+11:06:23 --> 11:06:31
+Zachary Yankiver: in place, I think, um, it's worth treating it like any other product or feature, where we can just, like.
+
+11:06:31 --> 11:06:46
+Zachary Yankiver: rely on the signals, start building up a case, and then making more enhancements to it. I would… I'm assuming out the gate, like, it probably solves most use cases in its current state, um, so, like.
+
+11:06:40 --> 11:06:41
+BER Liskov: Yes.
+
+11:06:46 --> 11:06:57
+Zachary Yankiver: I think it's worth the continued discovery, get the feedback, see if there's any other major gaps that we need to address, and then prioritize it accordingly. I think, like.
+
+11:06:57 --> 11:07:03
+Zachary Yankiver: the good thing is, it being an app, um, between Luke and I, we could probably…
+
+11:07:03 --> 11:07:15
+Zachary Yankiver: improve it. I think the personalization side of it might be a little bit more complex and require some support from that team if need be, but I'd have to understand those requirements a little bit deeper.
+
+11:07:15 --> 11:07:30
+James O'Brien: Yeah, and I think in the personalization front, I was actually just on a conversation with Andy, I think we need to understand a little bit more about Salesforce personalization and how that plugs into, you know, SFC^C, if at all, because.
+
+11:07:30 --> 11:07:48
+James O'Brien: that's something that we don't have much knowledge on, and even on Andy's side, he's doing a lot of work on with Salesforce personalization, is also a gap that he, um, he has knowledge-wise, so, uh, understanding that a little bit better, uh, before jumping into doing anything in that area, for sure.
+
+11:07:49 --> 11:07:50
+James O'Brien: Deborah?
+
+11:07:51 --> 11:08:03
+Deborah Herzberg: I just wanted to check, so is the… one of the best ways for us to kind of bring that feedback to, like, encourage SEs to put in more signals, just so we're, like, tracking that feedback in the correct way for you? I just want to make sure that…
+
+11:08:03 --> 11:08:12
+Deborah Herzberg: we're not doing some sort of ad hoc drip feeding something when you could be using JPD, but we can encourage SEs to do that. Would that be the kind of… Okay, cool.
+
+11:08:10 --> 11:08:28
+Zachary Yankiver: Yeah, I think that would be ideal, um, and I'll… and, like, feel free to let them know as a signal is dropped in JPD to, like, ping me with the link to it, and then I can use that to kind of see, is it low-hanging fruit, is it an easy fix that I could just, like.
+
+11:08:21 --> 11:08:23
+Deborah Herzberg: Mm-hmm.
+
+11:08:27 --> 11:08:29
+Deborah Herzberg: Or is it better?
+
+11:08:28 --> 11:08:39
+Zachary Yankiver: push forward myself, or do we want to, like, wait on collecting a few more signals to see if it's worth the investment, if it needs a bigger investment?
+
+11:08:36 --> 11:08:37
+Deborah Herzberg: Mm-hmm.
+
+11:08:39 --> 11:08:46
+Deborah Herzberg: And just curious, how much have you been chatting to Luke? Because one of the questions that we are… or, like, how… like…
+
+11:08:46 --> 11:08:58
+Deborah Herzberg: And has Luke shared any information on any signals that he's getting on, like, his end? Because what we're trying to understand through this customer discovery process is, like, a little bit about how the, kind of.
+
+11:08:58 --> 11:09:07
+Deborah Herzberg: the two products, uh, fit together. Obviously, the Connectors is kind of one aspect of that, and as I understand it, most people kind of do their own…
+
+11:09:07 --> 11:09:22
+Deborah Herzberg: connection and that the connect is important from like a advertising, the connection perspective. But I'm just curious to see if like Luke shared any insights he's had from customers, anything that like on how the two work together.
+
+11:09:20 --> 11:09:22
+Zachary Yankiver: Yep.
+
+11:09:22 --> 11:09:30
+Zachary Yankiver: No, my understanding is Luke is just, like, a really big fan of Contentful and a big advocate for it, like, through…
+
+11:09:28 --> 11:09:32
+BER Liskov: There he is. I can testify to that.
+
+11:09:31 --> 11:09:37
+Zachary Yankiver: Yeah, so I think after the acquisition was finalized, he just, like.
+
+11:09:37 --> 11:09:52
+Zachary Yankiver: took it upon himself to do the digging and see where the opportunity was to improve the integration, now that, you know, he had the capability to do so. Um, so I don't think it's backed by anything beyond, like, his…
+
+11:09:52 --> 11:10:09
+Zachary Yankiver: own understanding of the integration and where there were some gaps. So I think it's worth seeing if he can dig up some signals, if they do exist, and sharing them. And I don't know if, like, his original version, like.
+
+11:10:09 --> 11:10:18
+Zachary Yankiver: or his version of the app that we just released is including that or not. We didn't really have that discussion, to be honest.
+
+11:10:17 --> 11:10:23
+BER Liskov: Because what he told me is he is something like an adoption PM?
+
+11:10:23 --> 11:10:42
+BER Liskov: Because, well, he is tasked to actually, for now, he focuses on adoption of these new storefronts, um, so that's why he does a ton of customer calls, not in the discovery sense, but more like in the, um, hey, let me show you what we now have sense, or to try to move them off the historic.
+
+11:10:42 --> 11:10:46
+BER Liskov: Stack, uh, onto the new one, uh, but…
+
+11:10:46 --> 11:10:50
+BER Liskov: Because, interestingly, the…
+
+11:10:50 --> 11:11:07
+BER Liskov: I think the app integration is now the… that seems to be the path for a number of these quick speedboat type of proof-of-life integrations, right? So, app on our side plus an app on their side, that's what Manuel Spagnono told me, so also in other areas, that's how we…
+
+11:10:59 --> 11:11:01
+Deborah Herzberg: Mm-hmm.
+
+11:11:07 --> 11:11:09
+BER Liskov: How we think, um…
+
+11:11:09 --> 11:11:18
+BER Liskov: the question is, do we need… do we need more than this? I think that's… that's the underlying question, right, Deborah? And I think…
+
+11:11:16 --> 11:11:17
+Zachary Yankiver: Oh.
+
+11:11:19 --> 11:11:29
+BER Liskov: Um, there's also Alice. I think she, at some point, will start to look at this whole system of reference work. I think she looked at…
+
+11:11:29 --> 11:11:36
+BER Liskov: also with you, like James and Deborah, right, on what are… what are use cases where we need to.
+
+11:11:31 --> 11:11:33
+Deborah Herzberg: Yes.
+
+11:11:36 --> 11:11:38
+BER Liskov: Focus on… yeah, okay.
+
+11:11:38 --> 11:11:45
+Zachary Yankiver: Yeah, I'm also, like, curious how much we want to be proactive as opposed to reactive, and just, like.
+
+11:11:45 --> 11:11:47
+Zachary Yankiver: Do we want to assume?
+
+11:11:47 --> 11:11:57
+Zachary Yankiver: Uh, or do we want to wait for signals to come in? I would lean for the reactive side, just because we have the initial integration with the latest enhancements that…
+
+11:11:57 --> 11:12:15
+Zachary Yankiver: can get customers pretty far, and then we can see what we need to invest in. And the reason I bring that up is because I know, um, PMM and GoToMarket want… they want to do, like, a relaunch of the app, along with the other integrations that we are releasing for…
+
+11:12:03 --> 11:12:05
+BER Liskov: Thank you.
+
+11:12:15 --> 11:12:20
+Zachary Yankiver: Salesforce. And so, with that might come…
+
+11:12:20 --> 11:12:21
+Zachary Yankiver: you know…
+
+11:12:21 --> 11:12:26
+Zachary Yankiver: more opportunity for signals with that larger communication.
+
+11:12:23 --> 11:12:25
+Deborah Herzberg: Yep.
+
+11:12:27 --> 11:12:32
+BER Liskov: I… actually, I would agree with you, Zach, because for me, I think it's… let's get it out.
+
+11:12:32 --> 11:12:47
+BER Liskov: and then see where… because from my point of view, at some point, we need to actually do, um, a bit more, I don't know, structured PM work, so that we have, I don't know, a BID or some impact, or… I think that's where… I think Carl always hammers home the message, let's not…
+
+11:12:47 --> 11:12:58
+BER Liskov: integrate everything we could potentially do, but then almost, like, focus on where's the biggest impact. Interestingly, I assume, and Deborah, you made me… I think for Carl.
+
+11:12:58 --> 11:13:08
+BER Liskov: Commerce Cloud is almost more interesting than Marketing Cloud from a revenue perspective, or a shared revenue perspective, right? So it's…
+
+11:13:08 --> 11:13:15
+BER Liskov: That's an interesting thing, but Carvel at some point asked about, hey, what's the plan here?
+
+11:13:15 --> 11:13:18
+BER Liskov: Um, and they, um…
+
+11:13:16 --> 11:13:33
+Deborah Herzberg: I guess that's… that's where we're coming in, so to give you some context, that, like, that's, I guess, where James and I are trying to drive that, kind of, longer term. I think the app… like, the app is one thing, it kind of… yeah, totally agree that it needs to be more reactive to what customers say on that. I think what we're aiming to do is…
+
+11:13:33 --> 11:13:43
+Deborah Herzberg: work towards what would be maybe a BRD of, like, what a more productized integration would look like. I was just wondering if we could use the work that we're doing on the app as, like, a…
+
+11:13:43 --> 11:13:53
+Deborah Herzberg: way of gathering information. Like, as an example, I don't have, like, a great in-depth understanding of how the, uh, like, the AppExchange app.
+
+11:13:53 --> 11:14:09
+Deborah Herzberg: services Contentful into their storefront, and so I was wondering if you had, like, any insight, any docs on that, that, like, other than what's obviously available on the AppExchange, but anywhere where you've, like, more simply, like, laid that out, or have that for us to leverage?
+
+11:14:09 --> 11:14:25
+Zachary Yankiver: Yeah, I could do a little bit more digging. So I now am an admin in our, like, partner community org with where we, like, publish apps and packages, uh, as, like, quote-unquote ISV partners, but, like.
+
+11:14:19 --> 11:14:21
+BER Liskov: Okay.
+
+11:14:25 --> 11:14:26
+Deborah Herzberg: Mm-hmm.
+
+11:14:25 --> 11:14:31
+Zachary Yankiver: Technically, no, not really. Um, and I could dig in to see if there's, like.
+
+11:14:31 --> 11:14:47
+Zachary Yankiver: deeper data we can, like, discover and understand a little bit more about the integration and, like, how it's performing. Um, so I could take that as an action to dive in there and see if we could get more information from that.
+
+11:14:47 --> 11:14:48
+Zachary Yankiver: um…
+
+11:14:48 --> 11:14:50
+Zachary Yankiver: At at.
+
+11:14:49 --> 11:14:51
+BER Liskov: Cool.
+
+11:14:49 --> 11:14:52
+Deborah Herzberg: Obviously, kind of if you have capacity.
+
+11:14:52 --> 11:14:57
+BER Liskov: Could we… could we just ask Luke to show what his apps do?
+
+11:14:52 --> 11:14:53
+Deborah Herzberg: Sorry, Karsten.
+
+11:14:57 --> 11:15:07
+BER Liskov: Do we… do we know what… what they do, actually, on… because I… I actually… I thought that somebody wanted to demo this, but then he did not, so I think that that's an option, actually. Just to understand…
+
+11:15:05 --> 11:15:07
+Zachary Yankiver: Um…
+
+11:15:07 --> 11:15:13
+Zachary Yankiver: I don't have the app installed, to be honest, I just kind of reviewed it from…
+
+11:15:07 --> 11:15:08
+BER Liskov: Okay.
+
+11:15:13 --> 11:15:27
+Zachary Yankiver: From the PR and from his perspective on what was enhanced, I don't think it's too far beyond what the original scope was. It just has additional enablement.
+
+11:15:26 --> 11:15:32
+Deborah Herzberg: As I understood it, he was trying to enhance it to make sure we could use it with Storefront Next. Am I completely making that up?
+
+11:15:32 --> 11:15:36
+Zachary Yankiver: No, that… I think that's… that's piece of it, yeah.
+
+11:15:33 --> 11:15:34
+Deborah Herzberg: um…
+
+11:15:34 --> 11:15:35
+Deborah Herzberg: Okay.
+
+11:15:36 --> 11:15:40
+Deborah Herzberg: Maybe once once he goes through.
+
+11:15:36 --> 11:15:42
+Zachary Yankiver: But there was just other like just low hanging fruit enhancements as well.
+
+11:15:41 --> 11:15:42
+Deborah Herzberg: Yeah.
+
+11:15:43 --> 11:15:52
+Deborah Herzberg: I guess maybe it's just a note for us to be, like, once that goes through, we can maybe ask Luke to kind of share a little bit more with us, or if he's sharing with you, we can…
+
+11:15:52 --> 11:15:55
+Deborah Herzberg: Take that away, because one of the…
+
+11:15:55 --> 11:15:56
+Deborah Herzberg: like…
+
+11:15:57 --> 11:16:03
+Deborah Herzberg: As an example, when Carl was trying to understand how these things work, like…
+
+11:16:03 --> 11:16:12
+Deborah Herzberg: he didn't understand… is it a standard way of, like… is there a standard way of delivering this to the storefront? What's going on? And I'm just curious what's done in the integration.
+
+11:16:03 --> 11:16:05
+BER Liskov: Ah, shit.
+
+11:16:13 --> 11:16:19
+BER Liskov: There was this ton of questions, how do… how does the data flow look like at… from… from Karl? Okay.
+
+11:16:14 --> 11:16:15
+Zachary Yankiver: Yeah.
+
+11:16:18 --> 11:16:32
+Deborah Herzberg: Yeah, I just wanted to know how, like, when Carl was asking a certain amount of questions on where the data flows, I was like, well, if we know how they flow in our apps, then maybe it could be a starting point for us, which is what I was just checking in on.
+
+11:16:20 --> 11:16:21
+BER Liskov: Yeah.
+
+11:16:22 --> 11:16:24
+BER Liskov: Yes.
+
+11:16:27 --> 11:16:28
+BER Liskov: Okay.
+
+11:16:31 --> 11:16:47
+James O'Brien: Because from my from my understanding to the two apps that we have, Contentful's app versus SFCines app, they serve very different use cases. Like I think on the Contentful side, we have a very close connection with the back end commerce.
+
+11:16:47 --> 11:17:04
+James O'Brien: platform, which is Business Manager. Whereas on Luke's side, it's direct connection into the storefront, Contentful into the storefront. So they're kind of serving totally different use cases. And I would be honestly curious to hear from Luke's side what he has heard in the market and what he's been seeing.
+
+11:16:53 --> 11:16:54
+Deborah Herzberg: Storefront.
+
+11:17:04 --> 11:17:12
+James O'Brien: that has led to the decisions that he's made on his side, because that would be really valuable to Deborah and I as we're doing this discovery.
+
+11:17:10 --> 11:17:11
+BER Liskov: Me?
+
+11:17:12 --> 11:17:27
+BER Liskov: And then maybe let's ask him. Zach, you already know that, because I think my take on the two calls I had with him is they actually seem to be complementary to each other. So there's this back end.
+
+11:17:25 --> 11:17:27
+Deborah Herzberg: Yeah, absolutely.
+
+11:17:26 --> 11:17:27
+James O'Brien: Okay.
+
+11:17:27 --> 11:17:38
+BER Liskov: where we, on our end, our users select, I don't know, products, and then on his end, I don't actually know what it does, but it seems to integrate well with Storefront Next, so…
+
+11:17:38 --> 11:17:53
+Deborah Herzberg: Okay, it sounds like maybe the next step is if and when you know, Zach, that that is, like, ready, and if there's going to be, I don't know, for, like, a need to intro or talk to PMM about how it's going to happen, conscious you're obviously in a bit of a delicate situation with PMM on our end.
+
+11:17:38 --> 11:17:39
+BER Liskov: Um…
+
+11:17:53 --> 11:18:02
+Deborah Herzberg: Let us know so that we can ask Luke and/or anyone the appropriate questions and be able to organize that chat.
+
+11:18:02 --> 11:18:06
+Deborah Herzberg: Feels like the right next step.
+
+11:18:05 --> 11:18:14
+Zachary Yankiver: Yeah, I'll also see if I can get it either — I'll get it stood up and create a demo, or I'll ask Luke to create a demo.
+
+11:18:14 --> 11:18:16
+Deborah Herzberg: Cool, that'd be really helpful.
+
+11:18:14 --> 11:18:24
+BER Liskov: So why are you now… I know Stephanie, I think she got terminated, right? Unfortunately.
+
+11:18:24 --> 11:18:25
+Deborah Herzberg: Yes.
+
+11:18:24 --> 11:18:38
+BER Liskov: Um, until the end of, I think, more or less now. Is… did you… what about the other partner folks, like, do you know that? Is that why you now have… why are you now the admin of this whole thing?
+
+11:18:28 --> 11:18:29
+Deborah Herzberg: Yes.
+
+11:18:39 --> 11:18:41
+Zachary Yankiver: Me?
+
+11:18:40 --> 11:18:51
+BER Liskov: So, because you said you're now the admin of, um, the ISV portal, or something like this, or… is, is Adam, I think, is he still around, or is, is, is he addressed?
+
+11:18:49 --> 11:19:01
+Zachary Yankiver: Yeah, Adam's still around, and he's gonna continue to be around. I think, um, I just… they made me an admin because for some of the other Salesforce integration apps, like, I had to…
+
+11:18:56 --> 11:18:58
+BER Liskov: Okay.
+
+11:19:01 --> 11:19:08
+Zachary Yankiver: submit, um, install packages that can be leveraged by any Salesforce customer, and, like.
+
+11:19:05 --> 11:19:12
+BER Liskov: Okay. Okay, well then, enemies today, okay, that's good to know. I've called it that. It's, it's…
+
+11:19:09 --> 11:19:11
+Zachary Yankiver: Yeah. Um…
+
+11:19:13 --> 11:19:14
+BER Liskov: Alright.
+
+11:19:15 --> 11:19:28
+Deborah Herzberg: Um, just also wanted to sense check, like, Zach, have you kind of run into other PMs other than Luke on the SFCifornia side? Because we obviously had a range of people that we've spoken to, and I just wanted to check. Okay, cool.
+
+11:19:27 --> 11:19:29
+Zachary Yankiver: Nope.
+
+11:19:28 --> 11:19:31
+Deborah Herzberg: That's good to know, because I'm thinking about.
+
+11:19:31 --> 11:19:46
+BER Liskov: My reading is Luke is the only one who actually works as a PM. Everyone is like me, he talks and talks and talks, but don't do, actually, PM work. And so, because there was another VP, and then there was this go-to-market guy, and then… so they all, um…
+
+11:19:31 --> 11:19:33
+Deborah Herzberg: Who just paged me?
+
+11:19:43 --> 11:19:45
+Deborah Herzberg: Yes.
+
+11:19:46 --> 11:20:02
+BER Liskov: I'm a little bit out of the daily work, but Lucas, actually, I said, because he was a Contentful user, so he actually is all into the value pop, um, so that… that is actually good. Because one thing we could do is even ask if we set up the meeting where he outlines what he did.
+
+11:20:02 --> 11:20:13
+BER Liskov: it… one option may be, can we invite his VP? I don't know, so that he… that he created a little bit of visibility on his end?
+
+11:20:08 --> 11:20:09
+Deborah Herzberg: Yep.
+
+11:20:13 --> 11:20:15
+BER Liskov: Um…
+
+11:20:14 --> 11:20:30
+Deborah Herzberg: I'm curious about that. I mean, I sent you a message about it, Karsten, earlier, but I know that there are other sides of the commerce world that we haven't considered our overlap with, namely Page Builder. And I'm curious if that sits under someone like Katja.
+
+11:20:30 --> 11:20:37
+Deborah Herzberg: Uh, which is what I've had. Don't know for sure. But yeah, I'm just thinking about who the other product people to bring in.
+
+11:20:34 --> 11:20:46
+BER Liskov: I, I think so. That, that's the, the German, the German SD, where I talked to Rene, the other German guy in Jena, the, the city where actually Intershop and Demandware were founded, yeah, okay.
+
+11:20:47 --> 11:20:56
+BER Liskov: Um… and I… honestly, I don't know how… how they… their org structure, I don't understand. It's… but… honestly.
+
+11:20:47 --> 11:20:50
+Deborah Herzberg: But yeah, sounds good. I think like just.
+
+11:20:53 --> 11:20:55
+Deborah Herzberg: No one understands.
+
+11:20:56 --> 11:21:15
+BER Liskov: Um, okay. But maybe ask him if we… if we want to set up this meeting, which I think is good, maybe let's find out if Luke wants to have anyone on his side, because I think he does actually pretty good work also for his company, or his part of our company, so maybe… maybe that could be helpful to also, um…
+
+11:20:56 --> 11:20:58
+Deborah Herzberg: Sure.
+
+11:20:58 --> 11:20:59
+Deborah Herzberg: Totally.
+
+11:21:11 --> 11:21:13
+Zachary Yankiver: Mmhm.
+
+11:21:15 --> 11:21:19
+BER Liskov: Generate a bit of visibility for him, because that's actually pretty good.
+
+11:21:19 --> 11:21:35
+James O'Brien: I mean, I don't want to blow out scope on this, but Deborah and I also heard that, I mean, before Contempo got acquired by Salesforce, had a very close connection with Amplience, the CMS offering.
+
+11:21:35 --> 11:21:49
+James O'Brien: they have a pretty sophisticated Connector app, so trying to get any lessons learned from that Connector would be valuable, but that's a much further down the road thing. Let's probably focus on SFC^C.
+
+11:21:47 --> 11:21:50
+BER Liskov: Let's see, let's maybe put that as a…
+
+11:21:50 --> 11:22:12
+BER Liskov: maybe if we do the meeting with him, because for me, it's always trying to figure out who to ask for exactly that topic, because there are so many folks in the Salesforce world, and everyone has a… it feels like a slightly smaller area, but then they all go in the smaller area. Maybe let's just ask him, hey, did you also work on the MPLANS thing? Because I think it would be interesting for us.
+
+11:21:51 --> 11:21:53
+Deborah Herzberg: Question for Luke.
+
+11:22:05 --> 11:22:06
+Deborah Herzberg: Mm-hmm.
+
+11:22:12 --> 11:22:20
+BER Liskov: Uh, is it the best of breed thing? Should we… should we be closer to what ampliance does? Why do… why do they do it like this? So that's actually good.
+
+11:22:20 --> 11:22:24
+BER Liskov: And then maybe he brings in somebody else on their end.
+
+11:22:20 --> 11:22:21
+James O'Brien: Yeah. Okay.
+
+11:22:20 --> 11:22:22
+Zachary Yankiver: Yeah, I mean.
+
+11:22:24 --> 11:22:26
+Deborah Herzberg: Sorry.
+
+11:22:24 --> 11:22:30
+Zachary Yankiver: I mean, James, if you have any links to documented…
+
+11:22:30 --> 11:22:40
+Zachary Yankiver: um… or documents on that integration, feel free to share it, or I could just do my own research. Is that Amplient is the… is the one?
+
+11:22:38 --> 11:22:41
+Deborah Herzberg: Ambulance with it.
+
+11:22:39 --> 11:22:54
+James O'Brien: Ampliance, yeah. I mean, I have yet to do any discovery on the actual Connector thing. It just got surfaced in a conversation that Deborah and I were in yesterday. I think the next step coming out of that conversation, I was going to do a bit of digging into what capabilities they had, because.
+
+11:22:54 --> 11:23:01
+James O'Brien: I'm sure it would be of interest to you, Zach, and it's obviously of interest to Deborah and I too. So.
+
+11:23:01 --> 11:23:11
+James O'Brien: But, yeah, maybe we can just if we if you and I, come across anything, we can share, things to one another.
+
+11:23:11 --> 11:23:12
+James O'Brien: Yeah.
+
+11:23:12 --> 11:23:14
+Zachary Yankiver: Okay, yeah.
+
+11:23:14 --> 11:23:18
+Zachary Yankiver: Sounds good. I'm just quickly googling it to see what I can find.
+
+11:23:18 --> 11:23:21
+Deborah Herzberg: Yeah, I think they had something about slots and whatever.
+
+11:23:18 --> 11:23:28
+BER Liskov: It's, they have a weird spelling because I tried to, it's, it's impliance like experience or, let me actually, I have a, actually I have a collection of wind losses.
+
+11:23:31 --> 11:23:32
+Deborah Herzberg: Um…
+
+11:23:32 --> 11:23:42
+Deborah Herzberg: So, I guess if we take a… let's take a kind of stab at… yeah, I had that open, and I was gonna… I'm just leaving it in the chat. Um, what I… so, if we take a recap…
+
+11:23:42 --> 11:23:44
+Deborah Herzberg: Uh, feels like…
+
+11:23:44 --> 11:23:51
+Deborah Herzberg: then most of the, like, next actions that we probably need here might be, kind of, need to maybe come through…
+
+11:23:53 --> 11:23:55
+Deborah Herzberg: If you're able to help, which is kind of…
+
+11:23:55 --> 11:24:16
+Deborah Herzberg: Luke, if you'd be willing to get… whenever, kind of, that is ready, if you'd be willing to give us a demo, but more of a deep dive, and maybe we ask about this Lance Connector, that feels like the two next things we could ask Luke, and then on our end, we can figure out if there are other PMs to talk to, and if that ends up being relevant for the Connector, we can, like, loop you in that, because I don't want to.
+
+11:24:15 --> 11:24:17
+Zachary Yankiver: Okay.
+
+11:24:17 --> 11:24:19
+Deborah Herzberg: Rope you into this whole…
+
+11:24:19 --> 11:24:27
+Deborah Herzberg: commerce rabbit hole we're going down if, like, I don't know what you're mindful of your capacity and other things, um, going on at the moment as well.
+
+11:24:26 --> 11:24:38
+Zachary Yankiver: Yeah, just keep me in the loop and, you know, include me on anything. And if I have the capacity, I'm happy to be involved and join. I think…
+
+11:24:27 --> 11:24:29
+Deborah Herzberg: Does that feel like the right next step?
+
+11:24:36 --> 11:24:37
+Deborah Herzberg: Okay.
+
+11:24:38 --> 11:24:42
+Zachary Yankiver: The other, like, larger topic that I think…
+
+11:24:42 --> 11:24:48
+Zachary Yankiver: I think it's too early to, like, know where we're at, or what we need to decide on is just, like…
+
+11:24:48 --> 11:25:03
+Zachary Yankiver: what do these integrations look like from, like, a seamless and, like, all under one Salesforce look like? Um, and I don't know if any of you are starting to have that conversation. I haven't heard anything yet, and I haven't had any of those conversations yet, but if you.
+
+11:25:03 --> 11:25:07
+Zachary Yankiver: If you do hear any of that, or if you do get some…
+
+11:25:07 --> 11:25:16
+Zachary Yankiver: um, information from some of the Salesforce leadership or our leadership on what that might look like, uh, please feel free to share, because I definitely want to get ahead of that.
+
+11:25:14 --> 11:25:24
+BER Liskov: The one thing I know is, I think, Alice on this App Foundations group, I think she, at some point, once she gets out of dynamic experiences, will start looking at.
+
+11:25:24 --> 11:25:39
+BER Liskov: the system of reference by software category, um, and so then she would probably also ping you, Zach, and she's already working with, um, Deborah and James, I understand, right? So, and then I think Commerce was the…
+
+11:25:39 --> 11:25:41
+BER Liskov: Party 1…
+
+11:25:39 --> 11:25:43
+Deborah Herzberg: One number one use case. Yep.
+
+11:25:41 --> 11:25:56
+BER Liskov: Yeah, okay. But right now, it's… we're all over the place. I think we just… and also here, this one is we… I think we agreed here to slow roll that a little bit, right? And Carl is still on… aligned with that, right? Or is he now… did he change his perspective?
+
+11:25:56 --> 11:26:01
+BER Liskov: Can we slow roll the whole, uh, Commerce Cloud discussion a little bit?
+
+11:26:01 --> 11:26:14
+Deborah Herzberg: He has not yet, I would say, agreed to that, unless he said something to you on Friday, but he keeps bringing up Converse with me every time I chat to him, even though I'm trying to talk to him about other things, so…
+
+11:26:09 --> 11:26:10
+BER Liskov: Yeah, I did, yeah.
+
+11:26:12 --> 11:26:13
+Zachary Yankiver: I'm…
+
+11:26:14 --> 11:26:21
+Zachary Yankiver: I'm surprised this is the biggest signal. I'm wondering if it's because that's just the integration we've already built out prior.
+
+11:26:14 --> 11:26:15
+BER Liskov: Okay.
+
+11:26:20 --> 11:26:26
+Deborah Herzberg: Or recency, like, recency bias in terms of, like, who are the customers we're talking to are.
+
+11:26:24 --> 11:26:25
+BER Liskov: Yes.
+
+11:26:26 --> 11:26:42
+BER Liskov: Totally. The one other thing is, I think with Karl, we went yesterday here for two Indian plays with Andy and Oswald. He has this idea, can we have, what's a good revenue goal for us? Like one of these audacious, big, hairy goals.
+
+11:26:42 --> 11:26:44
+BER Liskov: Um…
+
+11:26:43 --> 11:26:46
+Deborah Herzberg: Oh, yeah, you told me about that. You just picked me apart.
+
+11:26:44 --> 11:26:54
+BER Liskov: Yeah, so it's a billion, 3 years is something we discussed, and that's why for me, it's this idea, where can we drive revenue? So, my take is almost…
+
+11:26:54 --> 11:27:09
+BER Liskov: Haben.
+
+11:27:01 --> 11:27:04
+Deborah Herzberg: Knowledge base, service, et cetera.
+
+11:27:09 --> 11:27:22
+BER Liskov: Ist.
+
+11:27:22 --> 11:27:24
+Deborah Herzberg: Marketing, yeah.
+
+11:27:22 --> 11:27:29
+BER Liskov: Marketing, Cloud Butchy, Generating, Editional Marketing, Cloud Revenue bei Bundling.
+
+11:27:30 --> 11:27:35
+BER Liskov: Ist.
+
+11:27:35 --> 11:27:38
+Zachary Yankiver: Yeah, that's helpful context. Thanks for sharing.
+
+11:27:37 --> 11:27:41
+BER Liskov: und es.
+
+11:27:41 --> 11:27:43
+BER Liskov: Cool.
+
+11:27:44 --> 11:27:46
+Deborah Herzberg: Great. We can…
+
+11:27:45 --> 11:27:46
+James O'Brien: All right.
+
+11:27:46 --> 11:28:00
+Deborah Herzberg: Like, recap next steps, like, uh, if maybe, James, you can, like, jot down what we said, because I've already forgotten, even though I already recapped it two minutes ago. But, um, we can try and also make sure we put signals in as well.
+
+11:27:55 --> 11:27:56
+Zachary Yankiver: Thank you.
+
+11:27:56 --> 11:27:59
+James O'Brien: Yeah, yeah, I'll send it now.
+
+11:28:00 --> 11:28:06
+Zachary Yankiver: Yeah. And I already reached out to Luke. We'll work on getting a demo video together by the end of the week.
+
+11:28:00 --> 11:28:02
+Deborah Herzberg: I remembered.
+
+11:28:01 --> 11:28:03
+James O'Brien: Yep.
+
+11:28:06 --> 11:28:08
+James O'Brien: That'd be great.
+
+11:28:07 --> 11:28:09
+Deborah Herzberg: Brilliant.
+
+11:28:08 --> 11:28:12
+James O'Brien: All right. Thanks all. It's been really helpful.
+
+11:28:10 --> 11:28:12
+Zachary Yankiver: Awesome. Thank you.

@@ -1,0 +1,1172 @@
+09:01:25 --> 09:01:27
+Andrew Westgard: Like vibe, but not the view.
+
+09:01:27 --> 09:01:35
+Tyler Pina: Interesting. I'm gonna check it out. I wonder if we'll be, like, on our own floor, or if we'll be, like, incorporated into the floors they already have. I don't.
+
+09:01:28 --> 09:01:29
+Andrew Westgard: Down.
+
+09:01:34 --> 09:01:37
+Andrew Westgard: Yeah, I don't know. I don't know about that one.
+
+09:01:36 --> 09:01:39
+Zachary Yankiver: Oh, you're talking about the move?
+
+09:01:39 --> 09:01:40
+Tyler Pina: Yes.
+
+09:01:39 --> 09:01:41
+Andrew Westgard: Yeah.
+
+09:01:40 --> 09:01:43
+Zachary Yankiver: Yeah, I saw that email.
+
+09:01:45 --> 09:01:49
+Zachary Yankiver: Goodbye, cold brew. Goodbye, beer.
+
+09:01:49 --> 09:01:53
+Tyler Pina: Goodbye. Free lunch on Tuesday and Thursday.
+
+09:01:54 --> 09:01:58
+Zachary Yankiver: I don't know if that's necessarily going to be a good buy, but probably.
+
+09:01:59 --> 09:02:01
+Tyler Pina: I guess we'll see.
+
+09:02:01 --> 09:02:02
+Zachary Yankiver: Yeah.
+
+09:02:02 --> 09:02:18
+Tyler Pina: All right, well, I guess we can get right into it then. Basically, I just wanted to talk today about, like, I guess our prototyping strategy. I guess we left off on Friday kind of saying that we should take some of our ideas back to the customer.
+
+09:02:18 --> 09:02:33
+Tyler Pina: And kind of see what they expect from design sets. And you guys have a lot more experience working with the DPV partners than I do. I'm not quite sure what they would be looking for out of like a coded prototype, because the prototypes that Andrew makes together make sense, like quick to present.
+
+09:02:33 --> 09:02:40
+Tyler Pina: They can play around with it if they want, but since the technical stuff that we're deciding between.
+
+09:02:37 --> 09:02:38
+Zachary Yankiver: Yeah, bye.
+
+09:02:40 --> 09:02:47
+Tyler Pina: It's kind of more of, like, a developer operation. It's a bit harder to show in a quick 30-minute meeting. Kind of wondering what we're looking for.
+
+09:02:47 --> 09:02:51
+Zachary Yankiver: Yeah, so I think in my mind.
+
+09:02:51 --> 09:02:57
+Zachary Yankiver: We just need a little bit more proof point to, like, back up our case, I think.
+
+09:02:57 --> 09:03:06
+Zachary Yankiver: We got some, we met with SNAP, we got all of our signals from DPP where they wanted to do something like this, but that's on me for not, like.
+
+09:03:06 --> 09:03:16
+Zachary Yankiver: diving as deep as I can here. to be honest, it's just like hard to get a lot of feedback from just a couple customers.
+
+09:03:16 --> 09:03:30
+Zachary Yankiver: So I think what we can do, Emily already offered, we can put our names down for, uh, meeting with the Salesforce, like, Customer Zero, and getting their feedback as well, but…
+
+09:03:30 --> 09:03:41
+Zachary Yankiver: here's the way I see it. We need to get that prototype in, like, good working order, because I don't think the UI changes at all, besides, like, maybe having a version where, like.
+
+09:03:41 --> 09:03:48
+Zachary Yankiver: the prop is a variant, and then we can just show… or, sorry, where the… yeah, where the…
+
+09:03:48 --> 09:04:04
+Zachary Yankiver: The prop is variant. And then we could just show like if you built it in code, this is how it would look very similarly to design sets, right? But you just wouldn't customize it at all via the UI. It would just be whatever variant exists in your code.
+
+09:04:04 --> 09:04:06
+Zachary Yankiver: And then…
+
+09:04:06 --> 09:04:13
+Zachary Yankiver: We need to, like, be very opinionated and outline what does it mean for developers when it comes to.
+
+09:04:13 --> 09:04:20
+Zachary Yankiver: Setting up their design system to be able to handle it the way.
+
+09:04:20 --> 09:04:36
+Zachary Yankiver: with, like, DTCG and, like, best practices, and, like, maybe even coming up with some sort of, like, help doc that would be, like, if we were going to be opinionated about forcing our customers to do this.
+
+09:04:36 --> 09:04:45
+Zachary Yankiver: here's, like, exactly what they would have to do, um, what, like, instructions and dev docs we would give an engineer. And then we can say.
+
+09:04:46 --> 09:04:56
+Zachary Yankiver: Given these two options, one being giving your designer the authority to create these design sets, and…
+
+09:04:56 --> 09:04:59
+Zachary Yankiver: Keep your existing code.
+
+09:04:59 --> 09:05:02
+Zachary Yankiver: Versus making all these updates, what is, like…
+
+09:05:02 --> 09:05:20
+Zachary Yankiver: the more painful, least painful version? Are you, you know, how willing are you to make those adjustments to your code versus allowing your designer to control it in Contentful? And then, based on that feedback, I think we could build a pretty strong case. Does that make sense?
+
+09:05:21 --> 09:05:23
+Tyler Pina: Yeah, that does.
+
+09:05:23 --> 09:05:25
+Tyler Pina: Sweet.
+
+09:05:24 --> 09:05:26
+Zachary Yankiver: So, I guess…
+
+09:05:26 --> 09:05:30
+Zachary Yankiver: here's the way I see we divide and conquer. Um…
+
+09:05:30 --> 09:05:33
+Zachary Yankiver: Andrew, if you could hone in on.
+
+09:05:33 --> 09:05:47
+Zachary Yankiver: the two versions of the prototype, I think Design Sets is pretty much there as is, we just probably may need to do a little bit of cleanup on it, and then another version of the prototype where it was… where it would be.
+
+09:05:47 --> 09:05:53
+Zachary Yankiver: If your code was structured in the right way, here's exactly what.
+
+09:05:53 --> 09:05:59
+Zachary Yankiver: um, the UI would look like when you leverage variants and components. Um…
+
+09:05:59 --> 09:06:06
+Zachary Yankiver: And then, like, from the component level, through the composer, through the template, through the experience.
+
+09:06:06 --> 09:06:09
+Zachary Yankiver: Then Tyler.
+
+09:06:07 --> 09:06:09
+Andrew Westgard: Yeah, I can… I can…
+
+09:06:09 --> 09:06:14
+Andrew Westgard: I can make that change. I also have a proposal, which is, what if we went…
+
+09:06:09 --> 09:06:10
+Zachary Yankiver: Sorry.
+
+09:06:14 --> 09:06:20
+Andrew Westgard: all out on design sets. And I've been kind of ideating on some sort of, like.
+
+09:06:21 --> 09:06:36
+Andrew Westgard: visual canvas editor sort of approach on design sets as well. What if we do a similar thing to, say, how Figma does it, how Webflow does it, how Framer does it, how Plasmic does it?
+
+09:06:36 --> 09:06:47
+Andrew Westgard: Um, how they kind of approach and handle this problem in a contentfulized manner. I can show what I have now, or I can axe that, but…
+
+09:06:43 --> 09:06:45
+Zachary Yankiver: Yeah, uh…
+
+09:06:48 --> 09:06:49
+Andrew Westgard: Yeah.
+
+09:06:48 --> 09:06:57
+Zachary Yankiver: That's up to you on, like, how much time you have, and, like, from my perspective, from a prioritization standpoint, like.
+
+09:06:57 --> 09:07:06
+Zachary Yankiver: I'm assuming, though, the level of effort to go all out would be much larger, and that adds additional scope that I fear.
+
+09:07:06 --> 09:07:15
+Zachary Yankiver: might hinder timing when it comes to, like, getting it ready, um, you know, for, like, public beta or GA. Um…
+
+09:07:15 --> 09:07:22
+Zachary Yankiver: So, I think, like, and then, like, that also takes some time for you to put together, um, and right now we're just trying to, like.
+
+09:07:23 --> 09:07:38
+Zachary Yankiver: understand the customer needs, not necessarily, like, pitch them on, like, the big picture idea. We could always iterate towards that. I just want to make sure we're making the best use of your time, Andrew. And so, like, even with the current state of Design Sets with, like, a little bit of an.
+
+09:07:38 --> 09:07:49
+Zachary Yankiver: uplift and tweak, depending on what you think is necessary there. Along with, like, what does that experience look like if you've built it all out in your code, and how would you assign.
+
+09:07:49 --> 09:08:04
+Zachary Yankiver: those variants, and then with a… Tyler, what I was gonna ask for you to do is to put together, like, a dev doc on, like, instructions on what a engineer would have to do to their design system in.
+
+09:08:04 --> 09:08:10
+Zachary Yankiver: or front end in order for it to work. I also wonder, um…
+
+09:08:10 --> 09:08:11
+Zachary Yankiver: If.
+
+09:08:11 --> 09:08:14
+Zachary Yankiver: They are importing components via.
+
+09:08:15 --> 09:08:25
+Zachary Yankiver: their front-end code and not design system? What are, like, the big gaps there? Um, and so, like, understanding, depending on what type of.
+
+09:08:25 --> 09:08:40
+Zachary Yankiver: Um, infrastructure a customer may have, whether it's a full-fledged design system, or if it's just, like, importing via front-end, like, what are those gaps? How long would it take them to, like, make these adjustments? Like, maybe putting an.
+
+09:08:40 --> 09:08:49
+Zachary Yankiver: an estimate on that, depending on, like, different size of your front-end codebase. Um, this is probably, like, the heaviest lift, Tyler, so, um…
+
+09:08:49 --> 09:09:04
+Zachary Yankiver: I would say, like, but, like, having a doc that really represents that, and then what I could do on my side is I'll… I'll figure out which Design Partner Program customers we can talk to, start scheduling that, um, and then…
+
+09:09:04 --> 09:09:12
+Zachary Yankiver: And then helping, you know, run those meetings and pitching the options.
+
+09:09:12 --> 09:09:27
+Zachary Yankiver: So that's kind of the way I saw us dividing and conquering. Does that seem reasonable? Like, it may be, like, by end of this week, we can get the prototype and the docs in a decent place, and then by next week, we could start.
+
+09:09:27 --> 09:09:29
+Zachary Yankiver: Setting up, um…
+
+09:09:29 --> 09:09:30
+Zachary Yankiver: Customer calls.
+
+09:09:31 --> 09:09:37
+Tyler Pina: Yeah, that sounds reasonable. So, for the dev docs, just to make sure I'm clear on what we're kind of expecting.
+
+09:09:37 --> 09:09:47
+Tyler Pina: Should I, like, compare them setting up variants in code versus us, kind of, supporting designs that's on platform? Should I go one doc for each potential.
+
+09:09:47 --> 09:09:53
+Tyler Pina: um, way that, I guess, Sets could be handled. Um, or, yeah, I guess…
+
+09:09:51 --> 09:09:54
+Zachary Yankiver: Yeah, I'm thinking, like…
+
+09:09:54 --> 09:10:07
+Zachary Yankiver: prioritization one… priority one of Dux is, like, what would we hand over to our customers to say, you're… this is what you need to do in order to get your code in order so that variants can be used?
+
+09:10:06 --> 09:10:08
+Tyler Pina: So, that's, like…
+
+09:10:07 --> 09:10:09
+Zachary Yankiver: And in EXO.
+
+09:10:08 --> 09:10:18
+Tyler Pina: The, yeah, so that's like if they wanted to do Sets right now with what exists now, how would you get your code into place to where like the kind of coded variant solution that we already have might work?
+
+09:10:16 --> 09:10:24
+Zachary Yankiver: Yeah, and then, like, and then part two of that is, like, depending on your code base, maybe we can, like, give us…
+
+09:10:18 --> 09:10:19
+Tyler Pina: Okay.
+
+09:10:24 --> 09:10:27
+Zachary Yankiver: Size estimate on, like.
+
+09:10:27 --> 09:10:29
+Zachary Yankiver: We could, we would assume, like…
+
+09:10:29 --> 09:10:37
+Zachary Yankiver: with two, like, mid-level engineers, it would take about X amount of time. I don't know, like, just, like, throw a random size estimate on, like.
+
+09:10:33 --> 09:10:35
+Tyler Pina: Okay. Yeah.
+
+09:10:37 --> 09:10:44
+Zachary Yankiver: level of effort for how many engineers and the size of the code base, like, I don't know, we could probably, like, get an average.
+
+09:10:44 --> 09:10:46
+Zachary Yankiver: Front end.
+
+09:10:46 --> 09:10:48
+Zachary Yankiver: For, like…
+
+09:10:48 --> 09:10:54
+Zachary Yankiver: an enterprise customer, like, for their, like, marketing website or something like that. Um…
+
+09:10:54 --> 09:11:05
+Zachary Yankiver: And like just, and like even look at our like marketing website and say like, if we, if we were to do this on Contentful, this is what it would take. Which might be a little bit different, but yeah.
+
+09:11:02 --> 09:11:04
+Tyler Pina: Yeah, I think…
+
+09:11:05 --> 09:11:17
+Tyler Pina: That sounds good, because then we can kind of build the case where, if I put together that doc, and it seems like it's a lot of work for people to have to do this by themselves, then I feel like that builds a really strong case as to why we should support this on our platform.
+
+09:11:15 --> 09:11:27
+Zachary Yankiver: Yeah. And on the flip side, if it's like, oh, it's actually not that bad, then like maybe it's like we're convincing ourselves the other way. I just like, I don't know how to factor in.
+
+09:11:17 --> 09:11:18
+Tyler Pina: So.
+
+09:11:21 --> 09:11:23
+Tyler Pina: Exactly, yeah.
+
+09:11:28 --> 09:11:32
+Zachary Yankiver: the complexities of, like, just different…
+
+09:11:32 --> 09:11:38
+Zachary Yankiver: front-end code, different design systems, like, different… like, also, like.
+
+09:11:39 --> 09:11:47
+Zachary Yankiver: could this be an opportunity where we just, like, hand over a skill where it could, like, convert your design system? You know, like…
+
+09:11:45 --> 09:11:48
+Tyler Pina: Yeah, that's…
+
+09:11:47 --> 09:11:50
+Zachary Yankiver: And is that the right approach?
+
+09:11:48 --> 09:12:03
+Tyler Pina: That's kind of what I'm thinking too. Or yeah, maybe we could even like add a setting onto DSI or something like that that can vary into file your components. But yeah, I'm happy to look into that and I'll have that doc as a result.
+
+09:12:03 --> 09:12:04
+Tyler Pina: Um…
+
+09:12:03 --> 09:12:05
+Zachary Yankiver: Yeah, I think, like…
+
+09:12:04 --> 09:12:05
+Tyler Pina: Because I don't know.
+
+09:12:05 --> 09:12:11
+Zachary Yankiver: I think because there's just so many different variables involved.
+
+09:12:11 --> 09:12:20
+Zachary Yankiver: if we handed over a skill, I think supporting that would just be a mess. Um, because, like, we just don't know what will come out of it, and then there's gonna be a lot of…
+
+09:12:15 --> 09:12:17
+Tyler Pina: I agree, I think.
+
+09:12:20 --> 09:12:26
+Zachary Yankiver: folks coming back saying, your skill did this, but it's not working, um, for our code. Like, we can't…
+
+09:12:24 --> 09:12:31
+Tyler Pina: True. Yeah, there's gonna be a lot of intricacies in various design systems, so… I mean, if we can get a best guess out there, though, then…
+
+09:12:26 --> 09:12:28
+Zachary Yankiver: um…
+
+09:12:30 --> 09:12:35
+Zachary Yankiver: Yeah, so I think, like, the first, like I said, the first step would be just, like.
+
+09:12:31 --> 09:12:34
+Tyler Pina: People can kind of see what it looks like.
+
+09:12:35 --> 09:12:45
+Zachary Yankiver: a help doc, or a dev doc that's just like, here are the steps you need to take to get your code in order, and these are the things you need to look for, and um…
+
+09:12:45 --> 09:12:55
+Zachary Yankiver: And that… and that will, like, set yourself up for, like, just using variants in… as, you know, prop variants on your components to be able to, like, decide.
+
+09:12:55 --> 09:13:00
+Zachary Yankiver: what these potential sets would look like in an experience.
+
+09:12:58 --> 09:12:59
+Tyler Pina: Sweet.
+
+09:13:00 --> 09:13:02
+Zachary Yankiver: Um, and then…
+
+09:13:01 --> 09:13:17
+Andrew Westgard: I have a quick question on some stuff here. I just wanted to — so sets, as we've been thinking about, are not variants. They mimic the idea of a variant for a composed component specifically.
+
+09:13:17 --> 09:13:21
+Andrew Westgard: What would be the work required to make.
+
+09:13:21 --> 09:13:25
+Andrew Westgard: Or if it's even possible, or if we even should.
+
+09:13:25 --> 09:13:42
+Andrew Westgard: to create a true variant of a composed component within EXO and Contentful. So, like… like, if you compose a component, making, like, a… because a variant can have… it can both be style properties, but it can also be, like, the removing of an icon.
+
+09:13:38 --> 09:13:40
+Tyler Pina: Yeah.
+
+09:13:42 --> 09:13:54
+Andrew Westgard: the removing of a border. Actual elemental kind of removal to signify kind of a state or a semantic meaning, so that we create a true.
+
+09:13:48 --> 09:13:50
+Tyler Pina: Jeez.
+
+09:13:54 --> 09:13:56
+Andrew Westgard: Best practice.
+
+09:13:56 --> 09:13:58
+Andrew Westgard: Variant.
+
+09:13:58 --> 09:14:06
+Andrew Westgard: in the Compose component, which gets us, like, as aligned to design system best practice as we possibly can for.
+
+09:14:06 --> 09:14:10
+Andrew Westgard: for a Compose component. Um…
+
+09:14:08 --> 09:14:17
+Tyler Pina: Yeah, and that's in Contentful today, not a future Contentful that might have our version of Design Sets supported, right?
+
+09:14:17 --> 09:14:35
+Andrew Westgard: Yeah, yeah, I guess. I'm trying to mean, like, we kind of maybe even remove sets, and we just introduce variant, or compose component, and we just axe sets, and we say, like, we're going variant, like, you can have variant in your coded component, or we make you a variant.
+
+09:14:18 --> 09:14:20
+Tyler Pina: Okay, yes.
+
+09:14:20 --> 09:14:22
+Tyler Pina: Yeah, so what…
+
+09:14:35 --> 09:14:39
+Andrew Westgard: In, in, in Contentful, is what I'm…
+
+09:14:39 --> 09:14:42
+Andrew Westgard: A different approach. Yeah.
+
+09:14:39 --> 09:14:41
+Tyler Pina: Yeah, okay.
+
+09:14:41 --> 09:14:56
+Tyler Pina: What what you would do is you would create variants in all the child coded components, and then those variants are just manual design, properties. So then you would hoist those properties up to the composed parent component.
+
+09:14:56 --> 09:15:12
+Tyler Pina: And at that point, you would be able to choose your variant for each of the child components from the parent component in the experience editor. And then if you wanted to merge all of those child variants together, you would do that just using the property merge functionality.
+
+09:15:12 --> 09:15:31
+Tyler Pina: And at that point, you could have, like, one knob that you could choose the variant that you wanted for the entire tree at once. The only kind of caveat there is I think what would have to happen is that all child variants would need the same set of values that could be assigned to it, because if you do that merge.
+
+09:15:31 --> 09:15:34
+Tyler Pina: I think choosing a primary for that merged.
+
+09:15:34 --> 09:15:36
+Tyler Pina: Property would then…
+
+09:15:36 --> 09:15:45
+Tyler Pina: kind of pass that primary value down to all of the child properties that got merged up together. So, if they all had a primary one, they'd be good, but… yeah.
+
+09:15:41 --> 09:15:42
+Andrew Westgard: But you need…
+
+09:15:43 --> 09:15:44
+Andrew Westgard: Okay.
+
+09:15:44 --> 09:16:00
+Andrew Westgard: But you can't say, like, have a hero that you want to call this to be this, like, as we've been discussing this compose component, you have a button, you got a heading, you got all these different things. All of the the child components have different named.
+
+09:16:00 --> 09:16:04
+Andrew Westgard: Variant. I want to use my secondary button, I want to use my…
+
+09:16:04 --> 09:16:06
+Andrew Westgard: whatever…
+
+09:16:06 --> 09:16:09
+Andrew Westgard: Background color, or whatever…
+
+09:16:09 --> 09:16:10
+Andrew Westgard: component.
+
+09:16:10 --> 09:16:25
+Andrew Westgard: And then, for that inverse hero, I also don't want a border, like, at all. I want to delete that… that… that border. I want to delete the button. For this hero, maybe it's a info hero. I just don't want a button at all, right? Like, no…
+
+09:16:25 --> 09:16:28
+Andrew Westgard: No prop, no anything, I just…
+
+09:16:28 --> 09:16:37
+Andrew Westgard: we're gonna delete button from this component, that's gonna be the inverse variant. It is a variant of hero, but it's my inverse, whatever.
+
+09:16:37 --> 09:16:47
+Andrew Westgard: we can't really do that as it works. We create this… this new thing that's a very… yeah, if I'm… if I'm ex… explaining this correctly.
+
+09:16:44 --> 09:16:51
+Tyler Pina: I think… I think we can, because from my understanding, once you have a variant set up.
+
+09:16:51 --> 09:16:57
+Tyler Pina: It you can kind of do whatever component changes you want within it since that all happens in the code.
+
+09:16:56 --> 09:16:58
+Andrew Westgard: Okay.
+
+09:16:57 --> 09:17:12
+Tyler Pina: So, on our side, if we have some sort of variant like that that can handle the revert… or the inverted case where you remove the borders, or a case where you remove the icon, you can do that logic in code, and then.
+
+09:17:12 --> 09:17:15
+Tyler Pina: Give it a name, a variant.
+
+09:17:15 --> 09:17:27
+Tyler Pina: I guess, value. And then, in XO, you choose that. That value gets sent back to the render SDK, which looks at our code, and you can put whatever logic you want in the code, so we could… people could do what you're describing.
+
+09:17:27 --> 09:17:30
+Tyler Pina: Through what currently exists.
+
+09:17:28 --> 09:17:35
+Zachary Yankiver: Andrew, is like the ideal state that a designer would do that in EXO? Is that what you're trying to figure out?
+
+09:17:28 --> 09:17:30
+Andrew Westgard: Okay.
+
+09:17:34 --> 09:17:37
+Andrew Westgard: I'm trying to say is that…
+
+09:17:38 --> 09:17:40
+Andrew Westgard: a set…
+
+09:17:40 --> 09:17:56
+Andrew Westgard: is really trying to solve this concept of state or variant for Compose components. Like, at its core, that's fundamentally what we're doing. We want to provide one switch to let a marketer change.
+
+09:17:56 --> 09:17:58
+Andrew Westgard: some sort of…
+
+09:17:58 --> 09:18:09
+Andrew Westgard: Meaning, whether it's color, we want to lump it to one choice. That fundamentally is variant, and which exists at a coded level. You can import your components with variant, and then.
+
+09:18:09 --> 09:18:14
+Andrew Westgard: So, with that, like, a coded component, like, at the core, it should…
+
+09:18:14 --> 09:18:21
+Andrew Westgard: if a customer has a variant, should be solved, right? Like, that's kind of what we've always kind of known, is, like.
+
+09:18:21 --> 09:18:32
+Andrew Westgard: variant solves this at a coded level, but a composed component, a fragment, right, it doesn't have that idea of variant, so Sets is stepping in to solve that problem, but it…
+
+09:18:33 --> 09:18:41
+Andrew Westgard: it… it's… it's a little bit different than, like… like a… like a true… like a variant in code. So my thought is, like…
+
+09:18:41 --> 09:18:42
+Andrew Westgard: Can we…
+
+09:18:43 --> 09:18:45
+Andrew Westgard: create…
+
+09:18:45 --> 09:18:53
+Andrew Westgard: that exact meaning of variant of that enum for a composed component.
+
+09:18:53 --> 09:18:58
+Andrew Westgard: thing, so you can have one. It's like, it's less of a UI thing, it's more of a…
+
+09:18:59 --> 09:19:11
+Andrew Westgard: Matching it one-to-one with a design system, rather than trying to create a new thing that we have to sort of reconcile, that will need a skill to try to…
+
+09:19:11 --> 09:19:22
+Andrew Westgard: to get an agent to understand, and that the design system in Contentful is somehow different than a design system, you know, in code. What if… what if they can be…
+
+09:19:23 --> 09:19:39
+Andrew Westgard: the same? What if we can treat things, how everything, so that, yeah, we don't have to have really like a skill to understand what a set is, so that when you're looking at Figma and a variant in Figma, it makes sense to be able to variant in Contentful for.
+
+09:19:39 --> 09:19:48
+Andrew Westgard: is for a composed component, what that might look like in code. It's all aligned, so we can just… we can keep it all…
+
+09:19:49 --> 09:19:54
+Andrew Westgard: understanding each other. I don't know if that's possible, I'm just trying to raise the…
+
+09:19:50 --> 09:19:51
+Tyler Pina: Yeah.
+
+09:19:54 --> 09:19:57
+Andrew Westgard: That possibility.
+
+09:19:56 --> 09:20:00
+Tyler Pina: I think it's worth thinking about it, because at least, um…
+
+09:20:00 --> 09:20:04
+Tyler Pina: I don't know if I fully wrapped my head around.
+
+09:20:04 --> 09:20:10
+Tyler Pina: your, like, I don't know, did that idea, I have to think about it a little bit more, but it…
+
+09:20:08 --> 09:20:15
+Andrew Westgard: I'll try to understand it more from my end to be able to articulate it better, um, because I might be… yeah.
+
+09:20:13 --> 09:20:30
+Tyler Pina: Yeah, well, because, I mean, you said representing, like, Compose components the same as in Figma. I guess I don't know what the differences are. And the only problem that is, like, Compose components just aren't represented in code, but you could have all of the child components represented in code and then just, like, group them in XO.
+
+09:20:30 --> 09:20:36
+Tyler Pina: But anyways, the thing that that made me think is that maybe it's worth us like thinking about.
+
+09:20:32 --> 09:20:34
+Andrew Westgard: Sorry. Yeah.
+
+09:20:36 --> 09:20:51
+Tyler Pina: Seriously, I guess I don't know if simplifying is the right word, but maybe there's a solution that we can go after, like just in the editor where we add another button next to merge, for example. And that's just like creating a design set. And it's just kind of this one off thing that you might do in the editor.
+
+09:20:48 --> 09:20:50
+Andrew Westgard: Yep.
+
+09:20:51 --> 09:20:55
+Tyler Pina: And maybe that's something more than I can think about, because, um…
+
+09:20:51 --> 09:20:53
+Andrew Westgard: Yeah, okay.
+
+09:20:55 --> 09:21:00
+Tyler Pina: But yeah, I think it's worth continuing to have these discussions and think about it.
+
+09:20:59 --> 09:21:00
+Zachary Yankiver: Okay.
+
+09:21:00 --> 09:21:05
+Zachary Yankiver: The way I'm hearing, Andrew, what I'm hearing about, like, your…
+
+09:21:00 --> 09:21:02
+Tyler Pina: Uh, just…
+
+09:21:05 --> 09:21:08
+Zachary Yankiver: theoretical solution is like.
+
+09:21:08 --> 09:21:14
+Zachary Yankiver: Put our existing solution for design sets aside.
+
+09:21:14 --> 09:21:24
+Zachary Yankiver: We know that there is this concept of variance industry-wide. It exists and there is.
+
+09:21:24 --> 09:21:30
+Zachary Yankiver: cross technology stack cohesiveness between that that.
+
+09:21:30 --> 09:21:41
+Zachary Yankiver: concept of variance. So instead of coming up with our own net new concept of sets, how do we like structure.
+
+09:21:41 --> 09:21:44
+Zachary Yankiver: This, in a way, so that…
+
+09:21:44 --> 09:21:58
+Zachary Yankiver: whatever is done on what was form in this case formerly sets is just done in a way that matches industry standard variance, and therefore any future scalability matches.
+
+09:21:59 --> 09:22:06
+Zachary Yankiver: what is understood as variance across a Figma integration and things like that. Is that what you're trying to say?
+
+09:22:06 --> 09:22:14
+Andrew Westgard: Yes, or in a very simplistic way, to be exactly how it's handled in a Coda component. Like, a Compose component…
+
+09:22:14 --> 09:22:16
+Tyler Pina: Yeah.
+
+09:22:16 --> 09:22:29
+Andrew Westgard: would… would function in a very similar way to a CODA. You would just have… you would… like, you wouldn't have a background… like, in… I'm looking at Aubrey's POC demo, like, you would have Hero.
+
+09:22:16 --> 09:22:17
+Tyler Pina: Oh.
+
+09:22:29 --> 09:22:36
+Andrew Westgard: And then you would have a variant of hero background image, hero simple, and those would be the…
+
+09:22:36 --> 09:22:43
+Andrew Westgard: again, probably not possible, because we're completely different than how we have talked about Composed, but, like.
+
+09:22:44 --> 09:22:49
+Andrew Westgard: I… again, I… I am… I'm coming with… I am…
+
+09:22:50 --> 09:22:58
+Andrew Westgard: I'm pleased with that. We do not have to follow it or explore it. I am just trying to think of how can we… because I think that was also, like, a…
+
+09:22:58 --> 09:23:01
+Andrew Westgard: Yeah, we talked about…
+
+09:23:01 --> 09:23:05
+Andrew Westgard: Anyways, yeah. Zach, you explained it. You explained it correctly, which is…
+
+09:23:02 --> 09:23:03
+Tyler Pina: Well, yeah.
+
+09:23:06 --> 09:23:12
+Andrew Westgard: The idea of set does not match in the one-to-one way industry standard.
+
+09:23:12 --> 09:23:17
+Andrew Westgard: What if we just match one to one, which might not be possible?
+
+09:23:17 --> 09:23:18
+Andrew Westgard: Yes.
+
+09:23:18 --> 09:23:27
+Tyler Pina: But, no, I think it's worth thinking about. It's kind of like what Daniel was proposing with his, like, semantic design properties, where you're kind of… and it's kind of, it seems like.
+
+09:23:18 --> 09:23:19
+Andrew Westgard: Yep.
+
+09:23:22 --> 09:23:24
+Andrew Westgard: Yep.
+
+09:23:27 --> 09:23:35
+Tyler Pina: kind of suggests, too, and it's, um, in the stuff, the links that I sent over on Friday, where it's like, a lot of the time, it seems like sets are kind of…
+
+09:23:35 --> 09:23:41
+Tyler Pina: smushed into other design properties, and they kind of just resolve out.
+
+09:23:41 --> 09:23:47
+Tyler Pina: cleanly from there. I think that's kind of what we're getting at, as opposed to us adding this whole new.
+
+09:23:47 --> 09:24:02
+Tyler Pina: structure for sets, can we just, like, handle it through the design properties that already exist? And maybe. I think the, like, the hard part is that composed components and coded components, like, we treat them the exact same way in Contentful. The only difference is in the code itself.
+
+09:24:02 --> 09:24:04
+Tyler Pina: So, I wonder…
+
+09:24:04 --> 09:24:07
+Tyler Pina: If there's a step we can take.
+
+09:24:07 --> 09:24:11
+Tyler Pina: to kind of do what you say, and give Compose components, like.
+
+09:24:11 --> 09:24:24
+Tyler Pina: Either rules to follow or something along those lines to where they could kind of represent this idea of manual design value variance in a better way, as opposed to just having to merge a bunch of things together from the child components.
+
+09:24:25 --> 09:24:32
+Andrew Westgard: I'm… I think what I'm sort of… now that I'm, like, thinking through it, and you, Tyler, Zach, correct me if I'm wrong, what I am kind of suggest.
+
+09:24:32 --> 09:24:48
+Andrew Westgard: in my brain right now, is basically when you create a Compose component, you're creating something kind of like a net new component that then has to be represented in code so that you can have variant. So I think I am suggesting CodeGen.
+
+09:24:46 --> 09:24:48
+Tyler Pina: Oh, I see what you're saying.
+
+09:24:48 --> 09:24:53
+Andrew Westgard: Not necessarily, which probably is not possible, but I think…
+
+09:24:53 --> 09:24:57
+Andrew Westgard: That is kind of what I am. Yeah, you create an…
+
+09:24:55 --> 09:24:58
+Zachary Yankiver: Not, not possible.
+
+09:24:57 --> 09:25:06
+Andrew Westgard: You create a net new component that you haven't that that you have to push into the repo and you create a new variant. But yeah.
+
+09:24:58 --> 09:24:59
+Zachary Yankiver: It's just…
+
+09:25:06 --> 09:25:08
+Zachary Yankiver: Yeah, but I think that also, like…
+
+09:25:08 --> 09:25:22
+Zachary Yankiver: removed some of the, like, benefits of EXO, which is, like, the flexibility of those components and being able to, like, mix and match and take apart and put together, and I think that, like, now you've got this, like.
+
+09:25:22 --> 09:25:31
+Zachary Yankiver: composed version of that component in your code, and now it's, like, stagnant, and there's no… you lose that flexibility capability.
+
+09:25:22 --> 09:25:23
+Andrew Westgard: Nope.
+
+09:25:29 --> 09:25:31
+Andrew Westgard: This is a…
+
+09:25:31 --> 09:25:47
+Andrew Westgard: It's a constant push and pull with design systems and flexibility. And I think the flexibility that I'm suggesting and what Scott has suggested is that AI itself is the thing that should create the flexibility in terms of, oh, I want to create a new component.
+
+09:25:31 --> 09:25:32
+Zachary Yankiver: And that…
+
+09:25:47 --> 09:26:03
+Andrew Westgard: Maybe it's the code gen that does it, not necessarily the flexibility of like changing something that the design system is source of truth and you push into the design system and then use it. But I think like we do, you do lose flexibility, you do lose a key piece.
+
+09:25:58 --> 09:25:59
+Zachary Yankiver: Yeah, I don't know.
+
+09:26:03 --> 09:26:08
+Andrew Westgard: So that's where, like, it's not my… I think it's a product decision, where, like.
+
+09:26:09 --> 09:26:24
+Andrew Westgard: if we're trying to be kind of design system first, then flexibility should be lower on the scale rather than, like, I think EXO has approached it in a flexibility first rather than a systems first approach.
+
+09:26:23 --> 09:26:25
+Zachary Yankiver: Yep.
+
+09:26:24 --> 09:26:29
+Andrew Westgard: And so I think that's the big trade-off that we are discussing with SETS and with this stuff here.
+
+09:26:26 --> 09:26:28
+Zachary Yankiver: Yeah, I don't…
+
+09:26:28 --> 09:26:29
+Tyler Pina: I…
+
+09:26:29 --> 09:26:36
+Zachary Yankiver: I think we are flexibility first when it comes to XO. We're not…
+
+09:26:37 --> 09:26:40
+Zachary Yankiver: We're not under the assumption that.
+
+09:26:40 --> 09:26:42
+Zachary Yankiver: um…
+
+09:26:42 --> 09:26:50
+Zachary Yankiver: everybody's design system needs to be structured the same exact way, and that's the whole thing. And that kind of builds this case that we go back to.
+
+09:26:44 --> 09:26:46
+Andrew Westgard: Yep.
+
+09:26:50 --> 09:26:55
+Zachary Yankiver: And the like original reason for this conversation, right? So.
+
+09:26:53 --> 09:26:56
+Tyler Pina: Yeah. Andrew.
+
+09:26:54 --> 09:26:55
+Andrew Westgard: Yeah.
+
+09:26:55 --> 09:26:59
+Zachary Yankiver: So I think like, sorry, go ahead, Tyler, you can respond.
+
+09:26:58 --> 09:27:15
+Tyler Pina: Oh, okay, I was just gonna say, what you described, I think, is already possible, because you can create a Compose component in code, right? Like, you can have your coded components in code, and then in code, group those together to become a new… we'd still call it a coded component on our end, but on the back end, it is a Compose component.
+
+09:27:06 --> 09:27:08
+Andrew Westgard: Yes.
+
+09:27:13 --> 09:27:14
+Andrew Westgard: Yep.
+
+09:27:15 --> 09:27:30
+Tyler Pina: So I think what you describe is already possible. Like if somebody wanted to go that route to where they kind of just do all of it in code and then hand it over to Contemple XO to, I don't know, give designers the last option of what they want to put together or whatever, or marketers I met, I think that's already possible.
+
+09:27:19 --> 09:27:20
+Andrew Westgard: Yeah.
+
+09:27:21 --> 09:27:22
+Andrew Westgard: Okay.
+
+09:27:30 --> 09:27:32
+Andrew Westgard: There we go. Yeah.
+
+09:27:30 --> 09:27:32
+Zachary Yankiver: Yeah, exactly.
+
+09:27:30 --> 09:27:47
+Tyler Pina: And it's probably worth… it's probably worthwhile to, like, leave Compose components where they are, and then we can definitely add that as a potential option to people if they want to have more control over what their variant properties kind of look like. They can just do it all on their backend.
+
+09:27:47 --> 09:27:48
+Tyler Pina: um…
+
+09:27:48 --> 09:27:54
+Tyler Pina: I think that it brings up a good point, though, to where, like, we can kind of expect people to…
+
+09:27:49 --> 09:27:51
+Andrew Westgard: Yeah, I…
+
+09:27:54 --> 09:28:01
+Tyler Pina: have agents modify their design system. To me, there's not much that… not much reason that…
+
+09:28:01 --> 09:28:03
+Tyler Pina: They couldn't just, um…
+
+09:28:03 --> 09:28:14
+Tyler Pina: Have agents go and kind of refactor their design system in a way that then supports these set variants as manual properties as opposed to us making a platform change.
+
+09:28:14 --> 09:28:22
+Tyler Pina: But I think all this stuff is good to think about because like if we can kind of as we're doing this exploration, if we can.
+
+09:28:14 --> 09:28:16
+Andrew Westgard: Gotcha, yeah.
+
+09:28:22 --> 09:28:23
+Tyler Pina: In the back of our head.
+
+09:28:23 --> 09:28:34
+Tyler Pina: Try and build a solution that is as similar to what already exists as possible, knowing that maybe the kind of opinionated way that we want people to do things is to just do it all through code.
+
+09:28:34 --> 09:28:41
+Tyler Pina: And maybe there's a small step we can take on the Compose component level to make it feel a bit better there. Maybe that's all that we need for a solution.
+
+09:28:39 --> 09:28:41
+Andrew Westgard: Yeah.
+
+09:28:41 --> 09:28:58
+Andrew Westgard: I think that's a great approach. Yeah. I think you're right, is that if you want to take a systems-first approach to using Contentful XO, you should do everything in code. You probably should not look at Sets as something to consider if you want to go.
+
+09:28:58 --> 09:29:01
+Andrew Westgard: a systems-first approach.
+
+09:29:01 --> 09:29:10
+Andrew Westgard: But Compose components have their value, as we've talked about, being flexible and creating that, and that's where Sets, if we can try to make them as close to.
+
+09:29:11 --> 09:29:19
+Andrew Westgard: to what exists, you know, from a systems perspective, awesome. Yeah, I think that's a, I don't know, that sounds great.
+
+09:29:15 --> 09:29:17
+Tyler Pina: Thank you.
+
+09:29:17 --> 09:29:18
+Zachary Yankiver: Yeah.
+
+09:29:18 --> 09:29:23
+Tyler Pina: Yeah, that'll be something I feel like I'll learn a lot more about soon. Sorry, go.
+
+09:29:19 --> 09:29:25
+Zachary Yankiver: This all makes me think… this all… this all makes… sorry. This all makes me think, just like…
+
+09:29:25 --> 09:29:32
+Zachary Yankiver: We could sit here and, like, go back and forth on this for the next half hour, but…
+
+09:29:33 --> 09:29:49
+Zachary Yankiver: Putting my product hat on, I feel like we need, maybe we're taking the wrong approach with how we're talking to our DPP and like coming and showing them the solution. Maybe we need to like show them the problem, say like, this is what our other DPP customers have been saying.
+
+09:29:49 --> 09:29:50
+Zachary Yankiver: Here's…
+
+09:29:50 --> 09:30:00
+Zachary Yankiver: here is, like, the pain point that we're trying to solve for. What would be ideal for you? How would you want to solve for this? Is this something that…
+
+09:30:00 --> 09:30:15
+Zachary Yankiver: you know, and then, like, see what they say first before we show our, like, our response, and say, let's see, like, do they… would they say, like, yeah, I just want to be able to configure this in EXO so that I can group these things together, or…
+
+09:30:15 --> 09:30:30
+Zachary Yankiver: I'd really like it for us to, like, have a way in which we know how to structure our design system and our components to make sure that this is all represented and easily, um, configured in Contentful after the fact. And then we could say.
+
+09:30:30 --> 09:30:44
+Zachary Yankiver: well, funny you say all that, here are the kind of two options we have for it. Like, maybe let's, like, let's take this time that we have to, like, get this feedback to get some of these answers. So what I'm suggesting is, like, let's come into these meetings.
+
+09:30:44 --> 09:30:48
+Zachary Yankiver: Saying, here's the problem we recognize everyone's having.
+
+09:30:49 --> 09:30:57
+Zachary Yankiver: Um, and then say, we have some options, but before we jump into, like, what we think are some options for solving this.
+
+09:30:57 --> 09:31:01
+Zachary Yankiver: what would be ideal for you? And then we can find out, like, what…
+
+09:31:01 --> 09:31:07
+Zachary Yankiver: what customers really want in this situation, um, and, like, use that for how we…
+
+09:31:04 --> 09:31:05
+Tyler Pina: Yep.
+
+09:31:05 --> 09:31:07
+Andrew Westgard: That's smart.
+
+09:31:07 --> 09:31:10
+Zachary Yankiver: how we move forward. So I think that's…
+
+09:31:09 --> 09:31:10
+Tyler Pina: I like that idea.
+
+09:31:10 --> 09:31:13
+Zachary Yankiver: That's the way… so, like…
+
+09:31:13 --> 09:31:18
+Zachary Yankiver: I'll kind of construct what that kind of story looks like.
+
+09:31:18 --> 09:31:19
+Zachary Yankiver: And…
+
+09:31:19 --> 09:31:21
+Zachary Yankiver: Represent, you know, kind of…
+
+09:31:22 --> 09:31:42
+Zachary Yankiver: the same way, um, like, going all the way to the experience builder and saying, we know, like, this is painful, this drop-down of all these tokens, and, like, not knowing what they mean, and how do we, like, start organizing that? Um, is that something you've recognized? Is this something you've had pain with? I know a lot of other DPP customers have.
+
+09:31:34 --> 09:31:36
+Andrew Westgard: No, that's a problem.
+
+09:31:42 --> 09:31:58
+Zachary Yankiver: brought it up. I think, like, I'll even try and set up calls with the customers that actually brought this up as a problem first, like, those will be our… my target first meetings, um, and then have them walk us through, like, what do they think would be the best solution there, and then we can say, okay.
+
+09:31:48 --> 09:31:49
+Andrew Westgard: It's a great idea.
+
+09:31:58 --> 09:32:08
+Zachary Yankiver: These are the things that we're thinking about from either a code-first perspective or a UI-first perspective, and then get feedback on them.
+
+09:32:08 --> 09:32:10
+Tyler Pina: Yeah, I think that's a great idea.
+
+09:32:08 --> 09:32:10
+Andrew Westgard: I mean, that's a…
+
+09:32:10 --> 09:32:11
+Zachary Yankiver: Cool.
+
+09:32:10 --> 09:32:11
+Andrew Westgard: Yeah.
+
+09:32:11 --> 09:32:14
+Tyler Pina: Zach, I'm curious, though. Oh.
+
+09:32:11 --> 09:32:13
+Andrew Westgard: I will…
+
+09:32:15 --> 09:32:24
+Andrew Westgard: Sorry, no, you go first. I was just aligning on next steps for me, so that I can do that. So, no, you go first. You go first. I'll do mine at the end.
+
+09:32:15 --> 09:32:17
+Tyler Pina: Uh, okay, I'm curious…
+
+09:32:22 --> 09:32:30
+Tyler Pina: Alright, yeah, I have one more question. Zach, I'm curious, for the partners that have raised this, kind of, as a pain point, were they ever…
+
+09:32:30 --> 09:32:35
+Tyler Pina: advised to go with the coded approach? Like, do we ever tell them that was an option?
+
+09:32:35 --> 09:32:43
+Zachary Yankiver: No, no, I think the only customer that I've, like, actually got on a call with and spoken to was Snap.
+
+09:32:43 --> 09:32:53
+Zachary Yankiver: And, like, when we showed them design sets, they were just like, yeah, that'll solve… like, I don't think their problem was as deep-rooted as we had originally thought. Like, there was just, like…
+
+09:32:52 --> 09:32:54
+Tyler Pina: Mm-hmm.
+
+09:32:53 --> 09:33:05
+Zachary Yankiver: it was just like, can we just have a way to rename these tokens in Contentful? Like, that was the only thing that… because, like, they were, like, super long strings, and they didn't know what they meant, and so, like…
+
+09:33:05 --> 09:33:14
+Zachary Yankiver: can I just, like, rename these tokens so that, like, it's some… like, they didn't even care about the long list, they were just like, I just want to be able to, like, recognize what these actually mean.
+
+09:33:14 --> 09:33:33
+Andrew Westgard: Because for, yeah, and from what I remember, sorry, Tyler, from what I remember, they also kind of solve design sets as like you create a section that's emphasized. They used manual design values to create their own idea of sets to solve kind of that problem that we were looking at. Yeah, they just kind of wanted to rename stuff.
+
+09:33:14 --> 09:33:16
+Tyler Pina: Yeah, then…
+
+09:33:34 --> 09:33:37
+Tyler Pina: Interesting. Well, then, yeah, I'm kind of thinking that…
+
+09:33:34 --> 09:33:37
+Zachary Yankiver: Yeah, so, like, and, like.
+
+09:33:37 --> 09:33:39
+Zachary Yankiver: Sorry, go ahead.
+
+09:33:38 --> 09:33:53
+Tyler Pina: We keep doing this. Yeah, but I'm kind of thinking that maybe if we go to these folks and just say, hey, you can do this in code, maybe that'll be sufficient for them, right? Like, if we kind of take the strategy that you had just outlined, Zach, where we first.
+
+09:33:39 --> 09:33:43
+Zachary Yankiver: Yeah. We're passionate.
+
+09:33:53 --> 09:33:56
+Tyler Pina: Ask them for their problem, then…
+
+09:33:56 --> 09:34:00
+Tyler Pina: Potentially give them the… or ask them to…
+
+09:34:00 --> 09:34:15
+Tyler Pina: tell us what they might do, and then we can say, hey, well, you can already solve this through code. Is that sufficient? If they say yes, then problem solved for them. If they say no, then we can give them some more options for how we could, like, integrate it into the platform. But if we can just start by saying, hey, you can already do this in code.
+
+09:34:15 --> 09:34:17
+Tyler Pina: Then I… that might…
+
+09:34:17 --> 09:34:26
+Tyler Pina: honestly get us most of the way there. And that dev doc that I put together should help make it clear to people what they would have to do to do it in code.
+
+09:34:23 --> 09:34:26
+Zachary Yankiver: Yeah, and then…
+
+09:34:26 --> 09:34:29
+Zachary Yankiver: And then all we have to do is, like, outline, like.
+
+09:34:31 --> 09:34:34
+Zachary Yankiver: The risks of that being.
+
+09:34:34 --> 09:34:45
+Zachary Yankiver: now, like the big benefit of Exo is like not having to go through the software development life cycle for every small change. If somebody's gonna want like some new.
+
+09:34:45 --> 09:34:52
+Zachary Yankiver: variant or new setup, you're gonna have to go back to your engineers. Um, so, like, and, like, I think that's, like.
+
+09:34:52 --> 09:35:08
+Zachary Yankiver: the big miss on my part, when… if we go in that direction, is, like, the whole point of XO is, like… and engineers have strong upfront costs, but then it's like, alright, now it's yours, and anytime a new component comes, yeah, I'll help you bring it in, but other than that, like…
+
+09:35:08 --> 09:35:14
+Zachary Yankiver: And in the future, there's going to be a way to bring in components without even engineers.
+
+09:35:14 --> 09:35:22
+Zachary Yankiver: And now every time you want to create a new component and group them together, all that, there's going to be that.
+
+09:35:22 --> 09:35:37
+Zachary Yankiver: going back through putting in a JIRA ticket and waiting until they're built, but maybe every time they build a new component, they kind of have to do that anyways. So, like, maybe understanding that software development lifecycle, too, would be help… will be more helpful to see, like, is this a bigger.
+
+09:35:37 --> 09:35:39
+Zachary Yankiver: Is this a big burden on, like…
+
+09:35:39 --> 09:35:48
+Zachary Yankiver: streamlining timing or is this just as bad or just as or the same as what it would be with or without?
+
+09:35:48 --> 09:35:50
+Zachary Yankiver: pushing that direction.
+
+09:35:50 --> 09:35:52
+Tyler Pina: Yeah, good stuff.
+
+09:35:54 --> 09:35:55
+Zachary Yankiver: Cool.
+
+09:35:55 --> 09:36:04
+Zachary Yankiver: Alright, are we all clear on next steps? Um, giving it to the end of the week to get all this in order is enough time, I'm assuming?
+
+09:36:04 --> 09:36:08
+Zachary Yankiver: If we start meeting early next week.
+
+09:36:04 --> 09:36:08
+Tyler Pina: Yeah, I'm on support, so…
+
+09:36:08 --> 09:36:15
+Tyler Pina: Yeah, I'm on support, so I probably won't start till later in the week, but I'll have it done by our meetings next week, so that should be good.
+
+09:36:15 --> 09:36:19
+Zachary Yankiver: All right, I'll start getting things on the books.
+
+09:36:19 --> 09:36:25
+Zachary Yankiver: I'll, like, start with, like, some sort of, like, script or agenda, um, and then…
+
+09:36:25 --> 09:36:30
+Zachary Yankiver: I'll start with the Salesforce Marketing, uh, Salesforce Customer Zero.
+
+09:36:31 --> 09:36:34
+Zachary Yankiver: Uh, conversation, and then book the rest, too.
+
+09:36:34 --> 09:36:35
+Tyler Pina: Sweet.
+
+09:36:35 --> 09:36:42
+Zachary Yankiver: And Andrew, let's set up some time, maybe Thursday, to see where the prototype's at.
+
+09:36:42 --> 09:36:54
+Andrew Westgard: Well, I'll set some time up with you maybe later, like, tomorrow or later today to also walk through some stuff, because I've been doing a lot of thinking around this, um, before today's call, so…
+
+09:36:54 --> 09:36:57
+Andrew Westgard: Yeah, I will.
+
+09:36:56 --> 09:36:57
+Zachary Yankiver: Yeah.
+
+09:36:57 --> 09:36:58
+Andrew Westgard: We can…
+
+09:36:57 --> 09:37:00
+Zachary Yankiver: I'm all for it, but like, but like.
+
+09:37:00 --> 09:37:11
+Zachary Yankiver: I know you're, like, thinking the big picture, like, try and keep it focused, try and keep it narrowed down, at least just for now, unless you think it's, like, what you're going to bring forth.
+
+09:37:11 --> 09:37:25
+Zachary Yankiver: helps tell our story, but if it's gonna be, like, new sol… new solution outside of, like, what we've already been talking about via the RFC, and, like, would blow up scope from a technical perspective, let's keep… let's keep it…
+
+09:37:22 --> 09:37:23
+Andrew Westgard: No.
+
+09:37:25 --> 09:37:33
+Andrew Westgard: I went large in order to help solve the problem on a smaller scale better, because I feel like if I went large, I understood.
+
+09:37:33 --> 09:37:44
+Andrew Westgard: kind of what's going on more, and I got some new ideas. So I want to see, maybe from your perspective, like, maybe there's some things that we can do that could be valuable from a UI UX perspective.
+
+09:37:39 --> 09:37:40
+Zachary Yankiver: Yeah.
+
+09:37:42 --> 09:37:49
+Zachary Yankiver: No, I love it. And all four, it just, like… I just… we're gonna be on a…
+
+09:37:44 --> 09:37:45
+Andrew Westgard: Yeah.
+
+09:37:49 --> 09:38:04
+Zachary Yankiver: tight timeline to turn all this around, so I just want to make sure you're putting your focus in on, like, how do we tell the story before we, like, figure out the larger solution. But if it helps tell the story, or if you've already built some stuff that you want Tyler and I to see, great.
+
+09:37:51 --> 09:37:52
+Andrew Westgard: Absolutely.
+
+09:37:55 --> 09:37:57
+Andrew Westgard: I understand.
+
+09:38:04 --> 09:38:13
+Zachary Yankiver: But if you have to go and spend time putting your thoughts together to, like, tell this story, I'd rather you focus in on, like, what we've already…
+
+09:38:13 --> 09:38:15
+Zachary Yankiver: Does that make sense?
+
+09:38:15 --> 09:38:19
+Andrew Westgard: Absolutely. Absolutely. I get it. Awesome.
+
+09:38:16 --> 09:38:17
+Zachary Yankiver: Cool.
+
+09:38:18 --> 09:38:28
+Zachary Yankiver: Sweet. Yeah, and I appreciate you putting in the time to think about it all. I think we… like, I want to hear your big picture story, and I want to, like, see what that solution looks like. I just want to make sure we've…
+
+09:38:28 --> 09:38:41
+Zachary Yankiver: Got all… everything aligned to start having these conversations as soon as possible, because… or else it's gonna be weeks until we, you know, get some answers, and then we're gonna really be stuck before we can build anything.
+
+09:38:29 --> 09:38:31
+Andrew Westgard: For sure.
+
+09:38:41 --> 09:38:42
+Andrew Westgard: Absolutely.
+
+09:38:42 --> 09:38:46
+Zachary Yankiver: Cool. All right. Thanks, gentlemen. We'll talk later.
+
+09:38:47 --> 09:38:49
+Tyler Pina: Sweet, so you asked.
