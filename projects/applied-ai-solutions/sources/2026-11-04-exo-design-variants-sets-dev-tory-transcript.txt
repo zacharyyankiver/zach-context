@@ -1,0 +1,962 @@
+10:21:54 --> 10:22:05
+Zachary Yankiver: Let us know if it's a problem you need us to dive deeper into, or if it's something you have been seeing and can see that being a pain point for our customers.
+
+10:22:05 --> 10:22:06
+Dev (Andrew Devlin): Uh-huh.
+
+10:22:07 --> 10:22:10
+DEN Crooked Stave: Yeah, thank you, Zach, for, uh…
+
+10:22:10 --> 10:22:21
+DEN Crooked Stave: Uh, yeah, setting up the problem. And this is really great, because we talked to some customers yesterday, and they were very Dev-focused, and they brought up some very, uh…
+
+10:22:21 --> 10:22:35
+DEN Crooked Stave: some very, I don't know, poignant concerns that they have with the work that we've been doing, but we missed out on the designer persona, which is why I'm so stoked to talk to both of y'all about this. So…
+
+10:22:35 --> 10:22:50
+DEN Crooked Stave: I wanted to kind of like, as Zach just said, and I'm sure you are all aware of, because you've been so involved in this process, but looking at, like, what does that marketer, or even yesterday they were talking content editor might even be doing this, like, looking at.
+
+10:22:50 --> 10:23:09
+DEN Crooked Stave: this experience, which is a screenshot from a demo environment, uh, that we have, right, even this hero duplex, right, it has all of these different, uh, drop-down selectors, color.y, color for the background, color for the text, um, button background color, button text color. Of course, button specifically can be solved with a.
+
+10:23:09 --> 10:23:13
+DEN Crooked Stave: With a variant enum, uh, from your code, but…
+
+10:23:13 --> 10:23:28
+DEN Crooked Stave: this demonstrates the point of like, if you're an editor like you might not have the full understanding. Of course these tokens are very simple colored out white, but some design systems are very complex with how they.
+
+10:23:28 --> 10:23:47
+DEN Crooked Stave: name some of these tokens, you might not have that understanding of what that means. And of course, if you want to provide that flexibility to change background color, or to change the style of it, or the emphasis, or you'd have to… the marketer or the content person would have to understand what that component looks like, how it's structured, what does the… what tokens go where, what…
+
+10:23:47 --> 10:24:08
+DEN Crooked Stave: How does it look? How does these variants? How do the variants look like? And so to demonstrate that a little bit more in depth. If I wanted to make this very basic hero, and I wanted to give the marketer 3 different variants and 3 different style options. They would have to understand maybe what all of these different tokens are, what they mean. What's the combination of those things?
+
+10:24:09 --> 10:24:26
+DEN Crooked Stave: This just demonstrates the scope of the problem to provide flexibility to the marketer, but also make it more understandable for them to make these selections and not cause a accessibility issue or break the design system in some way.
+
+10:24:26 --> 10:24:27
+DEN Crooked Stave: Okay.
+
+10:24:27 --> 10:24:57
+DEN Crooked Stave: And so, yeah, design sets starts to solve that problem. When we're thinking about sets, we're really trying to create this idea of a variant or state specifically on a composed component. And so like this, a hero banner like what we showed before, we would create a set, maybe called emphasis or style. That's the bundle of design properties. So to make that hero banner, you might need a heading, color, prop, a description, color, a button, variant, a button, a background color. So all of those properties becomes the set. And then what we're.
+
+10:24:57 --> 10:25:21
+DEN Crooked Stave: talking about as a variant or an instance would be the selection of values for those properties. So an inverse set for this hero to create kind of a dark banner would have a text dot inverse, you know, assign token assignment to heading color and all those down description, color, button, variant background color that creates the emphasis set with a variant or a instance of inverse create like it bundles those together.
+
+10:25:21 --> 10:25:30
+DEN Crooked Stave: So kind of to demonstrate that I have a prototype here that we can walk through. It's a cloud design prototype.
+
+10:25:30 --> 10:25:37
+DEN Crooked Stave: And something that I want to, like, keep in mind as we keep going through… through this, and from your designer perspective, I want to, like…
+
+10:25:37 --> 10:25:41
+DEN Crooked Stave: I can talk about it a little bit later, but I want to understand, like.
+
+10:25:41 --> 10:25:56
+DEN Crooked Stave: oftentimes the role of configuration of components is done by a developer, and this starts to move that responsibility and can kind of start to improve that designer experience to make them be the configure.
+
+10:25:56 --> 10:26:12
+DEN Crooked Stave: be part of the configuration of components. And so I want to know, like from your perspective, like, does this help with that? And those non more non technical users like be part of the configuration in Exo. And so, yeah, so in this case, right, we have this.
+
+10:26:12 --> 10:26:27
+DEN Crooked Stave: this hero, simple hero. It's very reminiscent of the hero that I showed in the presentation, just that really simple image on the right, text on the left, with, you know, just three different style variants. And so, we have our public design properties here.
+
+10:26:27 --> 10:26:37
+DEN Crooked Stave: Um, that, you know, are from all of the child components. And then we have this idea of a design set. Uh, they're in two different tabs. We've explored them together, but this…
+
+10:26:37 --> 10:26:48
+DEN Crooked Stave: helps it kind of feel a little bit separated. But from here, we want to create a new set. Maybe this is called emphasis, and this would be, like, an emphasis or style variant, um, of, uh…
+
+10:26:48 --> 10:27:15
+DEN Crooked Stave: simple hero. Don't mind my spelling simple hero. And if I'm a designer, I'm somebody looking at it. I want to change. I'm looking at my figma file, my cloud prototype, whatever I'm using as my artifact to reference, to create these sets. I notice that I need to change the background color of the section, but I also need to change maybe the heading color, the rich text color, the button variant. So these are all the properties that I need to.
+
+10:27:15 --> 10:27:34
+DEN Crooked Stave: to create, kind of, variants for it, and give, uh, and assign values. So now I have, right, this set called emphasis, right, I have the, this, this default, kind of, variant that just takes, looks at the code, and says, okay, these are the assigned values to it, just in general, so we create, kind of, a default variant of it, and so we look at all of these colors.
+
+10:27:34 --> 10:27:51
+DEN Crooked Stave: all of these these token assignments, and they all look good. So I'm gonna assign that. I'm gonna create a new variant. We're gonna call this inverse with the background color here. I might want to change that to background color inverse, and then this would be text inverse text dot inverse, and this one would be.
+
+10:27:51 --> 10:28:02
+DEN Crooked Stave: primaries, so now I have an inverse. Now I want to create a subtle variant as well, so this will be background subtle, but none of these change. So now I have these three variants within the set.
+
+10:28:02 --> 10:28:18
+DEN Crooked Stave: that, like I, as a designer, have have created. But I also know that I don't want additional flexibility for the marketer. So I want to remove these as public design properties, because I just want them to to be able to select the.
+
+10:28:18 --> 10:28:23
+DEN Crooked Stave: the variants that I have created here. So now, if I go to the template editor.
+
+10:28:23 --> 10:28:40
+DEN Crooked Stave: and I'm making my template. Um, now I have no public properties that I, that I assign, no, uh, allowed tokens, but I just have these sets where I can define, you know, which ones do I want to show, which ones do I want to create kind of as the, the fallback or default variant. Um, and so now.
+
+10:28:40 --> 10:28:55
+DEN Crooked Stave: when I go to the experience editor, and I'm a marketer, instead of having that big list of design tokens and design properties, I just have one drop-down with three options, where I have an inverse, and I have a subtle, and a default.
+
+10:28:55 --> 10:29:00
+DEN Crooked Stave: default variants, right? It allows for marketer flexibility in terms of creating.
+
+10:29:00 --> 10:29:18
+DEN Crooked Stave: different variants and styles, or even layouts. You can use any design property to, like, put into a set, so you can make whatever you want. Provides that marketer flexibility, but also governance. And so, this is a very, like, a UI-focused solution.
+
+10:29:18 --> 10:29:25
+DEN Crooked Stave: But yeah, Tyler talked about code, but I really want to have, like, about, like, as designers.
+
+10:29:25 --> 10:29:30
+DEN Crooked Stave: how… do you find value in this? Anyways, I'll stop my spiel.
+
+10:29:32 --> 10:29:34
+Dev (Andrew Devlin): Tory, do you want to go first?
+
+10:29:33 --> 10:29:50
+Tory Hobson: Yeah, I mean, I think the way that I saw it, like, it definitely does help kind of clean it up over there on the left sidebar, too. Like, I think it helps, like, marketers just find the choices a little bit easier and kind of, yeah, I mean, I think it…
+
+10:29:42 --> 10:29:44
+DEN Crooked Stave: Yeah, he's ahead.
+
+10:29:50 --> 10:30:01
+Tory Hobson: it does solve that issue, where it's kind of like you're not having to select each color, or style, or spacing. Um, so I like the fact that it does that. So is it…
+
+10:30:01 --> 10:30:08
+Tory Hobson: and I'm trying to also understand, so, like, you would have the hero, like, component, for example.
+
+10:30:07 --> 10:30:08
+DEN Crooked Stave: Yeah.
+
+10:30:08 --> 10:30:14
+Tory Hobson: Is this… would this mainly kind of just be for, like, theming in a way? Like, you would have…
+
+10:30:13 --> 10:30:14
+DEN Crooked Stave: Thank you.
+
+10:30:15 --> 10:30:18
+Tory Hobson: Or would it also kind of like…
+
+10:30:18 --> 10:30:28
+Tory Hobson: toggle things on and off, too, like, or, like, you know, or positioning of it as well. Like, you could have, you know, um, like, the image on the left or the right.
+
+10:30:28 --> 10:30:33
+Tory Hobson: Like is it, is it, it's not just about color, right? Like it's also.
+
+10:30:31 --> 10:30:48
+DEN Crooked Stave: it's not just one color, and that's something that I've been meaning… I need to change. It's just been a bit of a… what's my priority this morning to make edits on? Um, but it will be any design property that… that exists, so if it is a… if it is a reverse, um, design property toggle or whatever.
+
+10:30:48 --> 10:31:03
+DEN Crooked Stave: or a structural piece, if it's a two-column line, you want to change the positioning. Anything can be put in a set. That's on my next… that's my to-do. I didn't have time before this call to make that change, but it's any sort of thing to create any design property that exists publicly.
+
+10:30:54 --> 10:30:56
+Tory Hobson: Gotcha.
+
+10:31:03 --> 10:31:07
+DEN Crooked Stave: You can put into a set to make a… to… yeah.
+
+10:31:05 --> 10:31:07
+Tory Hobson: Gotcha.
+
+10:31:07 --> 10:31:24
+Tory Hobson: Yeah, no, I mean, I like it a lot. I think it… the way I'm thinking about it is it kind of, like, takes all these, you know, variant options and kind of bundles it up so you can give it, like, a specific name and just quickly kind of change it, change it. So, um, no, I really like the idea behind it. Um…
+
+10:31:15 --> 10:31:16
+DEN Crooked Stave: Yep.
+
+10:31:17 --> 10:31:19
+DEN Crooked Stave: Yep.
+
+10:31:24 --> 10:31:32
+Tory Hobson: And we'll have to kind of like play with a little bit more and kind of get deeper into it. But yeah, like the example was great. I think it makes a lot of sense.
+
+10:31:31 --> 10:31:34
+DEN Crooked Stave: Sweet. Okay.
+
+10:31:32 --> 10:31:33
+Tory Hobson: Um, so…
+
+10:31:33 --> 10:31:47
+Dev (Andrew Devlin): Yeah, and then, um, likewise, I think it makes a bunch of sense. Um, it was a few weeks ago, I was going through our, like, working version of Exo, um, and…
+
+10:31:47 --> 10:32:01
+Dev (Andrew Devlin): looking to add design properties to components, and I got a little lost, and I think something like this could be really helpful to make it easier, not only for the designer to input into that, uh…
+
+10:32:01 --> 10:32:20
+Dev (Andrew Devlin): part of the process, but also in the way that the, like, the marketer uses those different, uh, theming options when they're creating their experience. So, uh, so yeah, that does make sense. One, one, like, small thing that came to mind then, and.
+
+10:32:01 --> 10:32:03
+DEN Crooked Stave: Okay.
+
+10:32:08 --> 10:32:09
+DEN Crooked Stave: I don't…
+
+10:32:15 --> 10:32:16
+DEN Crooked Stave: Okay.
+
+10:32:20 --> 10:32:23
+Dev (Andrew Devlin): And now, was like… so…
+
+10:32:23 --> 10:32:30
+Dev (Andrew Devlin): Uh, we have quite a lot of, say, like, colours, for example, in our, um…
+
+10:32:30 --> 10:32:36
+Dev (Andrew Devlin): in our… that could be used for background… the background color property. Um…
+
+10:32:36 --> 10:32:51
+Dev (Andrew Devlin): Now, if you're familiar with the names, then maybe it's less of a problem, but I did wonder if perhaps when you're going through and setting those properties or creating the themes, essentially any time you see, like, the, um, the property.
+
+10:32:51 --> 10:33:06
+Dev (Andrew Devlin): name, whether we could have, like, a little, um, icon that actually shows what the, you know, what the color or the setting or the part of the theme is, because I do think that would be very useful for.
+
+10:32:58 --> 10:32:59
+DEN Crooked Stave: Yeah.
+
+10:33:06 --> 10:33:15
+Dev (Andrew Devlin): designers of different types, but then also, um, for, you know, marketers when they're, kind of, trying to assess their options as well.
+
+10:33:15 --> 10:33:31
+DEN Crooked Stave: Yeah, that's a common piece of feedback that we've heard. I know there's some technical thing that I'm not 100% sure. I know Tyler and Zach can probably clarify more there. My one question before I hand it off to Tyler is.
+
+10:33:31 --> 10:33:46
+DEN Crooked Stave: Like, we had this comment from people yesterday about, like, we should only focus, or mainly focus on a code-first approach, because the person doing this work is almost always a developer.
+
+10:33:46 --> 10:34:03
+DEN Crooked Stave: would something like this help maybe expand that? Because I know the designer persona, the presentation editor persona, is slightly… or it's newer to Contentful as a priority. Would something like this… like, I know, like, we can't, like…
+
+10:34:03 --> 10:34:08
+DEN Crooked Stave: We haven't… we don't have a ton of those people we interview, so, like, does something like this help?
+
+10:34:08 --> 10:34:15
+DEN Crooked Stave: Improve that, or bring people into that configuration experience, from your perspective.
+
+10:34:15 --> 10:34:31
+Dev (Andrew Devlin): I mean, I think so. Anything that can be done to make it a bit clearer, um, and to allow those different kind of themes to be applied by someone who's less technical is a… is a… I think that's a good thing. Um, it's interesting, because.
+
+10:34:32 --> 10:34:50
+Dev (Andrew Devlin): I seem to remember, and tell me if I'm misremembering, but, like, when ExO started to be kind of, like, shared out across the business, uh, a while back, I think wasn't… the intention was for designers to be the people that go in and set these up, right? And then…
+
+10:34:50 --> 10:35:00
+Dev (Andrew Devlin): as we've been using Exo, I know, like, our engineers are like, oh, it might just be quicker and easier for us to do it, so I'd be interested to know.
+
+10:35:00 --> 10:35:10
+Dev (Andrew Devlin): Whether that's changed since the original intent, or, like, what you believe the right path forward should be as well?
+
+10:35:13 --> 10:35:22
+Zachary Yankiver: I'm on mute. I could speak to that. Um, so yeah, the original concept of Exo, I think the goal was to, like.
+
+10:35:23 --> 10:35:32
+Zachary Yankiver: not 100% removed, but, like, diminish a large percentage of the developer involvement in.
+
+10:35:32 --> 10:35:37
+Zachary Yankiver: constructing an experience and then being able to, like…
+
+10:35:37 --> 10:35:50
+Zachary Yankiver: do the iterative or ad hoc changes to what a front-end could look like, um, without having to involve a developer. I think over time, we've realized that that's just not…
+
+10:35:51 --> 10:36:06
+Zachary Yankiver: it's not what, like, most operations look like, and the developer involvement is just really critical, um, at many stages. However, I think our goal to diminish that involvement is still very much aligned, and to bring in.
+
+10:36:06 --> 10:36:18
+Zachary Yankiver: uh, the responsibility of these other personas to manage what their, you know, what their area of expertise is, is still very much in play. Um, so…
+
+10:36:18 --> 10:36:25
+Zachary Yankiver: All that to be said, um, you know, this team focused on design system import, and we know, like.
+
+10:36:25 --> 10:36:37
+Zachary Yankiver: without a developer, that piece of the puzzle is not really gonna happen. We know that in order to bring in components, a developer needs to go through the CLI, and…
+
+10:36:37 --> 10:36:54
+Zachary Yankiver: add those components. Um, we haven't built anything yet on the, like, the UI for a designer to go in to do that. They could if they have, you know, some technical background to… to leverage the CLI and pull in net new components into Exo, but mostly we see that being the developer persona.
+
+10:36:54 --> 10:36:56
+Zachary Yankiver: I think…
+
+10:36:56 --> 10:37:00
+Zachary Yankiver: to kind of piggyback on Andrew's question is more the.
+
+10:37:01 --> 10:37:11
+Zachary Yankiver: there's… we notice a lot, speaking with DPP customers, that, like, there's just a lot of ramp-up and friction when it comes to, like.
+
+10:37:11 --> 10:37:20
+Zachary Yankiver: fatigue with, like, setup, right? There's just so many steps, there's so many pieces that you need to set up. Is piling on this extra piece.
+
+10:37:20 --> 10:37:23
+Zachary Yankiver: Um, foundationally, going to…
+
+10:37:24 --> 10:37:42
+Zachary Yankiver: create more of that fatigue, or is it gonna… is it a piece that is gonna set them up for success? The one, um, partner that we spoke to yesterday seemed to think that designers want to work in Figma, and they don't really want to work outside of Figma, from what they've seen. They're… they are a…
+
+10:37:42 --> 10:37:57
+Zachary Yankiver: Uh, an ISV partner, and so they, you know, have a bunch of customers that leverage Contentful, and their perspective was, um, it might add additional friction that we may not want to focus in on. Um, but I think hearing your perspective and giving these controls.
+
+10:37:57 --> 10:38:08
+Zachary Yankiver: um, aligns with the two-sided story that I'm thinking is starting to unfold. Um, but given that, I think it's worth going into, like.
+
+10:38:08 --> 10:38:24
+Zachary Yankiver: the technical side of it, and Tyler, I don't know how deep you want to dive into, like, the actual technical nuances on the setup of the components, but I think it'd be good to just take into consideration if you were to hand over a document like this to your.
+
+10:38:24 --> 10:38:41
+Zachary Yankiver: Uh, to your engineering team to kind of rebase the front end code to, to make, enable these variants or sets, um, without having to do configuration in ExO. Would that, would that be less friction or more friction depending on.
+
+10:38:41 --> 10:38:52
+Zachary Yankiver: you know, the persona… it's really just more work for the developer, or more work for the designer, so it's like, who really owns that operationally, and who do you want to give that ownership to? So…
+
+10:38:52 --> 10:39:00
+Zachary Yankiver: Um, yeah, Tyler, feel free to jump in and kind of give your side of it, unless Dev or Tory, you've got follow-ups to what I just said.
+
+10:39:01 --> 10:39:13
+Dev (Andrew Devlin): I was just writing a quick comment. I don't want to sidetrack the conversation, but interestingly, just picking up on a couple of points of what you say, uh, what you just said, is that, you know, uh…
+
+10:39:14 --> 10:39:21
+Dev (Andrew Devlin): I do agree that a lot of designers just want to stay in their design tools, um, but…
+
+10:39:21 --> 10:39:26
+Dev (Andrew Devlin): I think the main… the main opportunity there is really…
+
+10:39:27 --> 10:39:42
+Dev (Andrew Devlin): thinking about anything that can be done to simplify and expedite, like, the transfer of the design system values, properties from Figma into Exo would be, like, amazing, right? So, the more they can feel familiar with.
+
+10:39:42 --> 10:39:58
+Dev (Andrew Devlin): handing off from one tool to the other, like, I think the more they'll feel comfortable then working to just, like, kind of finalize anything within Contentful. Um, so… yeah, there's… there's definitely… definitely something there, and I know that we've worked on, like, an initial, kind of.
+
+10:39:58 --> 10:40:06
+Dev (Andrew Devlin): integration between Figma to Contentful, and I hope that that is still kind of, like, part of the plan moving forward.
+
+10:40:06 --> 10:40:25
+Zachary Yankiver: It is. Yeah, absolutely. I think what that looks like is kind of variable to some of the feedback we're getting and just the way technology is moving with AI and like where we see customers working and all these different personas working and do we want to stand?
+
+10:40:25 --> 10:40:27
+Zachary Yankiver: Up that, like…
+
+10:40:27 --> 10:40:42
+Zachary Yankiver: that interface in Contentful, or do we want to allow them to, like, use that integration via their LLM of choice, and then pull things in? I think that's still TBD, but definitely not throwing it away. We definitely see that as a need.
+
+10:40:37 --> 10:40:38
+Dev (Andrew Devlin): Yeah, yeah.
+
+10:40:42 --> 10:40:43
+Dev (Andrew Devlin): Yep.
+
+10:40:42 --> 10:40:52
+Zachary Yankiver: I know we're getting short on time, Tyler, sorry, so I'll hand it over to you, and you can kind of talk about the technical scope for managing this.
+
+10:40:46 --> 10:40:47
+Dev (Andrew Devlin): Let's go.
+
+10:40:53 --> 10:40:55
+Tyler Collins: Sure, yeah, no problem.
+
+10:40:55 --> 10:40:58
+Tyler Collins: Share my screen.
+
+10:41:00 --> 10:41:01
+Tyler Collins: There it is.
+
+10:41:03 --> 10:41:13
+Tyler Collins: So this is a contrast to what Andrew was showing there and the patterns that I'll show you here.
+
+10:41:13 --> 10:41:24
+Tyler Collins: important to note, can already be done today. So, like, this is… this is how Exo is built. I think what we've been lacking so far on… on, like, purely the… the technical end.
+
+10:41:24 --> 10:41:34
+Tyler Collins: is… is kind of, like, best practices. If… if you want to achieve the same goal of, like, you know, limiting the available options to, uh…
+
+10:41:34 --> 10:41:41
+Tyler Collins: marketer, editorial team. Um, so this, this achieves the same goal through, through, uh, different existing means.
+
+10:41:41 --> 10:41:45
+Tyler Collins: So, um, I'm gonna go over just…
+
+10:41:45 --> 10:41:51
+Tyler Collins: Couple quick points here that I want to call out. So, like I said, same deal, make changes easier.
+
+10:41:51 --> 10:42:09
+Tyler Collins: Um, give… give authors meaningful controls, so don't give them all the… all the knobs to turn, just give them, like, you know, a small, constrained set of… of, uh, kind of options that proliferate down into the actual design properties underneath, whether that's colors or borders or…
+
+10:42:09 --> 10:42:13
+Tyler Collins: You know, flipping an image from one side to the other kind of thing.
+
+10:42:13 --> 10:42:14
+Tyler Collins: Um…
+
+10:42:14 --> 10:42:31
+Tyler Collins: The other thing that this solution achieves is both a positive and a potential limitation. So it keeps the public contract of your components clear for what you want.
+
+10:42:31 --> 10:42:37
+Tyler Collins: a… a… we'll call it, like, a non-technical person to be able to manipulate with that component.
+
+10:42:37 --> 10:42:47
+Tyler Collins: it is likewise a flexibility trade-off. So, um, how you write the components, how you wrap them, what properties you make available.
+
+10:42:48 --> 10:43:00
+Tyler Collins: in Exo is both, like, from the developer side, you provide a clear contract, so you know exactly how your component is going to be used. At the same time, that limits the flexibility of.
+
+10:43:00 --> 10:43:12
+Tyler Collins: the people using Exo, whether that is you as the developer, or the designer, or the, uh, or the marketer. So, it's an intentional, um, trade-off, and can be both positive and, and, uh…
+
+10:43:12 --> 10:43:15
+Tyler Collins: You know, negative in some ways.
+
+10:43:15 --> 10:43:17
+Tyler Collins: Okay, so…
+
+10:43:17 --> 10:43:31
+Tyler Collins: What you would do here, basically, is, uh, say you have a button. Instead, and your button has certain design properties, like your background, your color, your border color, an outline.
+
+10:43:31 --> 10:43:43
+Tyler Collins: Instead of putting all of those design properties in the public API contract of the button in the props, you would instead hide those.
+
+10:43:43 --> 10:43:51
+Tyler Collins: And set them by way of a, you know, smaller, more constrained.
+
+10:43:51 --> 10:44:02
+Tyler Collins: set of properties that, like, a marketer could understand what they're doing. So, they're choosing… the marketer, in this case, is choosing between primary and secondary.
+
+10:44:02 --> 10:44:07
+Tyler Collins: Those are their options in terms of, like, what is going to affect.
+
+10:44:07 --> 10:44:20
+Tyler Collins: the background and the color. Likewise, their options are, you know, small and large. They're not… you're not providing them options to set padding or set text sizes themselves.
+
+10:44:20 --> 10:44:24
+Tyler Collins: So here you, as the developer, say, these are you two.
+
+10:44:24 --> 10:44:36
+Tyler Collins: kind of semantic options, and then my job here is, given your… given whatever option you choose, I'm gonna map that to design tokens in my… in my design system underneath.
+
+10:44:37 --> 10:44:58
+Tyler Collins: So then in ExO you have, like I said, you just have these very small set of constrained options that you're providing to the marketer. In this case we're using manual design values with basically regexes for the available values that you're providing to the marketer. So we call these enum values.
+
+10:44:58 --> 10:45:08
+Tyler Collins: So in this case, that dropdown that Andrew showed, the variant will only, the only options that they can choose are primary or secondary. Likewise, the small or large here.
+
+10:45:10 --> 10:45:21
+Tyler Collins: And then so as you kind of build this up into composed components, so that button would be like an atomic component, right? And then you want to build these up into a hero.
+
+10:45:21 --> 10:45:23
+Tyler Collins: Um…
+
+10:45:23 --> 10:45:24
+Tyler Collins: if…
+
+10:45:24 --> 10:45:26
+Tyler Collins: you.
+
+10:45:26 --> 10:45:29
+Tyler Collins: You have the same.
+
+10:45:29 --> 10:45:40
+Tyler Collins: At each level, both in your atomic components and your molecules, in design system terminology, have these same kinds of abstractions, where.
+
+10:45:40 --> 10:45:55
+Tyler Collins: you don't expose the actual design properties, you just expose these kind of higher-level, uh, themes, variants, whatever it might be. In this case, if you have emphasis, this property emphasis, all the way down in each of your components.
+
+10:45:55 --> 10:46:01
+Tyler Collins: in Exo, you can actually merge those into, um…
+
+10:46:01 --> 10:46:16
+Tyler Collins: as it's presented to the marketer, they would still only have one option, or like one box to check, essentially, they wouldn't have to go down through all of the components and choose emphasis for each one, they could just choose emphasis at the top level, and then it would kind of proliferate down.
+
+10:46:17 --> 10:46:19
+Tyler Collins: Um, and then so…
+
+10:46:20 --> 10:46:22
+Tyler Collins: You may, um…
+
+10:46:23 --> 10:46:33
+Tyler Collins: You may have a scenario where you have… you're either importing a design system from elsewhere that you don't have control over, like.
+
+10:46:33 --> 10:46:49
+Tyler Collins: for example, you're importing, you know, like, a material design, like Google Material Design System, or, you know, some other, like, kind of open source one, and you can't change the properties of those, but you still want to achieve this goal where you're constraining the available options to marketers.
+
+10:46:49 --> 10:47:02
+Tyler Collins: In this case, you would write, like, wrappers around the ones where you want to constrain those options, so in this case, the base, like, atomic level button is being rendered inside this.
+
+10:47:02 --> 10:47:04
+Tyler Collins: Variant.
+
+10:47:04 --> 10:47:15
+Tyler Collins: Um, wrapped button, where we're just exposing the emphasis here, and then maybe the button itself has kind of, um, more granular options beneath it.
+
+10:47:15 --> 10:47:25
+Tyler Collins: But but same kind of idea. You're you're you're providing that that small constraint set of options and and maps the the design properties underneath.
+
+10:47:25 --> 10:47:33
+Tyler Collins: And then so you same same kind of idea with the compose components. So here you have a hero.
+
+10:47:33 --> 10:47:36
+Tyler Collins: And in this scenario.
+
+10:47:36 --> 10:47:48
+Tyler Collins: you… you could upload… you could import these atomic wrapper components into Contentful, and then you could make the, um… the Compose components in Contentful.
+
+10:47:48 --> 10:47:57
+Tyler Collins: You could equally, since you're rendering those wrappers inside this component here, you could equally just import this hero.
+
+10:47:57 --> 10:48:00
+Tyler Collins: with this one…
+
+10:48:00 --> 10:48:07
+Tyler Collins: Um, you know, with this one design property available to the marketer. And if you're… if you have no intention of…
+
+10:48:07 --> 10:48:19
+Tyler Collins: of providing the these like more atomic components to to the marketer or or to the designer to be able to play around with. And you really just want them working at the hero level.
+
+10:48:19 --> 10:48:26
+Tyler Collins: you could just import this, and then, you know, again, they would have that one option. Um, and then in terms of, like, how it would actually be used, this is…
+
+10:48:26 --> 10:48:27
+Tyler Collins: This is like…
+
+10:48:27 --> 10:48:32
+Tyler Collins: you know, kind of what it would turn into once you render it.
+
+10:48:33 --> 10:48:48
+Tyler Collins: And then, so yeah, so this is kind of, you know, just based on the examples, this is what the, that same component might turn into depending on the emphasis that you give it at like a composed component level. And then.
+
+10:48:48 --> 10:48:52
+Tyler Collins: Let me make sure there's nothing else here. Yeah, that's basically it.
+
+10:48:52 --> 10:48:58
+Tyler Collins: Happy to answer any questions or field any feedback about that.
+
+10:48:59 --> 10:49:20
+Tory Hobson: Uh, just a quick question. So, I, uh, just making sure I've got this right. So, like, if you want to make it, like, the bold, like, let's say we have a hero, we have a whole bunch of different, like, smaller, like, um, you know, components in the hero, you would just, you would just apply, like, the bold setting to the hero, and then everything else would kind of cascade down? Is that the…
+
+10:49:21 --> 10:49:22
+Tyler Collins: Yep. Yeah.
+
+10:49:21 --> 10:49:24
+Tory Hobson: So if you have… okay, gotcha.
+
+10:49:22 --> 10:49:28
+Tyler Collins: Exactly. So, so in this case here, so like the, at the, at the atom level.
+
+10:49:28 --> 10:49:33
+Tyler Collins: all of these in their props and their kind of public APIs, they accept an emphasis.
+
+10:49:33 --> 10:49:34
+Tory Hobson: Gotcha.
+
+10:49:34 --> 10:49:37
+Tyler Collins: And then at the Compose component level.
+
+10:49:37 --> 10:49:45
+Tyler Collins: So again, like, say you're only interested in allowing this hero as a complete unit to be used.
+
+10:49:45 --> 10:49:55
+Tyler Collins: Um, you just import this, and then it has this, this, uh, this single prop here, subtle, and then that prop is now, it's kind of, um…
+
+10:49:55 --> 10:49:59
+Tyler Collins: you know, injected into these lower level atoms.
+
+10:50:00 --> 10:50:02
+Tory Hobson: Gotcha, gotcha. Cool.
+
+10:50:04 --> 10:50:14
+Tyler Collins: So again, this is, like… this exists today. This is… this is kind of just, like, a… a pattern for using Contentful to… to achieve the same goals. If…
+
+10:50:04 --> 10:50:05
+Dev (Andrew Devlin): Amina?
+
+10:50:14 --> 10:50:19
+Tyler Collins: And you might do this if, like, you wanted to provide, um.
+
+10:50:19 --> 10:50:20
+Tyler Collins: CRAIG Hast.
+
+10:50:20 --> 10:50:22
+Tyler Collins: the…
+
+10:50:22 --> 10:50:38
+Tyler Collins: the engineer, developer, kind of technical persona, you wanted to keep them in the driver's seat, or if your org just works that way to begin with, you know, you can't get designers to come from Figma to Contentful, they just will refuse, this is how you would do that.
+
+10:50:42 --> 10:50:47
+Dev (Andrew Devlin): Yeah, I mean, I think, I think it makes sense.
+
+10:50:47 --> 10:50:53
+Dev (Andrew Devlin): Certainly thinking about it, you know, knowing how some of our, like, broader marketing org.
+
+10:50:53 --> 10:50:56
+Dev (Andrew Devlin): Use Contentful now.
+
+10:50:56 --> 10:50:58
+Dev (Andrew Devlin): Anything that.
+
+10:50:59 --> 10:51:02
+Dev (Andrew Devlin): limits their, kind of.
+
+10:51:02 --> 10:51:08
+Dev (Andrew Devlin): Decision fatigue is definitely a good thing, and, you know.
+
+10:51:08 --> 10:51:17
+Dev (Andrew Devlin): if the… the easiest way to allow them to apply themes within the brand guardrails, um, is… is the way forward. And this seems pretty…
+
+10:51:18 --> 10:51:21
+Dev (Andrew Devlin): Uh, yeah, it pretty much.
+
+10:51:21 --> 10:51:23
+Dev (Andrew Devlin): Along those lines, so…
+
+10:51:24 --> 10:51:27
+Dev (Andrew Devlin): Feels like it feels like it's sensible from.
+
+10:51:27 --> 10:51:29
+Dev (Andrew Devlin): If I've understood it all correctly.
+
+10:51:30 --> 10:51:33
+Zachary Yankiver: Yeah, I guess the question is.
+
+10:51:34 --> 10:51:41
+Zachary Yankiver: If you shared this doc with your engineering team to say, go update our components to to meet these criteria.
+
+10:51:41 --> 10:51:47
+Zachary Yankiver: Is that a heavy lift for them? Is that something that you think.
+
+10:51:47 --> 10:51:57
+Zachary Yankiver: would get a lot of pushback, or… yeah, I'm just trying to weigh out the, like, the cost of going this direction versus.
+
+10:51:57 --> 10:52:07
+Zachary Yankiver: putting it on the designer to go and build these things via the UI from, like, a capacity resourcing and just, like…
+
+10:52:07 --> 10:52:09
+Zachary Yankiver: level of effort perspective.
+
+10:52:09 --> 10:52:24
+Dev (Andrew Devlin): Yeah, well, I guess my initial answer would be maybe depends on the engineer. But secondary to that, based on the stuff that we've been doing with Exo so far.
+
+10:52:14 --> 10:52:17
+Zachary Yankiver: Yeah.
+
+10:52:24 --> 10:52:25
+Dev (Andrew Devlin): Um…
+
+10:52:25 --> 10:52:40
+Dev (Andrew Devlin): I think the engineers that have been involved have recognized that it might actually be more straightforward for them to do, like, a bit more stuff to get it set up so it serves the business better. So, investing that time.
+
+10:52:40 --> 10:52:42
+Dev (Andrew Devlin): Up front…
+
+10:52:42 --> 10:52:50
+Dev (Andrew Devlin): is probably easier for them in the long run. That's… that's the… the kind of key takeaway that…
+
+10:52:50 --> 10:52:57
+Dev (Andrew Devlin): that seems to come across from my perspective. So, um…
+
+10:52:58 --> 10:53:11
+Dev (Andrew Devlin): Yeah, as long as they see the clear value as to why it's been done, I don't think they would necessarily begrudge the extra effort at that point. And if it makes it…
+
+10:53:08 --> 10:53:09
+Zachary Yankiver: Got it.
+
+10:53:11 --> 10:53:21
+Dev (Andrew Devlin): um… faster to get to a point where the teams can be up and running on Exo as well, then it's another reason to…
+
+10:53:21 --> 10:53:27
+Dev (Andrew Devlin): Do it early, get it right, and then everyone benefits further down the line.
+
+10:53:28 --> 10:53:35
+Zachary Yankiver: That makes sense. Um, Tyler, I also feel like it's worth calling out some of the, like.
+
+10:53:36 --> 10:53:43
+Zachary Yankiver: the downfalls of going with the design set UI when it comes to, like.
+
+10:53:43 --> 10:53:49
+Zachary Yankiver: maintenance and scalability. I think you had mentioned to me that, like.
+
+10:53:49 --> 10:53:58
+Zachary Yankiver: Yeah, you've now imported everything from code, and now there's this version of your components in code, and now there's this version of, like.
+
+10:53:58 --> 10:53:59
+Zachary Yankiver: variance in…
+
+10:53:59 --> 10:54:03
+Zachary Yankiver: Contentful that your code doesn't really…
+
+10:54:03 --> 10:54:10
+Zachary Yankiver: have access to, nor can it be updated based on that. So I don't know if you want to speak to that a little bit.
+
+10:54:11 --> 10:54:19
+Tyler Collins: Yeah, so that's what I was talking to you about is really this, this and these kind of two points.
+
+10:54:19 --> 10:54:20
+Tyler Collins: So…
+
+10:54:20 --> 10:54:33
+Tyler Collins: it just, again, it kind of depends on your perspective. To your point, Dev, it, like, may also depend on the developer owning a bit of code as well, like, how they kind of look at things.
+
+10:54:33 --> 10:54:36
+Tyler Collins: But but it's basically this. It's like.
+
+10:54:37 --> 10:54:53
+Tyler Collins: You as in the world where we provide these controls to the designer or whoever inside of Exo, even if it's the same developer doing these things.
+
+10:54:54 --> 10:54:59
+Tyler Collins: you're… what you're uploading, what you're importing to Contentful is…
+
+10:55:00 --> 10:55:01
+Tyler Collins: Um…
+
+10:55:02 --> 10:55:15
+Tyler Collins: components with, like, the ultimate level of flexibility, which can be a good thing. It can also be kind of a nightmare to… to… to maintain. It's that, um…
+
+10:55:15 --> 10:55:18
+Tyler Collins: Once you provide that contract.
+
+10:55:18 --> 10:55:32
+Tyler Collins: as something that someone can use. It's kind of same… same thing goes with API design, frankly. It's, like, how you make backward, uh, backward-compatible changes. Like, once you… once you provide a feature to customers, and then they get used to it.
+
+10:55:32 --> 10:55:37
+Tyler Collins: it's hard to then take that away later. So in this case, the…
+
+10:55:37 --> 10:55:52
+Tyler Collins: the customers for a given developer is the marketing team, or the designer, or whoever's working in Exo. Once you provide these components with, like, the ultimate level of flexibility, hey, you can change the background color, you can kind of create these design sets that.
+
+10:55:52 --> 10:55:59
+Tyler Collins: flip things back and forth and that's all manipulated through the design properties exposed by your component.
+
+10:55:59 --> 10:56:06
+Tyler Collins: That's now a contract that you… you have to maintain in the codebase, and if you ever want to…
+
+10:56:06 --> 10:56:07
+Tyler Collins: Um…
+
+10:56:08 --> 10:56:10
+Tyler Collins: Go this route where, hey, you're just…
+
+10:56:10 --> 10:56:12
+Tyler Collins: you know.
+
+10:56:12 --> 10:56:21
+Tyler Collins: I don't want to provide background color border color outline as properties anymore. I really just want to give you the option to choose a, you know.
+
+10:56:21 --> 10:56:25
+Tyler Collins: Uh, a variant or, or like a general size of, of something.
+
+10:56:25 --> 10:56:36
+Tyler Collins: something, it's then harder to walk that back. You might have to create a new component, get your team to adopt those new, like, wrapper components, and then remove the component that provided all these.
+
+10:56:36 --> 10:56:38
+Tyler Collins: these things to begin with.
+
+10:56:38 --> 10:56:53
+Tyler Collins: you know. Again, I we we do this this same process and and Api design all the time. So that is really the trade off that you're making is is is your it's it's just harder to walk back that that ultimate flexibility later, whereas it is.
+
+10:56:53 --> 10:57:08
+Tyler Collins: it's easier to incrementally provide that flexibility over time as the need of your customers, in this case the marketing team, asks for it. So if you start with a smaller, constrained set of properties that you make available to them.
+
+10:57:08 --> 10:57:24
+Tyler Collins: And they're like, hey, these are great, but in some cases, I do actually really want to change the border color because of this weird, you know, edge case. Can you provide that to me? And then you're like, okay, yeah, I'll provide that one one property instead of.
+
+10:57:24 --> 10:57:28
+Tyler Collins: exposing the whole lot of them from the start.
+
+10:57:28 --> 10:57:34
+Dev (Andrew Devlin): I mean, what I can say, from a kind of design and brand standpoint, is that…
+
+10:57:34 --> 10:57:36
+Dev (Andrew Devlin): We'd want to limit…
+
+10:57:36 --> 10:57:57
+Dev (Andrew Devlin): the scenarios in which marketers would be like, hey, I want to be able to do this one-off thing, or, like, I want to… we would always… whenever there's a change to our design system in Figma, we always, uh… sorry, whenever there's a request to make a change, we always view it through the lens of, how scalable is this? Like.
+
+10:57:42 --> 10:57:43
+Tyler Collins: Yeah, thank you.
+
+10:57:57 --> 10:58:04
+Dev (Andrew Devlin): Um, and is it worth investing the time and effort into updating the components, um, that way? So…
+
+10:58:05 --> 10:58:09
+Dev (Andrew Devlin): I don't know if that, therefore, means that actually…
+
+10:58:09 --> 10:58:13
+Dev (Andrew Devlin): The second option, like…
+
+10:58:13 --> 10:58:16
+Dev (Andrew Devlin): Makes more sense, where…
+
+10:58:16 --> 10:58:32
+Dev (Andrew Devlin): you know, if someone comes with a change request, which is like, hey, I want to be able to create this new theme, it's like, okay, cool. If we see that that's going to be valuable and scalable, then we'll work it up as a design team, and then we'll create that as a theme within.
+
+10:58:32 --> 10:58:35
+Dev (Andrew Devlin): Exo, so you can use it.
+
+10:58:35 --> 10:58:45
+Dev (Andrew Devlin): that would probably be the route that I could see being more successful, rather than someone being like, I want to change this property, and then.
+
+10:58:45 --> 10:58:57
+Dev (Andrew Devlin): At that point, you start risking having the kind of parent themes being kind of, like, bastardized a little bit by different people in different ways, because they want to change certain things about certain.
+
+10:58:57 --> 10:58:58
+Dev (Andrew Devlin): Um…
+
+10:58:59 --> 10:59:05
+Dev (Andrew Devlin): Uh, certain kind of, uh, what's the word? Sorry, it's like, like, items within that.
+
+10:59:05 --> 10:59:07
+Dev (Andrew Devlin): Um…
+
+10:59:07 --> 10:59:09
+Dev (Andrew Devlin): So…
+
+10:59:09 --> 10:59:11
+Dev (Andrew Devlin): Yeah, like…
+
+10:59:13 --> 10:59:16
+Dev (Andrew Devlin): Trying to limit the amount of…
+
+10:59:16 --> 10:59:20
+Dev (Andrew Devlin): Design… direct design requests from the marketers.
+
+10:59:22 --> 10:59:27
+Dev (Andrew Devlin): And at least make sure that those go through a proper kind of design workflow.
+
+10:59:27 --> 10:59:31
+Dev (Andrew Devlin): and a brand team, I think would be quite important.
+
+10:59:33 --> 10:59:35
+Dev (Andrew Devlin): Tory, what do you think?
+
+10:59:35 --> 10:59:38
+Tory Hobson: Yeah. No. I agree.
+
+10:59:38 --> 10:59:49
+Tory Hobson: And I agree, too, like, being able to, like, you know, like, because the way we think about it, like you said, like, we want to make sure that, like, this stuff scales. Um…
+
+10:59:49 --> 10:59:55
+Tory Hobson: So, yeah, no, I I agree with that. And I also think, like, from from a design perspective too, I think it's.
+
+10:59:56 --> 11:00:12
+Tory Hobson: I mean, I would love to kind of get my hands a little bit more dirty, too, in this stuff, to not have to always kind of, like, you know, raise a flag to a developer, being able to kind of make some of these changes myself, because I'm so familiar with this stuff in Figma, just to be able to kind of go over here, because it does…
+
+11:00:12 --> 11:00:17
+Tory Hobson: Seem pretty close, you know, like, it all kind of tracks pretty well between the two.
+
+11:00:17 --> 11:00:19
+Tory Hobson: Um…
+
+11:00:19 --> 11:00:29
+Tory Hobson: So yeah, I mean, like I said, seeing some of this stuff kind of makes me excited to be able to kind of, you know, do some of that stuff on my own without having to kind of bug a developer, too.
+
+11:00:29 --> 11:00:30
+Tory Hobson: Um, so…
+
+11:00:30 --> 11:00:34
+Tory Hobson: Yeah, if that if that if that makes sense. But.
+
+11:00:35 --> 11:00:38
+Zachary Yankiver: Yeah, I think it just, it speaks to like.
+
+11:00:38 --> 11:00:44
+Zachary Yankiver: The two use cases, the multiple personas, the values to each persona, and like…
+
+11:00:44 --> 11:00:47
+Zachary Yankiver: Just depending operationally on what…
+
+11:00:47 --> 11:00:51
+Zachary Yankiver: you want to do, who you want to own it, then…
+
+11:00:51 --> 11:01:00
+Zachary Yankiver: we can just have both options. Um, just building the UI is just gonna take us a little bit more time to get there, whereas.
+
+11:00:54 --> 11:00:56
+Tory Hobson: Yeah.
+
+11:01:00 --> 11:01:04
+Zachary Yankiver: You can build this stuff in code today if you wanted to.
+
+11:01:04 --> 11:01:05
+Dev (Andrew Devlin): Mm-hmm.
+
+11:01:05 --> 11:01:15
+Tory Hobson: Yeah, and that's what I was gonna ask, too, like, so they would, like, people would be able to have the option, right, to get to do either one, you know, if they want to kind of get a designer in there to be able to do this stuff, or if…
+
+11:01:14 --> 11:01:22
+Zachary Yankiver: Yeah, I think that's what we're trying to figure out with these calls, and speaking to more of these Design Partner Program customers, is like…
+
+11:01:22 --> 11:01:24
+Zachary Yankiver: If we get the signal that, like…
+
+11:01:24 --> 11:01:26
+Zachary Yankiver: 90%.
+
+11:01:26 --> 11:01:40
+Zachary Yankiver: are just like, yeah, we just want our engineers to own this, and we don't want to, like, have that, uh, that touchpoint for designers to manage it, then we'll probably just deprioritize it until we…
+
+11:01:40 --> 11:01:44
+Zachary Yankiver: get a larger feedback group. But.
+
+11:01:44 --> 11:01:51
+Zachary Yankiver: if we hear more things like what you're saying, where it's like, I hear the value in building this in code, but I would love to have that opportunity to, like.
+
+11:01:51 --> 11:01:56
+Zachary Yankiver: Do things without getting a developer to, like.
+
+11:01:57 --> 11:01:58
+Tory Hobson: Yeah.
+
+11:01:57 --> 11:02:15
+Zachary Yankiver: one-off every piece of… every component, or every… that we want to, like, attach a variant to, um, and you want that flexibility, then, like, if we hear more signals like that, then I think there's more value in doing this work. So, y'all are, like, the second group of folks we're talking to. I'm trying to get.
+
+11:02:16 --> 11:02:21
+Zachary Yankiver: a few more calls. We got… we got another one set up for early next week. I'm waiting on a few more, and…
+
+11:02:21 --> 11:02:31
+Zachary Yankiver: I think just depending on how that shakes out, we'll decide whether or not we want to prioritize the work that Andrew kind of demoed the prototype on.
+
+11:02:31 --> 11:02:32
+Zachary Yankiver: Yep.
+
+11:02:32 --> 11:02:33
+Tory Hobson: Nice.
+
+11:02:33 --> 11:02:40
+Dev (Andrew Devlin): Yeah, cool. Yeah, so I mean, yeah. It's great to see. Feels like it's definitely got.
+
+11:02:40 --> 11:02:45
+Dev (Andrew Devlin): Um… potential, like, and offers good value.
+
+11:02:45 --> 11:02:53
+Dev (Andrew Devlin): which also diversifies, you know, who can do… who can do certain parts of the process and set the rest of the business up for success, right? So…
+
+11:02:53 --> 11:03:03
+Zachary Yankiver: Yeah, absolutely. Well, we really appreciate the feedback. I know we're a couple minutes over. I think this has been really helpful to understand your perspective, to know that, like.
+
+11:03:03 --> 11:03:19
+Zachary Yankiver: both sides of this are good options for you, and that, like Tory's mentioning, the wanting to have that control and without having to go to the engineering team is a good signal as well. So I think.
+
+11:03:19 --> 11:03:26
+Zachary Yankiver: Uh, we'll take this back along with some of the other conversations and try and push on direction, but, like, if you…
+
+11:03:26 --> 11:03:38
+Zachary Yankiver: would like your engineering team to start molding your components and props to meet these requirements. We're happy to share that doc with you.
+
+11:03:38 --> 11:03:44
+Zachary Yankiver: So you can kind of hand it off to them and see if they can start doing that for you.
+
+11:03:44 --> 11:03:48
+Dev (Andrew Devlin): Yeah, I mean, more than happy to share it with them. I know we've got, uh…
+
+11:03:48 --> 11:03:57
+Dev (Andrew Devlin): Like, one of our… one of the team is… is sort of more actively working on, like, Exo-related things, so we can get him to take a look at it, and um…
+
+11:03:57 --> 11:04:00
+Dev (Andrew Devlin): Yeah, see what feedback he's got.
+
+11:03:59 --> 11:04:06
+Zachary Yankiver: Yeah, I definitely would love to get on that sooner rather than later, and just, like, understand.
+
+11:04:06 --> 11:04:20
+Zachary Yankiver: what the level of effort is to, like, adjust that across all your components in your design system, and, like, what does that look like? So that we can, like, start relaying that message, too, to customers who want to take that approach.
+
+11:04:21 --> 11:04:28
+Dev (Andrew Devlin): Cool. Yeah, if you can ping that document across them, then yeah, happy to share it.
+
+11:04:22 --> 11:04:24
+Tory Hobson: Sounds good.
+
+11:04:22 --> 11:04:23
+Zachary Yankiver: Awesome.
+
+11:04:27 --> 11:04:29
+Zachary Yankiver: Perfect. Will do.
+
+11:04:29 --> 11:04:30
+Dev (Andrew Devlin): Sweet.
+
+11:04:29 --> 11:04:31
+Zachary Yankiver: Thanks so much.

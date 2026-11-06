@@ -55,3 +55,33 @@
 ## Weekly Figma Check-in - 2026-09-02
 
 - Indirect: an unnamed workshop partner (workshop week of 2026-08-25/26, possibly "Envoy" or "Accenture" — needs confirmation) independently converged on the same "group properties into a state/variant" workaround Scott Rouse proposed, after only 2-3 hours in XO — read as a signal the Figma/XO component-state gap is real and prioritizable, not purely theoretical.
+
+## Envoy Digital — ExO Design Variants/Sets - 2026-11-03 (estimated)
+
+- Token naming/binding is a developer concern; most designers live in Figma and won't configure components in an external UI — code-first is the realistic default.
+- Import/migration friction is the adoption gate; Envoy retrofitted envoy.com into ExO via AI → Figma → components → import.
+- Marketers care more about layout/structural variants than color; "theme" is the familiar term for color bundles.
+- Preferred future: AI generates component/variant definitions from Figma for Contentful to ingest.
+
+## Contentful Marketing Designers (Dev & Tory) — Design Sets - 2026-11-04 (estimated)
+
+- Brand designers want to make set/variant changes directly in ExO without a developer bottleneck.
+- Named, constrained marketer choices reduce decision fatigue and protect brand guardrails; new themes should go through a design workflow.
+- Request: visual swatch/icon previews next to token/property names.
+- Engineers will accept up-front component restructuring if the value is clear.
+
+## Weekly Product Design Review — Design Sets - 2026-11-06 (estimated)
+
+- AKQA: separate background/text token pickers let editors create contrast/accessibility failures; component-level variants would prevent it by design.
+- Applied Digital: wants variant-style grouping for composed components.
+- Internal reviewers: need template/experience-level sets, detach/reset, permission-based overrides.
+
+## Contentful Virtual CAB - 2026-11-05
+
+- Aritzia: Figma → Contentful → Commerce Cloud via MCP/skills, Contentful as "content glue."
+- Kaplan, Vodafone: native asset library needs major investment; both said yes to Contentful becoming a DAM (Vodafone: permissions, pagination gaps).
+- Vodafone: Figma integration interest (ExO program), PIM/product-info best practices, recommend content model from a GitHub design system; asked why MCN sync is manual.
+- Snap: needs content-modeling recipes for moving from nested/presentation-tied to flat semantic models; space-level, non-admin taxonomy control.
+- Knauf: share content, templates, and pages across 90+ market spaces.
+- Guardian Life: integrate SFMC Personalization like Ninetailed.
+- Harley-Davidson, Toast: want concrete Salesforce + Contentful synergy/architecture guidance; Toast wants to import org-wide AI governance.

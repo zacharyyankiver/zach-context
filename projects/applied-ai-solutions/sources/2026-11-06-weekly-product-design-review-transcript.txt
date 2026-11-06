@@ -1,0 +1,584 @@
+07:03:15 --> 07:03:22
+Andrew Westgard: Or the customer's token set. And oftentimes, we're talking to our customers that they do not have super, like, um…
+
+07:03:22 --> 07:03:38
+Andrew Westgard: oftentimes tokens are named by engineers or design engineering teams. And so marketers or content editors might not understand what every single token means, and what all of that and and which commission of which go go where? So we're.
+
+07:03:38 --> 07:03:57
+Andrew Westgard: creating that decision fatigue. So, to kind of further this example, if I wanted to make this very simple hero with three different style variants, we would have to surface all of these different tokens, background, three background color tokens, and heading color tokens, and rich text color tokens, and even button.
+
+07:03:57 --> 07:04:18
+Andrew Westgard: button background colors, button border colors, things like that. Or if you're using variants in your design system, and you've uploaded that you can, of course, use your your button variants as well to simplify that process. But design sets takes this, and it simplifies that by saying you can create a set which is a bundle of design properties to achieve a certain.
+
+07:04:18 --> 07:04:35
+Andrew Westgard: Uh, goal as a designer, whether that's a style, whether that might be a layout, and so think of it as a set has, is the bundle of design properties, while what we're calling a variant of that thing, but it could, we're, we're not sold on that naming as of yet, we could call it a instance.
+
+07:04:35 --> 07:04:54
+Andrew Westgard: is the assignment of those values. So, to make that hero that I showed on this screen, you might make a set called emphasis or style, and then you might have three different variants called inverse, default, and subtle, right? That set emphasis will include a heading color design property, the description color design property, the button variant.
+
+07:04:54 --> 07:05:11
+Andrew Westgard: design property and the background color design property, and then the variance instances of inverse default and subtle have the assignment of the token. So text dot inverse, etc. And then on the marketer end, we will see just one dropdown instead of that many that we see called emphasis or style.
+
+07:05:11 --> 07:05:26
+Andrew Westgard: with a selector of inverse, which then cascades down all of the different design properties. So the marketer has a very readable, understandable choice to select that has a certain meaning or style, so that they know what they're.
+
+07:05:26 --> 07:05:41
+Andrew Westgard: Able to do, and we're, and we're providing that governance, but also that flexibility that EXO is, is, is, is a major design, uh, is a major selling point for it. So I wanted to talk a little bit about the customer signals for design sets. What have we been hearing from our customers?
+
+07:05:41 --> 07:05:59
+Andrew Westgard: And the biggest customer signal that has come out fairly recently from AKQA, this was, I think, done from a design partner program call, but it was… they basically said combinations aren't guarded, background and text colors are separate token pickers, and editor can pair inverse text with a light surface.
+
+07:05:59 --> 07:06:24
+Andrew Westgard: and get a contrast or accessibility failure. A component level variant option would rule that out by design applied. Digital followed, had similar talks about. They wanted to group specifically with composed components with this idea of a variant. I know Akqa really hit the nail on the head with exactly what we've been looking at for our prototype. But they've really kind of echoed that sentiment and value for design sets.
+
+07:06:24 --> 07:06:33
+Andrew Westgard: And so I wanted to made a brief prototype that I will walk through. That is tenfold. Okay.
+
+07:06:33 --> 07:06:48
+Andrew Westgard: Um, yes, I wanted to do… before I jumped into the prototype specifically, um, for design sets, uh, we are focusing kind of exclusively right now on composed components, not coded components. Um, we really want to, uh.
+
+07:06:48 --> 07:07:05
+Andrew Westgard: with coded components, provide guidance and best practice on how to set up your design system with with variant props and and size, or or using those. I know engineering enums or enumerations, so that we do not create kind of these parallel design.
+
+07:07:05 --> 07:07:11
+Andrew Westgard: system between our Coda components and our…
+
+07:07:11 --> 07:07:28
+Andrew Westgard: coded components in XO and coded components and just components in your design system, while, you know, composed components do not have at the moment this idea of a variant. So that's why we're focusing really on composed components at the moment. But I'm walking in here. I'm in the composed component.
+
+07:07:28 --> 07:07:43
+Andrew Westgard: or component list view, and I want to make that same hero that I showed in the presentation, that very simple hero with text and a button and an image, and I want to create three different style variants. I know that something that.
+
+07:07:43 --> 07:07:58
+Andrew Westgard: we've heard from our customers that you can use any public design properties, whether that's layout, whether that's color, whether that whatever it is you can make a set with. And so but we're going to focus for sake of simplicity on that, that those 3 different style variants.
+
+07:07:58 --> 07:08:03
+Andrew Westgard: So from here, we said we have our Hero Simple, which is very similar to that, uh…
+
+07:08:03 --> 07:08:13
+Andrew Westgard: thing that I showed in the presentation, and we said we have all of our public design properties, and I'm a designer, I'm coming in, I have to… I'm configuring this component for the marketer.
+
+07:08:13 --> 07:08:23
+Andrew Westgard: and I have my Figma file, I have my Claude design prototype, whatever I'm using to reference, and I want to create a new design set. So I come in and I say, I want to call this, maybe.
+
+07:08:23 --> 07:08:28
+Andrew Westgard: Emphasis, and I want to say this is my emphasis style variant.
+
+07:08:28 --> 07:08:43
+Andrew Westgard: And I'm looking at my Figma file and I'm saying, okay, for the section, that background, I need to change the background color, I need to change the heading color, the rich text color, and the button variant. So these are the things that I need to bundle to create those things.
+
+07:08:43 --> 07:08:59
+Andrew Westgard: Three different, uh, uh, variants in Figma. And I come here and we, we go in and we create, we look at your, your code and we create a kind of a default variant depending on what the, the code says. So background, right? That color, that, that just base token is color dot default.
+
+07:08:59 --> 07:09:18
+Andrew Westgard: And then for heading, I'm looking at all my different things. I'm a designer, I understand what these tokens mean. I'm looking at this, I'm saying, okay, this looks good. I want to create a new variant, we're going to call this inverse. I want to make sure that I'm using, you know, background.inverse. I'm doing the same thing with my text, making sure I'm selecting the right values.
+
+07:09:18 --> 07:09:34
+Andrew Westgard: Awesome. And I want to add my next variant, which is going to be my subtle. And I know for this, the only thing that changes is the background color, so I'm going to save that variant. So now I see here in my Compose component that I have default inverse and subtle as these, these variants, this emphasis set.
+
+07:09:34 --> 07:09:36
+Andrew Westgard: But I know…
+
+07:09:36 --> 07:09:58
+Andrew Westgard: Also, I don't want my marketer. I don't want the person creating this experience to have any additional flexibility. Something with sets is, if you don't have a design property in a set, you can still make that a public design property with the allowed tokens, so that we can provide that flexibility. Say, if you want to have a page made up of a bunch of sections, and you want to have the layout be a set, but you want the background color to be open.
+
+07:09:58 --> 07:10:11
+Andrew Westgard: You can leave the background color, you can leave a text size or whatever open for a marketer so that they can have additional flexibility. So we want to make all of these design sets private.
+
+07:10:11 --> 07:10:19
+Andrew Westgard: Because I, as a designer, I don't want them to have any flexibility for this hero, I just want them to use the design sets.
+
+07:10:19 --> 07:10:35
+Andrew Westgard: Okay, so awesome. Now it's the component editor. I want to go to the template editor. So from here in the template editor, this is where, you know, I can provide additional governance. I can say, okay, maybe I have multiple different kind of sets for for this composed component. I have a size, I have an emphasis, I have a layout.
+
+07:10:35 --> 07:10:50
+Andrew Westgard: Whatever, however, whatever combinations I want, I can decide in this template or for this experience, I don't want the size. I just want to show the emphasis. And so for here, we're going to make sure that we're showing the emphasis. I can also change, you know, maybe in this experience inverse is a little too bold.
+
+07:10:50 --> 07:11:07
+Andrew Westgard: I don't want them to to see that that inverse set. I can toggle that on and off. But no, for this one I want maximum flexibility. I can also pick a default. If the marketer doesn't care, we're going to default to a, this one would be the default, set. But cool. This all looks good. This is all what I want the marketer to have.
+
+07:11:07 --> 07:11:25
+Andrew Westgard: So that now in the experience editor, I know from the last the other, screen, that I showed in the presentation, we have this large list of, design properties where a marketer, in order to create these three different variants, would have to go in and select the subtle background color and all of these different things and understand what that component is.
+
+07:11:25 --> 07:11:40
+Andrew Westgard: Um, and understand, uh, the, the, what the tokens mean as well. But from here, they can just see that I got three different options. I got the default, inverse, and subtle, and now I select this, and we bundle all those together. We create one simple, uh, dropdown.
+
+07:11:40 --> 07:11:45
+Andrew Westgard: for them to select and to create these experiences from. All right.
+
+07:11:45 --> 07:11:52
+Andrew Westgard: Questions soon, but I just have one more slide, and this is regarding our…
+
+07:11:52 --> 07:11:58
+Andrew Westgard: alternative solutions, as well as different learnings that we've been talking to customers about.
+
+07:11:58 --> 07:12:15
+Andrew Westgard: Tyler Collins, who I believe is on this, uh, um, call, him and his, his team have really kind of thought through the problem that we're trying to solve with the simplification of the marketer experience, um, and making it, you know, easy, uh, yeah, reducing that, that overwhelmingness of.
+
+07:12:15 --> 07:12:30
+Andrew Westgard: of the experience editor. There are ways that we can do that right now with rebasing our customer's design system through a code-first approach, and so Tyler has put together some documentation on how to do so, and how to import your design system correctly, or not correctly, but.
+
+07:12:30 --> 07:12:47
+Andrew Westgard: With the way that we're recommending so that you can simplify the marketer experience and through, you know, using maybe, like, a great example is button. Instead of surfacing background color for button or border color for button, you just surface that primary variant.
+
+07:12:47 --> 07:13:11
+Andrew Westgard: And then some of the customer learnings that we've had. Envoy Digital, we showed the same prototype in a very similar presentation to them, and they mentioned that they do not see designers in the configuration of these things, and different pieces of software, different things. Designers tend to work in Figma, and they don't want to come into these spaces and configure components and provide that governance. That's often a developer role.
+
+07:13:11 --> 07:13:27
+Andrew Westgard: So they leaned very heavily towards a code first approach, which was a very interesting perspective. But then we met with some, designers at Contentful on the marketing team, and they mentioned like, yes, they are not involved as much in the configuration of components, right? Oftentimes they get a request.
+
+07:13:27 --> 07:13:36
+Andrew Westgard: to make a new hero variant, and they go into Figma, they test, they scale it, they make sure that it's a solid, uh, thing, and then they go in and, uh.
+
+07:13:36 --> 07:14:03
+Andrew Westgard: work with a developer to create that variant to create that hero. But if we provided them an interface like this for non-technical users, then they might be more apt to be part of that configuration process, and they could remove that developer configuration. They could go in and make their hero in figma, test it, scale it, make sure it's all great, and then go in and also make that inside of contentful and removing that developer bottleneck.
+
+07:14:03 --> 07:14:14
+Andrew Westgard: Uh, at all. So those are some of the learnings that we've talked about. We're still talking to more customers, gonna talk to Salesforce at some point, and so hopefully we'll get more validation around the experience, but…
+
+07:14:14 --> 07:14:19
+Andrew Westgard: Yeah, that's what we've learned so far. And then I'm free for any and all questions.
+
+07:14:20 --> 07:14:30
+Karl Rumelhart: I got some. But first of all, I'll say this is extremely important stuff. So thank you so much for driving on this. I mean, it's unquestionably needed.
+
+07:14:30 --> 07:14:32
+Karl Rumelhart: the… so, I guess…
+
+07:14:32 --> 07:14:47
+Karl Rumelhart: there's this whole question of how it works in coded components, and so we can talk about that at some point, and as well as… I think that your observation is very correct, that yes, you could do things in code, and that's good, that's a fallback, but that's gonna push everybody to do…
+
+07:14:47 --> 07:14:58
+Karl Rumelhart: everything in code, and we're sort of a little bit, you know, kind of defeating some of the point, um, of where we want to go. So anyway, all the good observations. I guess my…
+
+07:14:49 --> 07:14:50
+Andrew Westgard: Yep.
+
+07:14:58 --> 07:15:09
+Karl Rumelhart: My question, um… well, first, just a quick clarification. So, if something… if a property is part of a set, it's now locked away. Is that true? Like, you can't.
+
+07:15:09 --> 07:15:26
+Karl Rumelhart: it's not… it's not… because one model would be a convenience, right? Like, oh, it's handy, I can just select this one thing, and it resets all these properties, but I can still go in and override and make a change. But our assumption is no. If you're in a design set, then that's the only way to configure that property is via the design set. Is that…
+
+07:15:26 --> 07:15:33
+Andrew Westgard: The way that we have thought through this is we are putting the design set locked away for the.
+
+07:15:26 --> 07:15:28
+Karl Rumelhart: Is that a good idea?
+
+07:15:32 --> 07:15:51
+Karl Rumelhart: Locked away. Okay, so that is implicitly locking that, sort of locking that thing. Okay, and so then, in particular, for example, you couldn't have something in two different design sets. You couldn't have two sort of alternative paths where I either select it sort of this way, or I select it that way. That doesn't work like that. It's just either one or the other. It's just, that's just one way. Is that correct?
+
+07:15:50 --> 07:15:57
+Andrew Westgard: Yeah, you put your background color, if it's in a setting, you've set the color, so like, yeah, if you wanted a different…
+
+07:15:57 --> 07:15:58
+Karl Rumelhart: Good.
+
+07:15:58 --> 07:16:08
+Andrew Westgard: thing, yeah, would be within a set, you'd make another set for that background color, and then you would probably leave the design property, uh, open, uh, like, okay, I wanted…
+
+07:16:06 --> 07:16:19
+Karl Rumelhart: Right, so you'd have to, like, leave one out if you wanted it to be different across two models. Okay, I think that makes sense. I mean, I don't totally think of other scenarios. I could slightly imagine somebody wanting the convenience part, but it's probably less important.
+
+07:16:10 --> 07:16:11
+Andrew Westgard: Yeah.
+
+07:16:20 --> 07:16:33
+Karl Rumelhart: you know, if you wanted to leave it open, but it's just handy to have, like, almost a macro to just set a bunch of things, but I think it's less important, it strikes me as less important than the thing we're solving here, which is the governance as well as the convenience.
+
+07:16:33 --> 07:16:39
+Karl Rumelhart: But then, I guess I know a lot of people jumping in, so I'll ask one more question, but I could probably ask 10, but, um…
+
+07:16:39 --> 07:16:51
+Karl Rumelhart: I didn't… one thing I didn't quite catch when you went to templates, right? So we're saying, okay, each… I now have four different components that are making up my template. Each one, you know, maybe has some…
+
+07:16:51 --> 07:16:59
+Karl Rumelhart: design, you know, stuff associated with it, and each one is fine. Let's say light mode and dark mode. We have a light mode, dark mode for each one.
+
+07:16:59 --> 07:17:15
+Karl Rumelhart: but then I'd like to be able to say you have to have all light mode or all dark mode, or some… or… or maybe it's… they're slightly different. One is… one uses light mode, one uses emphasis, one uses whatever. I'd like to combine all of them. Can these things be layered like that, or is there a different way to handle it when you get into…
+
+07:17:15 --> 07:17:18
+Karl Rumelhart: You know, kind of bringing them together.
+
+07:17:17 --> 07:17:32
+Andrew Westgard: Yeah, this gets very close. And this is a constant problem with design sets specifically because we get into some of these very high level design system questions.
+
+07:17:32 --> 07:17:55
+Andrew Westgard: that are like, that aren't, and that in EXO we don't necessarily have. So what your example with light and dark mode, I kind of give you, you can like layer, but we are kind of steering clear of mode. The way that we're staying with light and dark is a workaround to mode, but we are, 'cause mode is often done, like we talked to Snap.
+
+07:17:47 --> 07:17:48
+Karl Rumelhart: Okay.
+
+07:17:55 --> 07:18:12
+Andrew Westgard: at a token level, at a… at a, like, a… a token override, right? So, like, if you have your light, like how Snap does it, they have a light and dark mode, or they have different themes, and it's, like, their token of primary, right? If you change the mode of a section, then we override the…
+
+07:18:05 --> 07:18:06
+Karl Rumelhart: Okay.
+
+07:18:12 --> 07:18:18
+Andrew Westgard: the base token value, so primary stays consistent. So we're… we're getting very much into this.
+
+07:18:18 --> 07:18:28
+Andrew Westgard: Weird, like, mode-based thing, but what you mentioned would be, like, if you had a light and dark, you'd have to go in and individually select, like, light and dark for each of the set for that.
+
+07:18:27 --> 07:18:33
+Karl Rumelhart: And there's no way to govern that those choices across components have to be consistent.
+
+07:18:28 --> 07:18:30
+Andrew Westgard: component.
+
+07:18:33 --> 07:18:36
+Andrew Westgard: Sorry, can you say it one more time? I was…
+
+07:18:35 --> 07:18:44
+Karl Rumelhart: Oh, sorry, no, I got… I confused everything with mode, so sorry, that was… I didn't mean to go that way. You know, like, bold and subtle, or whatever. Um…
+
+07:18:39 --> 07:18:40
+Andrew Westgard: Yeah.
+
+07:18:44 --> 07:18:47
+Karl Rumelhart: I just wanted to understand, like, if I have 4 components.
+
+07:18:47 --> 07:18:49
+Andrew Westgard: Yes.
+
+07:18:47 --> 07:18:58
+Karl Rumelhart: how do I… because I might want to say I want one design set for the whole template, essentially, versus each component individually. Can I do that?
+
+07:18:58 --> 07:19:05
+Andrew Westgard: Right now, no, but I think that is something that we are getting into, is this idea of larger…
+
+07:19:06 --> 07:19:14
+Andrew Westgard: tempos or sections, I guess if you had a section-composed component, then you could apply a larger set to it.
+
+07:19:10 --> 07:19:28
+Karl Rumelhart: Okay. Do you have to sort of essentially turn it into a big component? Okay. It's hard we're thinking that through because that's the other governance you might want to have here. Anyway, other people understand this better than me, so I'll let others jump in with other comments or questions and then I can follow up if there are other ones.
+
+07:19:14 --> 07:19:17
+Andrew Westgard: Yes, that's how we're approaching it.
+
+07:19:20 --> 07:19:22
+Andrew Westgard: Yeah, that's a…
+
+07:19:28 --> 07:19:29
+Karl Rumelhart: Thanks.
+
+07:19:31 --> 07:19:34
+Andrew Westgard: Awesome. No, that's a…
+
+07:19:32 --> 07:19:33
+Karl Rumelhart: Good.
+
+07:19:34 --> 07:19:39
+Andrew Westgard: That's a really good question, and we have been thinking about that, and I think that just…
+
+07:19:37 --> 07:19:38
+Karl Rumelhart: Okay.
+
+07:19:39 --> 07:19:51
+Andrew Westgard: I think we should… we should… we should explore more along the template and see how we can do it at a… maybe at a template level, um, without getting too far into…
+
+07:19:51 --> 07:19:56
+Andrew Westgard: Most I'm gonna I'm gonna loop back with Zach, who I think is here on the call.
+
+07:19:54 --> 07:20:02
+Karl Rumelhart: Okay, okay, you guys made me think about this a little bit, 'cause it does feel, I mean, it's the next, to me, it's the next obvious question. But anyway, I'll let others jump in.
+
+07:20:02 --> 07:20:05
+Karl Rumelhart: Emily, you want to also?
+
+07:20:04 --> 07:20:20
+Emily McCammon: Yeah, I just wanted to react to the conversation about design sets becoming locked down and wanted to point out that one of the advantages of doing this on the composed component level is that you can have a coded component that's more flexible that has like many, many, many property values.
+
+07:20:20 --> 07:20:39
+Emily McCammon: and then you say, okay, use it in this composed component, but in this composed component, we're only exposing these values within a set, and in another composed component, we're only exposing these values within a set. So, um, it's not, like, locked down at the root level, it's locked down at the level that someone would want to use it.
+
+07:20:31 --> 07:20:32
+Karl Rumelhart: I see.
+
+07:20:39 --> 07:20:59
+Karl Rumelhart: Got it. So you can essentially duplicate the component and then have a different set of things, effectively. Yeah. Okay, that makes sense. So that flexibility can be there. You can offer whatever level you want. You wouldn't have to always be on the same. That's a great call out. Okay. Which also simplifies it conceptually on a given component. You're like, nope, that's it. You put it in a set, you're done. Right? And that's cool.
+
+07:20:43 --> 07:20:44
+Andrew Westgard: Yes.
+
+07:20:59 --> 07:21:02
+Karl Rumelhart: OK, good point. Yeah, it makes sense.
+
+07:21:03 --> 07:21:04
+Andrew Westgard: Amr.
+
+07:21:03 --> 07:21:04
+Karl Rumelhart: Okay.
+
+07:21:04 --> 07:21:19
+Amr Elgeddawy: Yeah, this is awesome to see, to be honest. And this was one of the things that I would like been looking forward to kind of seeing it. Two things. One was already discussed, but I have a comment on it, which is…
+
+07:21:19 --> 07:21:35
+Amr Elgeddawy: around merging the design sets, I guess this is quite powerful, and we definitely need to think about it. It's very similar to how we do with binding, so basically you can also merge binding together and benefit from, like, having one single entry, for example.
+
+07:21:35 --> 07:21:47
+Amr Elgeddawy: that hydrate all the components on the… following the same logic, I should be able to have one single switch, or, like, drop-down to switch between two different, um…
+
+07:21:47 --> 07:21:50
+Amr Elgeddawy: Design sets for the whole template, or the whole experience.
+
+07:21:50 --> 07:21:55
+Amr Elgeddawy: And that's, that's going to be quite, quite important to have.
+
+07:21:55 --> 07:21:57
+Andrew Westgard: Okay.
+
+07:21:55 --> 07:22:12
+Amr Elgeddawy: The other thing is, I guess we need to also follow the same with binding in terms of, like, you should be able to detach these design sets. So I have a hero banner, I can easily use it, emphasis in multiple places.
+
+07:22:05 --> 07:22:06
+Andrew Westgard: Yeah.
+
+07:22:12 --> 07:22:23
+Amr Elgeddawy: But in one of the templates, I can easily detach this set and kind of use specific properties separately, so that we don't have to duplicate components and basically.
+
+07:22:23 --> 07:22:26
+Amr Elgeddawy: keep the reusability of components kind of in a good shape.
+
+07:22:26 --> 07:22:32
+Andrew Westgard: That's my next to-do for this afternoon, so… is detach.
+
+07:22:30 --> 07:22:31
+Amr Elgeddawy: Yes.
+
+07:22:32 --> 07:22:34
+Andrew Westgard: Yes.
+
+07:22:34 --> 07:22:37
+Andrew Westgard: No, I completely agree. I completely agree.
+
+07:22:38 --> 07:22:40
+Andrew Westgard: All right, Daniel.
+
+07:22:40 --> 07:22:57
+Daniel Amann: Yeah, I think at this point, I can only echo what everybody says. My first question would have been about the bird's eye view versus the frog eye perspective. So how can we enable themes and how can we switch over entire templates? We've discussed that.
+
+07:22:57 --> 07:23:07
+Daniel Amann: Um, one thing about, um, whether it's locked down or not, uh, is that also a matter of… of, um…
+
+07:23:07 --> 07:23:10
+Daniel Amann: entitlements, or, um…
+
+07:23:10 --> 07:23:13
+Daniel Amann: Um, what's the word?
+
+07:23:13 --> 07:23:15
+Denise Stokowski: Permissions.
+
+07:23:14 --> 07:23:24
+Daniel Amann: Permission, thanks. Uh, yeah, is that an individual permission thing as well, maybe? So, let's say the designer can override it anytime, anywhere, but the, uh…
+
+07:23:16 --> 07:23:17
+Andrew Westgard: Hmm.
+
+07:23:24 --> 07:23:28
+Daniel Amann: The marketer can't or like, do we think about that?
+
+07:23:28 --> 07:23:42
+Andrew Westgard: Uh, no, but that is an excellent thing to think about. Um, I think right now we thought that if a design's been applied, you'd have to go back to the Compose components and make edits to change that or to override it. Um…
+
+07:23:41 --> 07:23:42
+Daniel Amann: Hmm.
+
+07:23:42 --> 07:23:43
+Andrew Westgard: I…
+
+07:23:44 --> 07:23:46
+Andrew Westgard: Yeah, I have not…
+
+07:23:47 --> 07:23:51
+Andrew Westgard: That is an excellent thing to think about and I will.
+
+07:23:52 --> 07:24:04
+Andrew Westgard: Again, loop back with Zach, and we will… we will discuss that further, because that is a… that is a good… it's a good point, because a designer will know what that component is, and maybe have additional.
+
+07:23:52 --> 07:23:53
+Daniel Amann: Okay.
+
+07:24:04 --> 07:24:07
+Andrew Westgard: say, freedom to make, to experiment, or to.
+
+07:24:07 --> 07:24:19
+Andrew Westgard: have a better understanding of these things that a marketer might not, or a content editor, because we've also heard from folks from, I think it was Envoy, who discussed that it's often content editors.
+
+07:24:19 --> 07:24:26
+Andrew Westgard: doing this, and that the additional governance would be… would be very helpful. Um, so yeah. Great, great.
+
+07:24:26 --> 07:24:28
+Andrew Westgard: Great call out. Toni.
+
+07:24:27 --> 07:24:34
+Daniel Amann: One more thing I want to say, kudos to you. It's evolved a lot since I first saw this, so great job.
+
+07:24:34 --> 07:24:36
+Andrew Westgard: Thank you, Daniel.
+
+07:24:37 --> 07:24:52
+Toni Wowtscherk: Also, great job from my side. I think one downside of detaching things would be the explorability of detached things. So once a thing is detached, you need to maybe discover that you have detached it at some point.
+
+07:24:53 --> 07:25:09
+Toni Wowtscherk: So yeah, I guess when we do that, we need some more thought about roles and permissions here and the discoverability of these things. If you break something, you need at least to rediscover that you have broken it at some point.
+
+07:25:11 --> 07:25:13
+Karl Rumelhart: That's a good call, actually.
+
+07:25:13 --> 07:25:15
+Andrew Westgard: That's a very excellent call out.
+
+07:25:15 --> 07:25:16
+Andrew Westgard: Yeah.
+
+07:25:16 --> 07:25:35
+Amr Elgeddawy: Just to maybe add to this, when I mentioned detach, it's not going to be for the marketer to detach. We're just talking about within the component, within the design system, you can reuse these components with these design sets. In one place, you can detach one of them. Of course, you can reset it again and bring the designs.
+
+07:25:35 --> 07:25:38
+Amr Elgeddawy: But I think we should follow…
+
+07:25:36 --> 07:25:38
+Toni Wowtscherk: Yeah, I see.
+
+07:25:38 --> 07:25:53
+Amr Elgeddawy: Yeah, I think we should follow the same logic on everything else we're doing that we're not like we. We always kind of envision this design system components and templates to be kind of managed by designers. They set the rules.
+
+07:25:53 --> 07:26:08
+Amr Elgeddawy: And marketers basically consume what they can get out of these templates and components. So we basically should follow the same. If the designer decides that I want to expose all the single properties one by one and let the marketer play with them.
+
+07:26:08 --> 07:26:19
+Amr Elgeddawy: then that's a call they can do. If they want to lock it to a design set and not allow to detach it, that's also their call to do. I guess it's how we assumed everything.
+
+07:26:19 --> 07:26:30
+Karl Rumelhart: It strikes me that this may be wrapped together a bit with the template question, that is, because if you said this component fundamentally works this way, you can either have.
+
+07:26:30 --> 07:26:37
+Karl Rumelhart: subtle or emphasis, whatever. And that's just the way it is, and so that's what the component is all about, and it's intrinsic.
+
+07:26:37 --> 07:26:44
+Karl Rumelhart: If you're doing that, you don't always think it should be like that. Sometimes it should be like that, sometimes it should be some other way.
+
+07:26:44 --> 07:26:52
+Karl Rumelhart: The idea would be, one approach could be, look, you leave it open, but then when you apply it at a template level, you create that.
+
+07:26:52 --> 07:27:08
+Karl Rumelhart: set essentially at the template level that restricts it in whichever is appropriate for the use that it's being put to there. So you sort of decide that you're going to do the bundling, so to speak, at the higher level, if it's varied like that. Anyway, it may not be the right thing, but it feels like if we had.
+
+07:27:08 --> 07:27:13
+Karl Rumelhart: The ability to essentially build sets at the template level, or some equivalent.
+
+07:27:13 --> 07:27:18
+Karl Rumelhart: Then you'd sort of have a path to where this detaching might be less…
+
+07:27:18 --> 07:27:19
+Karl Rumelhart: critical.
+
+07:27:19 --> 07:27:21
+Andrew Westgard: Yeah.
+
+07:27:21 --> 07:27:22
+Karl Rumelhart: Just thought.
+
+07:27:22 --> 07:27:37
+Andrew Westgard: I think that's an excellent thing that we gotta explore, is we've kind of been focusing away from that, but I think this is something that we need to look in more, and probably validate, uh, additionally, is that more… more… more at the template level, and also at the component and at the template level.
+
+07:27:32 --> 07:27:34
+Karl Rumelhart: Yeah.
+
+07:27:37 --> 07:27:40
+Andrew Westgard: Um, awesome. That's a… yeah.
+
+07:27:39 --> 07:27:55
+Zachary Yankiver: Sorry. Let me just add a little bit more context there. I think this is an area that we just didn't explore further because we were looking to get in a first iteration and move quickly on it. But now that we have some time.
+
+07:27:56 --> 07:28:06
+Zachary Yankiver: have pushed out the prioritization of this, and we're just still going in the exploration phase and discovery phase, I think that's something we could definitely pull back into scope, so…
+
+07:28:04 --> 07:28:15
+Karl Rumelhart: Yeah. Okay. Or at least think it through. I mean, if, if, if the answer is we don't feel it has to be everything done in a first release or something, I, I don't know. That could be a separate question, but at least let's have the direction figured out.
+
+07:28:15 --> 07:28:17
+Zachary Yankiver: Sounds good.
+
+07:28:16 --> 07:28:19
+Karl Rumelhart: Yeah, I think Denise wanted to jump in.
+
+07:28:19 --> 07:28:22
+Denise Stokowski: Yeah, just a couple things. I thought…
+
+07:28:22 --> 07:28:34
+Denise Stokowski: Amr's point just about drawing some analogies to some things we do in the binding was a good one, like to the extent we have.
+
+07:28:34 --> 07:28:45
+Denise Stokowski: patterns for handling some of these. Use what's already defined, or don't, or merge. Um, I would just, like, echo that that would be…
+
+07:28:45 --> 07:28:56
+Denise Stokowski: Um, a preferred approach like we have, and actually with design props, um, just to Karl's question, maybe this applies to this kind of.
+
+07:28:56 --> 07:29:11
+Denise Stokowski: template level, but we have this idea already of merging design properties, which is basically saying, hey, if I set it once, it sets for every this whole set of things, right? So.
+
+07:29:11 --> 07:29:20
+Denise Stokowski: A lot of these concepts, I would just make sure, because you guys probably haven't worked with binding that much, as an example, just…
+
+07:29:20 --> 07:29:33
+Denise Stokowski: you know, work with Amr or whatever, I just, um… that was, I think, an excellent point, Amr, that we have a lot of these concepts already, so let's just not create a new way of doing something similar.
+
+07:29:33 --> 07:29:49
+Denise Stokowski: The other one that I brought up, I'd be curious whether anybody else had thought of this. I know, Zach, you were asking. I was just wondering, do we see use cases where people would want to, like, have these design sets.
+
+07:29:49 --> 07:29:54
+Denise Stokowski: be somewhat reusable across different Compose components.
+
+07:29:54 --> 07:29:57
+Denise Stokowski: Right? Versus having to, like.
+
+07:29:57 --> 07:30:04
+Denise Stokowski: build this grouping, like, every time. Like, one small example I can think of is maybe I've…
+
+07:30:04 --> 07:30:17
+Denise Stokowski: three, like, hero variations, because I have one with an image, and one with… without an image. It's a little bit more compressed, but generally they have the same.
+
+07:30:17 --> 07:30:30
+Denise Stokowski: kind of pattern set, right? Like background color, text color, um, text font, etc. I was just wondering if that was something that anybody had brought up, or…
+
+07:30:30 --> 07:30:31
+Andrew Westgard: I mean, if…
+
+07:30:30 --> 07:30:33
+Denise Stokowski: Anybody else use use cases for that?
+
+07:30:32 --> 07:30:38
+Andrew Westgard: The main thing, to answer your question there, I think when you're creating a set, if you have.
+
+07:30:38 --> 07:30:56
+Andrew Westgard: one hero, and you have additional design properties for layout. If you service design properties for layout or for size, or if you do have an image design like a yes, no Boolean like an image selector like those things. You can bundle that into one set if you surface the design properties that allow for those.
+
+07:30:57 --> 07:31:18
+Andrew Westgard: things. So I guess, especially for size, you could have or reverse or layout questions like you can bundle that into one set. So it reduces the need for multiple composed components. You can just have one component with different kind of variants that the design properties allow for that level of flexibility. You can bundle that into one. The image question.
+
+07:31:18 --> 07:31:20
+Andrew Westgard: That one.
+
+07:31:20 --> 07:31:30
+Andrew Westgard: Not if you have a design that allows for an image to be turned off or not. I don't know if that's a thing, but if it is, you can make that one component, which would be exciting.
+
+07:31:31 --> 07:31:42
+Karl Rumelhart: Okay, guys, this is… this is… speaking of exciting, this is very exciting. I think… I think this is actually going to be something we're going to be thinking about for a while, because this is a pretty significant thing. Obviously, we've got to make some progress on it.
+
+07:31:36 --> 07:31:38
+Denise Stokowski: It's awesome.
+
+07:31:42 --> 07:31:56
+Karl Rumelhart: because I think it's going to be just very challenging for folks to use the tool if we don't have this kind of capability, but I think this is, like, we're really, like you said, we're really into what is a design system in the new world kind of thing, and all these kind of business, so it's pretty foundational.
+
+07:31:56 --> 07:32:06
+Karl Rumelhart: Um, so anyway, excellent. I'm gonna leave with one more thing. Let's be careful about variant. I feel like there's 86,000 variants of variant, uh, in our product, so…
+
+07:32:06 --> 07:32:12
+Karl Rumelhart: 86,001 is just one too many, uh, but anyway, uh…

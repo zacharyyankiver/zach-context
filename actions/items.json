@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "next_id": 156,
+  "next_id": 166,
   "items": [
     {
       "id": "A0002",
@@ -1879,15 +1879,15 @@
     {
       "id": "A0147",
       "title": "Schedule Salesforce Customer Zero Design Sets session, then book DPP customers who raised the token pain point",
-      "status": "todo",
+      "status": "in_progress",
       "owner": "Zachary Yankiver",
       "project": "applied-ai-solutions",
       "category": "ExO",
       "priority": "high",
       "source": "/Users/zachary.yankiver/personal-context/projects/applied-ai-solutions/summaries/meetings/2026-10-26-design-sets-prototyping.md",
-      "notes": "",
+      "notes": "Envoy (11-03) and Contentful marketing designers (11-04) calls done; 1-2 more DPP calls booked; Salesforce still pending",
       "created_at": "2026-11-01",
-      "updated_at": "2026-11-01"
+      "updated_at": "2026-11-06"
     },
     {
       "id": "A0148",
@@ -1911,9 +1911,9 @@
       "category": "Design System Import",
       "priority": "high",
       "source": "/Users/zachary.yankiver/personal-context/projects/applied-ai-solutions/summaries/meetings/2026-10-28-weekly-figma-checkin.md",
-      "notes": "",
+      "notes": "Matrix Planning 11-06: agreed to produce agent-generated plan first, shared in DSI channel; see new plan item",
       "created_at": "2026-11-01",
-      "updated_at": "2026-11-01"
+      "updated_at": "2026-11-06"
     },
     {
       "id": "A0150",
@@ -1992,6 +1992,136 @@
       "notes": "",
       "created_at": "2026-11-01",
       "updated_at": "2026-11-01"
+    },
+    {
+      "id": "A0156",
+      "title": "Generate DSI-skill implementation plan (one skill vs. skill-per-function, CMA-token options), share in DSI channel, attach to Pipeline Manager item",
+      "status": "todo",
+      "owner": "Zachary Yankiver",
+      "project": "applied-ai-solutions",
+      "category": "planning",
+      "priority": "high",
+      "source": "/Users/zachary.yankiver/personal-context/projects/applied-ai-solutions/summaries/meetings/2026-11-06-applied-ai-solutions-matrix-planning.md",
+      "notes": "Tyler wants lightweight plan, no RFC; target early-mid week of Nov 9",
+      "created_at": "2026-11-06",
+      "updated_at": "2026-11-06"
+    },
+    {
+      "id": "A0157",
+      "title": "Submit PR moving the Commerce Cloud app into the internal apps repo to get FullStory before relaunch",
+      "status": "todo",
+      "owner": "Zachary Yankiver",
+      "project": "marketplace-integrations",
+      "category": "engineering",
+      "priority": "medium",
+      "source": "/Users/zachary.yankiver/personal-context/projects/applied-ai-solutions/summaries/meetings/2026-11-06-applied-ai-solutions-matrix-planning.md",
+      "notes": "",
+      "created_at": "2026-11-06",
+      "updated_at": "2026-11-06"
+    },
+    {
+      "id": "A0158",
+      "title": "Review UI Foundations' app-section IA proposal/designs from Emily; consider bundling with Marketplace changes",
+      "status": "todo",
+      "owner": "Zachary Yankiver",
+      "project": "marketplace-integrations",
+      "category": "review",
+      "priority": "low",
+      "source": "/Users/zachary.yankiver/personal-context/projects/applied-ai-solutions/summaries/meetings/2026-11-06-applied-ai-solutions-matrix-planning.md",
+      "notes": "",
+      "created_at": "2026-11-06",
+      "updated_at": "2026-11-06"
+    },
+    {
+      "id": "A0159",
+      "title": "Complete Salesforce AgentExchange security review for the MCN external client app (blocked at payment step)",
+      "status": "in_progress",
+      "owner": "Zachary Yankiver",
+      "project": "salesforce-integrations",
+      "category": "ops",
+      "priority": "high",
+      "source": "/Users/zachary.yankiver/personal-context/projects/applied-ai-solutions/summaries/meetings/2026-11-02-zach-emily-monthly-1-1.md",
+      "notes": "",
+      "created_at": "2026-11-06",
+      "updated_at": "2026-11-06"
+    },
+    {
+      "id": "A0160",
+      "title": "Finish two ExO E2E test cases and pick up straggling cases from Emily",
+      "status": "todo",
+      "owner": "Zachary Yankiver",
+      "project": "applied-ai-solutions",
+      "category": "testing",
+      "priority": "medium",
+      "source": "/Users/zachary.yankiver/personal-context/projects/applied-ai-solutions/summaries/meetings/2026-11-02-zach-emily-monthly-1-1.md",
+      "notes": "",
+      "created_at": "2026-11-06",
+      "updated_at": "2026-11-06"
+    },
+    {
+      "id": "A0161",
+      "title": "Ship MCN and Marketing Cloud Engagement integrations to the Marketplace (mid-to-late November; release Nov 17)",
+      "status": "in_progress",
+      "owner": "Zachary Yankiver",
+      "project": "salesforce-integrations",
+      "category": "launch",
+      "priority": "high",
+      "source": "/Users/zachary.yankiver/personal-context/projects/applied-ai-solutions/summaries/meetings/2026-11-05-contentful-virtual-cab.md",
+      "notes": "",
+      "created_at": "2026-11-06",
+      "updated_at": "2026-11-06"
+    },
+    {
+      "id": "A0162",
+      "title": "Send Tyler's code-first variant doc to Dev (Andrew Devlin) for their ExO engineer's level-of-effort feedback",
+      "status": "todo",
+      "owner": "Zachary Yankiver",
+      "project": "applied-ai-solutions",
+      "category": "research",
+      "priority": "medium",
+      "source": "/Users/zachary.yankiver/personal-context/projects/applied-ai-solutions/summaries/meetings/2026-11-04-exo-design-variants-sets-dev-tory.md",
+      "notes": "",
+      "created_at": "2026-11-06",
+      "updated_at": "2026-11-06"
+    },
+    {
+      "id": "A0163",
+      "title": "Work with Andrew on Design Sets direction for template-level sets, permission-based overrides, and detach scope",
+      "status": "todo",
+      "owner": "Zachary Yankiver",
+      "project": "applied-ai-solutions",
+      "category": "planning",
+      "priority": "medium",
+      "source": "/Users/zachary.yankiver/personal-context/projects/applied-ai-solutions/summaries/meetings/2026-11-06-weekly-product-design-review-design-sets.md",
+      "notes": "",
+      "created_at": "2026-11-06",
+      "updated_at": "2026-11-06"
+    },
+    {
+      "id": "A0164",
+      "title": "Follow up with Envoy (Mike Yassa/Steven) once Design Sets direction is decided",
+      "status": "todo",
+      "owner": "Zachary Yankiver",
+      "project": "applied-ai-solutions",
+      "category": "research",
+      "priority": "low",
+      "source": "/Users/zachary.yankiver/personal-context/projects/applied-ai-solutions/summaries/customers/2026-11-03-envoy-exo-design-variants-sets.md",
+      "notes": "",
+      "created_at": "2026-11-06",
+      "updated_at": "2026-11-06"
+    },
+    {
+      "id": "A0165",
+      "title": "Finish remaining DPP Design Sets calls and make the UI-sets prioritization call (deprioritize if ~90% code-first)",
+      "status": "todo",
+      "owner": "Zachary Yankiver",
+      "project": "applied-ai-solutions",
+      "category": "research",
+      "priority": "high",
+      "source": "/Users/zachary.yankiver/personal-context/projects/applied-ai-solutions/summaries/meetings/2026-11-04-exo-design-variants-sets-dev-tory.md",
+      "notes": "",
+      "created_at": "2026-11-06",
+      "updated_at": "2026-11-06"
     }
   ]
 }

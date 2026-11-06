@@ -1,0 +1,1715 @@
+09:01:03 --> 09:01:05
+Zachary Yankiver: Good morning.
+
+09:01:06 --> 09:01:08
+Emily McCammon: Hey, yo.
+
+09:01:11 --> 09:01:15
+Michael Kivisto: Oh, Zach, I wanted to ask you about…
+
+09:01:15 --> 09:01:19
+Michael Kivisto: The EXO celebration, you said you're not coming.
+
+09:01:19 --> 09:01:21
+Zachary Yankiver: Yeah, I'm gonna be out of town.
+
+09:01:21 --> 09:01:22
+Michael Kivisto: Okay.
+
+09:01:22 --> 09:01:25
+Zachary Yankiver: I'm on PTO, unfortunately.
+
+09:01:33 --> 09:01:36
+Zachary Yankiver: But I'll be celebrating in spirit.
+
+09:01:35 --> 09:01:37
+Michael Kivisto: Uh-huh.
+
+09:01:37 --> 09:01:39
+Emily McCammon: It better be.
+
+09:01:47 --> 09:01:54
+Zachary Yankiver: I'll try and find some sort of F1 place while I'm in Miami to be there with you.
+
+09:01:55 --> 09:02:00
+Michael Kivisto: Okay, you'd be last place anyway, so whatever.
+
+09:01:59 --> 09:02:02
+Zachary Yankiver: Oh, shots fired.
+
+09:02:01 --> 09:02:04
+Michael Kivisto: Taking up space on the track.
+
+09:02:05 --> 09:02:09
+Mitch Goudy: Yeah, that's a good question. Who's like the secret?
+
+09:02:09 --> 09:02:12
+Mitch Goudy: It's like F1 Shark, I wonder.
+
+09:02:12 --> 09:02:14
+Michael Kivisto: Tyler, uh…
+
+09:02:12 --> 09:02:16
+Zachary Yankiver: My vote's for Ryan. Ryan wins everything.
+
+09:02:16 --> 09:02:20
+Mitch Goudy: Yeah, Ryan's a good, good lock, I think, for sure.
+
+09:02:18 --> 09:02:20
+Ryun Song: F1?
+
+09:02:20 --> 09:02:22
+Ryun Song: Arcade?
+
+09:02:22 --> 09:02:30
+Michael Kivisto: Now, Ryan… Ryan just knows the, uh… he knows the, um, shortcuts on, um…
+
+09:02:23 --> 09:02:26
+Ryun Song: Uh… well…
+
+09:02:30 --> 09:02:36
+Michael Kivisto: Mario Kart, but there are no shortcuts on a F1 track, as far as I know.
+
+09:02:30 --> 09:02:33
+Mitch Goudy: Mario Kart. Yeah.
+
+09:02:30 --> 09:02:32
+Ryun Song: Mario Kart.
+
+09:02:35 --> 09:02:38
+Mitch Goudy: No, not with that attitude.
+
+09:02:37 --> 09:02:38
+Ryun Song: Thank you.
+
+09:02:40 --> 09:02:42
+Michael Kivisto: Find them. Uh…
+
+09:02:42 --> 09:02:52
+Michael Kivisto: Tyler… Tyler's the only one I know who's been to this place. He was the one who recommended it, so… he probably has, like, a frequent flyer card.
+
+09:02:43 --> 09:02:44
+Mitch Goudy: Yeah.
+
+09:02:52 --> 09:03:00
+Mitch Goudy: Yeah, he's the only person I know of on the team who's, like, a car person in any sort of meaningful way that I'm aware of, so I think he's a good bet, too.
+
+09:03:01 --> 09:03:05
+Michael Kivisto: But I will, um, put them in the wall as soon as I see them, so…
+
+09:03:05 --> 09:03:10
+Mitch Goudy: Yeah, that's… wasn't counting on Mike the Enforcer being on the track.
+
+09:03:08 --> 09:03:13
+Zachary Yankiver: I don't know if you know anything about F1 Kivisto, but that's a penalty.
+
+09:03:14 --> 09:03:20
+Michael Kivisto: I'm the… this is the advantage of being at the boss, that it's not a penalty.
+
+09:03:14 --> 09:03:17
+Zachary Yankiver: And then you lose.
+
+09:03:20 --> 09:03:22
+Mitch Goudy: Wow.
+
+09:03:21 --> 09:03:23
+Michael Kivisto: It's fine.
+
+09:03:23 --> 09:03:27
+Mitch Goudy: Mike puts his money down on Ryan, and then takes out Tyler.
+
+09:03:26 --> 09:03:29
+Zachary Yankiver: Good to know what kind of leader you are, Kivisto.
+
+09:03:31 --> 09:03:34
+Michael Kivisto: Bending the rules in my favor.
+
+09:03:32 --> 09:03:34
+Zachary Yankiver: Thank you.
+
+09:03:37 --> 09:03:39
+Mitch Goudy: Um…
+
+09:03:39 --> 09:03:44
+Mitch Goudy: Cool. Is this close enough to a quorum, I think, that we're gonna get?
+
+09:03:45 --> 09:03:48
+Michael Kivisto: Yeah, where is Tyler, speaking of the…
+
+09:03:45 --> 09:03:47
+Mitch Goudy: Sweet.
+
+09:03:50 --> 09:03:55
+Michael Kivisto: So I know one of the main things he wants to talk about is the, um…
+
+09:03:55 --> 09:03:58
+Mitch Goudy: Yeah, did you get it?
+
+09:03:55 --> 09:03:58
+Michael Kivisto: Self-serve extensibility.
+
+09:04:00 --> 09:04:05
+Mitch Goudy: Let's see, did I make it here? I'm not sure if anybody else has seen it.
+
+09:04:05 --> 09:04:08
+Mitch Goudy: Might be an opportunity.
+
+09:04:11 --> 09:04:15
+Michael Kivisto: It was here. I I we had it. We had it here last week.
+
+09:04:16 --> 09:04:18
+Ben Golden: I don't think it's in opportunities.
+
+09:04:20 --> 09:04:22
+Ben Golden: I think it had a weird name.
+
+09:04:21 --> 09:04:23
+Michael Kivisto: Oh, it just…
+
+09:04:23 --> 09:04:25
+Mitch Goudy: Oh, you saw it?
+
+09:04:25 --> 09:04:27
+Michael Kivisto: I thought I saw…
+
+09:04:25 --> 09:04:27
+Mitch Goudy: Or do I tape it?
+
+09:04:27 --> 09:04:28
+Michael Kivisto: Fly by.
+
+09:04:31 --> 09:04:32
+Mitch Goudy: But…
+
+09:04:32 --> 09:04:33
+Michael Kivisto: And.
+
+09:04:36 --> 09:04:39
+Mitch Goudy: Not a project, right?
+
+09:04:41 --> 09:04:43
+Michael Kivisto: Interesting. Okay.
+
+09:04:42 --> 09:04:44
+Mitch Goudy: Oh.
+
+09:04:43 --> 09:04:44
+Zachary Yankiver: What is it?
+
+09:04:45 --> 09:04:48
+Ben Golden: The, like, self-serve extensibility stuff.
+
+09:04:45 --> 09:04:46
+Mitch Goudy: Oh.
+
+09:04:49 --> 09:04:50
+Mitch Goudy: Oh.
+
+09:04:49 --> 09:04:53
+Michael Kivisto: I'm quite sure we talked about it last week, but I'm not seeing it now.
+
+09:04:50 --> 09:04:52
+Mitch Goudy: Yeah, I'm happy.
+
+09:04:57 --> 09:04:59
+Ben Golden: Did he split it out?
+
+09:04:57 --> 09:05:07
+Jared Jolton: Oh yeah, I think Morgan moved it onto the ready to work stuff. So if you go to the timeline, you'll see it's just, it's actually already slotted on the calendar.
+
+09:05:05 --> 09:05:08
+Michael Kivisto: Oh, there it is, yeah, okay.
+
+09:05:07 --> 09:05:09
+Ben Golden: Oh, right, yeah.
+
+09:05:11 --> 09:05:12
+Ben Golden: For January.
+
+09:05:13 --> 09:05:16
+Mitch Goudy: Oh, way out.
+
+09:05:14 --> 09:05:18
+Michael Kivisto: Yeah, I think he was wanting to see if it would… we could…
+
+09:05:16 --> 09:05:18
+Mitch Goudy: Sweet. Okay.
+
+09:05:18 --> 09:05:29
+Michael Kivisto: uh, he wants to get it in earlier, and… and it's gonna be related to, I guess, some of the Hyperforce stuff as well, like, kinda while you're under the hood type thing.
+
+09:05:29 --> 09:05:30
+Michael Kivisto: Um…
+
+09:05:30 --> 09:05:31
+Michael Kivisto: So something.
+
+09:05:33 --> 09:05:34
+Michael Kivisto: Right.
+
+09:05:33 --> 09:05:36
+Jared Jolton: I imagine we can get started on this.
+
+09:05:35 --> 09:05:36
+Michael Kivisto: How are you?
+
+09:05:36 --> 09:05:38
+Jared Jolton: Oh, yeah, hey? What's up, Ben?
+
+09:05:37 --> 09:05:44
+Tyler Collins: Yeah. So this is already, uh, we're talking about, uh, SSFSE, right?
+
+09:05:40 --> 09:05:42
+Michael Kivisto: Yeah. Got it.
+
+09:05:44 --> 09:05:55
+Tyler Collins: That's already underway. I'm just doing it myself. So what I was asking for was for me to not be doing it by myself.
+
+09:05:51 --> 09:05:57
+Michael Kivisto: Right. Yeah, so I was just saying that was something we wanted to make sure we talked about today, and um…
+
+09:05:57 --> 09:05:59
+Michael Kivisto: Now here you are.
+
+09:06:05 --> 09:06:06
+Mitch Goudy: Okay.
+
+09:06:07 --> 09:06:11
+Mitch Goudy: I never know how to start this thing, so… I guess…
+
+09:06:11 --> 09:06:26
+Mitch Goudy: I think instead of like rail readiness towards anything, I think I always like to just maybe open the floor for things that people want to talk about. We could talk about that. We could talk about how we have a whole bunch of engineers that are nominally coming available now.
+
+09:06:26 --> 09:06:30
+Mitch Goudy: We could talk about something on the project or proposal board.
+
+09:06:30 --> 09:06:40
+Michael Kivisto: Yeah, I think I… just for me, I think, uh, self-service extensibility and, um, MCP are, like, the biggest things I'm thinking about.
+
+09:06:30 --> 09:06:34
+Mitch Goudy: Kind of open the floor first off before I start moving us.
+
+09:06:40 --> 09:06:42
+Mitch Goudy: Okay.
+
+09:06:42 --> 09:06:45
+Mitch Goudy: Yeah, let's start there.
+
+09:06:44 --> 09:06:46
+Michael Kivisto: Sure.
+
+09:06:46 --> 09:06:47
+Mitch Goudy: Okay.
+
+09:06:46 --> 09:06:47
+Michael Kivisto: Yeah, that's it.
+
+09:06:47 --> 09:06:51
+Mitch Goudy: Should we start with that one since we were just talking about it?
+
+09:06:47 --> 09:06:50
+Michael Kivisto: Yeah, I got it.
+
+09:06:51 --> 09:07:03
+Tyler Collins: Yep. Yeah, why don't I… why don't I kick things off there? Um, okay, so this is a, uh, multi-faceted, um, kind of project here. It encompasses.
+
+09:06:51 --> 09:06:52
+Mitch Goudy: Cool.
+
+09:07:03 --> 09:07:13
+Tyler Collins: a bunch of platform improvements. Um, included in this effort is getting app storage to a state where we can.
+
+09:07:14 --> 09:07:15
+Tyler Collins: uh…
+
+09:07:15 --> 09:07:20
+Tyler Collins: I I suppose, like, mostly leave it where where it is. Right now, like, we.
+
+09:07:20 --> 09:07:28
+Tyler Collins: Uh, as… as the teams are implementing it, there are certain rough edges that make it difficult to… to implement, so…
+
+09:07:28 --> 09:07:31
+Tyler Collins: Um, so app storage is one thing in there.
+
+09:07:31 --> 09:07:37
+Tyler Collins: Security of marketplace apps is another key piece of this.
+
+09:07:37 --> 09:07:41
+Tyler Collins: I've talked about this a bunch of times, but having our production.
+
+09:07:41 --> 09:07:50
+Tyler Collins: Code in the open source is just not a good idea for a bunch of different reasons. So, um, getting that, uh, secured and on our new golden path.
+
+09:07:51 --> 09:07:57
+Tyler Collins: Kind of developer experience for, um, for those is another part of it.
+
+09:07:57 --> 09:08:01
+Tyler Collins: Um, and then there… so those are really the two…
+
+09:08:01 --> 09:08:08
+Tyler Collins: like, in my mind, must-have pieces of this. There are some other parts of this that.
+
+09:08:08 --> 09:08:15
+Tyler Collins: I do absolutely think we should do, but I'm less concerned about doing them immediately. So things like…
+
+09:08:15 --> 09:08:22
+Tyler Collins: Using, uh, delegated access in… in front-end apps, instead of…
+
+09:08:22 --> 09:08:30
+Tyler Collins: impersonating users that that use front end apps or using delegated app access in app actions.
+
+09:08:30 --> 09:08:33
+Tyler Collins: There are some other things, like, uh…
+
+09:08:34 --> 09:08:45
+Tyler Collins: Oh, I guess the other must-have would be, like, monitoring of marketplace apps. Bob wrote an RFC for this a couple weeks ago, and I think it's something that we need.
+
+09:08:45 --> 09:08:49
+Tyler Collins: Given we still continue to have incidents for them.
+
+09:08:49 --> 09:08:54
+Tyler Collins: So those 3 things, I think, are, like, must-have, and I think could be done in…
+
+09:08:54 --> 09:08:56
+Tyler Collins: like…
+
+09:08:56 --> 09:09:04
+Tyler Collins: 6 to 8 weeks, and then there's a bunch of other things that, you know, if we want to say, hey, we'll do this… this first.
+
+09:09:04 --> 09:09:19
+Tyler Collins: branch of self-serve extensibility things that are must-have, and then reevaluate our investment further for these other, um, good things, but maybe closer to nice-to-haves in the new year, like, I'd be perfectly happy with that.
+
+09:09:24 --> 09:09:29
+Mitch Goudy: Okay. Thanks for that. I think that makes a lot of sense.
+
+09:09:29 --> 09:09:42
+Mitch Goudy: I guess I'm probably thinking, for the sake of the way that we plan, does it make sense to just sort of break it up into that first tranche, as you called it, group of stuff that we could do in 6 to 8 weeks, and then we could have another one that sits below it, just for planning purposes?
+
+09:09:42 --> 09:09:55
+Mitch Goudy: Um, regardless of whether or not we do either one, and sounds like, as far as I can tell, this is ready to be worked, you know, Monday, maybe? I mean, I know you're already working on it, but, like, you ready for additional investment come Monday?
+
+09:09:45 --> 09:09:46
+Tyler Collins: Mm-hmm.
+
+09:09:54 --> 09:10:05
+Tyler Collins: Yep. There's epics scoped out down to the PR level. So it's as shovel-ready as shovel-ready gets.
+
+09:10:05 --> 09:10:10
+Mitch Goudy: Dick, love that. Is there a deliverable that I can link to?
+
+09:10:10 --> 09:10:15
+Tyler Collins: There is, yep. Um… yeah, there's a prod deliverable, it's…
+
+09:10:11 --> 09:10:12
+Mitch Goudy: Okay.
+
+09:10:15 --> 09:10:20
+Tyler Collins: It's called Secure Self-Serve Extensibility. Let me link it for you.
+
+09:10:22 --> 09:10:23
+Mitch Goudy: Uh, okay.
+
+09:10:23 --> 09:10:25
+Mitch Goudy: Yeah, I'll let you do that.
+
+09:10:26 --> 09:10:29
+Mitch Goudy: Let me just throw that on there. Uh…
+
+09:10:28 --> 09:10:30
+Tyler Collins: Oh, yeah, I can go in there directly.
+
+09:10:30 --> 09:10:32
+Mitch Goudy: Nope, no problem.
+
+09:10:32 --> 09:10:33
+Tyler Collins: Okay.
+
+09:10:32 --> 09:10:39
+Mitch Goudy: Okay, um… only Jira deliverable… oh, is it actually an Epic?
+
+09:10:40 --> 09:10:42
+Mitch Goudy: Oh, it's an initiative.
+
+09:10:43 --> 09:10:45
+Mitch Goudy: Okay, what…
+
+09:10:43 --> 09:10:45
+Tyler Collins: Oh, um…
+
+09:10:45 --> 09:10:48
+Mitch Goudy: I do the first one…
+
+09:10:48 --> 09:10:51
+Mitch Goudy: That's kind of both, um…
+
+09:10:52 --> 09:10:55
+Tyler Collins: Why don't we do…
+
+09:10:52 --> 09:10:54
+Mitch Goudy: Okay, Tim.
+
+09:10:55 --> 09:10:56
+Tyler Collins: Sorry, go ahead.
+
+09:10:56 --> 09:11:05
+Mitch Goudy: Oh, I was just gonna say, well, we could do it two ways. We could either break this up into two things, or we could just attach this first one for now.
+
+09:11:05 --> 09:11:07
+Tyler Collins: Yeah, let's just do that, that's fine.
+
+09:11:07 --> 09:11:12
+Mitch Goudy: Okay. Because I don't really want to spend too much of our time on this.
+
+09:11:14 --> 09:11:17
+Mitch Goudy: Okay, great. Um…
+
+09:11:18 --> 09:11:20
+Mitch Goudy: Oh, what is this?
+
+09:11:23 --> 09:11:29
+Mitch Goudy: Oh, that's the… okay, that's because that's the, um, the Jira connection. Okay.
+
+09:11:29 --> 09:11:45
+Mitch Goudy: Great. Um, in terms of who is available, I think this kind of leads nicely into a conversation I've had in a few places, but maybe it's worth having it a wide section. So, um, Zach and Ben, correct me if I'm wrong, but our stance with DSI is we are…
+
+09:11:45 --> 09:12:00
+Mitch Goudy: going to ship it, support it, uh, up until certainly, um, the November 13th deadline, and then, um, we're gonna kind of, like, see what people ask for in terms of next steps, like agents API integration, uh, finishing up the GitHub integration.
+
+09:12:00 --> 09:12:04
+Mitch Goudy: Extended to Figma, any of that kind of good stuff, is that all fair and accurate?
+
+09:12:05 --> 09:12:19
+Zachary Yankiver: Yeah, besides the extending to Figma, I think that's… that's a separate project that we'll be pursuing as part of the Figma integration BRD that was approved, but uh, yeah, other than that, I think…
+
+09:12:11 --> 09:12:13
+Mitch Goudy: Okay.
+
+09:12:19 --> 09:12:30
+Zachary Yankiver: Yeah, we can kind of skeleton crew, or Mitch, you and I talked about, like, some sort of, like, rotating support for it, or something, where there's somebody on call to…
+
+09:12:30 --> 09:12:36
+Zachary Yankiver: to manage whatever comes through the beta program, but I don't think we need a full team on it.
+
+09:12:36 --> 09:12:49
+Mitch Goudy: Okay. So, for reference for everybody, currently working on it is, uh, Ryan on the call, obviously, uh, Michael and TW, I would say, are the active participants. So, um…
+
+09:12:49 --> 09:13:08
+Mitch Goudy: I don't know, Ryan, Zach, do you have an opinion about what that looks like for the next few weeks? I think one thing I will say is, if it is possible, it'd be awesome to grab TW for translations. I think that's something that, um, we've talked about as a group, is we need that one more person for the translations plan, if that's.
+
+09:13:08 --> 09:13:13
+Mitch Goudy: Still an option, but everything's up for negotiation. Emily.
+
+09:13:13 --> 09:13:28
+Emily McCammon: The only context I wanted to add is that like with EXO going into private beta, there could be more use of it and more bugs that come in. So I do think it's fair for us to continue to like.
+
+09:13:28 --> 09:13:33
+Emily McCammon: own it during this like little private private beta phase.
+
+09:13:35 --> 09:13:48
+Mitch Goudy: Yep. No, I definitely think we need to be staffed enough to be responsive to really any significant bug or concern that comes up during that phase, right? So, um, certainly don't want to jeopardize that at all.
+
+09:13:49 --> 09:14:04
+Mitch Goudy: So maybe it's worth just sort of, like, saying out loud that the way I'm looking at this right now is I think we have three different buckets to put people in. We have the, you know, existing DSI team, which will transition to, like, kind of the support, uh, rotation role, or sort of, like, beta response role.
+
+09:14:04 --> 09:14:11
+Mitch Goudy: We have self-serve extensibility, and we have translations. I think that's what we're talking about moving these people to. Does anybody feel like that's not…
+
+09:14:11 --> 09:14:13
+Mitch Goudy: the case.
+
+09:14:15 --> 09:14:18
+Mitch Goudy: Okay, cool.
+
+09:14:18 --> 09:14:20
+Mitch Goudy: So…
+
+09:14:20 --> 09:14:22
+Mitch Goudy: Um…
+
+09:14:22 --> 09:14:40
+Mitch Goudy: Maybe one thing that could be helpful, though, just because I think, Tyler, at one point you mentioned that TW was maybe somebody that you had earmarked or had in the back of your head for self-serve extensibility. Do you have a specific seniority level or skill set or anything in mind for who's coming along for this that we could help?
+
+09:14:40 --> 09:14:41
+Mitch Goudy: with…
+
+09:14:42 --> 09:14:53
+Tyler Collins: I don't recall saying that. I mean, I would love to have Tyler, um, but I… I am flexible on whoever can help me here.
+
+09:14:44 --> 09:14:48
+Mitch Goudy: Okay, sorry. Yeah. Yeah.
+
+09:14:53 --> 09:14:56
+Tyler Collins: Um, I think given that I have…
+
+09:14:57 --> 09:15:07
+Tyler Collins: everything, like… like I said, it's… it's scoped down to the PR, like, literal PR levels, so… um… I think whoever is available would… would be…
+
+09:15:07 --> 09:15:12
+Tyler Collins: Whoever is available and has interest in these kinds of things would be just fine.
+
+09:15:14 --> 09:15:18
+Mitch Goudy: Oh, Zach, and then I want to hear, Ryan, what you're thinking.
+
+09:15:17 --> 09:15:22
+Zachary Yankiver: Yeah, just one more thing on DSI.
+
+09:15:22 --> 09:15:34
+Zachary Yankiver: I was hoping to have the time this week, I hadn't had the time, but I wanted to, like, make the first pass at wrapping the, like, CLI flow into a skill, but then…
+
+09:15:23 --> 09:15:24
+Mitch Goudy: Bye.
+
+09:15:34 --> 09:15:45
+Zachary Yankiver: once I get the first pass through, I'll want some support, um, and I could probably put this as another proposal item to, like, get it over the finish line. Um…
+
+09:15:45 --> 09:15:47
+Zachary Yankiver: So…
+
+09:15:47 --> 09:16:01
+Zachary Yankiver: I guess whoever's, like, supporting the DSI side could also support that in between whatever triage from beta program, but I'm open to adding another proposal line item for that here.
+
+09:16:04 --> 09:16:09
+Mitch Goudy: Um, yeah, that makes sense. And then, Brian, what are you thinking?
+
+09:16:10 --> 09:16:11
+Ryun Song: Um…
+
+09:16:11 --> 09:16:15
+Ryun Song: Yeah, so for TW, he's expressed…
+
+09:16:15 --> 09:16:18
+Ryun Song: some desire to.
+
+09:16:18 --> 09:16:20
+Ryun Song: uh…
+
+09:16:20 --> 09:16:37
+Ryun Song: like he. He feels that he's completed his work for the Dsi stuff, and he's like looking forward to a different domain. So I think him moving to the self-serve extensibility with Tyler Collins might be a good opportunity for him that aligns with his desires. And then.
+
+09:16:22 --> 09:16:24
+Mitch Goudy: Okay.
+
+09:16:25 --> 09:16:26
+Mitch Goudy: Ready?
+
+09:16:36 --> 09:16:37
+Mitch Goudy: Okay.
+
+09:16:37 --> 09:16:44
+Ryun Song: Michael Pinero, uh, has expressed, like.
+
+09:16:44 --> 09:16:46
+Ryun Song: Um, kind of…
+
+09:16:46 --> 09:16:57
+Ryun Song: like taking more ownership over Dsi kind of like what he was doing before we made the switch. So II did talk to him about like where.
+
+09:16:52 --> 09:16:54
+Mitch Goudy: Yep.
+
+09:16:57 --> 09:17:11
+Ryun Song: Yeah, where I probably have more time freed up to take on other initiatives, and then he can, like, step in to DSI, where I can still, like, look over and things like that. So those are the two comments that seem to align with what we want to do here.
+
+09:17:04 --> 09:17:05
+Mitch Goudy: Okay.
+
+09:17:11 --> 09:17:30
+Mitch Goudy: Okay, that's really helpful, thank you. Um, let me shoot something out in the dark here, and we can just start to riff off of it. This is not our final, like, answer, just my first thought here. What if we move TW to self-serve extensibility, probably starting next week, and then what if we say, Ryan, um, for the rest of.
+
+09:17:30 --> 09:17:45
+Mitch Goudy: uh, the EXO sort of DSI beta program, you straddle DSI and actually translations, maybe, um, as, like, two sort of things that you're working on, and then just start to, like, shift over to translations as that wraps up, but still with, like, your foot in the door.
+
+09:17:45 --> 09:17:50
+Mitch Goudy: on DSI and supporting Panera while he continues to full-time support the project.
+
+09:17:50 --> 09:17:52
+Mitch Goudy: How does that land for people?
+
+09:17:55 --> 09:17:57
+Zachary Yankiver: I'm good with that.
+
+09:17:57 --> 09:17:59
+Mitch Goudy: Okay.
+
+09:17:59 --> 09:18:07
+Mitch Goudy: Ryan, I I'm gonna ask even though it's ridiculous because you've never given me anything but one answer about this. Is that something that you would be interested in?
+
+09:18:08 --> 09:18:14
+Ryun Song: Uh, yeah, I'm willing to try it. I don't know if I'm super excited, but I'm definitely willing to try it. And then…
+
+09:18:13 --> 09:18:14
+Mitch Goudy: Okay.
+
+09:18:14 --> 09:18:16
+Ryun Song: Um…
+
+09:18:16 --> 09:18:26
+Ryun Song: Yeah, the things I'm most excited about, it's, like, anything related to Hyperforce or things, like, coming into… I know translations will be part of the future, but, like, anything Salesforce-specific, it's, like.
+
+09:18:25 --> 09:18:26
+Mitch Goudy: Uh-huh.
+
+09:18:26 --> 09:18:31
+Ryun Song: Anything that comes up there would be something I want to try.
+
+09:18:28 --> 09:18:29
+Mitch Goudy: Okay.
+
+09:18:31 --> 09:18:33
+Mitch Goudy: Okay.
+
+09:18:32 --> 09:18:40
+Tyler Collins: Yeah, we'll… we'll have… we'll have that kind of stuff, um, pro… probably in the new year. Um, conversations and planning are still…
+
+09:18:40 --> 09:18:47
+Tyler Collins: ongoing for that. So stay tuned. But yeah, nothing. Nothing is concrete there yet.
+
+09:18:48 --> 09:19:07
+Mitch Goudy: Yeah, and honestly, I appreciate the really frank answer, and why don't we just say, let's start with that, and just have that be a conversation, and we can swap you in for somebody else, too. I think that probably what I have understood is that a lot of people are interested in translations, and probably we can just be moving people around, so if the Hyperforce opportunity opens up, let's make sure that you're first in line for the.
+
+09:18:48 --> 09:18:50
+Ryun Song: Yep, sounds good. Yeah.
+
+09:19:07 --> 09:19:15
+Mitch Goudy: That sounds good with everybody. Okay, I'm not hearing any concerns, so let's… let's kind of do that. I will, um…
+
+09:19:15 --> 09:19:31
+Mitch Goudy: Again, I don't like to do all the dance moves with everybody on the call, I think that's expensive, but I'll go ahead and just sort of have those conversations with the associated people and, um, kind of mark that up in here so that we have, uh, that team. So, um, yeah, so I think you already said yes, but…
+
+09:19:31 --> 09:19:35
+Mitch Goudy: Tyler, you're ready for another Tyler, uh, as soon as Monday to join you.
+
+09:19:36 --> 09:19:39
+Tyler Collins: Yeah. Yeah, that'd be great. Thanks.
+
+09:19:38 --> 09:19:54
+Mitch Goudy: Okay. Cool. Yeah. I'm sure he'd be excited about that. Okay. And then let's just, like, make sure that, like, yeah, I'm sure Zach and Emily, you'll let us know, but if it feels like we're not getting the response, or the headcount that we need to to respond to EXO stuff, that continues to be job one.
+
+09:19:54 --> 09:19:59
+Mitch Goudy: So, we'll make sure that we maybe shift the balance back if we need somebody else to help out.
+
+09:20:00 --> 09:20:01
+Mitch Goudy: Okay.
+
+09:20:01 --> 09:20:04
+Mitch Goudy: Um, alright, so I believe that…
+
+09:20:04 --> 09:20:13
+Mitch Goudy: Uh, is everybody on DSI? Um, Chase, how accurate is it that you are unassigned as of…
+
+09:20:13 --> 09:20:15
+Mitch Goudy: Monday, I feel like that is not true.
+
+09:20:15 --> 09:20:18
+Chase Poirier: Yeah. Probably inaccurate.
+
+09:20:17 --> 09:20:19
+Mitch Goudy: Okay.
+
+09:20:19 --> 09:20:24
+Mitch Goudy: Uh, where… where are you, actually? Is there someplace that we can tie you to that would make that…
+
+09:20:24 --> 09:20:26
+Mitch Goudy: Not inaccurate.
+
+09:20:24 --> 09:20:35
+Chase Poirier: Uh, me and Tyler Pena are moving into MCP 2.0, and then also SDK generation is the ongoing project I'm on to.
+
+09:20:35 --> 09:20:42
+Mitch Goudy: Okay. Cool. Can I give you just, like, a note, either you or Morgan when he's back to, just kinda get that.
+
+09:20:42 --> 09:20:45
+Mitch Goudy: Tidied up in here so that we have this well reflected.
+
+09:20:45 --> 09:20:47
+Mitch Goudy: Um…
+
+09:20:46 --> 09:20:47
+Chase Poirier: Yeah.
+
+09:20:47 --> 09:20:49
+Mitch Goudy: Sweet.
+
+09:20:49 --> 09:20:54
+Mitch Goudy: Uh, and yep, we'll get Harika assigned to translations, um…
+
+09:20:54 --> 09:21:02
+Mitch Goudy: Got Ryan. Uh, TC, yeah, you'll be on self-serve extensibility, we'll move that. Same with TW.
+
+09:21:03 --> 09:21:13
+Mitch Goudy: And then, Jared, who is the person who always ends up with the weirdest, like, fractional ownership of things, do we need to find something 30% of your time to do, or is that not really…
+
+09:21:13 --> 09:21:14
+Mitch Goudy: Necessary.
+
+09:21:13 --> 09:21:31
+Jared Jolton: Yeah, I need work. We've made just super rapid progress on the platform SLOs. There's like a few tickets left for that and there's a long tail there with like adjusting thresholds over the next couple weeks, but certainly not 50% of my allocation or whatever's on there now.
+
+09:21:31 --> 09:21:35
+Jared Jolton: Um, and then, yeah, I think with the Salesforce apps, um…
+
+09:21:35 --> 09:21:41
+Jared Jolton: I mean, Zach, we're kind of like we're we're hitting. We'll be done with those next week. You think? Yeah.
+
+09:21:41 --> 09:21:56
+Zachary Yankiver: Yeah, uh, for sure. I think, I think so, but it's just a matter of, like, what other apps might trickle in, but then as that come, those come up, I'll add them as proposals. Um, the only, the only other thing that came to mind, um, today.
+
+09:21:42 --> 09:21:43
+Jared Jolton: Okay.
+
+09:21:56 --> 09:21:58
+Zachary Yankiver: was, uh…
+
+09:21:58 --> 09:22:08
+Zachary Yankiver: What happened with the, like, full-store implementation? Like, I don't know how that works with, like, apps going forward. Is that, like, just part of…
+
+09:22:08 --> 09:22:12
+Zachary Yankiver: The commit process into the new.
+
+09:22:12 --> 09:22:17
+Zachary Yankiver: internal apps repo, or, like, what it… what happens there? Just cause, like…
+
+09:22:15 --> 09:22:17
+Jared Jolton: Exactly right.
+
+09:22:17 --> 09:22:20
+Zachary Yankiver: Oh, okay, great, cause, uh…
+
+09:22:18 --> 09:22:26
+Jared Jolton: Yeah, we decided that as apps get brought into the internal repo, they'll get full story automatically, and that's kind of how that's wired up now.
+
+09:22:25 --> 09:22:34
+Zachary Yankiver: Okay, so we'll have to move Commerce Cloud there, because I'm definitely going to want to track more usability, um…
+
+09:22:34 --> 09:22:40
+Zachary Yankiver: as we, like, market that, uh, as, like, a relaunch, so I'll, uh…
+
+09:22:40 --> 09:22:41
+Jared Jolton: Nice.
+
+09:22:40 --> 09:22:45
+Zachary Yankiver: I can submit a PR to move it into that repo.
+
+09:22:46 --> 09:22:47
+Jared Jolton: Cool.
+
+09:22:49 --> 09:22:50
+Mitch Goudy: Yeah, Ben?
+
+09:22:50 --> 09:22:59
+Ben Golden: Uh, I was just gonna add on the Salesforce Marketing Cloud integrations. Um, Zach, I have it on our one-on-one to talk about next week.
+
+09:22:59 --> 09:23:04
+Ben Golden: But just to give the rest of the group a heads up, I think we have to…
+
+09:23:04 --> 09:23:10
+Ben Golden: Uh, explore what it looks like to have the connection be auto-syncing.
+
+09:23:10 --> 09:23:18
+Ben Golden: like, what we did with the Braze apps, etc. Um… I… like, there's…
+
+09:23:14 --> 09:23:15
+Mitch Goudy: Yeah.
+
+09:23:18 --> 09:23:34
+Ben Golden: like, we're just… it's just really hard to argue that we're… that we have a real integration until we have that part of it as well. Um, because, you know, if it's… if it's just, like, you click, and then it pushes it over, for sure that demos well, and it's like…
+
+09:23:34 --> 09:23:45
+Ben Golden: helpful, because you don't have to copy and paste and rely on that sort of shit. But it's, like, really the value comes when you can just, like, you know, make the connection, and then the content's always sinking across.
+
+09:23:45 --> 09:23:57
+Zachary Yankiver: Yeah, and that's the way it works for Marketing Cloud Engagement. It's the Marketing Cloud Next app because of the OAuth piece of it. So yeah, I think Jared and I talked about some extensibility.
+
+09:23:58 --> 09:24:04
+Zachary Yankiver: capabilities to, like, expand for how those functions can work, right, Jared?
+
+09:24:11 --> 09:24:18
+Ben Golden: Is it? Did we do that for Braze and it's OAuth? Don't we, like, store the token?
+
+09:24:18 --> 09:24:19
+Ben Golden: Temporarily.
+
+09:24:18 --> 09:24:30
+Mitch Goudy: We… we store it, but I don't think it… the… the eventing on this, which I suspect is what Tyler wants to talk about, is… I don't think works like that. I think you… you still have to push-pull on it. I don't think you get, like, automatic syn.
+
+09:24:31 --> 09:24:32
+Mitch Goudy: Tyler?
+
+09:24:32 --> 09:24:38
+Tyler Collins: Yeah, I was just wondering what direction we're talking about from us to them, or from them to us.
+
+09:24:36 --> 09:24:37
+Mitch Goudy: Yeah.
+
+09:24:37 --> 09:24:39
+Ben Golden: From us to them.
+
+09:24:38 --> 09:24:40
+Zachary Yankiver: Pass it to them.
+
+09:24:40 --> 09:24:41
+Tyler Collins: Okay.
+
+09:24:42 --> 09:24:46
+Mitch Goudy: Yeah, that would be fine then, right? Because we could just use…
+
+09:24:46 --> 09:24:50
+Mitch Goudy: Well, I don't know if we want to, we could use, like, webhooks or something.
+
+09:24:53 --> 09:24:59
+Tyler Collins: Yeah, so… so I guess the challenge is that they don't have…
+
+09:24:59 --> 09:25:09
+Tyler Collins: There's no notion of, like, an app identity. Is that right? Like, it has to be performed as a user, and then therefore the user has to… yeah, okay, that makes sense.
+
+09:25:08 --> 09:25:10
+Zachary Yankiver: Yep.
+
+09:25:09 --> 09:25:12
+Tyler Collins: Yeah, that's a challenge. Um…
+
+09:25:13 --> 09:25:14
+Mitch Goudy: Eh…
+
+09:25:14 --> 09:25:17
+Tyler Collins: that, uh, so…
+
+09:25:17 --> 09:25:19
+Tyler Collins: That can be done.
+
+09:25:21 --> 09:25:26
+Tyler Collins: With, like, a direct integration to Hyperforce?
+
+09:25:26 --> 09:25:29
+Tyler Collins: In the future, like, theoretically?
+
+09:25:29 --> 09:25:30
+Jared Jolton: Mmhm.
+
+09:25:29 --> 09:25:32
+Tyler Collins: Um, that's not… it's not a…
+
+09:25:32 --> 09:25:33
+Tyler Collins: Okay.
+
+09:25:33 --> 09:25:36
+Tyler Collins: Reality, uh, in the near future, though.
+
+09:25:41 --> 09:26:00
+Ben Golden: Let me ask the dumb question like, why can't we store the Oauth token that they authenticate with and then use that when the entries get updated to push it over? I appreciate that wouldn't work forever. You'd have to sort of like come refresh the token.
+
+09:25:41 --> 09:25:42
+Mitch Goudy: Okay.
+
+09:26:00 --> 09:26:03
+Ben Golden: Whatever the expiration is. But…
+
+09:26:03 --> 09:26:06
+Ben Golden: Is that not a feasible path?
+
+09:26:06 --> 09:26:16
+Mitch Goudy: an identity problem, right? Like, you would just be… you don't have, like, an app doing it, it would be, like, a person, and I think… I would assume that is insufficient for what we're talking about.
+
+09:26:16 --> 09:26:27
+Zachary Yankiver: And it's the same person that configured the app, although, like, it could be anybody in that space that's, like, making the changes so auditability gets disrupted.
+
+09:26:24 --> 09:26:25
+Tyler Collins: Yeah.
+
+09:26:27 --> 09:26:29
+Mitch Goudy: Yeah.
+
+09:26:29 --> 09:26:40
+Zachary Yankiver: But not saying that that's not a solution, like, maybe that's something we'd be willing to offer for the value of the auto-sync to, like.
+
+09:26:40 --> 09:26:45
+Zachary Yankiver: be a placeholder until we get a better solution in place.
+
+09:26:45 --> 09:26:55
+Mitch Goudy: It doesn't sound like we've necessarily completely thought through this at all. Does it… is this something that we should have some technical investigation, investment into, to see what our options are?
+
+09:26:55 --> 09:26:56
+Ben Golden: Totally.
+
+09:26:55 --> 09:27:01
+Mitch Goudy: I don't… unless somebody feels like we flipped over a return of stone, but it doesn't really sound like anybody's thought about this yet.
+
+09:27:01 --> 09:27:04
+Zachary Yankiver: Thought about it very surface level, yeah.
+
+09:27:04 --> 09:27:05
+Mitch Goudy: Yeah.
+
+09:27:06 --> 09:27:08
+Jared Jolton: We did, like, uh…
+
+09:27:08 --> 09:27:10
+Jared Jolton: you know, uh…
+
+09:27:11 --> 09:27:16
+Jared Jolton: This would probably mean another security review, right?
+
+09:27:14 --> 09:27:16
+Tyler Collins: Yes.
+
+09:27:15 --> 09:27:34
+Zachary Yankiver: Yeah, that's fine, but I mean, once the app is live, I mean, this isn't gonna be, like, something we put in place before the app goes live. This is, like, next iteration, so we would just have to, like, update the OAuth ECA package, and with whatever net new credentials, and probably submit some new.
+
+09:27:23 --> 09:27:25
+Jared Jolton: Okay.
+
+09:27:25 --> 09:27:26
+Jared Jolton: Okay.
+
+09:27:34 --> 09:27:41
+Zachary Yankiver: our, like, documentation to them, but I don't think that's, like, that shouldn't be the blocker.
+
+09:27:43 --> 09:27:45
+Zachary Yankiver: Mm-mm.
+
+09:27:44 --> 09:27:52
+Mitch Goudy: Um, is this what we sic Jared the Fixer Jolton on with his 37.3% allocation time?
+
+09:27:51 --> 09:27:54
+Zachary Yankiver: Yeah, Jared.
+
+09:27:54 --> 09:27:56
+Mitch Goudy: Okay.
+
+09:27:54 --> 09:27:56
+Jared Jolton: Okay, yeah.
+
+09:27:56 --> 09:28:05
+Mitch Goudy: Should we do that? Yeah, does that make sense? Just feel like you explore that space, see what solutions you can uncover? Feels like you, honestly, you probably have the right skill set for this anyway, so…
+
+09:28:02 --> 09:28:03
+Jared Jolton: Sounds good.
+
+09:28:04 --> 09:28:06
+Jared Jolton: Yeah, totally.
+
+09:28:05 --> 09:28:07
+Mitch Goudy: That's a good task for you. Okay.
+
+09:28:06 --> 09:28:08
+Zachary Yankiver: And, like, as we…
+
+09:28:08 --> 09:28:09
+Mitch Goudy: Okay.
+
+09:28:08 --> 09:28:22
+Zachary Yankiver: progress with, like, more and more Salesforce integrations, I think it's just, like, something we need to solve for anyways. And then, on top of that, like, any other app that's using OAuth, I think, like, an auto-sync…
+
+09:28:22 --> 09:28:25
+Zachary Yankiver: is very valuable there, too.
+
+09:28:26 --> 09:28:36
+Zachary Yankiver: future partner integrations or whatever platform integrations we're building will leverage that, and it would be really impactful.
+
+09:28:36 --> 09:28:37
+Jared Jolton: Totally.
+
+09:28:37 --> 09:28:38
+Mitch Goudy: Cool.
+
+09:28:40 --> 09:28:42
+Mitch Goudy: Okay, love that.
+
+09:28:40 --> 09:28:46
+Jared Jolton: Yeah, why don't we just drag that out, like, another week or two? Is that possible?
+
+09:28:47 --> 09:28:49
+Jared Jolton: the MCN…
+
+09:28:47 --> 09:28:49
+Mitch Goudy: Everything is possible.
+
+09:28:50 --> 09:28:57
+Zachary Yankiver: Is it ti- I think it's tied to the deliverable. So, um…
+
+09:28:50 --> 09:28:52
+Mitch Goudy: Uh…
+
+09:28:51 --> 09:28:53
+Jared Jolton: When you are looking.
+
+09:28:53 --> 09:28:56
+Jared Jolton: Oh, okay.
+
+09:28:56 --> 09:29:01
+Mitch Goudy: Yeah. Yeah, but you can lie. You can lie about it, and then it just doesn't line up.
+
+09:28:57 --> 09:28:58
+Zachary Yankiver: Maybe not.
+
+09:29:01 --> 09:29:02
+Zachary Yankiver: Okay.
+
+09:29:01 --> 09:29:03
+Jared Jolton: Cool.
+
+09:29:01 --> 09:29:06
+Mitch Goudy: Here's the great thing, and you just go over here, and you lie about this too.
+
+09:29:07 --> 09:29:09
+Mitch Goudy: And I'll put… I'll put my name on it.
+
+09:29:07 --> 09:29:09
+Zachary Yankiver: Yeah, but this…
+
+09:29:09 --> 09:29:15
+Zachary Yankiver: But this is tied to a release. We can't… we can't change this beyond…
+
+09:29:15 --> 09:29:16
+Jared Jolton: Oh.
+
+09:29:16 --> 09:29:21
+Zachary Yankiver: I guess, no, that's fine. That's fine, because the release will be November 17th.
+
+09:29:21 --> 09:29:25
+Zachary Yankiver: So it should be… I don't know, if I get pushback from…
+
+09:29:22 --> 09:29:24
+Jared Jolton: Okay.
+
+09:29:25 --> 09:29:28
+Zachary Yankiver: PMM, I'll change it back. No big deal.
+
+09:29:27 --> 09:29:33
+Mitch Goudy: It's okay, because I did it with my name, and I'll be on pat leave when that happens, so you can just say that Mitch did it wrong.
+
+09:29:33 --> 09:29:35
+Zachary Yankiver: I don't know what he was thinking.
+
+09:29:33 --> 09:29:35
+Mitch Goudy: Throw me in the bus.
+
+09:29:35 --> 09:29:39
+Mitch Goudy: Yeah, he was just going wild. You know those engineers?
+
+09:29:35 --> 09:29:38
+Zachary Yankiver: Didn't tell him he could do that.
+
+09:29:39 --> 09:29:41
+Mitch Goudy: No respect for the process.
+
+09:29:41 --> 09:29:46
+Mitch Goudy: Um, okay, cool. So that sounds good. Um…
+
+09:29:47 --> 09:29:53
+Mitch Goudy: what else can we talk about? I feel like that's gonna solve all of our in-progress, in-flight stuff.
+
+09:29:55 --> 09:29:57
+Mitch Goudy: Uh, Emily.
+
+09:29:56 --> 09:30:12
+Emily McCammon: It's really small, really small topic. So the Ui foundations team who drove the new navigation has intercepted some feedback as it relates to the information architecture of the app section, and they actually like designed a solution for it. And they were like.
+
+09:30:12 --> 09:30:30
+Emily McCammon: they they came to me and were like, Hey, can you all like pick this up? And it's not like big scope work. It's small scope work. And I just wanted to check in with Zach like for stuff like that. Do you want me to put it in pipeline manager, or do I put it in a backlog ticket, or like, where do we track this kind of thing?
+
+09:30:30 --> 09:30:38
+Zachary Yankiver: Yeah, put it in Pipe Manager for now as a proposal. I think, like, this actually might tie in nicely with some other…
+
+09:30:38 --> 09:30:44
+Zachary Yankiver: larger marketplace changes we want to make, um, that I might, like, bundle together.
+
+09:30:44 --> 09:30:46
+Zachary Yankiver: Um…
+
+09:30:46 --> 09:30:49
+Zachary Yankiver: So, yeah.
+
+09:30:47 --> 09:31:04
+Emily McCammon: Okay, I'll I'll log it as a proposal. And I think that's a great idea, because it's there's nothing like super urgent about it. But I was like, Oh, this is just like something we should do. You know what I mean like. It's like a quality of life. It's gonna make everyone's life easier if we do do it kind of thing. So.
+
+09:31:03 --> 09:31:19
+Zachary Yankiver: Yeah, it's all, like, very nested and hidden, and if you have, like, apps that you, like, page-level apps that you have on the sidebar, they kind of, like, hide underneath, like, the next section, and it's hard to navigate, so I'm assuming that's what they're solving for, which I'm pumped about.
+
+09:31:04 --> 09:31:06
+Emily McCammon: I think having…
+
+09:31:19 --> 09:31:23
+Zachary Yankiver: Um, would love to see those designs, too, if they're available.
+
+09:31:19 --> 09:31:21
+Emily McCammon: Yep.
+
+09:31:23 --> 09:31:34
+Emily McCammon: Okay, once I get that written up, I'll share it directly with you so that you can, like, add context or add comments or, you know, we can kind of take it from there, basically.
+
+09:31:36 --> 09:31:37
+Mitch Goudy: Mm-mm.
+
+09:31:38 --> 09:31:41
+Emily McCammon: That's it for me.
+
+09:31:41 --> 09:31:43
+Mitch Goudy: Cool, thanks.
+
+09:31:43 --> 09:31:46
+Mitch Goudy: Uh, peace.
+
+09:31:47 --> 09:31:54
+Chase Poirier: Yeah, I had maybe a question topic on render SDK. So we…
+
+09:31:54 --> 09:32:10
+Chase Poirier: Uh, shipped it, but we still have, like, essentially buckets of, like, fast follow work, as well as supporting optimization, uh, team throughout, like, until they're able to commit or, like, deliver their end of the SDK.
+
+09:32:10 --> 09:32:13
+Chase Poirier: Does that work, that we need to, like…
+
+09:32:13 --> 09:32:24
+Chase Poirier: show in Pipeman here, or, like, how do we want to go about that, essentially? Because I think, like, myself will be there, and then Lisa will be kind of, like, allocated to that a little bit.
+
+09:32:25 --> 09:32:40
+Mitch Goudy: yeah, I would typically say we should just throw this in there, even if it's like a slam dunk that we're gonna work on it, it's easy enough to just throw it in there. So, um, yeah, whatever you think the smallest molecule of that work is, um, if you want to break it up into two things or one.
+
+09:32:41 --> 09:32:44
+Chase Poirier: Cool. Okay. Yeah.
+
+09:32:41 --> 09:32:48
+Mitch Goudy: Does that sound good? Cool. I don't know if anybody disagrees, but that's my thought. Good. Mike, what's up?
+
+09:32:49 --> 09:32:52
+Michael Kivisto: Yeah, I just wanted to ask about, are you…
+
+09:32:53 --> 09:32:59
+Michael Kivisto: Chase, are you working? Is somebody working on the OpenAPI?
+
+09:32:59 --> 09:33:03
+Michael Kivisto: Automated SDK generation, or…
+
+09:33:03 --> 09:33:05
+Michael Kivisto: What's happening?
+
+09:33:03 --> 09:33:13
+Chase Poirier: Yeah, that's the kind of core thing going on for myself, Ethan, Michael, and Lisa's helping out a little bit there.
+
+09:33:13 --> 09:33:18
+Michael Kivisto: Okay, where… where is… was it there, Mitch, on the timeline? I didn't…
+
+09:33:18 --> 09:33:21
+Chase Poirier: I think we called it generated SDKs.
+
+09:33:18 --> 09:33:20
+Mitch Goudy: Yeah, that's a good…
+
+09:33:23 --> 09:33:30
+Michael Kivisto: Oh, okay, oh, it's up there in the purple, I was looking at all the, like, orange shit. Okay, I see. Alright, cool.
+
+09:33:23 --> 09:33:24
+Chase Poirier: Ah, okay.
+
+09:33:26 --> 09:33:28
+Mitch Goudy: Yeah.
+
+09:33:30 --> 09:33:31
+Mitch Goudy: Good.
+
+09:33:30 --> 09:33:36
+Michael Kivisto: And then, uh, MCP stuff is just… what is that? That's just discovery, you're doing…
+
+09:33:36 --> 09:33:38
+Michael Kivisto: Like.
+
+09:33:38 --> 09:33:40
+Michael Kivisto: When you're not on this, or…
+
+09:33:41 --> 09:34:02
+Chase Poirier: Yeah, that's, uh, me and Tyler Pena. We kind of started to outline, like, architecture there, and then I think, like, our next steps are sync with, um, Tyler Collins and start to outline, like, do these work streams make sense for MCP 2.0? I know you mentioned translations, too, like, that would probably get added into that.
+
+09:33:47 --> 09:33:48
+Michael Kivisto: Okay.
+
+09:34:01 --> 09:34:02
+Michael Kivisto: Yeah.
+
+09:34:02 --> 09:34:03
+Chase Poirier: Bucket, so.
+
+09:34:02 --> 09:34:12
+Michael Kivisto: Yeah, that… that's just… yeah, that's just something I'm interested in. We… we… just for back… just quick background on that, we… we talked to somebody from Salesforce, uh, who is…
+
+09:34:13 --> 09:34:20
+Michael Kivisto: working on something that's called ACA, and it's got translations in there. And then he had…
+
+09:34:20 --> 09:34:24
+Michael Kivisto: asked. He had inquired about that, so…
+
+09:34:24 --> 09:34:34
+Michael Kivisto: you know, in the interest of… I don't want to derail anything with the MCP or the translations GA, but I just thought that would be something interesting to look at.
+
+09:34:34 --> 09:34:40
+Michael Kivisto: seeing about bringing in, um, that kind of tooling to MCP, so…
+
+09:34:40 --> 09:34:44
+Michael Kivisto: Yeah, if you just have a casual conversation with…
+
+09:34:44 --> 09:34:47
+Michael Kivisto: Adrian about it, that'd be great.
+
+09:34:48 --> 09:34:49
+Chase Poirier: Can you?
+
+09:34:51 --> 09:35:07
+Mitch Goudy: Um, my topic was really just a question for the, uh, product crew. Just want to make sure you all are feeling good about where design sets landed, our current plan with them, which is basically, I don't think we have any sort of assigned work or plan at the moment, and we're cool to just let that rock for a bit.
+
+09:35:07 --> 09:35:09
+Mitch Goudy: Emily?
+
+09:35:08 --> 09:35:24
+Emily McCammon: Yeah, I feel really good about it. And actually, Andrew presented the design solution to Carl this morning. I know Andrew's on the call. Zach and Tyler were there. And I think the questions that came up about it were really down to edge cases, refinement.
+
+09:35:24 --> 09:35:34
+Emily McCammon: some questions about scope, that kind of thing, so I actually think, like, the solution is trending towards a very good place, and then, um…
+
+09:35:35 --> 09:35:40
+Emily McCammon: Yeah, I don't have any comments about who picks it up or when at this point.
+
+09:35:39 --> 09:35:41
+Zachary Yankiver: Yeah, I think…
+
+09:35:41 --> 09:35:46
+Zachary Yankiver: Ben, correct me if I'm wrong, last time we spoke, we're not like…
+
+09:35:46 --> 09:36:01
+Zachary Yankiver: we're not anticipating that the actual work will fall to our team. We're just like committed to the discovery and the solution plan. But like after that, it might be the core Xo team that picks it up. Am I off on that?
+
+09:36:02 --> 09:36:10
+Ben Golden: Yeah, I mean, emphasizing the word might there, it's uncertain. I think…
+
+09:36:05 --> 09:36:06
+Zachary Yankiver: Okay.
+
+09:36:10 --> 09:36:16
+Ben Golden: The next step on that stuff, Zach, is for us to…
+
+09:36:16 --> 09:36:17
+Ben Golden: present…
+
+09:36:17 --> 09:36:32
+Ben Golden: what we found that makes us believe that we should still build this back to the skeptics that we got from the architecture review, and see if we can build alignment that we all believe we should build this, despite the fact that there is a code-only path.
+
+09:36:32 --> 09:36:37
+Ben Golden: And then, once we have that alignment, we'll figure out who actually does the work.
+
+09:36:36 --> 09:36:42
+Zachary Yankiver: Yeah, yeah, we're definitely in the thick of discovery, and just a quick update, getting, like.
+
+09:36:42 --> 09:36:45
+Zachary Yankiver: the anticipated mixed signals of.
+
+09:36:45 --> 09:36:57
+Zachary Yankiver: designers not wanting to do this in XO and stick in Figma, and developers should own it, and then also, like, some excitement around giving designers the ability to have these controls, so, like.
+
+09:36:57 --> 09:37:04
+Zachary Yankiver: Um, still struggling to get… I have, like, one or two more DPP customer meetings on the calendar, and I'm…
+
+09:37:04 --> 09:37:12
+Zachary Yankiver: I'm bumping the others that I've already reached out to to get more feedback, um, but…
+
+09:37:12 --> 09:37:18
+Zachary Yankiver: Just to, like, as it stands now, kind of aligns with my expectations of, like.
+
+09:37:18 --> 09:37:32
+Zachary Yankiver: If you want to do it in code, here are the best practices, go ahead. If you don't, then we'll build a solution for you. And so I think that's probably the direction as of now that we're leaning to, or it's just to give the group a…
+
+09:37:32 --> 09:37:33
+Zachary Yankiver: Heads up.
+
+09:37:36 --> 09:37:46
+Mitch Goudy: Cool. Yeah, I just want to make sure that, uh, we had a plan, everybody's temperature was good on that, that we weren't having… wasn't, like, a bystander thing of everybody thinking someone else was running with it, but sounds like we're good.
+
+09:37:47 --> 09:37:49
+Mitch Goudy: Um…
+
+09:37:49 --> 09:37:59
+Mitch Goudy: Okay, so I would say we can either move on, if we want to talk about any proposals that are coming up, that would be one option for how we could spend the time. Um…
+
+09:37:59 --> 09:38:04
+Mitch Goudy: Or we can just be done early, I don't really know where folks end up.
+
+09:38:05 --> 09:38:15
+Zachary Yankiver: I mean, I did recently, uh, create… just, like, on this call, I created the… and proposed the wrap DSI into a skill item, the second down and proposed.
+
+09:38:15 --> 09:38:17
+Zachary Yankiver: So.
+
+09:38:16 --> 09:38:17
+Mitch Goudy: Wait.
+
+09:38:18 --> 09:38:24
+Zachary Yankiver: So, I don't know if we need to scope it out or anything, and I'm definitely gonna, like, own the first…
+
+09:38:24 --> 09:38:26
+Zachary Yankiver: pass at it, but…
+
+09:38:26 --> 09:38:29
+Zachary Yankiver: I don't know what we need to do to move it along.
+
+09:38:26 --> 09:38:28
+Mitch Goudy: Yeah.
+
+09:38:27 --> 09:38:28
+Tyler Collins: I…
+
+
+--- PART 2 (recording restarted after host dropped) ---
+
+09:39:06 --> 09:39:08
+Tyler Collins: Happen there.
+
+09:39:07 --> 09:39:13
+Zachary Yankiver: I did this on a partner call the other day. I think Mike, who's the host, probably had to drop.
+
+09:39:14 --> 09:39:19
+Zachary Yankiver: Whoever's the host, they cancel the meeting, it gets dropped.
+
+09:39:14 --> 09:39:17
+Tyler Collins: Oh, and then it…
+
+09:39:17 --> 09:39:20
+Tyler Collins: And then it made the whole meeting. Oh, okay.
+
+09:39:21 --> 09:39:31
+Tyler Collins: Um, anyway, what I was saying was, um, if you could just have your agent, as you implement this, just spit out a…
+
+09:39:31 --> 09:39:41
+Tyler Collins: like, what it's planning to do for it, and just share that in, you know, wherever, share it in the engineering channel, or the AI chat channel.
+
+09:39:41 --> 09:39:48
+Tyler Collins: Um, because it could go a couple different ways. It could be, like, one skill that says, like, use the…
+
+09:39:48 --> 09:39:53
+Tyler Collins: the CLI and, you know, run the whole thing, or it could be many skills.
+
+09:39:53 --> 09:39:56
+Tyler Collins: Um, so I would just be curious to, like.
+
+09:39:56 --> 09:40:02
+Tyler Collins: See what direction your agent thinks is best and why.
+
+09:40:01 --> 09:40:05
+Zachary Yankiver: Okay, can I just use our DSI channel?
+
+09:40:05 --> 09:40:07
+Zachary Yankiver: Does that work?
+
+09:40:06 --> 09:40:09
+Tyler Collins: Yeah. Yep. Yep. Yeah. Totally. Yep.
+
+09:40:07 --> 09:40:12
+Zachary Yankiver: Okay. Uh, yeah, I'll have it map out a plan, and then share it. I think…
+
+09:40:12 --> 09:40:17
+Zachary Yankiver: TW called out, like, a good potential blocker for this, which is, like…
+
+09:40:17 --> 09:40:19
+Zachary Yankiver: How do we?
+
+09:40:19 --> 09:40:29
+Zachary Yankiver: add CMA tokens, um, via Skill, so that's something I wanted to, like, give me some options on as well, on what we can propose.
+
+09:40:27 --> 09:40:29
+Tyler Collins: Yeah…
+
+09:40:29 --> 09:40:31
+Tyler Collins: Yeah.
+
+09:40:31 --> 09:40:33
+Tyler Collins: Um, because…
+
+09:40:33 --> 09:40:39
+Tyler Collins: What actually comes to mind for me there is not quite wrapping…
+
+09:40:39 --> 09:40:43
+Tyler Collins: the CLI as a whole. It's more of, like.
+
+09:40:44 --> 09:40:50
+Tyler Collins: There are… the CLI composes a bunch of different functions.
+
+09:40:50 --> 09:40:51
+Tyler Collins: And…
+
+09:40:52 --> 09:40:53
+Tyler Collins: I think…
+
+09:40:54 --> 09:40:58
+Tyler Collins: We might want it to be something more like.
+
+09:40:58 --> 09:41:07
+Tyler Collins: a skill per… a skill per function, and then the API calls are handled by…
+
+09:41:08 --> 09:41:11
+Tyler Collins: Um, I don't know, maybe, like…
+
+09:41:11 --> 09:41:16
+Tyler Collins: Maybe the MCP can do some of this stuff too, hypothetically.
+
+09:41:15 --> 09:41:18
+Zachary Yankiver: Yeah, yeah.
+
+09:41:16 --> 09:41:24
+Tyler Collins: So yeah, anyway, I don't have concrete ideas on there. I would just be curious to see what a rough plan would look like.
+
+09:41:23 --> 09:41:30
+Zachary Yankiver: Sounds good. Yeah, I'll, uh, I'll spin that up at some point early to mid next week and share it.
+
+09:41:30 --> 09:41:33
+Tyler Collins: Okay. Cool. Thanks.
+
+09:41:37 --> 09:41:39
+Mitch Goudy: Okay.
+
+09:41:37 --> 09:41:40
+Zachary Yankiver: Who left the meeting that made it all?
+
+09:41:40 --> 09:41:42
+Zachary Yankiver: Cancel.
+
+09:41:42 --> 09:41:44
+Mitch Goudy: What do you think?
+
+09:41:46 --> 09:41:48
+Mitch Goudy: Good.
+
+09:41:48 --> 09:41:50
+Mitch Goudy: One option here for public apology.
+
+09:41:50 --> 09:41:52
+Zachary Yankiver: Okay.
+
+09:41:52 --> 09:41:54
+Mitch Goudy: Okay.
+
+09:41:53 --> 09:41:58
+Ben Golden: When in doubt, blame Ben. That's a good policy in life.
+
+09:42:00 --> 09:42:02
+Zachary Yankiver: Ben, what the hell, man?
+
+09:42:00 --> 09:42:01
+Mitch Goudy: Yeah.
+
+09:42:02 --> 09:42:07
+Mitch Goudy: I was gonna say, I've done that this week, Ben, if that makes you feel any better, like, that is, yeah, just such a.
+
+09:42:06 --> 09:42:08
+Ben Golden: It does. Thank you, man.
+
+09:42:06 --> 09:42:08
+Tyler Collins: That's just a…
+
+09:42:07 --> 09:42:10
+Mitch Goudy: Easy thing to do.
+
+09:42:08 --> 09:42:12
+Zachary Yankiver: I did it this week on a partner call, so that was fun.
+
+09:42:10 --> 09:42:16
+Tyler Collins: Do you have to, like… can you not leave a meeting if you're the host, or did you just press the wrong button?
+
+09:42:15 --> 09:42:21
+Zachary Yankiver: Yeah, you have to switch it to a different host in order for that not to happen.
+
+09:42:21 --> 09:42:29
+Ben Golden: Yeah, there's two buttons. One that says, end the meeting for everyone, and then one, assign a leader and leave yourself.
+
+09:42:29 --> 09:42:34
+Ben Golden: But, like, the much more prominent one is, blow this meeting to fucking… like, why?
+
+09:42:30 --> 09:42:32
+Tyler Collins: Oh, okay.
+
+09:42:33 --> 09:42:34
+Tyler Collins: Yeah.
+
+09:42:33 --> 09:42:34
+Mitch Goudy: Yeah.
+
+09:42:35 --> 09:42:43
+Mitch Goudy: Yeah, the primary UX color is definitely just, like, kill it for everybody. And the other one is, like, uh, I don't know.
+
+09:42:39 --> 09:42:40
+Tyler Collins: But yeah.
+
+09:42:40 --> 09:42:43
+Zachary Yankiver: They need some better designers at Zoom.
+
+09:42:43 --> 09:42:49
+Mitch Goudy: That's like, I got to pick somebody that's like high cognitive load. I don't want to do that. Like, just get me out of here.
+
+09:42:49 --> 09:42:50
+Zachary Yankiver: Thank you.
+
+09:42:49 --> 09:42:50
+Mitch Goudy: Yep.
+
+09:42:50 --> 09:42:59
+Mitch Goudy: Alright. Anyway, sounds like we're good on this. Was there anything you wanted to throw into this item so that it's well described?
+
+09:42:58 --> 09:43:14
+Zachary Yankiver: I could… what I can do… I think we could… I don't know if the team is okay to move this to approved, but what I can do is, like, after I spin up whatever documentation my Claude gives me on, like, the plan, I can put it in a doc and.
+
+09:43:14 --> 09:43:17
+Zachary Yankiver: Added as a reference here.
+
+09:43:18 --> 09:43:19
+Mitch Goudy: Okay.
+
+09:43:18 --> 09:43:22
+Tyler Collins: Yeah, whatever… whatever light… lightweight…
+
+09:43:23 --> 09:43:30
+Tyler Collins: like, kind of implementation strategy is… is fine. We don't need, like, a whole RFC or anything.
+
+09:43:31 --> 09:43:32
+Mitch Goudy: Ah.
+
+09:43:32 --> 09:43:34
+Zachary Yankiver: Sweet.
+
+09:43:35 --> 09:43:37
+Mitch Goudy: Okay.
+
+09:43:37 --> 09:43:54
+Zachary Yankiver: Um, and just for some additional context on that, I think the larger item, which I'm pretty excited about, I've been talking with Dinesh and Andrew about it, and I've given Ben a heads up as well, is like, now how do we take that skill or group of skills, and then, like.
+
+09:43:54 --> 09:44:07
+Zachary Yankiver: and pile on a potential Figma integration, which, like, can take what's in Figma, and what's in your code, and then also see if it can import some things via Skill. Um, that's, like.
+
+09:44:07 --> 09:44:13
+Zachary Yankiver: Version 2.0 of what I want to be able to do with this skill, so just a heads up.
+
+09:44:15 --> 09:44:16
+Mitch Goudy: Okay.
+
+09:44:19 --> 09:44:22
+Mitch Goudy: Uh, okay, open floor.
+
+09:44:22 --> 09:44:25
+Mitch Goudy: Is there anything you want to talk about here? Opportunities?
+
+09:44:27 --> 09:44:31
+Mitch Goudy: Feels like we're pretty well allocated at the moment.
+
+09:44:31 --> 09:44:34
+Mitch Goudy: I think we know our roadmap for a while.
+
+09:44:36 --> 09:44:41
+Mitch Goudy: Anybody feel like we're not talking about something that we need to that's important?
+
+09:44:41 --> 09:44:47
+Tyler Collins: I guess just like a heads up for people. I kind of mentioned it earlier.
+
+09:44:43 --> 09:44:44
+Mitch Goudy: Okay.
+
+09:44:47 --> 09:44:53
+Tyler Collins: We will have some Hyperforce migration work to do.
+
+09:44:47 --> 09:44:49
+Mitch Goudy: Thank you.
+
+09:44:53 --> 09:44:58
+Tyler Collins: what exactly that looks like is still… is still being discussed. Like, I'm…
+
+09:44:54 --> 09:44:55
+Mitch Goudy: Hmm.
+
+09:44:58 --> 09:45:06
+Tyler Collins: I'm having conversations that go back and forth between you need to migrate it or no, we're just gonna use it as is.
+
+09:45:06 --> 09:45:14
+Tyler Collins: Um, so still… still TPD there, but that'll be something in… in the new year. Just a… a heads up that that'll be coming.
+
+09:45:16 --> 09:45:18
+Mitch Goudy: Okay.
+
+09:45:18 --> 09:45:21
+Mitch Goudy: Oh, uh, Ben, thoughts on that? Or something else?
+
+09:45:21 --> 09:45:29
+Ben Golden: Yeah, same thing. Just along the lines of what Tyler was saying, I'll add one more layer, which is there is a question.
+
+09:45:29 --> 09:45:36
+Ben Golden: Uh, of whether we do the Hyperforce migration, or, like, to what degree we do it.
+
+09:45:36 --> 09:45:40
+Ben Golden: Um, like, a bunch of product folks.
+
+09:45:40 --> 09:45:44
+Ben Golden: are putting together a business case for Paolo to present to Benioff.
+
+09:45:44 --> 09:45:56
+Ben Golden: Um, so basically, make the case, make the decision one way or the other. Um, the backstory on that is essentially, there's been this promise, right? Pretty vague promise.
+
+09:45:56 --> 09:46:00
+Ben Golden: of we move to Hyperforce, and we make more money. And…
+
+09:46:00 --> 09:46:06
+Ben Golden: Upon further scrutiny, there's been… it's been, like, harder to really justify that, like, okay, cool, but, like.
+
+09:46:06 --> 09:46:09
+Ben Golden: Where does that money come from? How? Is that really real?
+
+09:46:09 --> 09:46:12
+Ben Golden: So, there's just, uh, some…
+
+09:46:12 --> 09:46:16
+Ben Golden: We're going on to define all that, and make sure that we actually.
+
+09:46:16 --> 09:46:19
+Ben Golden: You know, believe that it's gonna deliver what… what…
+
+09:46:19 --> 09:46:20
+Ben Golden: We couldn't.
+
+09:46:20 --> 09:46:24
+Ben Golden: Promised? It's the wrong word, but, you know.
+
+09:46:24 --> 09:46:26
+Ben Golden: So FYI, there could be some.
+
+09:46:28 --> 09:46:30
+Ben Golden: Shut down, or slow down, or…
+
+09:46:30 --> 09:46:32
+Ben Golden: Course change on that stuff.
+
+09:46:33 --> 09:46:42
+Michael Kivisto: Uh, just a plus one there, for what it's worth. I kind of heard some of the same stuff, because, like, you hear about some of these other acquisitions, and um…
+
+09:46:43 --> 09:46:53
+Michael Kivisto: you know, some, uh, pushback from some of the other acquired companies on getting on Hyperforce, and I think our leadership has kind of seen that and said, oh, hmm.
+
+09:46:53 --> 09:46:54
+Michael Kivisto: Interested.
+
+09:46:55 --> 09:47:03
+Michael Kivisto: maybe we can push back as well. So, yeah, I don't… I think that's why a lot of this has been so vague, is, like, um…
+
+09:47:03 --> 09:47:09
+Michael Kivisto: you know, it's not settled that we even need to do that, so we just gotta kinda wait and see, I think.
+
+09:47:09 --> 09:47:11
+Michael Kivisto: Let's see what comes of it.
+
+09:47:13 --> 09:47:21
+Mitch Goudy: Sorry, I'm just not willing to believe that organizationally things might slow down as a result of being part of Salesforce. That's just too much for me.
+
+09:47:25 --> 09:47:27
+Mitch Goudy: Okay.
+
+09:47:27 --> 09:47:30
+Mitch Goudy: I, once again, move to close.
+
+09:47:32 --> 09:47:35
+Zachary Yankiver: Seconded.
+
+09:47:38 --> 09:47:40
+Mitch Goudy: Adjourned.
+
+09:47:39 --> 09:47:41
+Jared Jolton: Thanks for driving, Mike.

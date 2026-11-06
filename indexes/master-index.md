@@ -16,6 +16,12 @@
 
 - [Assets BRD Review — July 22 2026](../projects/assets/summaries/meetings/2026-07-22-assets-brd-review.md) - Consensus leaning toward partner-deeply DAM model; Cloudinary flagged as a hostile partner with Salesforce advising removal; Fastly under evaluation as replacement.
 
+- [Contentful Virtual CAB — Nov 5 2026](../projects/applied-ai-solutions/summaries/meetings/2026-11-05-contentful-virtual-cab.md) - First post-Salesforce-acquisition CAB: composable/open commitment, next-gen CMS roadmap, Zach's MCN integration demo, and CAB customer signals (Aritzia, Kaplan, Vodafone, Snap, Knauf, Guardian, Harley-Davidson, Toast).
+
+- [Envoy Digital Design Sets Feedback — Nov 3 2026](../projects/applied-ai-solutions/summaries/customers/2026-11-03-envoy-exo-design-variants-sets.md) - DPP/ISV partner leans code-first for Design Sets; designers stay in Figma.
+
+- [Applied AI Solutions Matrix Planning — Nov 6 2026](../projects/applied-ai-solutions/summaries/meetings/2026-11-06-applied-ai-solutions-matrix-planning.md) - Post-DSI staffing (SSFSE, Translations), MCN OAuth auto-sync investigation, DSI-skill plan.
+
 ## Action Tracking
 
 - [Action Board](../actions/board.md) - Current action items grouped by status.

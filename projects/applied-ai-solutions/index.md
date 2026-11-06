@@ -232,3 +232,27 @@
 ## Weekly Figma Check-in - 2026-10-28 (estimated)
 
 - [Weekly Figma Check-in](summaries/meetings/2026-10-28-weekly-figma-checkin.md) - Denise proposes agent-first Figma Integration; Zach pushes for a skill in the customer's own LLM, starting by wrapping DSI over the existing CLI/Agent Platform flow, later Figma doc → front-end PR → XO component; Salesforce homepage team's Claude→DSI→XO workflow and accessibility-check pipeline as inspiration; CMA-token handoff open problem; Denise redrafting PRD and sharing compose-vs-code guidance; Design Sets code-first vs. designer-first trade-off recapped.
+
+## Zach / Emily Monthly 1:1 - 2026-11-02 (estimated)
+
+- [Zach / Emily Monthly 1:1](summaries/meetings/2026-11-02-zach-emily-monthly-1-1.md) - MCN external client app stuck in Salesforce AgentExchange security review (payment step); ExO E2E testing load and public-beta testing rethink (Suki to consult); Andrew over-scoping Design Sets — Emily to reinforce Zach's focus feedback; Emily hiring London design manager, Director title.
+
+## Envoy Digital — ExO Design Variants/Sets - 2026-11-03 (estimated)
+
+- [Envoy Digital Design Sets Feedback](summaries/customers/2026-11-03-envoy-exo-design-variants-sets.md) - First problem-first DPP/ISV call; Envoy strongly code-first (designers stay in Figma, devs own tokens), import friction is the adoption gate, prefer AI-from-Figma definitions, layout variants > color, "theme" nomenclature.
+
+## ExO Design Variants/Sets — Dev & Tory - 2026-11-04 (estimated)
+
+- [Contentful Marketing Designers Design Sets Feedback](summaries/meetings/2026-11-04-exo-design-variants-sets-dev-tory.md) - Internal brand designers see value in both paths; Tory wants direct control without devs; Dev favors brand-governed themes and code-first is sensible; swatch preview ask; UI build gated on DPP signal (~90% code-first → deprioritize); Zach to send Tyler's variant doc for LOE estimate.
+
+## Contentful Virtual CAB - 2026-11-05
+
+- [Contentful Virtual CAB](summaries/meetings/2026-11-05-contentful-virtual-cab.md) - First post-acquisition CAB: "composable and open" commitment; Eric Zenz's Salesforce better-together vision; next-gen CMS / destinations / dynamic experiences demo; Zach demoed MCN integration (MCN + MCE to Marketplace mid-late Nov); Figma integration owned by Zach; strong customer pull for native DAM, PIM, Figma→Commerce, syndication, content-modeling recipes, space-level taxonomy.
+
+## Weekly Product Design Review — Design Sets - 2026-11-06 (estimated)
+
+- [Weekly Product Design Review — Design Sets](summaries/meetings/2026-11-06-weekly-product-design-review-design-sets.md) - Andrew presented Design Sets to Karl ("unquestionably needed," "foundational"); code fallback risks pushing everything to code; gaps: template/experience-level sets, detach/reset (binding-style), permission-based overrides, detach discoverability, reuse binding/merge patterns; template-level sets pulled back into exploration; "variant" naming caution.
+
+## Applied AI Solutions Matrix Planning - 2026-11-06 (estimated)
+
+- [Applied AI Solutions Matrix Planning](summaries/meetings/2026-11-06-applied-ai-solutions-matrix-planning.md) - Staffing into DSI beta rotation / Secure Self-Serve Extensibility / Translations (TW → SSFSE, Ryun straddles DSI+Translations, Pinero owns DSI); Jared investigating OAuth auto-sync for MCN; FullStory automatic in internal apps repo (move Commerce Cloud); app-section IA proposal; DSI → skill(s) plan with CMA-token options to share in DSI channel; Design Sets alignment with architecture skeptics; Hyperforce uncertainty.

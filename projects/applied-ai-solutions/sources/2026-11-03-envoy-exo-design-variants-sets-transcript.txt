@@ -1,0 +1,1118 @@
+13:01:13 --> 13:01:15
+Zachary Yankiver: What's up, Andrew?
+
+13:01:16 --> 13:01:18
+Andrew Westgard: Hello, how are you doing?
+
+13:01:19 --> 13:01:21
+Zachary Yankiver: Not too bad.
+
+13:01:22 --> 13:01:24
+Andrew Westgard: Awesome.
+
+13:01:24 --> 13:01:29
+Zachary Yankiver: We'll give everyone a few minutes to join and we'll get things started.
+
+13:01:30 --> 13:01:31
+Mike Yassa: Hey, guys.
+
+13:01:31 --> 13:01:34
+Zachary Yankiver: Hey, Mike, how's it going?
+
+13:01:33 --> 13:01:35
+Mike Yassa: I'm well, how are you?
+
+13:01:36 --> 13:01:44
+Zachary Yankiver: Good, good. Looking forward to chatting today. We'll give Steven another minute or two, and then we can kick this off.
+
+13:01:42 --> 13:01:44
+Mike Yassa: Yeah, sounds good.
+
+13:01:46 --> 13:01:48
+Mike Yassa: Excited to hear what you got.
+
+13:01:46 --> 13:01:48
+Zachary Yankiver: ah.
+
+13:01:48 --> 13:01:53
+Zachary Yankiver: Yeah, yeah, we're looking forward to showing you what we've got.
+
+13:01:53 --> 13:01:55
+Zachary Yankiver: Where are you located?
+
+13:01:55 --> 13:01:58
+Mike Yassa: I am in Toronto.
+
+13:01:58 --> 13:01:59
+Mike Yassa: Ontario.
+
+13:01:58 --> 13:01:59
+Zachary Yankiver: That's.
+
+13:01:59 --> 13:02:00
+Mike Yassa: Canada.
+
+13:01:59 --> 13:02:04
+Zachary Yankiver: That's my birthplace.
+
+13:02:05 --> 13:02:13
+Mike Yassa: Oh, okay, so I'm actually in Ajax. I just, uh… you know how it is, it's Toronto for those who aren't from Toronto.
+
+13:02:13 --> 13:02:19
+Zachary Yankiver: Yeah, yeah, I grew up the first eight years of my life in Richmond Hill.
+
+13:02:19 --> 13:02:24
+Mike Yassa: Okay, yeah. I grew up in Brampton, so I know the feeling.
+
+13:02:24 --> 13:02:26
+Zachary Yankiver: Yeah, yeah.
+
+13:02:26 --> 13:02:35
+Zachary Yankiver: But I still got family there. Go back at least once a year. Love it out there, as long as the weather is not too bad.
+
+13:02:34 --> 13:02:39
+Mike Yassa: It's, uh, it's 20 degrees today in Celsius, so…
+
+13:02:38 --> 13:02:42
+Zachary Yankiver: Oh, wow. It's a nice, warm day.
+
+13:02:40 --> 13:02:44
+Mike Yassa: Yeah, pretty wild for… pretty wild for November.
+
+13:02:43 --> 13:02:46
+Zachary Yankiver: Yeah, that's a… that's a rare November.
+
+13:02:46 --> 13:02:48
+Mike Yassa: Very much so. Hopefully.
+
+13:02:48 --> 13:02:50
+Mike Yassa: Hopefully not. Hopefully rare.
+
+13:02:52 --> 13:02:53
+Mike Yassa: Yeah.
+
+13:02:53 --> 13:02:54
+Zachary Yankiver: Yeah.
+
+13:02:54 --> 13:02:56
+Mike Yassa: I'm just pinging Steven to see who's available.
+
+13:02:56 --> 13:02:58
+Zachary Yankiver: Perfect. Thank you.
+
+13:03:55 --> 13:03:59
+Zachary Yankiver: Steven did accept the meeting, so hopefully we'll be…
+
+13:03:58 --> 13:04:03
+Mike Yassa: Yeah, I was chatting with him earlier today, and I'm… we did connect on him joining, so…
+
+13:04:04 --> 13:04:07
+Mike Yassa: I expect him imminently, if not sooner.
+
+13:04:08 --> 13:04:17
+Zachary Yankiver: Alright, um, since we've got 45 minutes, maybe we could just start with some quick intros, and then, you know, as Steven trickles in.
+
+13:04:17 --> 13:04:18
+Mike Yassa: Yeah, sounds good.
+
+13:04:17 --> 13:04:18
+Zachary Yankiver: Oh.
+
+13:04:18 --> 13:04:35
+Zachary Yankiver: We can jump into some of the deep stuff. Um, so, uh, I'll start. I'm Zach Yankiver. I'm a product manager here at Contentful. Um, I own our ecosystem marketplace as well as integrations. Oh, there we go.
+
+13:04:35 --> 13:04:37
+Zachary Yankiver: Perfect. Hey, Steven.
+
+13:04:37 --> 13:04:52
+Zachary Yankiver: We were just kicking off some quick intros before we jump into the details, but thanks for joining us. I'll start from the top. I'm Zach Yankiver. I am a product manager here at Contentful. I own our ecosystem and marketplace.
+
+13:04:52 --> 13:04:57
+Zachary Yankiver: As well as part of our Applied AI Solutions team, which.
+
+13:04:57 --> 13:05:13
+Zachary Yankiver: Our team has been heavily focused in the experience orchestration extension of the Contentful CMS and specifically we're focused on the design system import.
+
+13:05:13 --> 13:05:18
+Zachary Yankiver: piece of that process, so the CLI flow that, uh…
+
+13:05:18 --> 13:05:32
+Zachary Yankiver: allows you to get your components and tokens from code and bring them into experience orchestration so that you can leverage them in the experiences that you are building. Um, and as part of some of the…
+
+13:05:32 --> 13:05:43
+Zachary Yankiver: design partner program feedback that we've gotten, as well as, like, just through some of the, uh, use cases we've seen. We wanted to jump into some of the.
+
+13:05:43 --> 13:05:50
+Zachary Yankiver: the pain points we've noticed, but before we do so, I'll pass it on to Andrew to give his intro.
+
+13:05:51 --> 13:06:01
+Andrew Westgard: Um, yeah, I'm Andrew. I am a product designer on the same team Zach is, and I am very much helping with the design system import, uh, flow, but also, like.
+
+13:06:01 --> 13:06:04
+Andrew Westgard: decide what we're going to talk about today, which is like.
+
+13:06:05 --> 13:06:18
+Andrew Westgard: some of the problems that we're noticing with composed components and aligning with design systems and creating variants and all these different things. And so I've been helping with that.
+
+13:06:18 --> 13:06:22
+Andrew Westgard: Yeah, that's a little bit about me. I'll pass it off to Tyler.
+
+13:06:23 --> 13:06:36
+Tyler Collins: Hey, all. Good to meet you. Tyler Collins here. I'm a lead engineer on this same group. So I'll save the rest of it. But yeah, good to be here.
+
+13:06:36 --> 13:06:37
+Tyler Collins: Um…
+
+13:06:37 --> 13:06:40
+Tyler Collins: I guess maybe we jump right in, or…
+
+13:06:40 --> 13:06:41
+Tyler Collins: What's next, Zach?
+
+13:06:42 --> 13:06:46
+Zachary Yankiver: Yeah, unless Mike and Steven wanted to do a quick intro.
+
+13:06:44 --> 13:06:56
+Mike Yassa: Yeah, I can intro our side real quick. I'm Mike Yassa, I'm the VP of Tech here at Envoy, so I'm responsible for all the app and web work we do, which does involve a pretty deep partnership with Contentful. Been working with Contentful for…
+
+13:06:56 --> 13:07:01
+Mike Yassa: Fuck, 10 years now, across 2 different agencies, so it's been, uh…
+
+13:07:01 --> 13:07:06
+Mike Yassa: a very long time that I've been, uh, working with you guys, and, uh, yeah, happy to see what we're… what the next step is.
+
+13:07:06 --> 13:07:09
+Mike Yassa: Let Stephen introduce himself quick.
+
+13:07:09 --> 13:07:13
+Steven: Hi, I'm Steven. I'm a lead engineer at Envoy.
+
+13:07:13 --> 13:07:15
+Steven: And I have been…
+
+13:07:15 --> 13:07:24
+Steven: Uh, tinkering around with the new Exo experience, with effectively rebuilding our Envoy website.
+
+13:07:24 --> 13:07:25
+Steven: As, like, a…
+
+13:07:26 --> 13:07:30
+Steven: example to do that with, and I…
+
+13:07:30 --> 13:07:36
+Steven: I'm excited to see what else there is coming from this meeting. Thank you.
+
+13:07:35 --> 13:07:50
+Zachary Yankiver: Yeah, absolutely. Well, appreciate it and nice to formally meet you all. So yeah, as Andrew and I were alluding to as part of this design partner program, a lot of the feedback we've been hearing is.
+
+13:07:50 --> 13:07:56
+Zachary Yankiver: Via the Experience Builder, when you are trying to assign.
+
+13:07:56 --> 13:08:07
+Zachary Yankiver: tokens to a component, um, and if that persona happens to be, uh, a content editor or a marketer who doesn't have a lot of, um.
+
+13:08:07 --> 13:08:20
+Zachary Yankiver: uh, understanding of what those design tokens are, or what their… what their purpose is, it can become quite cumbersome and be a bit of a headache. So, um, we've… we've heard a lot of our…
+
+13:08:20 --> 13:08:37
+Zachary Yankiver: Design Partner customers come back to us with an ask to resolve this. And so what we're coming to the table with today are two options that we're trying to work through and understand what the best path forward would be.
+
+13:08:37 --> 13:08:54
+Zachary Yankiver: One being, do we provide an experience in Contentful that allows a designer or whoever's managing their templates and components in your system to start, like, grouping what we're calling design sets to start categorizing what these.
+
+13:08:54 --> 13:09:03
+Zachary Yankiver: tokens are and what props they should be associated to so that they create a little bit of guardrail and structure.
+
+13:09:03 --> 13:09:15
+Zachary Yankiver: Before a marketer or somebody goes into the experience builder and starts compiling what that experience can look like, and making that experience for them a lot easier.
+
+13:09:15 --> 13:09:25
+Zachary Yankiver: Or, for the other option, do we… do you and a lot of our other customers want to put this in the hands of your engineers and just…
+
+13:09:25 --> 13:09:33
+Zachary Yankiver: make sure that you're structuring your front end code base in a way that allows for these.
+
+13:09:33 --> 13:09:40
+Zachary Yankiver: Variants, and basically will then trickle down into the existing experience and allow.
+
+13:09:40 --> 13:09:44
+Zachary Yankiver: users to select.
+
+13:09:44 --> 13:09:59
+Zachary Yankiver: a prop value based on those variants. So that's the very high level, both sides of the coin. And you don't have to have the answer right now. I think what we wanted to do is show you what both options kind of look like.
+
+13:09:59 --> 13:10:04
+Zachary Yankiver: And then look for your feedback. Before we jump in, are there any questions around that?
+
+13:10:04 --> 13:10:22
+Mike Yassa: Yeah, I mean, not a question, but more just, like, an observation. Um, when we worked with a couple clients on, like, design systems, you know, some smaller scale, some much, much, much larger scale, like, we've been pretty closely involved with, uh, Rocket Mortgage, or I guess they're just Rocket now, and building that design system.
+
+13:10:22 --> 13:10:28
+Mike Yassa: Um, which is, like, powering, you know, like, hundreds of consumers. Um…
+
+13:10:28 --> 13:10:45
+Mike Yassa: And one thing that's been reiterated quite often is, like, the definition of tokens and, like, how they're named and how they're bound is really a development concern through and through. The definition of what color values get associated with.
+
+13:10:45 --> 13:10:56
+Mike Yassa: which tokens is definitely something that design cares about and inputs into. But once that definition has been really set in terms of, hey, this color means…
+
+13:10:56 --> 13:10:58
+Mike Yassa: Yeah, go for it, Zach. Um…
+
+13:10:58 --> 13:11:04
+Mike Yassa: This color means, like, you know, this color is gonna be used in the kit.
+
+13:11:04 --> 13:11:22
+Mike Yassa: Beyond that, like, what the token value itself is, designers don't really care, and they're not usually involved with tweaks at that level, in terms of, like, how those are bundled or structured. I'm not sure how much that impacts the course you're making, but that's definitely an observation that we've seen.
+
+13:11:23 --> 13:11:28
+Mike Yassa: You know, consistently throughout the different engagements we've worked on.
+
+13:11:28 --> 13:11:33
+Zachary Yankiver: Yeah, I think that's helpful context to…
+
+13:11:33 --> 13:11:38
+Zachary Yankiver: Keep in mind as we go through these two options, I think that kind of.
+
+13:11:38 --> 13:11:50
+Zachary Yankiver: does lead in one of the directions a little bit more, but I think it's still worth representing what we have in mind, and then getting some deeper feedback from both of you, if that works.
+
+13:11:47 --> 13:11:50
+Mike Yassa: Yeah, absolutely. Let's go through it.
+
+13:11:50 --> 13:11:53
+Zachary Yankiver: All right, Andrew, uh, handing it off.
+
+13:11:53 --> 13:11:56
+Andrew Westgard: Absolutely. Okay.
+
+13:11:56 --> 13:12:02
+Andrew Westgard: You might see my calendar flash here for a minute, but let me go and try to.
+
+13:12:01 --> 13:12:06
+Zachary Yankiver: design UI within the experience orchestration piece.
+
+13:12:07 --> 13:12:09
+Andrew Westgard: Sorry, what'd you say?
+
+13:12:11 --> 13:12:14
+Andrew Westgard: Did I hear? Never mind. OK.
+
+13:12:14 --> 13:12:26
+Andrew Westgard: I'm just going to go through a very brief sort of, sorry, I'm just kidding. I was presenting a different version of this a minute ago. Okay, cool.
+
+13:12:26 --> 13:12:31
+Andrew Westgard: I'm just gonna go through a few different slides that give a really solid, um…
+
+13:12:31 --> 13:12:39
+Andrew Westgard: base overview of what we're doing. We're basically trying to solve some of the problem of, like.
+
+13:12:39 --> 13:12:47
+Andrew Westgard: When you are in the experience editor, you are, sometimes the marketer is seeing an overwhelming, uh, number of, uh.
+
+13:12:47 --> 13:12:54
+Andrew Westgard: different, you know, design properties and lists of tokens. And of course, as you kind of alluded to.
+
+13:12:55 --> 13:13:09
+Andrew Westgard: maybe not a deep understanding of a token architecture and the design of a component, and so how are we… how, maybe in the UI, are we gonna help, uh, solve this problem? So here's a… here's a… just a…
+
+13:13:09 --> 13:13:12
+Andrew Westgard: A screenshot of Exo.
+
+13:13:12 --> 13:13:28
+Andrew Westgard: in the experience editor about how maybe this problem really looks, right? We have this hero and this hero, right? We have all these different dropdowns. We have background color and text color and a reverse Boolean.
+
+13:13:28 --> 13:13:44
+Andrew Westgard: And a button background color, and a button color. And then on top of this, if we want to provide the marketer with the level of flexibility to maybe make… add different background colors and different variants of this hero, we have to start surfacing so many other different.
+
+13:13:44 --> 13:13:54
+Andrew Westgard: different token values, and again, a marketer or content editor might not know what, like, color.surface.primary means, right? We don't, like…
+
+13:13:55 --> 13:14:07
+Andrew Westgard: that's maybe… that's more of a design and an engineering thing to understand, not necessarily a marketer persona might… might get that. And so, just as, like, a brief overview of, kind of, like.
+
+13:14:07 --> 13:14:25
+Andrew Westgard: In order to just make this very simple hero that I've shown on the left, right, with three different, uh, style variants, we would have to surface all of these different properties, and then if a marketer, uh, might not even looking at… even if having a reference of seeing the component, maybe in a cloud prototype or a Figma file.
+
+13:14:25 --> 13:14:27
+Andrew Westgard: Might not be able to, like…
+
+13:14:27 --> 13:14:36
+Andrew Westgard: fully grasp or fully understand the token values to make these… these heroes? And they might end up with an accessibility issue, or a…
+
+13:14:36 --> 13:14:49
+Andrew Westgard: a variant or a variation that does not, you know, fit kind of the designer's or the design engineer's preference for what that experience might look like. So SETS starts to solve that by bundling design properties.
+
+13:14:49 --> 13:14:55
+Andrew Westgard: Uh, together into these, these groups, which we're calling, like, the set is the, the…
+
+13:14:55 --> 13:15:08
+Andrew Westgard: Like, the design properties that are included, and then kind of we're calling a variant, would be the specific values assigned to each of the property for an inverse variant, a default, or a subtle.
+
+13:15:09 --> 13:15:13
+Andrew Westgard: Um, yeah, so let's… I'll just walk through the prototype.
+
+13:15:13 --> 13:15:19
+Andrew Westgard: As we have it, and then I'll get your opinions and all that. So cool.
+
+13:15:20 --> 13:15:35
+Andrew Westgard: All right, so now we're in… we're in experience orchestration, we are in the component editor, and I want to design that same basic hero that I showed you in that presentation. We have, um…
+
+13:15:35 --> 13:15:51
+Andrew Westgard: All of the different components, we are making that composed component inside of Contentful. We're really focusing mainly for design sets and this kind of thing in composed components, not coded. We'll get into that a little bit later. But from here, right?
+
+13:15:51 --> 13:16:06
+Andrew Westgard: I'm a designer, maybe I'm a design engineer, I'm whoever's in charge of, kind of, creating templates. I have decided that I want for this, uh, Compose component to create those three variants that I showed in the presentation. So I want to come down here and create a new set.
+
+13:16:06 --> 13:16:21
+Andrew Westgard: For this presentation, we're going to call it maybe emphasis. We're going to have a default, which was the white background, and then we're going to have a subtle, which is that blue or a gray, and then we're going to have an inverse, which is kind of that dark, that black variant.
+
+13:16:21 --> 13:16:26
+Andrew Westgard: So we're going to add a description. It's going to be called like the emphasis style variants.
+
+13:16:26 --> 13:16:29
+Andrew Westgard: For the Simple Hero.
+
+13:16:29 --> 13:16:33
+Andrew Westgard: And I'm gonna go through and look at, okay.
+
+13:16:33 --> 13:16:39
+Andrew Westgard: which properties do I want to include in this set to create the…
+
+13:16:39 --> 13:16:54
+Andrew Westgard: the variants that I have, maybe in Figma or in Claude. And I want to add this, I want to add the section, I need to change the background color, the heading, I need to change the color of it, the rich text field, I need to change the color of that, as well as the button. So I'm going to create a set.
+
+13:16:54 --> 13:17:11
+Andrew Westgard: And yeah, so we see here that we're looking at kind of, for each of these components, we're looking at what exists in code and we're saying, okay, the default color for that, the default token that's been assigned to that prop is background.default and we create just a default or a standard variant.
+
+13:17:11 --> 13:17:16
+Andrew Westgard: Um, but this all looks good, I want the background, that looks good, the color looks great.
+
+13:17:16 --> 13:17:25
+Andrew Westgard: Color text dot default. Okay, yeah, this fits what my default variant, uh, looks like, so now I want to also go in and create that subtle.
+
+13:17:26 --> 13:17:40
+Andrew Westgard: And again, this does require, the way that we're looking at this, an understanding of what all these tokens means. So for this, I'd be like, okay, I have to know, like, a background.subtle. In this case, in my prototype, they're fairly, you know.
+
+13:17:40 --> 13:17:55
+Andrew Westgard: Standard, very semantic. It tells you exactly what it means, but I know in other design systems it might not. So you do need to have a fairly robust understanding of what these tokens mean in order to do this. But color text.default, this all works. Primary variant.
+
+13:17:55 --> 13:17:57
+Andrew Westgard: I'm going to create a new one.
+
+13:17:58 --> 13:18:00
+Andrew Westgard: And this will be my inverse.
+
+13:18:02 --> 13:18:17
+Andrew Westgard: background.inverse, and then I gotta change the color, text.inverse, and then this one, maybe text.inverse as well. Awesome! So now I have these three sets, like I showed in that presentation, that hero, that very simple one.
+
+13:18:17 --> 13:18:24
+Andrew Westgard: Three variants. Now I want to go into the — I'm designing a template. Oh, sorry. My bad. I missed one step.
+
+13:18:24 --> 13:18:39
+Andrew Westgard: Because, right, DesignSets is really focused on creating kind of singular dropdowns and creating that a better experience for the marketer. We also don't want to surface any of these other public design properties.
+
+13:18:39 --> 13:18:55
+Andrew Westgard: Because that kind of allows them to do other things that maybe as designers, I don't want my marketer to do that. I don't want them to change the button size. I don't want them to change the text size. I just want them limited to the sets that I have created for them.
+
+13:18:55 --> 13:19:11
+Andrew Westgard: So awesome. Now we have no more public design properties and we just have the design sets. So now in the template editor, we can see here that we're not surfacing any design properties. We're not allowing any tokens to go in any of the public design properties. We just have the design sets.
+
+13:19:11 --> 13:19:14
+Andrew Westgard: And we can see here that we can… we have…
+
+13:19:14 --> 13:19:20
+Andrew Westgard: When this is being, when an experience is being created from this template, we have.
+
+13:19:20 --> 13:19:37
+Andrew Westgard: The marketer is allowed to use the default, subtle, and inverse design sets or variants for this set. And we can also select a default variant so that if a marketer or a content editor doesn't want to change the value, like what is the…
+
+13:19:37 --> 13:19:51
+Andrew Westgard: the standard or the default thing that is selected. But all of these look good, I don't need to… I want them to be able to use all of these different sets, so that now in the experience editor, instead of having that long list of… of, uh…
+
+13:19:51 --> 13:20:06
+Andrew Westgard: of tokens. They can just go in and select, I want default, subtle, or inverse. And behind the scenes, it changes the values so that the marketer does not have to understand what each of those token means.
+
+13:20:06 --> 13:20:23
+Andrew Westgard: Understand the token architecture, all of the things that you mentioned. This can be done at a hero, it can be done on, like, maybe a section of cards, it can be done at an even smaller scale. Like, I know right now you mentioned a big, like, you've seen as a big pain point is that.
+
+13:20:23 --> 13:20:39
+Andrew Westgard: a particular token, like, doesn't make sense. So you could technically, like, if there is, like, properties that you want to be surfaced, you could name a set and assign, like, a particular color to it so that you can kind of rename a token.
+
+13:20:39 --> 13:20:44
+Andrew Westgard: a token to something that is more easily readable by a marketer.
+
+13:20:44 --> 13:20:55
+Andrew Westgard: Um, awesome. So this is kind of our idea of looking at, uh, design sets from a UI perspective. I believe now we're going to talk about from, like, a coded variant perspective, right?
+
+13:20:55 --> 13:21:02
+Zachary Yankiver: Yeah, let's pause there and see if Mike and Steven have any questions or comments regarding what you just demoed.
+
+13:20:58 --> 13:21:00
+Andrew Westgard: Yeah, of course.
+
+13:21:03 --> 13:21:18
+Mike Yassa: Yeah, so I think one thing that doesn't make sense to me from this approach is that combination of color variance versus structure variance, right? And I think it's important to understand that, um…
+
+13:21:14 --> 13:21:15
+Andrew Westgard: Yep.
+
+13:21:18 --> 13:21:38
+Mike Yassa: I expect marketers to get a lot more… to care more about, like, the layout of the components, and be able to adjust those in different variations, versus the color theme of the component. And I would encourage the nomenclature of theme, because that's kind of a consistent nomenclature we've seen.
+
+13:21:38 --> 13:22:00
+Mike Yassa: when it comes to the colors specifically, is, like, a color theme is more like a bundle of colors that are used together quite often, and that kind of has been a through line for a lot of the different design systems, like, we'll have, you know, again, going back to that Rocket reference, they've got, like, a base theme, and an on-dark theme, and a dark theme, and, like, a…
+
+13:22:00 --> 13:22:03
+Mike Yassa: Um, you know, on image theme, to go with…
+
+13:22:03 --> 13:22:10
+Mike Yassa: how the colors will show up in various contexts of how they'll be used. And so.
+
+13:22:10 --> 13:22:22
+Mike Yassa: uh, like, can my… is there… is there a different modal? Like, is there different, um, slices of it? Can I choose, like, a multi-variant here to say, okay, I want the right anchor…
+
+13:22:10 --> 13:22:12
+Andrew Westgard: Okay.
+
+13:22:22 --> 13:22:34
+Mike Yassa: A hero with this kind of variation of colors, or mix and match those, or is it all just sort of like a single… a singular theme, or a singular variant across all the different options?
+
+13:22:31 --> 13:22:33
+Andrew Westgard: No.
+
+13:22:33 --> 13:22:52
+Andrew Westgard: Absolutely, I think that is something that… that's really great feedback, and I really appreciate it, and I think it is… it does get muddy… muddy with theme. We've kind of explicitly removed kind of thinking about it in terms of theme, and I'm gonna answer that part first, because of the exact things you mentioned, right? Like, Rocket Mortgage, I'm sure that they have.
+
+13:22:46 --> 13:22:47
+Mike Yassa: Sure.
+
+13:22:52 --> 13:22:55
+Andrew Westgard: all these different themes and modes, and I… if I'm…
+
+13:22:55 --> 13:23:03
+Andrew Westgard: It's probably more of like a token thing and a variable thing where like, okay, you have a theme and then…
+
+13:23:03 --> 13:23:10
+Andrew Westgard: It's like a top level, sort of like the primary button or the primary color, right?
+
+13:23:10 --> 13:23:26
+Andrew Westgard: The primary variable doesn't change. It's just like if it's in theme X, the token behind primary goes from blue 500 to like blue 900. If I'm sort of guessing from that side. So we're trying to avoid.
+
+13:23:20 --> 13:23:22
+Mike Yassa: Sure, yeah, that's fair, yeah.
+
+13:23:26 --> 13:23:47
+Andrew Westgard: But I think a really good piece of feedback that I didn't show, that I will show when I show this next, is that a set is not, in the way that we've envisioned it here, it is not just a collection of colors. You can do any number, whatever design properties that are moldable for a particular component can be added to a set.
+
+13:23:47 --> 13:23:53
+Andrew Westgard: So, like, emphasis, that's very much… we're thinking of a color, right? Maybe the emphasis is… maybe you have it…
+
+13:23:54 --> 13:24:09
+Andrew Westgard: Maybe it's instead of like inverse or whatever, we have primary or secondary. It's changing some of like the semantic meaning behind this component and it's all about colors. But if emphasis or if you have a different, maybe it's style where you want like inverse right.
+
+13:24:09 --> 13:24:20
+Andrew Westgard: you can add a structural property to say, like, oh, like, the image is on the left, or the image is on the right. So you can add to a set whatever, uh.
+
+13:24:20 --> 13:24:28
+Andrew Westgard: Design properties are public and can be changed, can be added to a set, including some of those compositional elements as well.
+
+13:24:28 --> 13:24:34
+Andrew Westgard: But I will add that to this so that I can demonstrate that better.
+
+13:24:34 --> 13:24:35
+Mike Yassa: Sounds good.
+
+13:24:36 --> 13:24:39
+Mike Yassa: Okay. Steven, any feedback?
+
+13:24:41 --> 13:24:48
+Steven: The only feedback that I have is more general purpose, in that…
+
+13:24:46 --> 13:24:48
+Andrew Westgard: Yeah, of course.
+
+13:24:48 --> 13:24:50
+Steven: I guess, you know, I've…
+
+13:24:52 --> 13:24:54
+Steven: I've…
+
+13:24:54 --> 13:24:58
+Steven: I haven't run across this scenario yet, where…
+
+13:24:58 --> 13:25:14
+Steven: Uh, we… the… our clients, like, typically edit this level of detail, um, and we haven't, like, had any designers go into Contentful, so I'd just say, like, this is really powerful, uh, for the event that, like.
+
+13:25:14 --> 13:25:19
+Steven: We have designers who are eager to, like, dive into content entry as well.
+
+13:25:19 --> 13:25:21
+Andrew Westgard: Okay, awesome.
+
+13:25:19 --> 13:25:35
+Mike Yassa: Yeah, I think just, again, like, taking that step back, I mean, the use case of designers who have strong opinions on how this gets laid out, that are also comfortable playing in spaces that Contentful Configuration provide is.
+
+13:25:35 --> 13:25:50
+Mike Yassa: is a pretty slim one compared to what I've seen before. I have seen designers who are dialed in enough to play with these kind of things, but by and large, they live in Figma, right? They live in their design tools, and they'll put out and iterate in variations, and then expect developers to go and.
+
+13:25:50 --> 13:26:12
+Mike Yassa: realize that within systems. And again, there are a specific class of designers that will dig into this level of granularity and, you know, configurate as much as they want to get exactly what these tools look like, but, um, like, that's a very… I think that's… understanding that that's a much smaller class of designer that is focused maybe on design systems or.
+
+13:25:51 --> 13:25:53
+Andrew Westgard: So…
+
+13:25:53 --> 13:25:55
+Andrew Westgard: Yeah, yeah.
+
+13:26:12 --> 13:26:29
+Mike Yassa: like, a system… like, a designer that is very used to an ecosystem, and… and, like, I'm not disputing that they do exist, but by and large, a lot… like, most of the designers will live in the creative spaces, and not necessarily dip their toes into modifying these things.
+
+13:26:29 --> 13:26:35
+Mike Yassa: More just outlining the end results and expect others to go and do that configuration.
+
+13:26:35 --> 13:26:44
+Andrew Westgard: That's… that's… okay, that's… that's really, really valuable feedback, because I'm also thinking, kind of from other conversations that we've had, like, there's this…
+
+13:26:44 --> 13:27:01
+Andrew Westgard: We have this idea of a designer coming in and configuring these things in the UI to make sure that they align with the systems. Or if you're designing a component in Figma, then you want to make sure that maybe it's a composed component in Contentful and the sets match your variants that you've created in Figma.
+
+13:27:01 --> 13:27:16
+Andrew Westgard: And I'm also kind of thinking ahead to what Tyler's showing is that that same kind of systems designer might also be very comfortable in code as well to help build these things and configure in code. I'm also just thinking out loud at the moment.
+
+13:27:14 --> 13:27:17
+Mike Yassa: Yeah, of course, of course.
+
+13:27:16 --> 13:27:30
+Andrew Westgard: correct what I'm saying, but I think from also what I'm hearing is that if we do have something like this, that maybe we start to open up the door to that less technical designer to step in to that configuration role.
+
+13:27:30 --> 13:27:34
+Andrew Westgard: Could that be another way of thinking about it? Yeah.
+
+13:27:30 --> 13:27:31
+Mike Yassa: Yeah…
+
+13:27:34 --> 13:27:50
+Mike Yassa: So, I think realistically, given where we are today with the technology stack, the most likely flow should be a code flow, because the reality of how, you know, a designer that's going to be more dialed in and more technically focused.
+
+13:27:50 --> 13:28:07
+Mike Yassa: It's gonna bypass the UI entirely, and just point an AI model to say, hey, go look at my Figma file, and figure out how to bring to life the components that I'm designing within this JSON description, which I'm guess Tyler is gonna start going into next.
+
+13:27:53 --> 13:27:54
+Andrew Westgard: You just go.
+
+13:28:07 --> 13:28:10
+Mike Yassa: Um, because, again, like…
+
+13:28:10 --> 13:28:19
+Mike Yassa: the design mind is a different one from a systems-building mind, right? And you can have systems designers that also do explore those spaces, but…
+
+13:28:19 --> 13:28:20
+Mike Yassa: But…
+
+13:28:20 --> 13:28:32
+Mike Yassa: that… that shift over to a new platform is… is a really high friction, like, point that… that might not be solved by just cleaner UI.
+
+13:28:32 --> 13:28:49
+Mike Yassa: Um, and again, a lot of, like, you know, we've dealt with a lot of designers, both internally and on client side, and the question is, can I just do this in Figma? Always comes up, right? Like, we've been always trying to simplify the UIs, even on, like, on a base level Contentful, like, right?
+
+13:28:49 --> 13:29:06
+Mike Yassa: with just filling out the form on an OG sort of, like, traditional component model, like, even that was overwhelming for our designers who are a bit on the advanced side. Now, you do get that smaller subset of very technical designers.
+
+13:29:06 --> 13:29:23
+Mike Yassa: And for sure, they're they can train themselves up for that. But I think with the trajectory of the way things are going right now, a cleaner adoption path would be offering a way for that to be automated to say, hey, this is the instantiation. This is all the different.
+
+13:29:23 --> 13:29:26
+Mike Yassa: variants that I want to build out, and can I…
+
+13:29:26 --> 13:29:37
+Mike Yassa: generate a definition of that, that Contentful can then intake, so that downstream people can consume that, like, through a code description that an LLM can generate.
+
+13:29:37 --> 13:29:50
+Mike Yassa: Sorry if I'm kind of, like, just going off it here, but it's just based on, like, the experience of, like, the realities of people I deal with, you know, that it's a hard hill to climb up to build a UI where.
+
+13:29:50 --> 13:29:56
+Mike Yassa: they want to work on it. Yes, they could, but it's also, like, just trying to be realistic with meeting them where they are. Does that make sense?
+
+13:29:56 --> 13:29:59
+Zachary Yankiver: 100%, yeah, that's really, really valuable.
+
+13:29:56 --> 13:29:58
+Andrew Westgard: This is exact.
+
+13:29:59 --> 13:30:00
+Mike Yassa: Yeah.
+
+13:30:01 --> 13:30:07
+Andrew Westgard: It's exactly why we're having this conversation with you guys. This is awesome. So I appreciate all your feedback.
+
+13:30:01 --> 13:30:02
+Zachary Yankiver: Um, yeah.
+
+13:30:04 --> 13:30:06
+Mike Yassa: Yeah, no worries. Yeah.
+
+13:30:06 --> 13:30:14
+Mike Yassa: For sure, for sure. I don't know, Steven, if you agree, but I mean, like, that's just… you know, I know you've had a lot of conversations with, like, folks.
+
+13:30:14 --> 13:30:17
+Steven: Yeah.
+
+13:30:17 --> 13:30:22
+Steven: I will save the conversations for another day. I will say…
+
+13:30:22 --> 13:30:28
+Steven: to summarize my perspective based on those conversations.
+
+13:30:28 --> 13:30:30
+Steven: is that…
+
+13:30:30 --> 13:30:34
+Steven: less is more, and I do think…
+
+13:30:34 --> 13:30:48
+Steven: that it starts with… I mean, you guys feel free to, like, tell me, since it's, like, the philosophy from you guys to us, but this, to be successful, I think…
+
+13:30:48 --> 13:30:58
+Steven: requires the design systems to be in place to then codify if that is right or not. Like, for example.
+
+13:30:58 --> 13:31:12
+Steven: we have had some projects previously that have tokens set up in Figma, where there's a whole color system, font, typography, componentization of designs. We've had other designs where it's just…
+
+13:31:12 --> 13:31:17
+Steven: Here's one artboard, and in every layer is just…
+
+13:31:17 --> 13:31:29
+Steven: everything all at once in one place, with no, like, thought, and then the developer is typically the one responsible for systematizing that Figma, that just kind of has everything everywhere, right?
+
+13:31:29 --> 13:31:40
+Steven: So the ones that I feel like are gonna be successful in this system are gonna… and the designers are gonna be the ones who already have it set up in a system that can then.
+
+13:31:40 --> 13:31:56
+Steven: be ported into a coded system that can then be ported into Contentful in that same way, whereas the ones that are just, like, here's the design, and everything is on the same level, and it's not, like, organized.
+
+13:31:56 --> 13:32:08
+Steven: is gonna take longer and be more arduous to do. And then, if the developer's creating that said system that's not aligned with whatever a designer did or didn't have.
+
+13:32:08 --> 13:32:23
+Steven: then you have to reconcile the two, because when you get it to QA, they might not match at that point, and you're kind of adding to the process, and the designer might… may or may not be on board, because they didn't approach it that way in the… in… in the first place. Even though now the system is…
+
+13:32:23 --> 13:32:32
+Steven: And they might push back and be like, well, I didn't mean it to be reusable. I'm like, well, that's the whole point of this setup, right? So, um, yeah.
+
+13:32:35 --> 13:32:42
+Zachary Yankiver: Yeah, appreciate. This is all really helpful feedback. I think it's a good opportunity to segue into the.
+
+13:32:42 --> 13:32:44
+Zachary Yankiver: Umm.
+
+13:32:44 --> 13:32:55
+Zachary Yankiver: code-based solution that Tyler will kind of jump into and give you a little bit of background on what we're thinking there on best practices and how this same.
+
+13:32:55 --> 13:32:58
+Zachary Yankiver: Pain point can be resolved via code.
+
+13:32:57 --> 13:32:59
+Mike Yassa: Yeah, sounds great. Let's do it.
+
+13:32:58 --> 13:33:00
+Tyler Collins: Yes.
+
+13:33:00 --> 13:33:04
+Tyler Collins: Definitely. Okay. So I'm gonna share a doc here.
+
+13:33:04 --> 13:33:08
+Tyler Collins: This, by the way, as I go through this.
+
+13:33:07 --> 13:33:08
+Mike Yassa: Yes.
+
+13:33:08 --> 13:33:19
+Tyler Collins: is already the design of Exo. So, what we're comparing here is, like, would be a, um… you're trying to achieve the same goal.
+
+13:33:19 --> 13:33:31
+Tyler Collins: of, hey, I don't want a thousand drop-downs, I don't want to provide a thousand drop-downs to my editorial team, my marketing team, to have to choose from. That's the same end state.
+
+13:33:31 --> 13:33:34
+Tyler Collins: You can still get there with how things are today.
+
+13:33:34 --> 13:33:40
+Tyler Collins: And this is how you might do that, as opposed to the other solution. I'll also say off the top here that.
+
+13:33:40 --> 13:33:42
+Tyler Collins: uh…
+
+13:33:42 --> 13:33:45
+Tyler Collins: As a as another point of comparison.
+
+13:33:45 --> 13:33:50
+Tyler Collins: I think the… what Andrew was just showing you.
+
+13:33:50 --> 13:34:00
+Tyler Collins: uh… kind of supposes that there is a large coordination cost between developers and designers. That's… that's, like, one of the problems that that…
+
+13:34:00 --> 13:34:03
+Tyler Collins: solution would aim to solve.
+
+13:34:03 --> 13:34:04
+Mike Yassa: Yeah, that makes sense.
+
+13:34:03 --> 13:34:21
+Tyler Collins: What we were just talking about is that in many cases, the designer is not doing it anyway. And so the coordination cost is just the developer working with themselves and translating code to Contentful. So that's basically what this is here. So yeah, same goals. I'll just pop through this quickly.
+
+13:34:22 --> 13:34:23
+Tyler Collins: Um…
+
+13:34:24 --> 13:34:25
+Tyler Collins: So…
+
+13:34:26 --> 13:34:33
+Tyler Collins: Yeah, same kind of end state. You want to give fewer options to your marketers.
+
+13:34:33 --> 13:34:43
+Tyler Collins: You can still reuse in this strategy. You can still reuse more atomic components. Those can still exist in your code base.
+
+13:34:43 --> 13:34:45
+Tyler Collins: Um, the… the kind of…
+
+13:34:45 --> 13:34:54
+Tyler Collins: way that you still have that level of atomicity and but still provide the level of reusability and.
+
+13:34:54 --> 13:34:57
+Tyler Collins: adherence to, um…
+
+13:34:57 --> 13:35:08
+Tyler Collins: structure is with some wrappers that'll, uh, like, basically component wrappers that'll kind of show you how that works. Um, so there are some limitations, uh, since we don't have a lot of time, I'll just… we can talk about those if you have any questions.
+
+13:35:08 --> 13:35:10
+Tyler Collins: So, um…
+
+13:35:10 --> 13:35:14
+Tyler Collins: First, like, first kind of step here is…
+
+13:35:14 --> 13:35:20
+Tyler Collins: You know, you have a bunch of design… we'll call these design tokens for our, um…
+
+13:35:20 --> 13:35:22
+Tyler Collins: Our use case here…
+
+13:35:22 --> 13:35:28
+Tyler Collins: And instead of providing all of those as properties on the component.
+
+13:35:28 --> 13:35:37
+Tyler Collins: You instead provide a one property, one or a small set of properties that yield many.
+
+13:35:37 --> 13:35:51
+Tyler Collins: design token selections underneath. So in this case, variant primary turns into whatever the variant design token is.
+
+13:35:53 --> 13:35:56
+Tyler Collins: Yeah, here, so, you know.
+
+13:35:56 --> 13:36:01
+Tyler Collins: It can be componentized, and then that turns into a background and a color, for example.
+
+13:36:01 --> 13:36:06
+Tyler Collins: So whereas in the other kind of strategy you might have.
+
+13:36:06 --> 13:36:16
+Tyler Collins: Put the background and color properties at the button level. This is saying, hey, just do one that'll turn into many design choices underneath.
+
+13:36:16 --> 13:36:19
+Tyler Collins: Um, okay, so…
+
+13:36:19 --> 13:36:23
+Tyler Collins: Then you will, in Exo, you'll have.
+
+13:36:23 --> 13:36:37
+Tyler Collins: You'll mirror that component API in your design properties. So here you have variant. We had another one size here. There are two options for variant primary and secondary. We call this an enum design property.
+
+13:36:37 --> 13:36:47
+Tyler Collins: So this regex pattern constrains the available options that is that will show up in the dropdown that the marketer sees, basically.
+
+13:36:49 --> 13:36:51
+Tyler Collins: And then, um…
+
+13:36:52 --> 13:36:59
+Tyler Collins: So, and then what you can do is if you have the same.
+
+13:36:59 --> 13:37:11
+Tyler Collins: Uh, if you have many components with the same choices that yield the same, um, either the same name that yield the same choices, or just the same name that yields, you know.
+
+13:37:11 --> 13:37:13
+Tyler Collins: design choices.
+
+13:37:13 --> 13:37:28
+Tyler Collins: that are specific to a given component. So in this case, the top level choice is emphasis. And then you have different components here that take that emphasis and turn it into various tokens that are rendered at the component level.
+
+13:37:28 --> 13:37:30
+Tyler Collins: You can merge…
+
+13:37:30 --> 13:37:45
+Tyler Collins: the design properties for subcomponents within a composite component structure. You can just expose one emphasis selection to the marketer, so they don't have to choose emphasis 3 3 different times, like all the way down the stack. You can merge those, and then.
+
+13:37:45 --> 13:37:47
+Tyler Collins: They just have to choose one.
+
+13:37:48 --> 13:37:51
+Tyler Collins: Um, and then, so…
+
+13:37:51 --> 13:37:57
+Tyler Collins: Suppose a scenario where you have a, you may already have a design system.
+
+13:37:57 --> 13:37:59
+Tyler Collins: It doesn't…
+
+13:37:59 --> 13:38:03
+Tyler Collins: have this level of, um…
+
+13:38:04 --> 13:38:06
+Tyler Collins: You know, or rather, it's like…
+
+13:38:06 --> 13:38:14
+Tyler Collins: ultimately atomic and flexible. And so therefore, it exposes all of its.
+
+13:38:14 --> 13:38:19
+Tyler Collins: design properties at the component API level. So in the previous cases, like.
+
+13:38:19 --> 13:38:21
+Tyler Collins: say…
+
+13:38:21 --> 13:38:28
+Tyler Collins: button here expose background color and border color all in its props instead of the variant and size.
+
+13:38:28 --> 13:38:44
+Tyler Collins: So say you have that scenario, but you still want to, when you're using it in Exo, you still only want to provide one option to the marketer. And this is kind of like the big, one of the biggest differences between the two solutions. In this model, you would.
+
+13:38:44 --> 13:38:58
+Tyler Collins: You would either, like, go back and modify your design system, or, like, say you can't modify it, you would create these kind of, like, a wrapper, basically, on top of the more atomic components. That is…
+
+13:38:58 --> 13:39:02
+Tyler Collins: That provides that more simple.
+
+13:39:02 --> 13:39:18
+Tyler Collins: API, and then turns that one or small subset of inputs into many other inputs at the more atomic component level. So here's how you might compose those. There's one emphasis.
+
+13:39:18 --> 13:39:23
+Tyler Collins: As a composed component structure, there's one emphasis at the top.
+
+13:39:23 --> 13:39:38
+Tyler Collins: And then that component is basically the only one that you import to Contentful in this case. You only import this one. And then inside this one, it's doing the rendering of the components underneath, given, of course, the.
+
+13:39:38 --> 13:39:40
+Tyler Collins: You know, the, um…
+
+13:39:40 --> 13:39:44
+Tyler Collins: In this case, the one design property that we're exposing to marketers.
+
+13:39:44 --> 13:39:55
+Tyler Collins: Um, so you can see here, you know, it can still kind of meet all of your flexibility needs, um, and it's really the main difference is that you're…
+
+13:39:55 --> 13:39:57
+Tyler Collins: putting the developer.
+
+13:39:57 --> 13:40:05
+Tyler Collins: Uh, in… in the driver's seat, essentially, is… is kind of what you're doing. So instead of the developer saying, here's my list of components.
+
+13:40:05 --> 13:40:10
+Tyler Collins: do with it what you will, designer. Um, you… you're instead…
+
+13:40:10 --> 13:40:13
+Tyler Collins: Either choosing to put all of that.
+
+13:40:13 --> 13:40:16
+Tyler Collins: Ah, um.
+
+13:40:16 --> 13:40:17
+Tyler Collins: you know…
+
+13:40:17 --> 13:40:26
+Tyler Collins: all of that governance control in the developer's hands, or you're forced to, whichever way you look at it, whether that's a positive or a negative for…
+
+13:40:26 --> 13:40:34
+Tyler Collins: for any given workflow. So I have some other stuff here, but I'll stop there if you have any questions that I can answer.
+
+13:40:37 --> 13:40:47
+Mike Yassa: Yeah, I mean, like, conceptually, this makes sense to me, for sure. Um, and again, like, just based on previous comments, like, it is the… the developer who's gonna be…
+
+13:40:47 --> 13:41:03
+Mike Yassa: instantiating and bringing this stuff to life, realistically. Um, the… I was thinking about it, the time where I think that previous use case might make sense is when you have product folks who are getting in there and trying to bridge that gap themselves, which.
+
+13:41:03 --> 13:41:09
+Mike Yassa: I think, you know, they tend to be the most savvy when it comes to.
+
+13:41:09 --> 13:41:10
+Mike Yassa: You know.
+
+13:41:10 --> 13:41:25
+Mike Yassa: interface manipulation, where they would want to try to… to help out a developer and take off some of that responsibility from him, or her, or her. Um, but, uh, you know, in these cases, for me, like, it does… having a code definition does make it.
+
+13:41:26 --> 13:41:36
+Mike Yassa: more, like, flexible and minimizes that friction to kind of build against it. Just because the…
+
+13:41:36 --> 13:41:42
+Mike Yassa: the… I don't know, it does feel a bit higher lift for me to go and…
+
+13:41:42 --> 13:41:56
+Mike Yassa: you know, if it's a small change, sure, but, you know, if I have to go and build out 15 or 20 of those components, I… being able to do that in a code-defined way, again, especially with, like, LLMs these days, it feels like a lot…
+
+13:41:56 --> 13:42:02
+Mike Yassa: that path… that path to execution seems cleaner. I don't know, Steven, I'd love to hear your thoughts on this one.
+
+13:42:04 --> 13:42:06
+Steven: Well, I didn't, um…
+
+13:42:06 --> 13:42:11
+Steven: I don't have any questions, but I think that, you know.
+
+13:42:12 --> 13:42:18
+Steven: To the level of editability that a client needs is to the level of.
+
+13:42:18 --> 13:42:21
+Steven: How abstract we'd make…
+
+13:42:21 --> 13:42:25
+Steven: a thing, you know? Like, typically, we stop at…
+
+13:42:25 --> 13:42:39
+Steven: ordering the sections, entering the content, and, like, if they fill out the CTA button text and the link, then the button appears. But, um, you know, they'll typically, like, pre-sign off on a design.
+
+13:42:39 --> 13:42:43
+Steven: Before it gets built, and uh…
+
+13:42:44 --> 13:42:59
+Steven: that effectively entails, like, they get the components that they approved visually, and they don't, like, change the background colors, or the colors of the buttons, or things like that, you know? Um…
+
+13:42:59 --> 13:43:07
+Mike Yassa: But yeah, I would… I would flag, we do have content authors who do want that flexibility, and, you know, who…
+
+13:42:59 --> 13:43:01
+Steven: So…
+
+13:43:05 --> 13:43:06
+Steven: Yeah.
+
+13:43:07 --> 13:43:24
+Mike Yassa: Pine for the Gutenberg days where everything was like, was, was, you know, on the table with the want to build whatever you want. Who cares what looks like a dog's breakfast in the end? They want that flexibility. And so I understand, like, your guys job is not easy, right? There is a really difficult needle to thread here with saying.
+
+13:43:24 --> 13:43:37
+Mike Yassa: here's as much flexibility as you need in any given range of situations, and that situation is different every time, right? Like, certain clients are more savvy, certain clients are less savvy, and ultimately, um…
+
+13:43:38 --> 13:43:53
+Mike Yassa: figuring out where that threshold of flexibility needs to lie for a system like this will always end up inevitably in the hands of developers, with content authors asking for more flexibility, and designers asking for less flexibility, right? Designers never want to say, hey, do everything, because.
+
+13:43:53 --> 13:44:04
+Mike Yassa: that breaks their beautiful designs, and then they're pissed. Um, so it… for me, it ultimately rests on the developers as content authors and content…
+
+13:44:04 --> 13:44:08
+Mike Yassa: Platform like refiners to be able to.
+
+13:44:09 --> 13:44:15
+Mike Yassa: put a line in the sand with, this is how it's gonna work, to enable those content authors. Sorry, go ahead, Zach.
+
+13:44:18 --> 13:44:25
+Zachary Yankiver: Yeah, I think I I think you're absolutely right. And that's kind of the where where we've been.
+
+13:44:25 --> 13:44:42
+Zachary Yankiver: The direction we've been thinking about as well, which is like every customer and every code base is different and the way they work operationally is different. And so being able to have options is always helpful and something we need to consider.
+
+13:44:42 --> 13:44:54
+Zachary Yankiver: But I think, uh, one… one thing I want to understand, maybe you have a perspective on this, or maybe it's… it's, um, a tough question to answer, uh, but given…
+
+13:44:54 --> 13:45:04
+Zachary Yankiver: your customers and the codebases you work with, and that you see potential for being stood up via Contentful and using experience orchestration, um…
+
+13:45:04 --> 13:45:16
+Zachary Yankiver: Do you see a lot of potential for pushback or friction when it comes to rebasing their code in order to fit these variants, or do you see this being, like.
+
+13:45:16 --> 13:45:21
+Zachary Yankiver: Actually, this makes sense and we want to we want to be able to.
+
+13:45:21 --> 13:45:27
+Zachary Yankiver: rebase our code in order to make these functionalities work in the best way and give.
+
+13:45:27 --> 13:45:32
+Zachary Yankiver: that eventual flexibility and easy use on the Experience Builder.
+
+13:45:32 --> 13:45:41
+Mike Yassa: Yeah, I mean, I know Steven literally went through this exercise on our own, so our internal rebrand failed.
+
+13:45:41 --> 13:45:58
+Mike Yassa: From a capacity perspective. So we had to kind of retrofit our existing, brand site, like for we are Envoy.com to fit it into Exo because we wanted to actually go through this exercise to vet it. And like the original designs and the original site was built like seven years ago.
+
+13:45:59 --> 13:46:11
+Mike Yassa: Um, and so it was not at all templated, or not at all sort of component-based, and it was templated. And so, he went through an exercise and, like, actually had AI go pull it all out, shove it into Figma, and then go and…
+
+13:46:11 --> 13:46:17
+Mike Yassa: Break out and refactor it into a component-based approach, and then…
+
+13:46:17 --> 13:46:23
+Mike Yassa: import those components into Exo. And I thought that was a really good exercise to, like.
+
+13:46:23 --> 13:46:37
+Mike Yassa: get what that reality looks like. And honestly, like, yeah, I do think if you can have that payoff with the flexibility and composability that can bring out net new variants of components, for me…
+
+13:46:37 --> 13:46:48
+Mike Yassa: if you can get that right, and you can get that import process really refined and right, that there is something compelling here. Um, because it is, like, that… that flexibility and that…
+
+13:46:48 --> 13:47:05
+Mike Yassa: Um, that… that dialing up and down of flexibility is something that can work well for folks, but, um, if that overhead to pull it in is too high, then, like, it's definitely gonna be, like, it's just, um, you know, that… that… the juice won't be worth the squeeze, so it is, like, that… that friction point of going from.
+
+13:47:05 --> 13:47:13
+Mike Yassa: existing system to, like, Exo supportable really needs to be seamless, otherwise that barrier is just going to be a challenge.
+
+13:47:16 --> 13:47:21
+Zachary Yankiver: Yeah, that's helpful. I know we're a couple minutes over, but, um…
+
+13:47:21 --> 13:47:25
+Zachary Yankiver: Steven, Mike, I'm happy to.
+
+13:47:25 --> 13:47:27
+Zachary Yankiver: Stay on if you have any other thoughts.
+
+13:47:27 --> 13:47:32
+Mike Yassa: Yeah, no, I think that's pretty much it. Again, like, the thing I would reinforce here is that, um…
+
+13:47:32 --> 13:47:49
+Mike Yassa: I just… I have not met a lot of designers who… who want to go in external systems to do this tinkering. They want to do their tinkering in Figma, and… and it's a challenge just to get them to use design tokens in the first place. Now, that might change down the line when it comes to, like, actual, like, you know.
+
+13:47:49 --> 13:48:07
+Mike Yassa: Uh, connected designers, but the reality is that's just not a lot of how their brains work. And, and we try to push 'em into that space, but, um, there's only a subset will actually act willingly go in that area. Um, and so we are consistently trying to build tools and integrations.
+
+13:48:08 --> 13:48:24
+Mike Yassa: that pull it out of the places that they're already in, and move it into ways that we can deal with it, right? And so that, like, the code approach for me lends itself better to that, rather than giving them a playground to play in. Because honestly, it would be the developers who are less good…
+
+13:48:24 --> 13:48:39
+Mike Yassa: sorry, less technically savvy developers who will end up using those interfaces anyway to do that tweaking, or it would be content authors or product people themselves doing that tweaking to give constraints for content authors. It's just not a space where designers, like, they don't.
+
+13:48:39 --> 13:48:46
+Mike Yassa: want to be there realistically. That's just, again, how I've dealt with it when it comes to, like, the design teams that we've worked with.
+
+13:48:48 --> 13:48:56
+Zachary Yankiver: Yeah, that's super helpful and definitely will be taken into account as we…
+
+13:48:56 --> 13:49:10
+Zachary Yankiver: pursue this initiative, and I think that these are all the answers we were kind of looking to get, and the insights we were looking to get, and I think it's really helpful speaking to, you know, a partner who's working with multiple customers, um…
+
+13:49:10 --> 13:49:21
+Zachary Yankiver: what an ideal state is, and like, you see a lot of these front-end code bases and how they might work within the world of Exo, so I think all of it.
+
+13:49:21 --> 13:49:37
+Zachary Yankiver: like, I said, very helpful information. So thank you so so much for your feedback. Really, really appreciate the time, and I'll reach back out if we've got any follow ups or any updates on the direction we're going. But for now we're just.
+
+13:49:25 --> 13:49:27
+Mike Yassa: For sure, for sure.
+
+13:49:37 --> 13:49:52
+Zachary Yankiver: having a few of these meetings with other design partner program customers to see where their heads are at. I'm assuming we'll hear a lot of similar feedback, but want to make sure we do our due diligence before we pursue any solution going forward.
+
+13:49:52 --> 13:50:06
+Mike Yassa: Yeah, absolutely, happy to help, and uh, yeah, I love these conversations, it's always, uh, I always enjoy making the sausage, that's kind of a weird way to say it, but anyway, um, yeah, absolutely love these kind of conversations, so feel free to, to ping and, uh, to hop on a call whenever you want.
+
+13:50:00 --> 13:50:02
+Zachary Yankiver: Thank you.
+
+13:50:07 --> 13:50:12
+Zachary Yankiver: Perfect. Well, thank you so much, gentlemen. Have a great rest of your day.
+
+13:50:11 --> 13:50:13
+Steven: Yeah, thank you.

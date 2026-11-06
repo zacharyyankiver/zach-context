@@ -1,0 +1,2507 @@
+08:01:27 --> 08:01:32
+Tom Boorstein (MLB): season, and then we're not doing anything during the post-season, so yeah. So, we're always…
+
+08:01:30 --> 08:01:36
+Karl Rumelhart: You're not doing special World Series, this or that, that's all, it's all ready before you start.
+
+08:01:34 --> 08:01:39
+Tom Boorstein (MLB): I mean, that stuff's done, but, like, a lot of the new features for the whole season, you know.
+
+08:01:38 --> 08:01:40
+Karl Rumelhart: Yeah, got it. Cool.
+
+08:01:39 --> 08:01:40
+Tom Boorstein (MLB): Yeah, yeah.
+
+08:01:40 --> 08:01:44
+Karl Rumelhart: Well, it was a pretty exciting finish, honestly.
+
+08:01:46 --> 08:01:54
+Pete Pedersen: We're just a minute after the hour and people are still joining. So we're going to give it another minute or so before we jump in.
+
+08:01:58 --> 08:02:00
+Karl Rumelhart: Should I do my joke of the day?
+
+08:02:02 --> 08:02:04
+Pete Pedersen: Oh, please do.
+
+08:02:03 --> 08:02:10
+Karl Rumelhart: Okay, well, some of you heard this earlier. So, uh, did you hear about the Viking who was reincarnated?
+
+08:02:11 --> 08:02:13
+Karl Rumelhart: He was Bjorn again.
+
+08:02:20 --> 08:02:25
+Pete Pedersen: Stick to product. Stick to product.
+
+08:02:23 --> 08:02:26
+Karl Rumelhart: All right. Yeah. Waking you up.
+
+08:02:30 --> 08:02:38
+Eric Zenz (Salesforce): Yeah, there's nothing quite as terrifying as hearing somebody you work with start a call with, can I tell you a joke?
+
+08:02:37 --> 08:02:41
+Karl Rumelhart: Well, you and I are going to have a lot of fun with that one, Eric.
+
+08:02:42 --> 08:02:48
+Eric Zenz (Salesforce): Yeah, I've been underserved, Carl. I've not been getting daily jokes.
+
+08:02:46 --> 08:02:49
+Karl Rumelhart: Oh, okay. We'll work on it.
+
+08:02:50 --> 08:03:10
+Pete Pedersen: All right, let's dive in. People can join in progress. For those of you who I haven't met, I'm Pete Peterson from Contentful. I lead our CAB program. So great to see so many friendly and familiar faces on the call and some new faces as well. I want to start by thanking everyone for your flexibility and agility as we pivoted away from Paris to this virtual CAB.
+
+08:03:11 --> 08:03:27
+Pete Pedersen: I can't promise we'll be back to Paris, but we do have a massive hotel credit to spend down eventually. So more news on that later. We've got a jam packed agenda today. We've only got 2 h. We're gonna spend a fair amount of time talking about.
+
+08:03:27 --> 08:03:48
+Pete Pedersen: The integration with Salesforce, what our vision is, what our strategy is, early thinking there, of course, and the whole purpose of this meeting is to get your feedback and hear your concerns and get your input. We'll talk about our strategic priorities and our roadmap. Again, very keen to gather input and your observations on that.
+
+08:03:48 --> 08:04:05
+Pete Pedersen: We'll try and preserve plenty of time for Q&A, and then we'll wrap up in 120 minutes time. So with that, since we do have a bunch of new folks, what I'd love to do is do a very, very fast round of introductions of our CAB members. I'd like to ask the Salesforce and Contentful folks to.
+
+08:04:05 --> 08:04:14
+Pete Pedersen: Perhaps hold your introduction until you're presenting. So with that, does anyone wanna go first or shall I just randomly call on people?
+
+08:04:19 --> 08:04:26
+Pete Pedersen: Okay, random it is. Let's start with Jonathan. Good morning, Jonathan.
+
+08:04:28 --> 08:04:44
+Jonathan Sullivan (Kaplan): Oh, hello, everybody. Thanks. I'm Jonathan Sullivan. I live in Chicago, and I head up web engagement and e-commerce at Kaplan North America. And we're a global education provider with about 1 million students worldwide.
+
+08:04:43 --> 08:04:45
+Pete Pedersen: Thank you. How about Jerome?
+
+08:04:43 --> 08:04:45
+Karl Rumelhart: Hey, Jonathan.
+
+08:04:50 --> 08:04:53
+jpetit: Hello, I'm Jerome. I'm the CTO of CMI Fr.
+
+08:04:54 --> 08:04:56
+jpetit: And, uh…
+
+08:04:56 --> 08:05:01
+jpetit: We deployed a lot of things with Contentful the last month.
+
+08:05:01 --> 08:05:02
+Karl Rumelhart: Oh.
+
+08:05:02 --> 08:05:04
+Karl Rumelhart: Last month? Oh, that's exciting.
+
+08:05:03 --> 08:05:05
+Pete Pedersen: That's great. Thank you. Manu?
+
+08:05:03 --> 08:05:06
+jpetit: Yep.
+
+08:05:11 --> 08:05:26
+Manu Cyriac - Harley Davidson: Hello everyone, good morning, good afternoon, wherever you are. Manu Sriyak here from Harley-Davidson. I am responsible for all digital technology and capability at Harley. Recently, I've also taken ownership of our dealer systems, so that's an exciting part of our.
+
+08:05:26 --> 08:05:32
+Manu Cyriac - Harley Davidson: ecosystem. Harley-Davidson manufactures motorcycles, if you did not know that.
+
+08:05:27 --> 08:05:29
+Pete Pedersen: Thank you.
+
+08:05:32 --> 08:05:35
+Pete Pedersen: Let's go Steve and then Tom. We'll do MLB back to back.
+
+08:05:32 --> 08:05:33
+Manu Cyriac - Harley Davidson: Yeah, that's.
+
+08:05:41 --> 08:05:50
+Steve Koller (MLB): It's funny 'cause we are back to back. We're not virtual. Sitting in the same cube, me and Tom in New York work for Major League Baseball.
+
+08:05:44 --> 08:05:45
+Karl Rumelhart: Okay.
+
+08:05:51 --> 08:05:57
+Steve Koller (MLB): Yeah, we run, uh, me from the engineering side, Tom from the product side, our content engineering team.
+
+08:05:55 --> 08:05:56
+Pete Pedersen: Great. Thank you.
+
+08:05:56 --> 08:05:58
+Pete Pedersen: Lila, good morning.
+
+08:05:58 --> 08:06:00
+Pete Pedersen: Oh, sorry, Tom, go ahead.
+
+08:06:01 --> 08:06:03
+Tom Boorstein (MLB): Oh, yeah.
+
+08:06:02 --> 08:06:05
+Pete Pedersen: Yeah, yeah, yeah.
+
+08:06:03 --> 08:06:08
+Tom Boorstein (MLB): Oh, we're good. No, no, sorry. I don't know what to say. So nothing there. We're good.
+
+08:06:05 --> 08:06:09
+Pete Pedersen: Do you have a joke of the day you want to share? No, okay. Lee Lad.
+
+08:06:07 --> 08:06:09
+Karl Rumelhart: Right.
+
+08:06:08 --> 08:06:09
+Tom Boorstein (MLB): Brilliant.
+
+08:06:13 --> 08:06:18
+Leela Align Technology: Hey, guys. This is Leela from Align Technology, makers of Invisalign.
+
+08:06:18 --> 08:06:23
+Leela Align Technology: Uh, been using, uh, Contentful for a decade, more than a decade, I guess, yeah.
+
+08:06:22 --> 08:06:24
+Pete Pedersen: Great. And Karis.
+
+08:06:23 --> 08:06:25
+Leela Align Technology: Um, yeah.
+
+08:06:30 --> 08:06:35
+Kharis Eubanks: Kara Sebanks, Senior Director of Engineering for.
+
+08:06:35 --> 08:06:44
+Kharis Eubanks: what we call web and upsell, so all new business and upsell existing customers. We've been using Contentful for about…
+
+08:06:46 --> 08:06:50
+Kharis Eubanks: Um, maybe a little over 3 years, um, and I lead the engineering efforts, but…
+
+08:06:47 --> 08:06:49
+Pete Pedersen: Great. Let's stick with toast. Carl.
+
+08:06:54 --> 08:07:04
+Carl Desberg: Yeah, I'll just chime in. I'm Karis' counterpart here at Toast. Toast is a restaurant and retail point-of-sale technology, and again, I'm Karis' business partner on the website.
+
+08:07:01 --> 08:07:03
+Pete Pedersen: Thank you. Anna Maria.
+
+08:07:09 --> 08:07:27
+Ana-Maria Körner - Knauf: Hi, everyone. I'm Anna. I'm responsible for the global website development for Knauf, a 16 billion international company that specialized in construction equipment with mostly, I think, gypsum boards.
+
+08:07:27 --> 08:07:36
+Ana-Maria Körner - Knauf: insulation and ceilings. And I think in Knauf, we've been using Contentful now for going on three years.
+
+08:07:36 --> 08:07:42
+Ana-Maria Körner - Knauf: And yeah, we've rebuilt our entire website fully on Contentful. Yeah.
+
+08:07:38 --> 08:07:42
+Pete Pedersen: Great. Thank you. Welcome. Jason.
+
+08:07:43 --> 08:07:45
+Pete Pedersen: You're on mute, my friend.
+
+08:07:51 --> 08:08:01
+Jason: Oh, let's try that again. Hey folks, I'm Jason. I'm from Snap Inc. We're the makers of Snapchat. We've been using Contentful for as long as I've been at the company, so five years.
+
+08:08:00 --> 08:08:01
+Pete Pedersen: Vladimir.
+
+08:08:03 --> 08:08:04
+Karl Rumelhart: Hey, Jason.
+
+08:08:09 --> 08:08:18
+Zameer Andani: I'm Zamir. I head up digital technology at Aritzia, a clothing 40 year old clothing company out of Canada. I sit in Seattle.
+
+08:08:18 --> 08:08:24
+Zameer Andani: We've been Contentful customers for about 2 years. It's powering our website and app.
+
+08:08:21 --> 08:08:25
+Pete Pedersen: A fellow Seattleite. We should have met up and done this in person.
+
+08:08:26 --> 08:08:28
+Pete Pedersen: Patrick.
+
+08:08:29 --> 08:08:31
+Zameer Andani: Hahaha.
+
+08:08:35 --> 08:08:37
+Pete Pedersen: Yes.
+
+08:08:37 --> 08:08:40
+Patrik Horvath (Vodafone): Hi, everyone. Hopefully you can hear me.
+
+08:08:41 --> 08:08:50
+Patrik Horvath (Vodafone): Cool. I'm Patrick, I work for Vodafone UK, or now Vodafone 3, after the merger with 3UK. Um…
+
+08:08:50 --> 08:09:05
+Patrik Horvath (Vodafone): I'm the product manager of our content platforms, which mainly includes Contentful nowadays. We did like four CMS migrations, I think already, and there's a fifth going on. We use Contentful for at least five years now.
+
+08:09:05 --> 08:09:10
+Patrik Horvath (Vodafone): Um, and I've been with the company for, like, 10… close to 10.
+
+08:09:07 --> 08:09:11
+Pete Pedersen: Great, thank you. Let's go Doug and then Ben.
+
+08:09:17 --> 08:09:22
+Douglas Jung: Hey, Douglas Zhang. I head up strategy for web and SEO.
+
+08:09:22 --> 08:09:25
+Douglas Jung: for Guardian Life Insurance of America.
+
+08:09:25 --> 08:09:29
+Douglas Jung: We've been using Contentful for the past…
+
+08:09:29 --> 08:09:35
+Douglas Jung: I think around 3 years, and we use it on our corporate site and across.
+
+08:09:35 --> 08:09:37
+Douglas Jung: Or other properties as well.
+
+08:09:37 --> 08:09:40
+Douglas Jung: So just.
+
+08:09:40 --> 08:09:43
+Douglas Jung: Looking forward to seeing what you have in store for today.
+
+08:09:41 --> 08:09:42
+Pete Pedersen: Great thing.
+
+08:09:44 --> 08:09:45
+Karl Rumelhart: Hey, Doug.
+
+08:09:46 --> 08:10:01
+Ben Elder: Good morning. My name's Ben. I'm with the state of Ohio. I lead a small web development team that is responsible for the ohio.gov domain of websites. We've been with Contentful for say three years.
+
+08:09:58 --> 08:10:02
+Pete Pedersen: Great. And I know I've missed somebody.
+
+08:10:01 --> 08:10:02
+Ben Elder: No.
+
+08:10:11 --> 08:10:12
+Scarlet Moon: Aurelia?
+
+08:10:11 --> 08:10:13
+Matt Basil: Uh, we've got, uh, Aurelien.
+
+08:10:12 --> 08:10:28
+FREC029: Yes, nice to meet you all so I'm uh Rollian Devoe, part of the global it team for lactalis group. Uh, we've been using food for 3 years now, and uh, we've deployed uh. We use it mainly for our bronze website.
+
+08:10:28 --> 08:10:40
+FREC029: Uh, we were very scattered before using contentful, and we've now uh starting the deployment 2 years ago, and we've deployed about 120 websites, with uh this contentful.
+
+08:10:38 --> 08:10:53
+Pete Pedersen: Great, thank you. And again, welcome everyone. Great to see friendly faces, great to see new faces, and we really appreciate everyone taking two hours out of your very busy day to provide us with the feedback and the inputs that we really crave.
+
+08:10:53 --> 08:11:01
+Pete Pedersen: With that, I'm gonna hand it over to Carl, who will kick us off with a vision and strategy presentation. Carl.
+
+08:11:06 --> 08:11:17
+Karl Rumelhart: Awesome. Oh my gosh. Well, I'm sorry we're not physically in person, but we're going to make this as fun and engaging as possible, and we're looking forward to making it interactive and the dialogue.
+
+08:11:17 --> 08:11:34
+Karl Rumelhart: Let's do this. Uh, oh, yes, who am I? I'm Carl, I lead products for Contentful. And, uh, that's, uh, incredibly honored to be that. Um, we see here Contentful from Salesforce, so that's a bit of the elephant in the room, that yes, Contentful is now part of Salesforce, so we're gonna…
+
+08:11:34 --> 08:11:41
+Karl Rumelhart: hit that directly. We are also going to talk about roadmaps. You guys know the drill on all of that. Nothing's guaranteed.
+
+08:11:41 --> 08:11:46
+Karl Rumelhart: And we just did the ICE intro, so we're zipping along here. Okay.
+
+08:11:47 --> 08:11:52
+Karl Rumelhart: So, Contentful in Salesforce. Let's just bring it right out there and not beat around the bush.
+
+08:11:52 --> 08:12:01
+Karl Rumelhart: I want to say something very direct, and this is perhaps the most important thing I want to make sure everybody takes away from today.
+
+08:12:01 --> 08:12:04
+Karl Rumelhart: Yes Contentful is part of Salesforce and.
+
+08:12:04 --> 08:12:07
+Karl Rumelhart: That's our roadmap. And…
+
+08:12:08 --> 08:12:12
+Karl Rumelhart: These are who we are. Sorry. Here we go. And…
+
+08:12:12 --> 08:12:16
+Karl Rumelhart: Contentful remains composable and open.
+
+08:12:16 --> 08:12:19
+Karl Rumelhart: OK, no change here.
+
+08:12:19 --> 08:12:35
+Karl Rumelhart: No, yes, we will have opportunities to do special, unique, awesome things with Salesforce. That's going to be terrific, and there will be a lot of value that we deliver in that way. But there is no pullback from our commitment to what we've always been.
+
+08:12:35 --> 08:12:39
+Karl Rumelhart: Which is setting the standard of composability and openness.
+
+08:12:39 --> 08:12:48
+Karl Rumelhart: And, um, I want to reassure you of that. And, uh, it's my personal commitment, and that's… everybody at Salesforce is aligned with this as well.
+
+08:12:48 --> 08:12:54
+Karl Rumelhart: Uh, and Eric will say the same in a minute, uh, who is from, uh, with us from, from Salesforce.
+
+08:12:55 --> 08:12:59
+Karl Rumelhart: The integrations continue to operate. We continue to focus on them.
+
+08:13:00 --> 08:13:04
+Karl Rumelhart: Uh, yes, with Salesforce, and with non-Salesforce products.
+
+08:13:05 --> 08:13:19
+Karl Rumelhart: And as you see, we have a wide range, as you know, and these will continue to be areas of investment for us, areas of focus. We're interested in your feedback on what counts and what matters and how we can make this better for you.
+
+08:13:19 --> 08:13:24
+Karl Rumelhart: But this is not something we're going to change or pull back from in any way.
+
+08:13:26 --> 08:13:37
+Karl Rumelhart: With that, I'm gonna turn it to my friend and colleague, Eric Zenz. Oh, no, I'm not. I'm gonna turn to Todd. Gosh, I gotta wake up this morning. I wanna turn to Todd briefly. Todd, jump in.
+
+08:13:36 --> 08:13:47
+Todd Watts: Yeah, I just… hello, everyone, good to see you. I'm Todd Watts, I lead the customer experience teams, uh, Contentful, and just wanted to give you a quick update on how we're going to continue to support customers, um, you know, with the integration.
+
+08:13:47 --> 08:14:03
+Todd Watts: Uh, for my team, frankly, you know, not a lot is changing. My entire team has come across, which is great, uh, and we're largely staying intact. You might see, there might be some org changes moving inside, but my team's really gonna stay intact together for the next year, at least, as we work through that. We're now reporting up to David Hong.
+
+08:14:03 --> 08:14:20
+Todd Watts: Who, um, who leads, uh, who leads customer success for the, for the Marketing Cloud. So it's been great working with David. He's here in Maryland, I'm in Virginia, so we're close together now. Um, and, you know, as you think about account mapping, your teams, well, you know, teams are gonna stay consistent, you know, account mapping, there's always.
+
+08:14:20 --> 08:14:24
+Todd Watts: Everything stays the same in terms of how we're supporting customers from the account side, so that's great.
+
+08:14:24 --> 08:14:42
+Todd Watts: as we think about, like, you know, what are the key things that we're working on, you know, with customers and for customers, uh, a lot of things around, as we move into, we're gonna talk a lot about, uh, NextGen, um, you know, NextGen CMS, so a lot of things around best practices and programs, working very closely with the partner organization on all these changes that are coming around on NextGen.
+
+08:14:42 --> 08:14:57
+Todd Watts: Um, and also with Palmata as well, so it's kind of a, you know, we'll probably talk a bit about Palmata today, new product, um, new to us as well, so we're, you know, developing best practices and learning, uh, et cetera, around Palmata. Uh, we'll also eventually, like, we launched customer success plans.
+
+08:14:57 --> 08:15:12
+Todd Watts: For a lot of our newer customers, we now have success plans, which is how do we take the entitlements across my organization and make sure we're really giving a great experience, driving adoption and value for the customers. Salesforce has had customer success plans consistently for years now.
+
+08:15:12 --> 08:15:30
+Todd Watts: Um, so that's, that's played well, and we'll probably do some updated success plans later in the year, so stay tuned for that. Uh, but we'll continue to support the customers with our success plans. I know you probably, or some of you may have, you know, questions around, you know, I've got, especially if you're a Salesforce customer, um, how do I think about renewals, aligning contracts, paper.
+
+08:15:30 --> 08:15:46
+Todd Watts: agreements, etc. I think right now, we're working through all that. I think the plan right now is by, you know, middle or end of April, that we have the customer contracts migrated into our system so we can begin to work, um, you know, with Salesforce paper. And then we think, like, you know, call it May at this point, May 27.
+
+08:15:46 --> 08:16:01
+Todd Watts: having customers be able to renew, um, through Salesforce on Salesforce paper. So for those of you, it's like you've got multiple termination dates and different contracts, we'll work through that, um, process, uh, looking around May for that, for that, bringing that all together.
+
+08:16:01 --> 08:16:13
+Todd Watts: So yeah, I just want to give you an update. From my team, it's very much, you know, supporting business as usual, uh, with both our customers and working closely with our partners. I have partner enablements on my team as well, so, um, yeah, business as usual for us.
+
+08:16:13 --> 08:16:15
+Karl Rumelhart: Fantastic.
+
+08:16:15 --> 08:16:17
+Karl Rumelhart: Thank you, Todd.
+
+08:16:17 --> 08:16:25
+Karl Rumelhart: All right, well, now I am going to move ahead and turn it over to, uh, turn it over to Eric.
+
+08:16:25 --> 08:16:31
+Karl Rumelhart: for talking about Contentful and Salesforce better together. Eric, you want to introduce yourself and take it away?
+
+08:16:31 --> 08:16:46
+Eric Zenz (Salesforce): Sure, thank you. So good morning and good afternoon, everyone. Eric Zenz here. I lead product management for Marketing Cloud at Salesforce. Been here for four years and been a Contentful customer here at Salesforce since close.
+
+08:16:46 --> 08:17:03
+Eric Zenz (Salesforce): Uh, back in, uh, back in September. So, uh, and Zamir and Pete, um, next time we do one of these, we should do it in either Bellevue or in the, uh, in the DataOne building in Fremont, because, uh, I am also based in Seattle. Uh, I happen to be in San Francisco today, though.
+
+08:17:03 --> 08:17:27
+Eric Zenz (Salesforce): And Carl, never been called an elephant in a room. I'm 5'10" and a middleweight, so, but yeah, I guess that is the metaphorical elephant. And as Carl said, composability is one of the key reasons why we were interested in Contentful. We were interested in Contentful as a headless CMS.
+
+08:17:27 --> 08:17:43
+Eric Zenz (Salesforce): Because of the reach it has, because of the speed of adoption that customers enjoy with Contentful, and that composability and speed of adoption really play into how we want to leverage Contentful.
+
+08:17:43 --> 08:17:58
+Eric Zenz (Salesforce): internally with Salesforce's, uh, with Salesforce's existing and future customers. Um, but yeah, we're, uh, we're excited to keep it operating, uh, as a fully composable service that could be composed even with, um.
+
+08:17:58 --> 08:18:14
+Eric Zenz (Salesforce): SaaS services that are competitive to our own clouds. You know, we're not gonna go through and close down a bunch of connectors in because they're competitive to, say, marketing cloud where we work. We.
+
+08:18:14 --> 08:18:29
+Eric Zenz (Salesforce): We are an open platform. We enjoy that Contentful is an open platform, and we intend to keep it that way. All right, so into why Contentful is important to us and our customers.
+
+08:18:30 --> 08:18:46
+Eric Zenz (Salesforce): Looking at this through, like, a marketing and commerce lens, every customer interaction that we provide, or that a marketer wants to provide, includes data about the customer, so who you're addressing and how to personalize that content.
+
+08:18:46 --> 08:19:08
+Eric Zenz (Salesforce): the actual message that comes across and then the experience or the channel that it gets delivered on. So trying to do personalization in a web experience, trying to have personalized two-way conversations inside of email or in WhatsApp, all of those engagements have the same arc.
+
+08:19:08 --> 08:19:18
+Eric Zenz (Salesforce): of, uh, data, personalized content, delivering, uh, on an experience, and then hopefully, uh, creating a cycle of interaction with the, with the end customer.
+
+08:19:18 --> 08:19:30
+Eric Zenz (Salesforce): So, on the next slide, um, when I look at what Salesforce had to offer prior to the acquisition, um, we're strong in customer data. We've got 27 years as a CRM.
+
+08:19:30 --> 08:19:46
+Eric Zenz (Salesforce): with massive amounts of… where businesses manage massive amounts of first-party data and connected data about their customers. We've got Data360 with 300 connectors to various services that allows you to enrich.
+
+08:19:46 --> 08:19:49
+Eric Zenz (Salesforce): what you know about your customers.
+
+08:19:49 --> 08:19:53
+Eric Zenz (Salesforce): And then on the other end, we have excellent.
+
+08:19:53 --> 08:20:08
+Eric Zenz (Salesforce): excellent channel breadth, channel depth and channel scale. So we can deliver on web email, SMS, RCS, mobile app messaging. We have channels that scale for global brands.
+
+08:20:08 --> 08:20:26
+Eric Zenz (Salesforce): But in the middle, we have some content capabilities natively in the Salesforce platform, but not a full CMS. And with this gap, what we were struggling with was, in order to create personalized.
+
+08:20:26 --> 08:20:38
+Eric Zenz (Salesforce): uh, personalized communications across channels. Um, we basically had to, uh, ask our marketers, um, or our commerce, uh, uh, or our commerce professionals to be able to.
+
+08:20:38 --> 08:21:04
+Eric Zenz (Salesforce): create individual messages and add personalization and recommendations into them. We didn't have a taxonomy at all to speak of. We didn't do a great job with being able to understand the metadata to help marketers pull the right message at the right time. Content workflow around those and just the sort of like professional management of that content was a little bit thin.
+
+08:21:04 --> 08:21:07
+Eric Zenz (Salesforce): I was was then.
+
+08:21:07 --> 08:21:15
+Eric Zenz (Salesforce): And so we needed to complete this picture for our customers.
+
+08:21:15 --> 08:21:32
+Eric Zenz (Salesforce): Prior to the acquisition, a lot of our customers, some of our customers, a lot actually used Contentful, but all of our customers that were doing serious content management at scale had to connect to some other CMS that wasn't.
+
+08:21:32 --> 08:21:48
+Eric Zenz (Salesforce): A wasn't a Salesforce service. We just didn't have an offering in this space. And so, now we have an offering. In fact, I think we have, the best offering certainly among the, among the headless CMSs, and, analysts to tell you among CMSs overall.
+
+08:21:48 --> 08:21:52
+Eric Zenz (Salesforce): So let's take a look at the next slide.
+
+08:21:53 --> 08:21:55
+Eric Zenz (Salesforce): And, um, yeah, so…
+
+08:21:55 --> 08:22:07
+Eric Zenz (Salesforce): more specifically, what are we going to do with Contentful? So, um… here in Marketing Cloud, we have the ability to launch campaigns across channels. Um, we have…
+
+08:22:07 --> 08:22:20
+Eric Zenz (Salesforce): a notion of pages in our system, either, like, cloud pages or landing pages, um, and as I said, those landing pages are sort of a… just a file system of, uh, of…
+
+08:22:20 --> 08:22:26
+Eric Zenz (Salesforce): pre-rendered… like, you think of it as, like, an old-school, like, ASP directory. Um…
+
+08:22:26 --> 08:22:41
+Eric Zenz (Salesforce): And so, with Contentful, we want to help customers launch modern websites overall, have campaigns around launching these sites, still be able to create personalized landing pages, but to be able to do that with reusable components, to be able to.
+
+08:22:41 --> 08:22:53
+Eric Zenz (Salesforce): to power that with rich taxonomy, to be able to manage that with a, with the workflow capabilities that Contentful offers. On, multiple markets.
+
+08:22:53 --> 08:23:12
+Eric Zenz (Salesforce): we have, uh, capabilities inside of Marketing Cloud around what we call business units. Um, Contentful complements that with being able to have the, uh, multiple brands or workspaces, um, being able to share standards across those where it makes sense or not.
+
+08:23:12 --> 08:23:17
+Eric Zenz (Salesforce): where it doesn't. And so that is a great synergy there.
+
+08:23:17 --> 08:23:20
+Eric Zenz (Salesforce): As we look to commerce.
+
+08:23:20 --> 08:23:36
+Eric Zenz (Salesforce): Even when we put Contentful, or even when we put Marketing Cloud and Commerce Cloud together onto the Salesforce platform, the content in Commerce Cloud and the content in Marketing Cloud today are separate.
+
+08:23:36 --> 08:23:52
+Eric Zenz (Salesforce): And that's a problem. If you're a marketer and you want to be able to manage your brand across all touchpoints, having essentially two separate stores of content flies in the face of that. And so, as we look ahead into the next year, we want to be able to offer our customers.
+
+08:23:53 --> 08:23:55
+Eric Zenz (Salesforce): The ability to create, uh…
+
+08:23:55 --> 08:24:15
+Eric Zenz (Salesforce): content, uh, to be able to be able to create fragments that are reused, to be able to create content that's, uh, is leveraged across marketing and commerce to create a connected shopping and buyer experience, uh, that stays on brand with, uh, personalization that's always relevant. And, uh.
+
+08:24:15 --> 08:24:24
+Eric Zenz (Salesforce): Always understands the the context of the customer. And as we look outside of the the commerce space.
+
+08:24:24 --> 08:24:42
+Eric Zenz (Salesforce): there is a lot more that we should be doing with Contentful. Knowledge bases, I think, are an important part here, too. Contentful as a CMS is able, and today, sells scenarios around knowledge management. We have Service Cloud.
+
+08:24:42 --> 08:24:52
+Eric Zenz (Salesforce): uh, FIN as well, and we are looking to, um, looking to, uh, offer Contentful as a source for knowledge management to those customers. Um…
+
+08:24:52 --> 08:25:08
+Eric Zenz (Salesforce): with all of those various apps consuming with consuming content from Contentful. It also presents an opportunity for us to to know more about the use of that that content and.
+
+08:25:09 --> 08:25:17
+Eric Zenz (Salesforce): further personalized experiences across each of those touchpoints. I think the next slide actually will kind of illustrate that. Um, yeah.
+
+08:25:17 --> 08:25:33
+Eric Zenz (Salesforce): So, um, I mentioned marketing, commerce, service, uh, Sales Cloud also can benefit from this in, uh, direct messaging. Um, you can think of, like, uh, not direct messaging, uh, distributed marketing, uh, the other DM.
+
+08:25:33 --> 08:25:50
+Eric Zenz (Salesforce): But, uh, we have scenarios in Sales Cloud that leverage marketing materials for personalized communication. Think of, like, the, uh, uh, the emails that you get from your financial advisor. Oftentimes, some, uh, those are sort of heavily structured and templatized by.
+
+08:25:50 --> 08:25:58
+Eric Zenz (Salesforce): Marketing, um, with, like, limited ability for the advisor to personalize them for their, um, their clients.
+
+08:25:58 --> 08:26:06
+Eric Zenz (Salesforce): And those, those messages also could benefit from a content layer underneath. So.
+
+08:26:06 --> 08:26:25
+Eric Zenz (Salesforce): thinking, like, if you sort of, like, zoom out from the Salesforce platform, you conceptually end up with four layers of shared services that can help power these personalized experiences. Contentful, so a layer of content where you can reuse the assets that make sense across all of our clouds.
+
+08:26:25 --> 08:26:41
+Eric Zenz (Salesforce): AI force, so the ability to headlessly bring content into every app, every agent, whether it's on the Salesforce, whether it's on Salesforce platform or not.
+
+08:26:41 --> 08:26:44
+Eric Zenz (Salesforce): So think of a way of getting that into Slack.
+
+08:26:44 --> 08:26:59
+Eric Zenz (Salesforce): With Agentforce as a layer for, being able to not only use the content, but use the, consume the insights about how content is used, to, to power personalized experiences and then data 360.
+
+08:26:59 --> 08:27:16
+Eric Zenz (Salesforce): Um, helping us unify how, um, unify how individuals from various touchpoints, that's what we do with unification, um, are interacting with content on those touchpoints. Um, and so, yeah, we think we've got, uh, uh.
+
+08:27:16 --> 08:27:33
+Eric Zenz (Salesforce): powerful, uh, a powerful set of capabilities coming together around content personalization, content engagement, uh, across channels and across apps. Um, we're very excited to get started building this, uh, first and foremost with.
+
+08:27:33 --> 08:27:41
+Eric Zenz (Salesforce): scenarios in Marketing Cloud, um, and then, uh, probably, uh, our Commerce Cloud up next.
+
+08:27:41 --> 08:27:48
+Eric Zenz (Salesforce): So, and I can speak for the Marketing Cloud part 'cause that's what I do here. And I think we might have one more slide after this.
+
+08:27:48 --> 08:27:53
+Eric Zenz (Salesforce): Oh, um, why don't we go back to the previous one, and then we can… we can pause for some…
+
+08:27:49 --> 08:27:50
+Karl Rumelhart: Questions?
+
+08:27:51 --> 08:27:52
+Karl Rumelhart: Sure.
+
+08:27:52 --> 08:27:53
+Karl Rumelhart: Yeah, go for it.
+
+08:27:55 --> 08:27:57
+Eric Zenz (Salesforce): Let's see. No bruises, please.
+
+08:27:58 --> 08:28:02
+Eric Zenz (Salesforce): Just going back through the chat here. Any questions so far?
+
+08:28:10 --> 08:28:12
+Karl Rumelhart: Comments, questions, thoughts?
+
+08:28:13 --> 08:28:18
+Zameer Andani: I was waiting for the question slide. Do you have a question?
+
+08:28:15 --> 08:28:18
+Karl Rumelhart: Okay, let's do this.
+
+08:28:16 --> 08:28:17
+Leela Align Technology: I…
+
+08:28:16 --> 08:28:23
+Eric Zenz (Salesforce): Well, I just wanted to go back to something that had a visual on it, because then we could talk about it. But yeah, Zamir, take it away.
+
+08:28:20 --> 08:28:24
+Karl Rumelhart: Okay. Got the question slide. Go, Zamir.
+
+08:28:22 --> 08:28:37
+Zameer Andani: Good. Yeah, actually, I wanted to talk about the other slide too, so if you don't mind bringing that. Thanks for the clarity. I think for us, it's sort of been this question mark of what is the integrated plan? So I'm glad to hear that.
+
+08:28:37 --> 08:28:42
+Zameer Andani: You're not dropping Salesforce Commerce Cloud, and that's part of the ecosystem.
+
+08:28:42 --> 08:28:43
+Zameer Andani: Um…
+
+08:28:43 --> 08:28:48
+Zameer Andani: You know, Salesforce had a really good…
+
+08:28:48 --> 08:29:00
+Zameer Andani: demo on MCP-based development that sort of showed how you could go from Figma to Page Builder, the native CMS, to Commerce Cloud.
+
+08:29:00 --> 08:29:05
+Zameer Andani: And I'm wondering, you know, at what point is Contentful in that flow?
+
+08:29:05 --> 08:29:08
+Zameer Andani: Um, you know, I'm hoping that…
+
+08:29:09 --> 08:29:18
+Zameer Andani: we get to a point where Contentful and Salesforce partner together to develop the skills that are needed to translate from Figma to…
+
+08:29:18 --> 08:29:21
+Zameer Andani: Commerce Cloud with Contentful as the…
+
+08:29:21 --> 08:29:23
+Zameer Andani: the content glue.
+
+08:29:24 --> 08:29:42
+Eric Zenz (Salesforce): Yeah, that's a great question, and it sounds like a great demo for an upcoming world tour that I would like to give. So, yeah, Carl, I'll let you talk about the current Commerce Cloud Connector capabilities on.
+
+08:29:36 --> 08:29:38
+Karl Rumelhart: No.
+
+08:29:42 --> 08:29:47
+Eric Zenz (Salesforce): But that's exactly the the idea, Zamir, is that.
+
+08:29:47 --> 08:29:54
+Eric Zenz (Salesforce): Increasingly, the content, um, the content capabilities in any of our clouds.
+
+08:29:54 --> 08:30:12
+Eric Zenz (Salesforce): leverage Contentful. If you are using the content capabilities in any of our clouds, we are not… we have no, like, rush to be able to, like, squeeze those out of our products. We want to offer Contentful, but we are not going to, like.
+
+08:30:12 --> 08:30:27
+Eric Zenz (Salesforce): force everybody through some, hasty migration in any any, like, in any short or midterm in any in any term. I think we've learned our lesson here in Salesforce about forcing customers through migrations.
+
+08:30:27 --> 08:30:37
+Eric Zenz (Salesforce): Uh, it's not good for you, and it's not good for us, so, um… but if we could… if we could do that under the waterline for you, and just give you a richer service, um…
+
+08:30:36 --> 08:30:38
+Zameer Andani: Mmhm.
+
+08:30:37 --> 08:30:55
+Eric Zenz (Salesforce): hopefully, that would be agreeable. But yeah, I'd say, having Contentful is already a a headless service. It was headless before it was cool. It does so through Apis. You all have an MC. They have an MCP.
+
+08:30:55 --> 08:31:10
+Eric Zenz (Salesforce): We here in Marketing Cloud and also in Commerce have an MCP. As another forward-looking statement here, we're also enriching the skills that we'd offered through Claude.
+
+08:31:10 --> 08:31:16
+Eric Zenz (Salesforce): in the very near term to include marketing skills.
+
+08:31:11 --> 08:31:12
+Zameer Andani: Mm-hmm.
+
+08:31:16 --> 08:31:26
+Eric Zenz (Salesforce): Uh, I don't… I can't speak for Commerce's roadmap, but I believe they want to be a part of that too, um, probably on the same timeframe as us, so think of that as, like, winter-ish.
+
+08:31:26 --> 08:31:45
+Eric Zenz (Salesforce): Um, uh, and also other LLMs. So, uh, Claude was the first partner for AI Force, but it won't be the last. So, um, imagine, um, uh, imagine November, December us starting to roll out, um, well, later in November, um, and then into December.
+
+08:31:45 --> 08:32:00
+Eric Zenz (Salesforce): partnerships with other Llms. So you'd be. You can be able to do the same thing. Basically have a a a an experience inside of Claude that natively has these skills from salesforce.
+
+08:32:00 --> 08:32:08
+Eric Zenz (Salesforce): that know how to create content and campaigns leveraging that content.
+
+08:32:08 --> 08:32:17
+Eric Zenz (Salesforce): and and using Claude, then, as the as the the harness on top of that. So that's Claude or.
+
+08:32:17 --> 08:32:19
+Eric Zenz (Salesforce): other LLM.
+
+08:32:19 --> 08:32:32
+Eric Zenz (Salesforce): forward-looking statement. So, uh, yeah, so I, like, looking forward to doing that demo, uh, here in the near future, including Contentful and, uh, and at least Marketing Cloud, but yeah, on Commerce Cloud as well.
+
+08:32:33 --> 08:32:35
+Zameer Andani: Got it. Thanks.
+
+08:32:33 --> 08:32:41
+Karl Rumelhart: Awesome. I'll add a little bit to that, if that's OK, Eric. I mean, commerce, we're —.
+
+08:32:33 --> 08:32:36
+Eric Zenz (Salesforce): And then, yeah.
+
+08:32:36 --> 08:32:38
+Eric Zenz (Salesforce): Yeah, please.
+
+08:32:41 --> 08:33:02
+Karl Rumelhart: beginning to work to figure out the best way to optimize with Commerce Cloud, so very… I'd love to go deep with you on what would be most valuable there, but I can give you kind of the early thinking here. First of all, yes, every single interaction we have, it's like Paid Builder in Commerce Cloud is nice, but that we could really use a full Contentful there, and.
+
+08:33:02 --> 08:33:07
+Karl Rumelhart: Um, and so that's a sort of a natural place for us to think about, um, you know, kind of.
+
+08:33:07 --> 08:33:22
+Karl Rumelhart: existing in the overall environment. We, of course, we're an open system, so it actually can just work today. A lot of people just do it. You can just plug Contentful in here and use that to power your, you know, Storefront Next or whatever you're using.
+
+08:33:22 --> 08:33:36
+Karl Rumelhart: Uh, we do have the bones of an integration, which will get better, which is basically about bringing product information into Contentful, so that that becomes something that can be managed from that side. And then, to your specific point.
+
+08:33:36 --> 08:33:55
+Karl Rumelhart: about, hey, I would like to do something in Figma, and then sort of go through a process and eventually get that into my commerce experience. That is completely aligned with our roadmap, and how, you know, Contentful can both plug in to be the backend for your commerce experience, and can engage.
+
+08:33:55 --> 08:34:02
+Karl Rumelhart: with tools like Figma to make sure we capture your designs correctly, and you'll see some of that as we go through the roadmap here today.
+
+08:34:05 --> 08:34:13
+Karl Rumelhart: Cool. But seriously, let's, you know, I know Deborah and others on my team are probably like, okay, gonna follow up with Zamir on this. So that's what we're immediately trying to think.
+
+08:34:05 --> 08:34:07
+Zameer Andani: Okay.
+
+08:34:06 --> 08:34:07
+Manu Cyriac - Harley Davidson: I'm just…
+
+08:34:13 --> 08:34:22
+Karl Rumelhart: Are there other questions, folks who see things they're excited about here, or concerns in any way? Then please be very straight with it.
+
+08:34:20 --> 08:34:22
+Jonathan Sullivan (Kaplan): Hey, Carl, I have a question.
+
+08:34:22 --> 08:34:26
+Karl Rumelhart: Sure, go ahead, Jonathan, and then Manu will grab you.
+
+08:34:25 --> 08:34:42
+Jonathan Sullivan (Kaplan): Oh, okay, yeah, it's for Eric. Eric, I was just curious, uh, now that these two great companies have come together, personally here at Kaplan, we are a customer of both of these products for Salesforce as well as Contentful, so I was just curious across the…
+
+08:34:42 --> 08:34:55
+Jonathan Sullivan (Kaplan): Contentful landscape, is there a big, uh, overlap of customers already? And so, therefore, that's gonna make it pretty easy for us to move forward and integrate this way?
+
+08:34:56 --> 08:35:04
+Eric Zenz (Salesforce): We've got, I don't know if I can say the number, certainly hundreds of shared customers with Marketing Cloud.
+
+08:35:02 --> 08:35:04
+Jonathan Sullivan (Kaplan): Okay.
+
+08:35:04 --> 08:35:19
+Eric Zenz (Salesforce): Um, so you're not alone. Um, and then with, uh, uh, the broader sales force, uh, broader sales force, more than that. But I, like, certainly with Marketing Cloud, we have, we have examples of customers, uh, at scale.
+
+08:35:17 --> 08:35:18
+Jonathan Sullivan (Kaplan): Yes.
+
+08:35:19 --> 08:35:34
+Eric Zenz (Salesforce): Putting both together today. And they're able to do that because Contentful is a great headless CMS and Marketing Cloud offers, a rich API interface and, connectors. So, yes, like, you're you're not alone.
+
+08:35:32 --> 08:35:37
+Jonathan Sullivan (Kaplan): Okay, great. Good to hear. Okay, excellent. Thank you.
+
+08:35:36 --> 08:35:41
+Karl Rumelhart: Thanks, Jonathan. Manu, you were going to jump in. I want to skip over you there, and then Carl.
+
+08:35:40 --> 08:36:09
+Manu Cyriac - Harley Davidson: Yes, thank you, Carl. The question I had was, again, like Jonathan said, we are a customer of both Contentful and Salesforce, more so from a marketing standpoint. And for eternity, we've struggled with like bringing our dealer ecosystem together, dealer websites hosted differently and all that. So we are actively working on thoughts with our community to make sure like they can be successful, we can be successful, like kind of trying to bring the data together. And the web piece is a very, very.
+
+08:36:09 --> 08:36:28
+Manu Cyriac - Harley Davidson: critical part, and some of this is, like, really music to my ears in terms of how this could play with each other from a content strategy standpoint, marketing, and personalization. Do you feel like you are ready for conversations at the next level of depth, or would that be a while before you are there? I just want to know, because we are.
+
+08:36:28 --> 08:36:34
+Manu Cyriac - Harley Davidson: actively pursuing, uh, some of those architectural roadmap definitions on our end. So…
+
+08:36:34 --> 08:36:40
+Manu Cyriac - Harley Davidson: If you are, we'd love to kind of partner with you, but if not, then we'll just hold back and wait.
+
+08:36:40 --> 08:36:49
+Karl Rumelhart: So, I mean, we actually will demo a very small integration for you later on, which I think will be of value. So, yes, we are very much engaged on that work.
+
+08:36:40 --> 08:36:42
+Eric Zenz (Salesforce): Yeah, um…
+
+08:36:49 --> 08:36:55
+Karl Rumelhart: But we'd love to get more from you, and, you know, where we take that. I don't mean to jump in, Eric, you had more to say.
+
+08:36:54 --> 08:37:00
+Eric Zenz (Salesforce): Yeah, no. Yes, now is a great time. We're.
+
+08:37:00 --> 08:37:21
+Eric Zenz (Salesforce): I mean, I think, uh, we have some commercial milestones, uh, ahead of us, um, to make the, the, the buying experience of Contentful, uh, from Salesforce easier coming up, uh, at the beginning of our fiscal year. But we are actively working on the, uh, technical integration of what happens when you have both.
+
+08:37:21 --> 08:37:38
+Eric Zenz (Salesforce): today, so… and we have been for, well, a whole two months now since the acquisition closed, but uh… but yeah, we've been… we've been, uh… we've been, uh, very aggressive at moving that forward. And one of the other things that we appreciated about Contentful is the, like.
+
+08:37:38 --> 08:37:54
+Eric Zenz (Salesforce): yes, it is headless, but also the complementary services that it shares, the way that it's built is very complementary. And of course, staffed with.
+
+08:37:54 --> 08:38:05
+Eric Zenz (Salesforce): great people who, um, who we're excited to welcome into Salesforce. So, um, yeah, so it's the… like, we should absolutely talk about scenarios around integration, because we're building them right now.
+
+08:38:07 --> 08:38:08
+Manu Cyriac - Harley Davidson: Great, thank you.
+
+08:38:08 --> 08:38:10
+Eric Zenz (Salesforce): I think it was Carl there.
+
+08:38:08 --> 08:38:10
+Karl Rumelhart: Carl, do you want to?
+
+08:38:10 --> 08:38:25
+Carl Desberg: Yeah, sure. So, similar to Manu and Jonathan's questions, and maybe you'll get to this in the integration demo, and I think you just answered some of this, I think teams that typically use and own Salesforce are more on, like, the sales and revenue ops side, and Contentful is more on the marketing.
+
+08:38:25 --> 08:38:40
+Carl Desberg: go to market side. Not asking y'all to find synergies for us, but, um, just trying to understand where you feel like you've seen success or where you do see success. So, maybe it's gonna come up in the demo coming up, but I just wanna understand how we can.
+
+08:38:40 --> 08:38:45
+Carl Desberg: Best find those synergies to marry the two together going forward.
+
+08:38:46 --> 08:38:54
+Eric Zenz (Salesforce): So, not just in digital marketing, but revenue operations using Contentful content there more. That was the question.
+
+08:38:52 --> 08:39:07
+Carl Desberg: Sorry, I think more than… uh, sorry, I don't think I articulated myself well. I think Salesforce proper is being used by revenue marketing teams and sales teams. Contentful is being used by more to go-to-market marketing teams and go-to-market engineering teams.
+
+08:38:56 --> 08:38:57
+Eric Zenz (Salesforce): Yeah.
+
+08:39:00 --> 08:39:01
+Eric Zenz (Salesforce): Yes.
+
+08:39:05 --> 08:39:06
+Eric Zenz (Salesforce): Yeah.
+
+08:39:07 --> 08:39:14
+Carl Desberg: So just trying to find, like, where those obvious synergies are, amongst the tool tools for those of us that are customers of both.
+
+08:39:14 --> 08:39:27
+Eric Zenz (Salesforce): Yeah, I think, um, uh, this is where our, uh, Marketing Cloud Next investment comes in to help bridge that gap. Um, we, uh, we've…
+
+08:39:27 --> 08:39:49
+Eric Zenz (Salesforce): we've been working pretty hard to essentially build one app that bridges both worlds of somebody that is like a B 2 B seller, a B 2 B organization or a B 2 C organization. Previously, those customers had to buy 2 marketing solutions from us or from any vendor or from several vendors. And now we're living in a world where you can buy one and get.
+
+08:39:49 --> 08:40:03
+Eric Zenz (Salesforce): the best of both worlds, and the shared set of integration, a shared set of customer information, and profile information. So, yeah, our ambition is to.
+
+08:40:03 --> 08:40:18
+Eric Zenz (Salesforce): continue on that thread, to continue with Marketing Cloud Next, uh, as a… an application… as the unified next-gen marketing application from Salesforce, um, that meets both the sort of, like, B2C go-to-market.
+
+08:40:18 --> 08:40:34
+Eric Zenz (Salesforce): team's needs, uh, and the B2B marketer, like, B2B marketers need somebody who's doing account-based selling. Um, both of those need to engage individuals, both of those need to be able to do so with on-brand content, um, and, uh, both.
+
+08:40:34 --> 08:40:40
+Eric Zenz (Salesforce): Will benefit from from Contentful. So yeah, we're.
+
+08:40:40 --> 08:40:46
+Eric Zenz (Salesforce): we're yes, I I hope, is the answer to the question.
+
+08:40:48 --> 08:40:49
+Karl Rumelhart: Unless you want to jump in.
+
+08:40:49 --> 08:41:04
+Douglas Jung: Oh, hey, um, and maybe what you just, uh, said might have answered my question, but yeah, I think, um, in terms of the Salesforce Marketing Cloud piece of it is, um, if that's, like, on your roadmap to, um, see how that can integrate.
+
+08:41:04 --> 08:41:19
+Douglas Jung: Within Contentful, that'd be great, because, you know, I know that with Contentful right now, like, the personalization side is driven by Ninetales, right? But we use, like, we also use Contentful with Salesforce and Salesforce Marketing Cloud, but.
+
+08:41:06 --> 08:41:07
+Eric Zenz (Salesforce): Yep.
+
+08:41:19 --> 08:41:36
+Douglas Jung: Um, you know, we use Salesforce Market Cloud Personalization, um, you know, outside of… outside of Contentful. So, if there is, um, a roadmap item, it would be great to see, like, what that is. Is it gonna be integrated, like how you guys integrated Ninetales?
+
+08:41:30 --> 08:41:31
+Karl Rumelhart: Yep.
+
+08:41:36 --> 08:41:44
+Douglas Jung: Uh, into Contentful? And if so, amazing. And, um, so, again, I'm just looking forward to seeing the demo as well, but…
+
+08:41:42 --> 08:41:57
+Karl Rumelhart: Yeah, we'll mention that briefly. I mean, we'll have at least a bullet point on it as we go through the roadmap part. And then let's definitely follow up to go deeper and make sure we kind of track to all the use cases that you have. But totally heard and makes sense.
+
+08:41:45 --> 08:41:46
+Douglas Jung: Cool.
+
+08:41:48 --> 08:41:49
+Douglas Jung: Perfect.
+
+08:41:56 --> 08:41:57
+Douglas Jung: Yeah.
+
+08:41:57 --> 08:42:00
+Karl Rumelhart: Yeah, good, good call. Yep, love it.
+
+08:41:57 --> 08:41:59
+Douglas Jung: Thank you. Thank you.
+
+08:42:02 --> 08:42:03
+Karl Rumelhart: Patrick?
+
+08:42:05 --> 08:42:20
+Patrik Horvath (Vodafone): Yeah, I, um… I just want to learn more about the Figma integration, or any kind of integration with Figma, especially because, um, I've just been invited to take part in the… I think it's called the Experience Orchestration Program.
+
+08:42:20 --> 08:42:29
+Patrik Horvath (Vodafone): Um, so it was just good to know, like, what's the… like, is there any connection between the two? Like, could we potentially use Figma, um…
+
+08:42:25 --> 08:42:26
+Karl Rumelhart: Yep.
+
+08:42:29 --> 08:42:32
+Patrik Horvath (Vodafone): In any shape or form. The other thing is…
+
+08:42:30 --> 08:42:32
+Karl Rumelhart: Yes, yes, yes.
+
+08:42:32 --> 08:42:34
+Patrik Horvath (Vodafone): Okay, the other thing was.
+
+08:42:32 --> 08:42:35
+Karl Rumelhart: Yes, we will. Yep, go for it.
+
+08:42:35 --> 08:42:46
+Patrik Horvath (Vodafone): Sorry, the other thing was, um, someone mentioned something about product information and storing product information in Contentful. I would love to learn more about that as well, because we…
+
+08:42:46 --> 08:43:07
+Patrik Horvath (Vodafone): We started to do it two years ago on our own with just basic content modeling. But if there are best practices or even better, something down the line that could be useful for us for product enrichment and anything related to product information.
+
+08:43:07 --> 08:43:10
+Patrik Horvath (Vodafone): That would be, yeah, that would be amazing.
+
+08:43:09 --> 08:43:25
+Karl Rumelhart: Amazing. Yeah, I mean, um, I think you guys are, like, basically writing my roadmap slides here. Uh, so, uh, let's go through, but I'd love to… I'd love to follow up on that. I mean, those are exactly the use cases we find super exciting, and so, yeah, Patrick, if we could…
+
+08:43:25 --> 08:43:33
+Karl Rumelhart: follow up and just go super deep to make sure that, again, I'll go through things fairly quickly here just in time, but we could go very deep in what we're thinking, but also.
+
+08:43:33 --> 08:43:39
+Karl Rumelhart: You tell us what you want kind of thing in those use cases. Yeah, 100%.
+
+08:43:36 --> 08:43:37
+Patrik Horvath (Vodafone): Oh, yeah. Okay.
+
+08:43:37 --> 08:43:41
+Patrik Horvath (Vodafone): You said it, you said it. Okay, cool, thank you.
+
+08:43:40 --> 08:43:58
+Karl Rumelhart: Yeah, no, totally. I mean, but both of those things are very, very important to Fundamental, and we talk about the code-named experience orchestration. I'm trying to be the right kind of marketing-oriented guy here and not use the internal names, but too late. But that will, you know, definitely a key.
+
+08:43:58 --> 08:43:59
+Karl Rumelhart: um…
+
+08:43:59 --> 08:44:08
+Karl Rumelhart: a key roadmap item related to that is around Figma, and then, you know, integration around PIMs and things like that is also very important for us, but we'd love to get the details.
+
+08:44:08 --> 08:44:24
+Karl Rumelhart: Okay, maybe what we should do then, since there's interest, I think we're, as the product guy here, I couldn't be more excited because the things that we were thinking about, you guys are thinking about too. So, that's just, that's just wonderful. Maybe we'll just blast in and start talking a little bit about our roadmap, and we'll, as part of that, we'll talk about.
+
+08:44:24 --> 08:44:28
+Karl Rumelhart: And have a quick demo of the first step we have in terms of.
+
+08:44:28 --> 08:44:30
+Karl Rumelhart: Marketing Cloud Integration.
+
+08:44:30 --> 08:44:34
+Karl Rumelhart: As there's interest in there, but also some of the topics that were just brought up.
+
+08:44:34 --> 08:44:42
+Karl Rumelhart: So, okay, let's do this. I'm just gonna do a quick intro to the roadmap, and then we're gonna have a conversation, hand it out to various folks, do a couple demos.
+
+08:44:42 --> 08:44:46
+Karl Rumelhart: So let's start at the high level.
+
+08:44:47 --> 08:45:03
+Karl Rumelhart: Oh, yeah. Me again. Okay. So that's just like to frame this out like this and how we think about our vision. So, you know, obviously we know that a dozen years or more, Contentful was born to bring the concept of headless CMS to the market.
+
+08:45:03 --> 08:45:13
+Karl Rumelhart: And that happened because of fundamental change in what was needed, which is websites changed from being essentially brochureware to being applications.
+
+08:45:13 --> 08:45:23
+Karl Rumelhart: And, uh, and also we had the rise of mobile apps, right? So, we needed, essentially, an application backend for these types of experiences, and that's what Contentful became.
+
+08:45:23 --> 08:45:34
+Karl Rumelhart: And, um, this is, you know, obviously now everyone knows this is the right way to approach CMS. Everybody says they're headless CMS, whether they are or they aren't, um, and we're, you know, the leading… the leading vendor here.
+
+08:45:34 --> 08:45:39
+Karl Rumelhart: We think we're at another moment of fundamental change.
+
+08:45:39 --> 08:45:46
+Karl Rumelhart: And that is, hey, you guys heard this thing about AI, and agents, and the way this stuff is going down.
+
+08:45:46 --> 08:46:01
+Karl Rumelhart: We see our vision and direction to make the next generation CMS, which sort of addresses what we think are the core needs in the world of where AI and agents are sort of central to everything you need to do.
+
+08:46:01 --> 08:46:17
+Karl Rumelhart: Just in the way that the key central point of what we did with the original headless CMS was to turn things into data, turn content into data, so it could be dealt with, with automation and APIs and things of that nature.
+
+08:46:17 --> 08:46:20
+Karl Rumelhart: and then surrounded it with operational capabilities to make it work.
+
+08:46:20 --> 08:46:36
+Karl Rumelhart: We're extending that concept with the next generation CMS, where we're extending, making more things data, ultimately making experiences data, and then surrounding it with extended and better and sort of agent oriented operational characteristics.
+
+08:46:36 --> 08:46:42
+Karl Rumelhart: So that's the summary of kind of what we're trying to get done. Obviously, high level, we'll start getting into the details there. So…
+
+08:46:42 --> 08:46:45
+Karl Rumelhart: Again, this is still the high level point.
+
+08:46:45 --> 08:46:55
+Karl Rumelhart: Um, but…understand that core to this is that where, while in the past, we had content models that blended content and presentation.
+
+08:46:55 --> 08:47:13
+Karl Rumelhart: We now want to be able to say we can explicitly separate the content model from the presentation model and model both of them, and then model them coming together into an experience. So how will those two things bind? So which is the content and presentation that generates the experience? Again, as data.
+
+08:47:14 --> 08:47:17
+Karl Rumelhart: Um, and then be able to put that all behind an API.
+
+08:47:17 --> 08:47:30
+Karl Rumelhart: And importantly, that orchestration piece, that bringing together of all the components and all the content that's needed for an experience, is dynamic, and therefore is a place where data intelligence can inject.
+
+08:47:30 --> 08:47:36
+Karl Rumelhart: So, we'll get into that a bit more, but that's the core kind of piece of this, and then, of course.
+
+08:47:36 --> 08:47:43
+Karl Rumelhart: All of the things that relate to that, that then, I think, round out what we think of as the next generation CMS.
+
+08:47:43 --> 08:47:47
+Karl Rumelhart: And so that will be how we operate across channels.
+
+08:47:47 --> 08:47:57
+Karl Rumelhart: This expanded content domain that Patrick you were talking about things like products, other things that kind of come into thinking about what are all the scope that we're interested in.
+
+08:47:57 --> 08:48:11
+Karl Rumelhart: This idea that we want to optimize those experiences, both in outer loop, where we simply make them better, and in inner loop, where you're personalizing or making them, you know, optimal for a given, um, you know, one moment in time.
+
+08:48:11 --> 08:48:19
+Karl Rumelhart: And then, ultimately, making good on this idea that your operations can be done through automation and agents, and what does that take?
+
+08:48:19 --> 08:48:31
+Karl Rumelhart: So that's kind of the overall picture, um, and we're going to go through these 1, 2, 3, 4, 5 different areas, and that's, you know, how we'll talk through it today. To go through that first core piece there, I'm going to…
+
+08:48:31 --> 08:48:40
+Karl Rumelhart: hand this over to Rodolf, and Todd will make a few more comments as well. So, Rodolf, I can do slides, and then you can do your demo, if that works.
+
+08:48:40 --> 08:48:50
+Rodolphe Bouygues: Yeah. Perfect. Thanks, Kyle. Hi, everyone. So my name is Rodolf. I think I've met, quite a few of you through the the the design partner program, but I lead the CMS and experience group.
+
+08:48:50 --> 08:49:14
+Rodolphe Bouygues: And, Carl, if you want to go straight to the next slide. So happy to talk about the evolution of our platform. If you this is essentially the shift in one view. And if you look at it at what we're doing, we're essentially adding all the ingredients you need to create experiences. So we're coming from a world of content of assets. And we used to have structured content that doesn't change, and that remains.
+
+08:49:14 --> 08:49:29
+Rodolphe Bouygues: But we're adding a layer of first structured presentation, so that you can actually, without workarounds, without using your content, actually store presentation concern, governance, make sure everything stays on brand. That also means.
+
+08:49:14 --> 08:49:15
+Eric Zenz (Salesforce): I'm sure.
+
+08:49:29 --> 08:49:38
+Rodolphe Bouygues: Your content can now be sort of cleaned up of all presentational concern, and so it can go back to being semantic and reusable across channel.
+
+08:49:38 --> 08:49:46
+Rodolphe Bouygues: Um, and then on top of that, we are introducing Experience Assembly, which is essentially the place where.
+
+08:49:46 --> 08:49:54
+Rodolphe Bouygues: Content and presentation come together, and having the core entities means either a human or agents can actually operate the change.
+
+08:49:55 --> 08:50:11
+Rodolphe Bouygues: And then finally, that also means experiences themselves can be tailored. So this is a critical piece to having them both relevant but also scalable because you certainly don't want to have an explosion of variance when you're making things vary across specific dimensions.
+
+08:50:11 --> 08:50:14
+Rodolphe Bouygues: So if you can move to the next slide, please.
+
+08:50:17 --> 08:50:22
+Rodolphe Bouygues: So zooming in on the optimization piece, we now bring.
+
+08:50:22 --> 08:50:44
+Rodolphe Bouygues: native dynamic decision mechanism inside of that platform. So that means experiences themselves can be dynamic by nature. This is now a core part of how experiences are brought together, and it's key to both scalability and performance. Practically speaking, you want to avoid maintaining a separate variant in 2 different countries where only 10% of the page vary.
+
+08:50:44 --> 08:50:57
+Rodolphe Bouygues: You don't want to maintain separate versions for different audiences, or for different product SKU, and so on. That also means experimentation can be done either at the layout level, so.
+
+08:50:57 --> 08:51:13
+Rodolphe Bouygues: a hero banner, testing a specific layout versus another, can be done at the content level, uh, essentially the copy or the asset, or at the experience level. And that also gives you, because we have first-party insight, granular insight on either of these, and a way to attribute where your change is coming from.
+
+08:51:14 --> 08:51:24
+Rodolphe Bouygues: That also means we were able to provide human or agentic ways of optimizing your content and your experiences.
+
+08:51:24 --> 08:51:41
+Rodolphe Bouygues: So what I'm going to do next is actually demo some of this. I know quite a few of you have seen some of this in the past. What I'd like to do today is really show experience orchestration in a nutshell, but also specifically emphasize some of the new elements that have just come out.
+
+08:51:41 --> 08:51:49
+Rodolphe Bouygues: Uh, around multi-channel concepts, um, as well as the dynamic elements that are starting to appear in the product.
+
+08:51:49 --> 08:52:00
+Rodolphe Bouygues: So what I will do is grab the screen, and I'll start from a similar example to what some of you might have seen in a previous demo.
+
+08:52:01 --> 08:52:03
+Rodolphe Bouygues: Essentially…
+
+08:52:03 --> 08:52:20
+Rodolphe Bouygues: In the world where we're coming from, when you build an experience like this, which is one of our live pages on Contentful.com, I'm sure many of you used to model it inside of your content with presentation concerns. So, practically, what that used to mean is you had a space that looked like this. This is actually our.
+
+08:52:20 --> 08:52:26
+Rodolphe Bouygues: real marketing space website. And you would model things that.
+
+08:52:26 --> 08:52:36
+Rodolphe Bouygues: actually represents the presentation of it. So you would have things like section groups, and, um, store your content in something that's called a hero left aligned, and elements like that.
+
+08:52:36 --> 08:52:52
+Rodolphe Bouygues: Now, of course, as you see, that creates obviously the nesting challenges that I'm sure quite a few of you are familiar with, but it also means that your content is locked into something that's called a hero left aligned, and therefore you lose that ability to.
+
+08:52:52 --> 08:52:57
+Rodolphe Bouygues: Push it out in email, or push it out into anything that's not a hero left aligned.
+
+08:52:57 --> 08:53:12
+Rodolphe Bouygues: So this is the starting point and what we've introduced. So that new platform allows us to now separate those concerns. So I'll briefly show what we are now introducing. So we now have.
+
+08:53:12 --> 08:53:31
+Rodolphe Bouygues: we still have the content model. And I think, as I've shown previously, there's now, whilst the functionality is exactly the same. The way I can model things is now back to semantics. So I no longer have her here left aligned. I have something that's called a testimonial testimonial exists, whether it's an email or in a mobile app or anything like this.
+
+08:53:32 --> 08:53:54
+Rodolphe Bouygues: and then all my presentational concern moved to a separate part of the platform that is called that we named the design system that essentially maps to anything from atomic components, composed components all the way up to templates. And this is the place where I would manage my presentation, but also govern it. So this is the place where I define.
+
+08:53:54 --> 08:54:09
+Rodolphe Bouygues: what a marketer can do and can't do. One of the new elements that has just been added is actually that we now have a visual interface for this space that is now loading in my…
+
+08:54:09 --> 08:54:26
+Rodolphe Bouygues: I think internet connection is a little bit slow. So we now have this visual workspace, where in this world, this template is fairly simple. What I'm essentially saying here is, as a designer, I just want to make sure that when I create a campaign page, there is always a hero at the top.
+
+08:54:26 --> 08:54:45
+Rodolphe Bouygues: And then the rest is what I call a modular area where my editors will be able to drop in new elements in here. It's governed, so the modular area will only accept a certain finite number of components that I've defined myself, and that allows me to guarantee that flexibility. But it also means that I now have a visual workspace where I can add new components.
+
+08:54:45 --> 08:54:46
+Rodolphe Bouygues: Um…
+
+08:54:46 --> 08:54:51
+Rodolphe Bouygues: Get that flexibility that doesn't always get exposed to marketers.
+
+08:54:52 --> 08:54:55
+Rodolphe Bouygues: Okay, now…
+
+08:54:55 --> 08:55:10
+Rodolphe Bouygues: A key element that is now we've been talking a lot about multi-channel. And this is an area that's pretty exciting, at least for us, is we're introducing a concept called destination. So destinations. And this is where, in the example of Contentful.com, we'll need a little bit of creativity is.
+
+08:55:10 --> 08:55:35
+Rodolphe Bouygues: a new entity that allows us to model where my content goes out to which channel. And we are introducing a concept of both channels and destination. in the in reality we only have Contentful.com. So I'll ask for a little bit of imagination here. Imagine, and this maybe applies to to some some platforms that some commerce platform where you probably have a different domain for your.
+
+08:55:35 --> 08:55:54
+Rodolphe Bouygues: maybe UK website or US website, this is the way I will be managing some of those different destinations, as well as apps, etc. Those are new entities that allow me to determine where experiences can go to without having to duplicate the experience itself. So I can maintain a single experience and say.
+
+08:55:54 --> 08:55:59
+Rodolphe Bouygues: This can go out to the my.com and my.co.uk, and this is what I'm going to be demonstrating next.
+
+08:56:01 --> 08:56:19
+Rodolphe Bouygues: Okay. So now if I put things back together and I tried and I think about, okay, now how would I be building those kind of experiences in this new world and how will that change? Well, the first thing that I'm going to do is as an editor, and as some of you will have seen before, I'm able to start from a template. So this is…
+
+08:56:19 --> 08:56:26
+Rodolphe Bouygues: the govern presentation aspect, I would give it a name and call it AI Suggestions, because that's the capability that I'm building.
+
+08:56:26 --> 08:56:43
+Rodolphe Bouygues: So as I do that, this opens up my marketer workspace. This is a visual workspace that should be removing a lot of those nesting concerns as well. Give me a visual place where I can quickly assemble a presentation. So I'll assemble a.
+
+08:56:43 --> 08:56:44
+Rodolphe Bouygues: And.
+
+08:56:44 --> 08:57:04
+Rodolphe Bouygues: quick page that resembles the one that is live on our website. There is a clear, as you see, separation between presentation and content. So right now, I've just assembled components. And the next thing that I will do is add the content that is relevant for my experience. So this is really the experience assembly. I'm assembling presentation and content.
+
+08:57:04 --> 08:57:17
+Rodolphe Bouygues: And right now I'm picking entries that are relevant for for my experience. So, as you can see, it populates relatively fast and in a flat structure.
+
+08:57:17 --> 08:57:23
+Rodolphe Bouygues: Now, what I want to demonstrate today, and this is the context of my .com versus UK, is…
+
+08:57:23 --> 08:57:39
+Rodolphe Bouygues: so far I've been picking content statically, and at the bottom I have a quote, and we'll just imagine that we're in the context of maybe I have a Us. Audience that goes to my.com website. And maybe for the Uk audience. I want to find a quote that is more relatable. So.
+
+08:57:39 --> 08:57:48
+Rodolphe Bouygues: Here, if I pick my quote, I have the choice between a testimonial from DocuSign or maybe another UK-based company that's called Jiro.
+
+08:57:48 --> 08:58:02
+Rodolphe Bouygues: What I don't want to do is have to create one experience that's with DocuSign for my US audience, and what I wouldn't want to do instead is have that content adapt dynamically depending on the domain that customers are operating on.
+
+08:58:02 --> 08:58:10
+Rodolphe Bouygues: So what I can now do, and this is an important capability, is make this part of the experience, and it could apply to a broader part, is make it dynamic.
+
+08:58:10 --> 08:58:26
+Rodolphe Bouygues: What this essentially enables is, as you request the experience, pass in some parameter. In this first version, it's… we're only looking at the ID, but the concept should be… you should be able to pass in a region parameter, maybe GB or US, and use that to.
+
+08:58:26 --> 08:58:42
+Rodolphe Bouygues: create a query that will select the relevant content for my audience. So this is what I'm going to do, and I have a way to visualize. So, as you can see, depending on where I am and what parameter is passed in, my content will essentially vary for this portion of the experience.
+
+08:58:42 --> 08:59:02
+Rodolphe Bouygues: So this is the way I will maintain one experience and depending on some context parameter which may be a region which may be an Sku. My experience can adapt without having to duplicate it. And so then the final part is, I actually want to distribute it to the relevant domains that I maintain. And so my example, what I can now do is.
+
+08:59:02 --> 08:59:15
+Rodolphe Bouygues: assign this single experience to what we call the nodes, so the destinations that are available to me. So if I go in here to the nodes, I can find both my domains, so the .com and .co.uk.
+
+08:59:15 --> 08:59:30
+Rodolphe Bouygues: As I open up my.com, we'll see essentially the sitemap and the different nodes that are available. So I have, for example, Contentful.com, we have our product pages, the AI, the Contentful platform studio, and so on. We have our blog, which is not fully expanded here.
+
+08:59:30 --> 08:59:40
+Rodolphe Bouygues: And so what I will do is assign this to my AI route. What I'm doing here is saying that this experience will be available at Contentful.com slash product slash AI.
+
+08:59:40 --> 08:59:47
+Rodolphe Bouygues: So I can do this, but I can also assign this same experience to the .co.uk, and…
+
+08:59:47 --> 09:00:13
+Rodolphe Bouygues: in this other example. What I'm trying also to illustrate is that potentially for regulatory or inventory reason, you might have different availability in this different on this different domain. And so my site might look different. I still have my products. I only have AI platforms studio, but I don't have, for example, personalization. Again, this is not a real case for us, but this is to illustrate what you might want to do in the real world.
+
+09:00:13 --> 09:00:30
+Rodolphe Bouygues: So what I can do now is assign this to this route, and that means this single experience will be available both on .co.uk/products/ai.com/products/ai, and depending on who's calling and what parameter is passed in, I will show the relevant.
+
+09:00:30 --> 09:00:37
+Rodolphe Bouygues: experience with the right code without having to duplicate any of the concerns.
+
+09:00:37 --> 09:00:42
+Rodolphe Bouygues: So I'm going to stop here. This wraps the demo. These are the really, um…
+
+09:00:42 --> 09:00:57
+Rodolphe Bouygues: early phases of some really important capabilities for us. I think they're really bringing a lot of the scalability to what used to be only allowing customers to build static pages, and I think is a really important part of the future of the platform.
+
+09:00:58 --> 09:01:04
+Rodolphe Bouygues: All right. And I don't know if we — do we take questions now, or should we —.
+
+09:01:05 --> 09:01:22
+Karl Rumelhart: If there are some burning questions, great. I will maybe flip back to the slides, and then we can look at that while we — or you can flip to the next slide while you're right there. The only thing I want to say is make sure people might be asking about this.
+
+09:01:07 --> 09:01:08
+Todd Watts: Yeah, Patrick is in.
+
+09:01:22 --> 09:01:24
+Karl Rumelhart: So.
+
+09:01:24 --> 09:01:31
+Karl Rumelhart: Why don't you just give us the head sense, the timeline, and then we can ask some questions. I don't know. Todd is going to wait as well.
+
+09:01:25 --> 09:01:27
+Rodolphe Bouygues: Yep.
+
+09:01:31 --> 09:01:37
+Rodolphe Bouygues: Sounds good. So let me give a sense of the timeline.
+
+09:01:37 --> 09:01:55
+Rodolphe Bouygues: Quite a few of you have been involved in a private pre-release, which was an early version of the product where we had a design partner allowing some of you to use the new capabilities. So this was really sort of exciting, helping us develop the product, et cetera.
+
+09:01:55 --> 09:02:16
+Rodolphe Bouygues: very soon in November. We're about to announce a Beta preview. So that means we're having a 1st set of capabilities that will be available for use into an expanded cohort of customers. So if you are interested in participating in that cohort, please do let us know.
+
+09:02:16 --> 09:02:31
+Rodolphe Bouygues: Um, and then later in the year, uh, early, sorry, in 27, we'll have a public beta with, really, a much more complete set, uh, of the platform capabilities, and so you'll see, really, those dynamic elements mature, um, mature and so on.
+
+09:02:33 --> 09:02:37
+Rodolphe Bouygues: And with that, I'll hand over to Todd, I think.
+
+09:02:36 --> 09:02:53
+Todd Watts: Yeah. Yeah, just wanted to kind of walk you through a little bit. So, you know, the teams on the customer success side have been riding along through this whole process, working very closely, um, with the product teams, and for those of you who were in the Design Partner Program, we've been right there, our professional services teams, as well as a team, uh, Customer Insights and Adoption.
+
+09:02:53 --> 09:03:10
+Todd Watts: which also manages enablement across our field and partner organization. So, you know, with this change, there's, like, a lot of thinking around, okay, what are now best practices with this new capability? So really defining that, uh, and thinking about, okay, then how do we, you know, enable both our customers, which we'll talk about in a second, but, like.
+
+09:03:10 --> 09:03:25
+Todd Watts: how to enable our own people on that. So across our field, uh, our technical teams, and then also our partners. So my team owns partner enablement, um, particularly around delivery enablement, so we've been working very closely with the partners. The other great thing, I think the partners have been heavily involved here in the design partner program.
+
+09:03:25 --> 09:03:43
+Todd Watts: So we've been getting a lot of great feedback from the people that do this work every day, again, to kind of coalesce around what are these best practices, and how do we help guide this journey for our customers to adopt and begin to use these new features in the next-gen CMS. And also helping you adopt through that. I think one of the great things about the way we've.
+
+09:03:43 --> 09:04:00
+Todd Watts: we've built the product. It allows you to continue on with how you've been thinking about content modeling, etc, but then being able to begin to take on this newer approach and kind of have them live in harmony together. So it doesn't have to be like a big bang, right? You can ease your way into it.
+
+09:04:00 --> 09:04:17
+Todd Watts: So we'll work with our customers as well, and partners will, about how do we really drive adoption for our existing customers that want to begin to leverage this technology. And then again, on the training and learning, so we're already putting together on-demand self-paced courses, so they can think of learning paths. This will get fed into all of the live training that we have.
+
+09:04:17 --> 09:04:32
+Todd Watts: These new features and capabilities, along with the best practices, we'll begin to train our customers on all that as we move forward. And begin to think more broadly, longer term around certification, like certifying on experiences, like building experiences as a certification.
+
+09:04:32 --> 09:04:52
+Todd Watts: So I think that's the longer path around how we think about certification. So we'll have various skill badges, learning paths to help guide customers along this journey as we go. Our services teams, again, they've been working very closely as we've been rolling this out. So how do we think about onboarding customers now, leveraging the new thinking, new best practices in that onboarding?
+
+09:04:52 --> 09:05:04
+Todd Watts: And then we'll have advisory services to work with customers very much around this. And again, our services team has been working with the partner organizations, just kind of working together as a single group around how do we make our customers successful here.
+
+09:05:04 --> 09:05:19
+Todd Watts: And then again, the partner's been along this journey, so thinking about their offerings as well, they're beginning to build offerings around this. And really, you know, they're doing a lot of exciting things. These are the folks that do large projects every day. So they're beginning to kind of, you know, they've been involved in the ZyPartner program.
+
+09:05:19 --> 09:05:23
+Todd Watts: taking this and beginning to think about how they're going to apply it for their businesses.
+
+09:05:23 --> 09:05:29
+Todd Watts: So yeah, so we're here to support you on the journey, and I think you'll hear a lot more from our teams as we move forward.
+
+09:05:30 --> 09:05:38
+Karl Rumelhart: Love it. Okay. Thank you, Todd. Do we have any questions about what Rudolph and Todd discussed at this point?
+
+09:05:42 --> 09:05:44
+Karl Rumelhart: Jason?
+
+09:05:47 --> 09:06:00
+Jason: Hey, folks. Rodolf, very exciting, as usual. Thank you so much for sharing the latest updates. One of the things that I've been going back and forth with my team on — because we have been engaged in the Experiences Partnership program.
+
+09:06:00 --> 09:06:11
+Jason: is rethinking how we look at content modeling. So, in your demo today, you showed some interesting examples where you had persona, persona group, testimonial.
+
+09:06:11 --> 09:06:21
+Jason: I like how those are reusable, they're high-level, they're semantic, they're applicable to more than just a single.
+
+09:06:21 --> 09:06:24
+Jason: Market space, like web versus SMS, email.
+
+09:06:24 --> 09:06:42
+Jason: Do you guys have more recommendations for best practices for transitioning away from the older model, where it's more tied directly to presentation? Because I'm still having these conversations, and we're having some struggles with getting the team aligned about what the level of specificity should be.
+
+09:06:45 --> 09:06:49
+Rodolphe Bouygues: Would you be able to say a little bit more about the level of specificity?
+
+09:06:49 --> 09:06:56
+Jason: Yeah, so, uh, I've been pushing them to move away from deeply nested content models.
+
+09:06:56 --> 09:07:04
+Jason: to higher-level, hopefully flat models. So, for example, blog as a semantic, hey, here is the story that we're trying to tell.
+
+09:07:04 --> 09:07:11
+Jason: But I don't know if that's actually Contentful's recommendation. Maybe you guys are recommending something more abstract.
+
+09:07:11 --> 09:07:21
+Jason: Um, but I think one of the things that we're trying to do is make it very easy for content owners to think more about the semantic content and not about…
+
+09:07:21 --> 09:07:34
+Jason: uh, design and integration with design, but it would be really helpful to have more guidance documentation to bring back to the engineering and product groups and say, this is how Contentful's seeing the split.
+
+09:07:34 --> 09:07:45
+Jason: in experiences, and here are some, you know, recipe books to start from, so that… not expecting you guys to understand every use case that we're gonna have, that would take a Magic 8-Ball.
+
+09:07:45 --> 09:07:50
+Jason: But give us a place to start those conversations that's a little bit more aligned with your product vision.
+
+09:07:51 --> 09:08:04
+Rodolphe Bouygues: Yeah, thanks for sharing that. That's actually very good feedback. I think what the example you mentioned is pretty aligned with where we're trying to get to in the sense that.
+
+09:08:04 --> 09:08:20
+Rodolphe Bouygues: yes, the the way we're seeing this work is content should be semantic. So things should be called articles and and and equivalent, or or news or or insight. They shouldn't be called banner.
+
+09:08:20 --> 09:08:40
+Rodolphe Bouygues: And simply for the reasons you mentioned, because we, you can serve them in different shapes. Um, I think your point about specific example is definitely great. And I'd love, maybe I know that we have a chat in about an hour to, to see maybe some of those specific examples that we can pull and maybe also help provide recommendations and sort of document those.
+
+09:08:40 --> 09:08:52
+Rodolphe Bouygues: um… if I understand right, you're… you're after a catalogue of examples, uh, for… for ways you might do specific things, like a blog, maybe, or…
+
+09:08:52 --> 09:08:53
+Rodolphe Bouygues: or something like that.
+
+09:08:54 --> 09:09:11
+Jason: Yeah, I think using those as a starting point, not as like, hey, everybody needs to do those, but here's an example of how Contentful is envisioning the product vision and the separation between design and semantics would be very, very helpful for the discussions that each customer team is going to be having.
+
+09:09:03 --> 09:09:04
+Todd Watts: Yep.
+
+09:09:10 --> 09:09:25
+Todd Watts: Yeah, and kind of what I was alluding to is we've been working around defining best practices, giving those examples, and thinking about how do we reimagine content modeling. It's very common. You're not alone. We have a lot of customers that are deeply nested.
+
+09:09:25 --> 09:09:40
+Todd Watts: Um, and how do we think about, you know, and have examples around how we're, you know, going to provide that, that differentiation experience. So that's kind of what I'm talking about. It's like, yeah, we're working with documentation as well, but also providing some, some, you know, real thoughts around, okay, how, how can you best leverage this?
+
+09:09:41 --> 09:09:43
+Jason: Yeah, that'd be great. Thank you.
+
+09:09:44 --> 09:09:46
+Karl Rumelhart: Patrick?
+
+09:09:47 --> 09:09:52
+Patrik Horvath (Vodafone): Yeah, I can just echo what Jason said. And I would add…
+
+09:09:52 --> 09:10:05
+Patrik Horvath (Vodafone): something else as well, and it's ways of working. So, for example, our content team usually gets brief, you know, as a Figma file or something.
+
+09:10:05 --> 09:10:17
+Patrik Horvath (Vodafone): and in Figma, the… the UX designer is working with the design system, so they would… they would grab a specific banner, a specific card, whatever, right? And…
+
+09:10:17 --> 09:10:20
+Patrik Horvath (Vodafone): As long as our content model.
+
+09:10:20 --> 09:10:27
+Patrik Horvath (Vodafone): is basically tied to the presentation. Everyone seems to be happy, but at the same time.
+
+09:10:27 --> 09:10:43
+Patrik Horvath (Vodafone): very few things can be shared, because they want most of the control, right? So, if I want to change this color, I want to have access to that option. I don't want anyone else to make that change for me, so it's very…
+
+09:10:43 --> 09:10:48
+Patrik Horvath (Vodafone): It's not that easy to introduce anything semantic.
+
+09:10:48 --> 09:10:54
+Patrik Horvath (Vodafone): And what I'm basically trying to do nowadays is moving away from having.
+
+09:10:54 --> 09:11:05
+Patrik Horvath (Vodafone): a button, and maybe a link content type, or something along those lines, because fundamentally, they do the same thing, right? So they are interactions, or CTAs, or whatever.
+
+09:11:05 --> 09:11:06
+Patrik Horvath (Vodafone): Um…
+
+09:11:06 --> 09:11:12
+Patrik Horvath (Vodafone): And I think what down the line would be good to understand is.
+
+09:11:12 --> 09:11:23
+Patrik Horvath (Vodafone): How can we move from a content model that is deeply tied to how things are presented?
+
+09:11:23 --> 09:11:27
+Patrik Horvath (Vodafone): To something that will be, you know, um…
+
+09:11:27 --> 09:11:31
+Patrik Horvath (Vodafone): Ready for use with this new um.
+
+09:11:31 --> 09:11:41
+Patrik Horvath (Vodafone): experience orchestration, or the Studio 2.0, or whatever, because, um, I… I think, or I guess, that it won't…
+
+09:11:41 --> 09:11:47
+Patrik Horvath (Vodafone): It won't be possible, or it won't be easy to just keep our content model as is.
+
+09:11:47 --> 09:11:52
+Patrik Horvath (Vodafone): And just add another layer on top of that, because it's already.
+
+09:11:52 --> 09:11:56
+Patrik Horvath (Vodafone): You know, tied to elements from the design system.
+
+09:11:59 --> 09:12:14
+Rodolphe Bouygues: Maybe I can quickly comment on what you mentioned. I think what we've observed is there are certainly ways you can make this new layer work with an existing content model. So you're able to pull in from.
+
+09:12:14 --> 09:12:30
+Rodolphe Bouygues: even if you have a content model that's presentation-oriented, you can pull the content from there. At the same time, what we've also seen is that it's not necessarily a faster or easier.
+
+09:12:30 --> 09:12:45
+Rodolphe Bouygues: route, because you end up with a relatively complex setup, or you end up with a setup that's not bringing you the benefit of the new platform, and that sometimes a better approach is actually to.
+
+09:12:45 --> 09:13:01
+Rodolphe Bouygues: remodel in small steps. So one of the things that is worth noting is you don't have to move everything to the new… to Experience Organization in one go. You're actually able to build a single new page, for example, and therefore take that step progressively that way.
+
+09:13:03 --> 09:13:07
+Karl Rumelhart: Alex, why don't you jump in and then maybe we'll push ahead here, I think.
+
+09:13:07 --> 09:13:23
+Alex Wood: Yeah, Ronald's kind of hit on part of my point. But I think the benefit of this is, indeed, you can go stepwise right? And because you can have different things bound to these presentation elements. Once you introduce the presentational layer and you start using.
+
+09:13:07 --> 09:13:10
+Karl Rumelhart: making conversation. It's just.
+
+09:13:23 --> 09:13:38
+Alex Wood: this experience layer for delivering, say, a set of your pages or a part of your site. You can, as Rodolphe says, link it back to your old content model, so you don't have to break it. But then you can start introducing the semantic content types. I think once you start doing that.
+
+09:13:38 --> 09:13:55
+Alex Wood: actually changes behind the experience layer curtain as you learn that you need to break apart content models for semantic reasons to help agents reason over them. As an example, you can do that now without so much significant work in the front end. So I think we're very interested in going deep with.
+
+09:13:55 --> 09:14:12
+Alex Wood: You guys on some of these such examples, but the way we've certainly been thinking about it is it's additive, take pieces, move them across, start figuring out the modeling behind the curtain, and once you've got that, you have much greater flexibility to change that model without changing the contract that's delivered to the front end.
+
+09:14:12 --> 09:14:18
+Alex Wood: Um, so we've been certainly thinking a lot about how to help guide it, and very happy to have some conversations on that.
+
+09:14:17 --> 09:14:28
+Karl Rumelhart: Yep Let's let's go deep on this guys But I mean just to just to just to kind of have the mind blowing moment here The content model the front end no longer has to have a dependency on the content model.
+
+09:14:29 --> 09:14:31
+Karl Rumelhart: They become independent.
+
+09:14:31 --> 09:14:40
+Karl Rumelhart: Because you just go through the experience layer, and everything else is behind. So the content model is now on behalf of your editors, not on behalf of your developers.
+
+09:14:40 --> 09:14:46
+Karl Rumelhart: So it's a pretty core…different way to think about it And and the contract with the front end becomes.
+
+09:14:46 --> 09:14:51
+Karl Rumelhart: Much much simpler, the core of it being the design system.
+
+09:14:54 --> 09:15:07
+Karl Rumelhart: Yeah, so I wanted to come good on the comment, Patrick, before we move forward, and maybe if you stop sharing, Rodolf, I'll share again, but about Figma, just so we don't miss this comment.
+
+09:15:07 --> 09:15:23
+Karl Rumelhart: in our first go-around, we're coming out… what we have is the design system import, which means you're coming from GitHub, and we're learning about your design system, and we're creating the data structures aligned to that. So that's the thing. Obviously, there's a triangle, because the Figma is typically the other part of that triangle.
+
+09:15:23 --> 09:15:33
+Karl Rumelhart: What we have on the roadmap, though it's not in the first drops here, is an integration from Figma, where you could take a Figma design, let's say you build a layout in Figma.
+
+09:15:33 --> 09:15:49
+Karl Rumelhart: Uh, using those same design compo design system components and then say, Hey, I can look at that and I can actually create the corresponding layout in Contentful referencing those same components. The main challenge of which being make sure that Figma and code is in sync. Otherwise we're going to have trouble.
+
+09:15:49 --> 09:16:05
+Karl Rumelhart: Right. So that's, you know, a problem that the world is trying to solve. If that's all good, that should work. So that's the first step. We actually have a lot more. We would go the other way on Figma and other kind of things, but that's the first step. Figma integration that Zach, who you'll meet in a minute, is, is going to be helping us with. So I.
+
+09:16:05 --> 09:16:09
+Karl Rumelhart: Um, I also want to just reiterate for everybody, before we kind of continue forward, that.
+
+09:16:09 --> 09:16:18
+Karl Rumelhart: We're coming up to a key moment, um, in a couple weeks here, less than that, I guess, where we're planning to release this to a large number of folks.
+
+09:16:18 --> 09:16:32
+Karl Rumelhart: Not public. It's not feature complete, quite. There's a bunch of things that still need to be done, but, you know, enough that we think we can go out pretty big with it. We'd be excited to include you guys in that, if you're not already. But now's a good time to jump on board.
+
+09:16:32 --> 09:16:40
+Karl Rumelhart: If you, again, if you're not already, I know some folks, Jason is very deep and others, but some, if you haven't been, now's the time. I would hope, I mean, it's.
+
+09:16:40 --> 09:16:42
+Karl Rumelhart: Patrick?
+
+09:16:42 --> 09:16:58
+Patrik Horvath (Vodafone): Uh, I think it was you, Carl, who mentioned that, uh, we are basically filling up your roadmap, so, um, another possible item is, um, looking at GitHub and checking someone's design system.
+
+09:16:51 --> 09:16:52
+Karl Rumelhart: Yep.
+
+09:16:58 --> 09:17:00
+Patrik Horvath (Vodafone): and recommending a content model.
+
+09:17:00 --> 09:17:02
+Karl Rumelhart: Yeah.
+
+09:17:01 --> 09:17:03
+Patrik Horvath (Vodafone): In Contentful.
+
+09:17:02 --> 09:17:05
+Karl Rumelhart: Um, yeah, interesting. I mean…
+
+09:17:05 --> 09:17:19
+Karl Rumelhart: Yeah, in many ways, the designer is the key, uh, because the designer is trying to say, what is the purpose of this component? What sort of content should go in there? And we are not interested in… there are 3 boxes!
+
+09:17:19 --> 09:17:30
+Karl Rumelhart: We're interested in a product comparison. And then the designer says, okay, this is how product comparison should work. These are the content types that should go in. This is the design flexibility that's allowed.
+
+09:17:30 --> 09:17:42
+Karl Rumelhart: Okay, I'm… I'm… I'm mad at myself now, because I'm going… we could spend the rest of the time talking about this, and I'm going to get to the rest of the roadmap that I promised, so I'm going to go there, but we… let's follow up, everybody. Let.
+
+09:17:42 --> 09:17:46
+Karl Rumelhart: I'm going to share my screen again.
+
+09:17:46 --> 09:17:49
+Karl Rumelhart: Because I think this is technically rolled off at this point.
+
+09:17:50 --> 09:17:52
+Karl Rumelhart: Okay.
+
+09:17:52 --> 09:18:07
+Karl Rumelhart: So let's, let's blast forward for a few more, um, of these areas. So with this, this is, as I think, think of this as, this is the, this is the sort of center point of the next generation CMS, and then there's a whole bunch of other things that sort of come into it, right? And that's sort of, as you say, sort of the rest of our.
+
+09:18:07 --> 09:18:15
+Karl Rumelhart: Um, we really think the time has come to do more across channels. Now, cross-channel stuff has been, you know, kind of…
+
+09:18:15 --> 09:18:31
+Karl Rumelhart: Contentful's thing from the beginning. Uh, the whole point, mobile apps and websites and so on and so forth. In… just in practice, uh, we do incredible amount of business across web, mobile, things like kiosk, your favorite drive-through menu, you know, those kinds of things.
+
+09:18:31 --> 09:18:40
+Karl Rumelhart: Um, and we do some, but frankly less in the market, just realistically, with messaging channels. Now, that's…
+
+09:18:40 --> 09:18:56
+Karl Rumelhart: that's just… that's just factual. Um, but, you know, we think one of the things that we have in working with Marketing Cloud folks, uh, like… like Eric, is a ton of expertise in these channels, a lot of the stuff we were talking about with the ability to go to many of these channels, you know, WhatsApp, these kind of things.
+
+09:18:56 --> 09:18:59
+Karl Rumelhart: Uh, that we have an opportunity to do more there.
+
+09:18:59 --> 09:19:15
+Karl Rumelhart: So this is, um, you know, in addition to these runtime channels and all the stuff that, you know, we're talking about, different websites that we can talk as destinations, model your mobile apps as destinations, and so forth, we can also start moving, um, over onto the messaging side, and that's, uh, pretty exciting for us.
+
+09:19:15 --> 09:19:19
+Karl Rumelhart: Uh, just to kind of give it in sort of two parts.
+
+09:19:19 --> 09:19:36
+Karl Rumelhart: We are building and actually already have a key portion of some baseline integrations with Marketing Cloud in particular that allows things like when you're making an email, you can select content from Contentful.
+
+09:19:37 --> 09:19:53
+Karl Rumelhart: and include that in an email or other types of messages. In a minute, Zach is going to demo what we have there. Now, keeping in mind that we actually already have integrations with other marketing automation platforms.
+
+09:19:53 --> 09:19:56
+Karl Rumelhart: Klaviyo, Braze, and so forth.
+
+09:19:56 --> 09:20:05
+Karl Rumelhart: And so that's something which we want to make available very soon. And then on the longer term, obviously, we think that this whole…
+
+09:20:05 --> 09:20:21
+Karl Rumelhart: this whole next generation CMS and all of the kind of different ways that content and presentation and all kind of work also becomes a really exciting foundation across these different messaging channels and other channels as well. And so we already have.
+
+09:20:21 --> 09:20:38
+Karl Rumelhart: you know, we have some proofs of concept and so forth of how all of this works. Even to have experiences that end up in Slack, for example, are things that we've already, you know, built out on a POC type of basis. But that, figuring all that out, how that works, and the practicalities of those systems.
+
+09:20:38 --> 09:20:43
+Karl Rumelhart: It's kind of the slightly longer term, but that's some of the stuff we're thinking about and working on.
+
+09:20:43 --> 09:21:01
+Karl Rumelhart: So, with that, I am going to turn this to Zach, who has been… who is sort of our king of integrations, actually. So, you want to integrate? He'll be working on Figma, too. Um, uh, but he can share with us the, uh, the current state of the integration with, uh.
+
+09:21:01 --> 09:21:02
+Karl Rumelhart: Marketing Cloud, so…
+
+09:21:02 --> 09:21:05
+Karl Rumelhart: I'll stop sharing. Take it away, Zach.
+
+09:21:07 --> 09:21:10
+Zachary Yankiver: Alright, can you all see my screen here?
+
+09:21:10 --> 09:21:11
+Karl Rumelhart: Yep.
+
+09:21:12 --> 09:21:27
+Zachary Yankiver: Well, so nice to see familiar faces and new faces. Sorry, I'm fighting a little bit of a cold here. My name is Zach Yankovur. I'm the product manager for our ecosystem and marketplaces along with Applied AI Solutions.
+
+09:21:27 --> 09:21:33
+Zachary Yankiver: Um, and as Eric and Carl have mentioned already, um.
+
+09:21:33 --> 09:21:48
+Zachary Yankiver: We're working on this Better Together story and seeing content hosted in Contentful, managed in one place, and then being able to be distributed across channels. And what I'm going to demo for you is our Marketing Cloud Next integration.
+
+09:21:48 --> 09:22:04
+Zachary Yankiver: But we are also building a very similar integration with Marketing Cloud Engagement. So if you're using that tool as well, you'll see similar functionality in being able to see content come from Contentful, sync it over.
+
+09:22:04 --> 09:22:20
+Zachary Yankiver: and leverage it across your channels in Marketing Cloud. So, this is the page-level app that you're looking at right now. Um, it will show all your content types, and what will happen is we'll go through a sync flow, and you can create a marketing object.
+
+09:22:20 --> 09:22:29
+Zachary Yankiver: in Marketing Cloud next. So, um, I'm gonna go ahead and sync and create a new Marketing Cloud object. Um…
+
+09:22:29 --> 09:22:48
+Zachary Yankiver: what you'll see here is a list of all the fields that you'll be able to sync over. Um, this is first iteration of this app. We'll look to expand what fields are capable to sync, but for now, um, it's mostly, uh, just simple text fields, um, uh, like short text and long text.
+
+09:22:48 --> 09:22:59
+Zachary Yankiver: Um, but we'll get to potential future field types that we could sync on over. So, I'll go ahead and create this sync. This takes about…
+
+09:22:59 --> 09:23:12
+Zachary Yankiver: 30 seconds, um, so just bear with me as it syncs over, and where we'll see it is in our marketing objects here. These are already syncs that I've run before.
+
+09:23:12 --> 09:23:14
+Zachary Yankiver: Um…
+
+09:23:14 --> 09:23:15
+Zachary Yankiver: So.
+
+09:23:16 --> 09:23:23
+Zachary Yankiver: It has been created as a HeroBlock marketing object. Now, if I refresh this page.
+
+09:23:25 --> 09:23:45
+Zachary Yankiver: you will see this hero block. So now all the data that lives in Contentful and, and the fields that I selected come on over across, across in multiple locales as well. Um, and what I'm gonna show you now is how, how do we get this all the way across to a channel? So.
+
+09:23:46 --> 09:24:03
+Zachary Yankiver: We've got this email, uh, template, uh, with, you know, dynamic experience here so that we can add content in from Contentful. So, what I'm gonna do now is I have this Fly to Japan piece of content where.
+
+09:24:03 --> 09:24:06
+Zachary Yankiver: We want to now change it.
+
+09:24:06 --> 09:24:17
+Zachary Yankiver: Make it $750. That would be too much. $750. And we'll sync that over to Salesforce using the app.
+
+09:24:17 --> 09:24:18
+Zachary Yankiver: and.
+
+09:24:18 --> 09:24:24
+Zachary Yankiver: This takes, again, maybe like 30 seconds to a minute, and what we'll see…
+
+09:24:24 --> 09:24:35
+Zachary Yankiver: once that's completed, is this $1,000 change to the $750. So, it's processed. I'll refresh this marketing object.
+
+09:24:36 --> 09:24:39
+Zachary Yankiver: And now, we see…
+
+09:24:39 --> 09:24:41
+Zachary Yankiver: It's 7:50.
+
+09:24:41 --> 09:24:47
+Zachary Yankiver: So now when you go to your email campaign and you want to preview that.
+
+09:24:49 --> 09:24:51
+Zachary Yankiver: Where is that? Here we go.
+
+09:24:52 --> 09:25:02
+Zachary Yankiver: And see what that change looked like for you. You'll select where the source comes from.
+
+09:25:02 --> 09:25:05
+Zachary Yankiver: We. This also works with the.
+
+09:25:05 --> 09:25:16
+Zachary Yankiver: recipient personalization that comes with Marketing Cloud, and then once you hit preview, you'll be able to see the changed content that I.
+
+09:25:16 --> 09:25:25
+Zachary Yankiver: brought in from Contentful, managed all in one place, but now you can distribute this across channels. So this is multi-channel, this is…
+
+09:25:25 --> 09:25:37
+Zachary Yankiver: capable for anywhere where these marketing objects are being filled, um, populated from. So this is just email, but you can see how this could work for SMS, uh, as well as a landing page.
+
+09:25:37 --> 09:25:52
+Zachary Yankiver: So that's how the integration works. We've got a few more in the pipeline, a form picker, as well as some abilities to do some asset management, pulling assets and images from Contentful into.
+
+09:25:52 --> 09:25:57
+Zachary Yankiver: Marketing Cloud, so some other fun integrations to come.
+
+09:25:59 --> 09:26:06
+Karl Rumelhart: Love it. Thank you very much, Zach. Any questions for Zach or on this general topic?
+
+09:26:06 --> 09:26:09
+Karl Rumelhart: Does it seem any feedback?
+
+09:26:09 --> 09:26:19
+Patrik Horvath (Vodafone): Yeah, just a quick question. I'm not super familiar with Marketing Cloud because we don't use Salesforce, but I guess the reason why you have that sync button is because you don't want…
+
+09:26:09 --> 09:26:10
+Karl Rumelhart: Thank you.
+
+09:26:19 --> 09:26:29
+Patrik Horvath (Vodafone): autosave to update your Marketing Cloud every single time you make a change in… within the entry in Contentful? Is that the reason, or…
+
+09:26:29 --> 09:26:32
+Zachary Yankiver: Yeah, it's actually, um…
+
+09:26:32 --> 09:26:47
+Zachary Yankiver: a… a constraint due to leveraging OAuth, um, so we wanna… we wanna make sure this integration is secure, and you're logging in via your OAuth credentials, um, and with that, um, the way that the…
+
+09:26:45 --> 09:26:46
+Patrik Horvath (Vodafone): Right.
+
+09:26:47 --> 09:26:57
+Zachary Yankiver: the integration works is you'll have to leverage that sync instead of it being auto-generated via a publish capability.
+
+09:26:57 --> 09:26:59
+Patrik Horvath (Vodafone): Right, okay.
+
+09:26:59 --> 09:27:02
+Patrik Horvath (Vodafone): Yeah, that was my only question, thank you.
+
+09:27:02 --> 09:27:04
+Zachary Yankiver: Yeah, no problem.
+
+09:27:04 --> 09:27:19
+Karl Rumelhart: Love it. Okay, thank you, Zach. I hope this gives folks a baseline of some of the things we're thinking about across channels, as well as the, you know, step 0.1 of our Marketing Cloud integration, but we think already this is going to provide.
+
+09:27:19 --> 09:27:30
+Karl Rumelhart: significant value for folks who use both, and as I said, we continue to be interested in supporting, you know, other systems as well, as we already do.
+
+09:27:30 --> 09:27:44
+Zachary Yankiver: Just to jump in quickly on timing, uh, our goal is to get this along with the Marketing Cloud Engagement integration out, uh, by mid to late this month, so should be coming soon to our Contentful Marketplace if you're looking for it.
+
+09:27:46 --> 09:27:48
+Karl Rumelhart: Thank you, Zach. All right.
+
+09:27:48 --> 09:27:58
+Karl Rumelhart: Uh, okay, let's keep going, guys, just to kind of keep the, keep the, keep the pace. Uh, let's talk about expanded, um, expanded content domain. Now…
+
+09:27:58 --> 09:28:03
+Karl Rumelhart: Uh, we have, um… we have, uh…
+
+09:28:03 --> 09:28:19
+Karl Rumelhart: have already functionality in our product called external references, where you can say, hey, there's content inside of Contentful, but we also can sort of work with content outside of Contentful through this external reference capability.
+
+09:28:20 --> 09:28:35
+Karl Rumelhart: That is existing, and we use it. It's valuable and, as I say, used. But we feel like we need to really double down here, and we need to get much more engaged on.
+
+09:28:35 --> 09:28:38
+Karl Rumelhart: This idea of federated content.
+
+09:28:38 --> 09:28:56
+Karl Rumelhart: Uh, and, uh, federated anything, frankly. Um, and there are a few reasons why, but one of them is because, uh, we, in this orchestration construct, we would like you to be able to orchestrate anything you might need, right? Rather than sort of leaving it to the front end to sort of go randomly pull things from different places.
+
+09:28:56 --> 09:29:10
+Karl Rumelhart: And second, because in the world that you imagine, it's the actual agent who's building these experiences, or at least helping you to build the experiences, you want to be able to choose the agent to look across all possible content.
+
+09:29:11 --> 09:29:17
+Karl Rumelhart: Um, and, and make the right decision. So, so with that, let me talk a little bit about kind of our vision here. So.
+
+09:29:17 --> 09:29:32
+Karl Rumelhart: We would like to be able to say we have content in Contentful that's stored and managed completely there, and we have other content that is available to be used in any way that you want inside of Contentful, but is actually mastered elsewhere.
+
+09:29:33 --> 09:29:45
+Karl Rumelhart: And there are different, um, systems that we think, um, can sort of be unified behind Contentful. This, again, is… fits nicely with this vision that Eric talked about, going across all these different systems, and there's knowledge base, or…
+
+09:29:45 --> 09:29:49
+Karl Rumelhart: Um, you know, obviously marketing, commerce, and so forth.
+
+09:29:49 --> 09:29:59
+Karl Rumelhart: So, uh, DAM, PIM, other CMSs, uh, in other kind of content management systems, you… we can, uh, you know… so that's sort of the… the direction.
+
+09:29:59 --> 09:30:06
+Karl Rumelhart: Uh, as I said, building on some basic functionality we already have that is used for certain types of PIM integrations today, for example.
+
+09:30:06 --> 09:30:11
+Karl Rumelhart: Uh, I would also say that our number one goal in this, or at least our, our sort of.
+
+09:30:11 --> 09:30:19
+Karl Rumelhart: first step in some of this, hopefully we can do a lot of it in parallel, but the thing I'll emphasize is what we want to do with assets.
+
+09:30:19 --> 09:30:28
+Karl Rumelhart: So, assets, you know, pictures, videos, and so forth. Obviously, we already, within Contentful, have a native asset capability.
+
+09:30:28 --> 09:30:44
+Karl Rumelhart: And I'll go to the next slide here. We have a native asset capability. It's very heavily used and something which I think is quite good, but it has certain limitations as well in that the actual asset data model is pretty thin.
+
+09:30:44 --> 09:30:52
+Karl Rumelhart: And, um, as a result, mostly people kind of remap the assets into content types and sort of deal with it that way, which is a bit…
+
+09:30:52 --> 09:30:59
+Karl Rumelhart: It was okay, but we think we can do better and make a better experience to beef up and strengthen our native asset capability.
+
+09:30:59 --> 09:31:09
+Karl Rumelhart: But in addition to that, we know that many people use, uh, other, uh, other asset stores, DAMs, typically, so, and we have integrations, for example, with Binder.
+
+09:31:10 --> 09:31:16
+Karl Rumelhart: Where, or others, where you can also pull, you know, pull assets from those systems.
+
+09:31:16 --> 09:31:26
+Karl Rumelhart: The problem we have in that one is that those two things are quite separate from each other. So either you have your native assets, or your sort of binder assets, and they're sort of completely separate things.
+
+09:31:26 --> 09:31:32
+Karl Rumelhart: And that sort of isn't that isn't, elegant and it's not agent friendly, frankly.
+
+09:31:32 --> 09:31:38
+Karl Rumelhart: So, the path we have here is to strengthen our native asset capabilities.
+
+09:31:38 --> 09:31:49
+Karl Rumelhart: and reorient our DAM integrations to actually integrate directly into that same native asset capability, such that when you go to use assets, it actually doesn't matter.
+
+09:31:49 --> 09:31:55
+Karl Rumelhart: Whether the asset is natively stored in Contentful or stored somewhere else, it presents exactly the same.
+
+09:31:55 --> 09:32:02
+Karl Rumelhart: And that would be a step towards this broader federated system, as well as simply make assets work better.
+
+09:32:03 --> 09:32:05
+Karl Rumelhart: I hope that made sense.
+
+09:32:06 --> 09:32:09
+Karl Rumelhart: Questions or comments on the direction?
+
+09:32:09 --> 09:32:11
+Karl Rumelhart: Or, um…
+
+09:32:11 --> 09:32:17
+Patrik Horvath (Vodafone): Yeah, I just started to type that we are, um, integrating Adobe with them.
+
+09:32:17 --> 09:32:22
+Patrik Horvath (Vodafone): And, like, as we speak, and this would be a very welcome change.
+
+09:32:21 --> 09:32:27
+Karl Rumelhart: OK. I think, Patrick, you and I, we have to just sit down and write the roadmap together.
+
+09:32:22 --> 09:32:23
+Patrik Horvath (Vodafone): And…
+
+09:32:27 --> 09:32:35
+Karl Rumelhart: But yes, this is… this is… I mean, let me be clear, this is not something that's coming this year. We have work we need to do. It'll be… it'll be up on our…
+
+09:32:29 --> 09:32:30
+Patrik Horvath (Vodafone): Probably.
+
+09:32:35 --> 09:32:53
+Karl Rumelhart: One of our top projects as we go into next year. We know what we need to do here. We just need to get some engineers off of our big project that you guys know we're going into the beta on soon. And then this is what we're getting done. But yeah, so I hope the vision is right. And then I said the same thing, I think.
+
+09:32:53 --> 09:33:09
+Karl Rumelhart: I think product is the other really interesting one here, and having more… and again, we have some such integrations, and we'll continue to work on them, but we can strengthen them and strengthen them and strengthen them, and there's a lot of reasons why product is, like, a fundamental integration, though we… though we have some customers who actually essentially use Contentful as a PIM.
+
+09:33:09 --> 09:33:23
+Karl Rumelhart: That's a minority. Most folks use some external PIM, and that's totally great, but we want to be the place from which that content, the external-facing part of that, is actually manifest. That's kind of our direction.
+
+09:33:23 --> 09:33:26
+Karl Rumelhart: Okay, love it. All right, let's keep going.
+
+09:33:26 --> 09:33:37
+Karl Rumelhart: Um, and I'm gonna start picking up my pace here. A couple more to get to, and then we'll have more questions. So, uh, integrated intelligence is something that Rodolphe talked about, about how the structure of what we're doing.
+
+09:33:37 --> 09:33:54
+Karl Rumelhart: It helps us to have, you know, have an opportunity to make experiences, you know, optimized both in general and say, hey, is it working or not as well and make those changes as well as sort of in a more like personalized kind of way.
+
+09:33:55 --> 09:34:11
+Karl Rumelhart: So just to give a bit the lay of the land, I mean, today, I hope you all know that we have released an analytics module. We have analytics data collection. We have our own first party data. And we have pretty exciting.
+
+09:34:11 --> 09:34:19
+Karl Rumelhart: analytics capabilities based on that. Uh, that is going to get even better with this next… in this next-generation world, where we have.
+
+09:34:19 --> 09:34:28
+Karl Rumelhart: greater direct access to experiences and therefore can actually capture some of that data without explicit instrumentation.
+
+09:34:28 --> 09:34:32
+Karl Rumelhart: And then we have experience optimization.
+
+09:34:32 --> 09:34:47
+Karl Rumelhart: Which works again to say, you know, this experience just isn't working and we should change it. Or this experience is working for some folks, but we should do some kind of differentiation between different audiences and they should have different things, right? So that's sort of built into the system as we have.
+
+09:34:48 --> 09:34:56
+Karl Rumelhart: Having said that, we are well aware that we have the data we have, but we don't have all interesting data, and we have the, sort of.
+
+09:34:56 --> 09:35:12
+Karl Rumelhart: analytical capabilities that we have. And there are other tools that have other types of more, in some cases, you know, sophisticated analytical capabilities. So the direction here is to just make sure we have the right integrations that allow those tools and those data sets to be leveraged through this system.
+
+09:35:13 --> 09:35:16
+Karl Rumelhart: So, just to give you certain examples.
+
+09:35:16 --> 09:35:28
+Karl Rumelhart: We have one of those systems, which is our own, which is Palmata, which most of you know is an AEO-type product, which is actually flying off the shelves today.
+
+09:35:28 --> 09:35:44
+Karl Rumelhart: But that's about pulling data back from understanding how your content is playing in, in things like ChatGPT. And then we can bring that data directly into this part of Contentful, which you can sort of come and say, oh, well, you better change your product now or your change your content now or change your experiences.
+
+09:35:45 --> 09:35:53
+Karl Rumelhart: Other roadmap that we have that's been long asked for is out-of-the-box connections to data warehouses like Snowflake.
+
+09:35:53 --> 09:36:00
+Karl Rumelhart: We we know that that there's folks keep very important data there and we want to be able to act on that data through.
+
+09:36:00 --> 09:36:02
+Karl Rumelhart: these types of integrations.
+
+09:36:03 --> 09:36:16
+Karl Rumelhart: We also know that there are systems that have, um, analytical capabilities that go beyond what we have. So, for example, we have lots of requests for ABM-type integrations for something like a Sixth Sense or…
+
+09:36:16 --> 09:36:29
+Karl Rumelhart: Demandbase or something like that, where, you know, you can actually, on the fly, get information about a visitor, and then use that, you know, what company they're from, for example, and then use that to change the experience on the fly.
+
+09:36:30 --> 09:36:40
+Karl Rumelhart: That can also extend to certain algorithms, for example. So one thing that is quite exciting is to use recommendation systems, like product recommenders.
+
+09:36:40 --> 09:36:53
+Karl Rumelhart: Which, again, are very, you know, require lots of data and lots of specific algorithms. This will be a similar way that we can plug those algorithms in, or those external systems in, and say, hey, we got this situation, what product should we be recommending?
+
+09:36:53 --> 09:36:57
+Karl Rumelhart: Right, from this situation, get that information back.
+
+09:36:57 --> 09:37:12
+Karl Rumelhart: Orchestrate the experience and go. Right So that's kind of the pattern. And back to the Salesforce side of things these are some examples of scenarios where we can do that For example data 360 is a great data layer obviously. And that can feed in here.
+
+09:37:12 --> 09:37:22
+Karl Rumelhart: As well as the Salesforce personalization has great things like strong product recommendation capabilities, which again can directly manifest through this system.
+
+09:37:23 --> 09:37:25
+Karl Rumelhart: So that's our direction there.
+
+09:37:28 --> 09:37:39
+Karl Rumelhart: Okay, I'm gonna go on here, and I'm gonna go through my last section, uh, not to be, uh, guided too much on the slideware, but I think this, uh, this, uh, hopefully will be, uh, will be interesting, and we'll have more time for questions.
+
+09:37:39 --> 09:37:44
+Karl Rumelhart: Okay, so now we just have to make good on this promise that said you can do things with agents.
+
+09:37:44 --> 09:37:49
+Karl Rumelhart: Uh, in our platform. So how are we going to do things with agents in our platform?
+
+09:37:50 --> 09:38:05
+Karl Rumelhart: Well, there are a couple of ways, right? So, we know that, um, well, three things we think are important. First of all, we are, uh, we have some and are actively building a number of additional agents that operate directly inside of Contentful.
+
+09:38:05 --> 09:38:11
+Karl Rumelhart: Uh, and those agents, you know, will be, you know, hopefully valuable to you.
+
+09:38:11 --> 09:38:25
+Karl Rumelhart: We are also doubling and tripling down on an area where we were, frankly, pretty early, which is things like MCP and other ways of enabling external agents, like Claude Code, or Codex, or things like this.
+
+09:38:25 --> 09:38:33
+Karl Rumelhart: And then perhaps most fundamentally, we're working to make sure we have the right governance.
+
+09:38:33 --> 09:38:45
+Karl Rumelhart: Uh, and the right guardrails, right? I mean, I think the biggest challenge in having the system, uh, an AI system or other automations operating within your tool is that they may do something you don't want.
+
+09:38:45 --> 09:38:53
+Karl Rumelhart: And you can tell it, please don't do something bad, that's a little risky. You can have a system that doesn't let it do something that would be unacceptable.
+
+09:38:53 --> 09:38:57
+Karl Rumelhart: Uh, and that's kind of the way we're looking at this. So…
+
+09:38:58 --> 09:39:00
+Karl Rumelhart: Hitting the key points here, so…
+
+09:39:00 --> 09:39:04
+Karl Rumelhart: Um, on… we… these are some agents we have, or are building.
+
+09:39:04 --> 09:39:23
+Karl Rumelhart: Uh, we, um, we actually already have the, maybe should say here that it's already done, the experience optimi- uh, optimization agent, the optimi- we have within our, sort of, aligned with our analytics capability, uh, we call the optimization agent, um, which is super interesting, allowing you to do things like generate audiences that are.
+
+09:39:23 --> 09:39:26
+Karl Rumelhart: Uh, according to your desires, things like this.
+
+09:39:26 --> 09:39:41
+Karl Rumelhart: We're in beta with a content operations agent. If we have time, we can even demo this. It's going extremely well, allowing you to do, um, I think, you know, activities that would be, you know, a thousand clicks, or different big challenges within the product.
+
+09:39:41 --> 09:39:43
+Karl Rumelhart: Via an agent?
+
+09:39:43 --> 09:39:53
+Karl Rumelhart: Uh, we have actually a whole translations module in beta. I think some of you are using that, uh, again, with AI at the core. And then, of course, an agent that…
+
+09:39:53 --> 09:40:02
+Karl Rumelhart: you can use prompts to generate the experiences, like Rodolphe showed, you know, pointing and clicking, we can do that via an agent.
+
+09:40:02 --> 09:40:07
+Karl Rumelhart: Uh, also, um, Brea, things like brand voice, uh, guidance, and so forth.
+
+09:40:07 --> 09:40:13
+Karl Rumelhart: So all of those are things that we either have or are working on or coming relatively soon.
+
+09:40:14 --> 09:40:27
+Karl Rumelhart: Now, on the external side, as I said, we've been… we were quite early on the MCP bandwagon. We're continuing to invest there. Also, lots and lots of skills. I think this is the new way to approach this, that everything you do needs skills.
+
+09:40:27 --> 09:40:35
+Karl Rumelhart: I maybe make a small comment here again. Rodolphe showed building out an experience. Many of our.
+
+09:40:35 --> 09:40:41
+Karl Rumelhart: early partners using the next-generation CMS capability that we talked about.
+
+09:40:41 --> 09:40:43
+Karl Rumelhart: Start from Claude.
+
+09:40:44 --> 09:41:01
+Karl Rumelhart: So they actually go and say, hey, here's what my, here's what my template should be, or here's what my binding should be, or here's what my experience should be. And let, of course, it's all APIs, right? That's what we're all about. And that is actually, it turns out amazing. But of course, we can do way better if we provide the right skills.
+
+09:41:03 --> 09:41:05
+Karl Rumelhart: Okay, um…
+
+09:41:07 --> 09:41:10
+Karl Rumelhart: Should we see the Content Ops agent?
+
+09:41:11 --> 09:41:13
+Karl Rumelhart: What do you think, Alex? You want to do a quick one.
+
+09:41:13 --> 09:41:19
+Alex Wood: I can show a super quick one, I'll show things it's already done, so we don't have to sit waiting for it, because I know that you're e.
+
+09:41:17 --> 09:41:23
+Karl Rumelhart: Okay, all right, all right. I'm just… I just love the demo so much. So, Alex, please…
+
+09:41:23 --> 09:41:29
+Karl Rumelhart: Give us… give us a quick content ops demo, and then we'll close out with some context, and then…
+
+09:41:27 --> 09:41:29
+Alex Wood: Perfect.
+
+09:41:29 --> 09:41:46
+Alex Wood: Okay, cool. So the content operations agent, as I think Carl mentioned, the idea is to dramatically simplify a lot of the common operational tasks that this does that today either require developers to build scripts or take a large amount of time to enact in the UI. And some of these are very large amounts of time.
+
+09:41:46 --> 09:42:01
+Alex Wood: So, I think I'll kind of show two things that this can do. So, the first thing, we'll talk just about a simple example about reducing clicks. So, I've already got, uh, an example here where we know if we're assembling a new, um.
+
+09:42:01 --> 09:42:16
+Alex Wood: page, there's a number of references that need to be created. I might be finding existing content, it might be creating, bringing in new content. So here I've asked it to create me a new blog article inside this about benefits of a midsole that is part of our content.
+
+09:42:16 --> 09:42:31
+Alex Wood: I've asked it to use existing content where possible. It kind of runs through it and analyzes the situation. And then importantly, before it creates any content, because it's not about creating content so much, it comes and asks you a number of questions. So here.
+
+09:42:31 --> 09:42:48
+Alex Wood: I've answered it that I want it to propose a title. It'll create it in draft so I can come and edit this. I'm going to use AI to actually write some of the copy based on other pieces of information it's found within the CMS, rather than just inventing things. And I've decided that this is a new page, so it needs a new SEO entry.
+
+09:42:48 --> 09:43:04
+Alex Wood: And the final question was just about which author I should link this to. So it goes through, it creates the example, it checks with me the title that I've asked it to create, checks the plan and then goes and proceeds. And so this ends up with you.
+
+09:43:04 --> 09:43:21
+Alex Wood: Having gone from pretty much zero to a draft page with all of the references that you need based on the shapes of your existing blog articles inside this. So a big help for editors who have to come and manually pull together and stitch all of that today when they're trying to draft and create a new page.
+
+09:43:21 --> 09:43:32
+Alex Wood: So, importantly, it won't create new content unless it's asked to, and it will ask users any time it's trying to create something new, and the human stays in control inside the conversation.
+
+09:43:32 --> 09:43:47
+Alex Wood: But that's just kind of helping individual editors as they're working. I think the other use case for this is perhaps more interesting, which is using this at scale. So this is where, you know, something happens. Like, for instance, I want to rename.
+
+09:43:47 --> 09:44:05
+Alex Wood: A product. I don't know if you have met Salesforce, but perhaps you'll find that sometimes products are renamed quite often. And that can be quite hard because those product names are not just stored as a field, they're buried in copy and blogs everywhere. So in this example, I've actually suggested we rename.
+
+09:44:05 --> 09:44:24
+Alex Wood: this product, um, and I've asked it to find everywhere I use this product and propose updates in draft. So again, it goes through, it identifies the entries that it needs to update, it can reason about them, I can give it specific instructions, um, to do this. Uh, and then, importantly, instead of publishing stuff live, it actually stages these in a release. So now.
+
+09:44:24 --> 09:44:42
+Alex Wood: I have ready for review a full list of all of the changes that it's proposed to make. And now I can go through and review these, check I'm okay with them, and then release them live. This is staged in a release. So again, something that would have meant spreadsheets and exports.
+
+09:44:42 --> 09:44:47
+Alex Wood: and manual work can now be done directly natively inside the system.
+
+09:44:47 --> 09:45:05
+Alex Wood: Um, I think there's a few other interesting operations that I'll just touch on. So, um, a good example is, uh, taxonomies. So I can ask it to, uh… this one I didn't quite finish. Let me start this one actually live. So I can ask it to look at all of my blog entries and identify taxonomy concepts.
+
+09:45:05 --> 09:45:20
+Alex Wood: So if I've been updating my taxonomies, I can use this to help me go and retroactively go and say, Hey, do I now need to tag additional things again? It will give you options about how much you want to control. So it might. It will give you.
+
+09:45:20 --> 09:45:30
+Alex Wood: Give me an option in a moment to say, do I want to review every single suggestion before accepting it? Am I happy to bulk apply? Do I want to review in aggregate?
+
+09:45:30 --> 09:45:46
+Alex Wood: So things like assigning taxonomy concepts. Another useful use case. I'll come back to this in a moment is finding missing translations and triggering translations, either via your configured AI actions or eventually our translations product. When.
+
+09:45:46 --> 09:46:02
+Alex Wood: Uh, we launched this, which some of you are in beta. So again, I can ask it to find all the entries. It can reason across our space. It can find entries that have got something published in German, but the field is empty. And I've asked it to go and do this. It identifies 16 blog posts, 9 products.
+
+09:46:02 --> 09:46:11
+Alex Wood: And then it goes and triggers a translation. Um, and again, I can ask it to stage these for my review, or I can ask it to just update in draft.
+
+09:46:11 --> 09:46:17
+Alex Wood: Uh, if I go back and have a quick look at where I am in taxonomies, okay, I've opened the wrong one.
+
+09:46:17 --> 09:46:32
+Alex Wood: So essentially, think about this as two things. One, dramatically reducing the effort of editors who are clicking within the UI to do the common simple tasks of create me this page.
+
+09:46:32 --> 09:46:38
+Alex Wood: Um, secondly, it's helping you when you have to go and make changes at scale and updates at scale.
+
+09:46:38 --> 09:46:40
+Alex Wood: Um, I think…
+
+09:46:40 --> 09:46:54
+Karl Rumelhart: That's it Awesome Thank you Thank you Alex Um I'm going to guys we have fifteen minutes I'm going to take five of them and give my last pitch on context and then we can have some open questions Does that work for everybody?
+
+09:46:41 --> 09:46:42
+Alex Wood: I think that's it.
+
+09:46:43 --> 09:46:44
+Alex Wood: Super cool.
+
+09:46:55 --> 09:47:03
+Karl Rumelhart: Okay, awesome, thank you. Alright, so let me share back again, where we're, like, sharing and unsharing here, but that's all good.
+
+09:46:56 --> 09:46:57
+Kharis Eubanks: Sounds good.
+
+09:47:03 --> 09:47:05
+Karl Rumelhart: Um, so…
+
+09:47:05 --> 09:47:08
+Karl Rumelhart: Okay, Content Ops Agent, I want to go to…
+
+09:47:08 --> 09:47:13
+Karl Rumelhart: I want to go to one more point here.
+
+09:47:13 --> 09:47:15
+Karl Rumelhart: And that is…
+
+09:47:16 --> 09:47:31
+Karl Rumelhart: around context. So we have these agents. We have agents, again, internal to our system. We have agents that are outside, you know, kind of coming in. We also have other types of automations, whether they're, you know, AI or not. The more important thing is that you're able to get.
+
+09:47:31 --> 09:47:34
+Karl Rumelhart: Work done in an automated fashion.
+
+09:47:35 --> 09:47:50
+Karl Rumelhart: And we want those automations to have the right context. I mean, just to think of an example, I would like to have my AI create a new experience targeted specifically at developers in our Austrian market.
+
+09:47:51 --> 09:47:56
+Karl Rumelhart: Okay, so… now it has to select the right content.
+
+09:47:56 --> 09:48:03
+Karl Rumelhart: First of all, which products are available in our Austrian market? First of all, what is our Austrian… what do you mean, the Austrian market?
+
+09:48:03 --> 09:48:08
+Karl Rumelhart: What products are actually sold in the Austrian market that we can push?
+
+09:48:08 --> 09:48:14
+Karl Rumelhart: What content about those products actually have anything to do… are appropriate for developers?
+
+09:48:15 --> 09:48:24
+Karl Rumelhart: Right? Now, if what we had was enough context, enough metadata, that… those answers could all be… those questions could all be answered directly in the system.
+
+09:48:24 --> 09:48:33
+Karl Rumelhart: And you would not ever make a mistake to push the product that's not available in the market, or the, you know, kind of content for the wrong persona, or whatever.
+
+09:48:34 --> 09:48:42
+Karl Rumelhart: So, what our vision, our direction here is to become really not just a content layer, but a context layer.
+
+09:48:43 --> 09:48:51
+Karl Rumelhart: And that is to have all of the content contextualized with whole varieties of things. The most basic thing being around your own business structure.
+
+09:48:51 --> 09:48:58
+Karl Rumelhart: Things about your products, your personas, your brands, and much more.
+
+09:48:59 --> 09:49:09
+Karl Rumelhart: Now, this is, you know, there's many steps to sort of get here, but we think this is going to be ultimately a huge part of what we need to do and the opportunity we have.
+
+09:49:09 --> 09:49:22
+Karl Rumelhart: in this Agentic world. So just to start in very basic ways, we're saying, well, we already have some good context notions, and so let's start building on them. So, for example, taxonomies.
+
+09:49:22 --> 09:49:40
+Karl Rumelhart: So, taxonomies is something that is already available on our system, and is usable, and people love it. Uh, but, you know, there are certain ways in which it's not, uh, you know, not built throughout good enough. So, we've recently made it so that taxonomy constructs are available within our automations layer.
+
+09:49:40 --> 09:49:57
+Karl Rumelhart: so that if you want to look, you know, actually, hey, everything with that tag, with that with that market, for example, or whatever the whatever the the taxonomy element is, we should go perform certain actions on them, using AI actions or automated, you know, things.
+
+09:49:57 --> 09:50:03
+Karl Rumelhart: Um, so that's a simple but important, you know, direction to make the context usable.
+
+09:50:04 --> 09:50:11
+Karl Rumelhart: We are also introducing the ability to have taxonomies apply to spaces.
+
+09:50:12 --> 09:50:19
+Karl Rumelhart: So the way to think about that is that you can have taxonomy that captures your own business structure.
+
+09:50:19 --> 09:50:22
+Karl Rumelhart: brands, markets.
+
+09:50:22 --> 09:50:24
+Karl Rumelhart: Um, your teams…
+
+09:50:25 --> 09:50:30
+Karl Rumelhart: And you can then decorate the spaces with those taxonomy concepts.
+
+09:50:30 --> 09:50:33
+Karl Rumelhart: In the very simplest form.
+
+09:50:33 --> 09:50:40
+Karl Rumelhart: This allows people with thousands of spaces to more easily find the one they're looking for. I'm looking for the one that's focused on the Austrian market.
+
+09:50:41 --> 09:50:43
+Karl Rumelhart: Which the heck one is that?
+
+09:50:43 --> 09:50:44
+Karl Rumelhart: Well…
+
+09:50:44 --> 09:50:47
+Karl Rumelhart: It's decorative, I mean, simple enough.
+
+09:50:47 --> 09:50:52
+Karl Rumelhart: But now we can start making… having things like, hey, you know what, this content…
+
+09:50:52 --> 09:50:59
+Karl Rumelhart: Um, should… is… is… is only appropriate. You can say, now this content is only appropriate for certain markets and not other markets.
+
+09:51:00 --> 09:51:09
+Karl Rumelhart: And if you can say, well, okay, now I'm gonna have an automation that moves it in, you know, copies… makes copies of it for various spaces and not other spaces. Well…
+
+09:51:09 --> 09:51:24
+Karl Rumelhart: If those spaces are tagged with markets or brands or whatever, now I can start seeing, ah, okay, now the automation can really work. It's not dependent upon a person to be like, oh yeah, hmm, which should, which, oh, that, that space means this, which, which actions should be appropriate there.
+
+09:51:24 --> 09:51:37
+Karl Rumelhart: So, that is a… in some ways, a simple step, but I think it's actually quite a profound one, because we're bringing the business model, your own business model, directly into Contentful in this form, and of course, it can extend from there.
+
+09:51:37 --> 09:51:43
+Karl Rumelhart: Over time, we think we need to go beyond taxonomies and actually have a full knowledge graph.
+
+09:51:43 --> 09:51:50
+Karl Rumelhart: So that content has relationships to products. Another reason why we need products represented in Contentful.
+
+09:51:50 --> 09:51:53
+Karl Rumelhart: So that we can say that this piece of content.
+
+09:51:53 --> 09:51:56
+Karl Rumelhart: Is about that particular product.
+
+09:51:56 --> 09:52:00
+Karl Rumelhart: The product is available in certain markets and not other markets.
+
+09:52:00 --> 09:52:07
+Karl Rumelhart: Uh, you know, even this product has these benefits, and this content talks about certain of them.
+
+09:52:07 --> 09:52:19
+Karl Rumelhart: Again, AI can help us to build and manage and maintain this context or knowledge graph over time, and enable a next degree of automation with safety.
+
+09:52:19 --> 09:52:27
+Karl Rumelhart: So this is a kind of a very foundational and important direction for us, obviously starting with basic but nevertheless powerful constructs like taxonomies.
+
+09:52:27 --> 09:52:31
+Karl Rumelhart: Okay. Thank you for humoring me to go through all the way to the end here.
+
+09:52:32 --> 09:52:38
+Karl Rumelhart: Let me stop sharing, look at faces, and, uh, let's have any kind of conversation that, um…
+
+09:52:38 --> 09:52:41
+Karl Rumelhart: Uh, that's up for you guys.
+
+09:52:41 --> 09:52:45
+Karl Rumelhart: How are we doing? Are we okay? Are we… is this the…
+
+09:52:45 --> 09:52:48
+Karl Rumelhart: Is this the roadmap you're looking for?
+
+09:52:51 --> 09:52:54
+Manu Cyriac - Harley Davidson: It's fantastic to hear. Thank you.
+
+09:52:51 --> 09:52:53
+Patrik Horvath (Vodafone): Yeah.
+
+09:52:55 --> 09:52:57
+Karl Rumelhart: What is, uh…
+
+09:52:56 --> 09:52:58
+Jonathan Sullivan (Kaplan): Looks good, I like it.
+
+09:52:58 --> 09:53:02
+Karl Rumelhart: Oh okay We got I got I got Jonathan going on here I'm good.
+
+09:53:03 --> 09:53:06
+Karl Rumelhart: Ah, excellent.
+
+09:53:05 --> 09:53:14
+Jonathan Sullivan (Kaplan): But I did say in the chat that I would love some love on the asset library.
+
+09:53:06 --> 09:53:09
+Karl Rumelhart: What's exciting about this? Go, Jonathan.
+
+09:53:12 --> 09:53:19
+Karl Rumelhart: Yes, Asset Library. I think Asset Library needs love. We agree. We think it's a huge one.
+
+09:53:17 --> 09:53:20
+Jonathan Sullivan (Kaplan): Yes, for sure.
+
+09:53:19 --> 09:53:23
+Karl Rumelhart: Can I ask you guys, like, a very bold question?
+
+09:53:24 --> 09:53:28
+Karl Rumelhart: We first have to improve the asset library in the way we talked about.
+
+09:53:29 --> 09:53:32
+Karl Rumelhart: Should we go all the way and be a dam?
+
+09:53:33 --> 09:53:38
+Patrik Horvath (Vodafone): Yes, and you should have done it like two years ago.
+
+09:53:37 --> 09:53:39
+Karl Rumelhart: Okay.
+
+09:53:38 --> 09:53:40
+Patrik Horvath (Vodafone): Okay.
+
+09:53:39 --> 09:53:42
+Jonathan Sullivan (Kaplan): I think so, yeah.
+
+09:53:39 --> 09:53:41
+Karl Rumelhart: Okay, okay.
+
+09:53:42 --> 09:54:01
+Karl Rumelhart: Okay, I mean, that's something I want to sort of dig into. That's one of the thoughts we've had. Obviously, to be clear, that is not to move away from using other DAMs, integrating them, making them all work seamlessly. In fact, I think the average enterprise has four to six DAMs, or, you know, whatever equivalent thing, so, you know.
+
+09:54:01 --> 09:54:14
+Karl Rumelhart: we're not going to be the one and only ever. But, you know, for some clients, they may be full damn functionality. Okay, that's helpful, because I think that's a, you know, obviously we have to do step one and fix the things that are clearly not working right in the asset library today, but we can, um…
+
+09:54:14 --> 09:54:18
+Karl Rumelhart: We can imagine going all the way on it. Rodolphe, you wanted to step in?
+
+09:54:15 --> 09:54:16
+Patrik Horvath (Vodafone): Yeah. Okay.
+
+09:54:18 --> 09:54:26
+Rodolphe Bouygues: We have a question to Patrick and Jonathan. You said yes. What would be the primary reason for that or what makes you say yes?
+
+09:54:26 --> 09:54:38
+Patrik Horvath (Vodafone): So, currently, there are a couple of things that are missing, and I'm not saying that's the reason why we are moving to Adam, it's because of the merger between two companies, you know, it's…
+
+09:54:38 --> 09:54:43
+Patrik Horvath (Vodafone): Political, basically. But, um, stuff like, um…
+
+09:54:44 --> 09:54:58
+Patrik Horvath (Vodafone): permissions, having proper pagination, like, I can go on and on, like, I have probably a list somewhere on my laptop, because I've… I brought up so many things over the years, uh, which are just, you know.
+
+09:54:58 --> 09:55:11
+Patrik Horvath (Vodafone): basic DAM capabilities. I don't… I mean, I shouldn't say I don't think, but we don't really need, like, advanced DAM capabilities necessarily, or at least I don't think we need.
+
+09:55:11 --> 09:55:20
+Patrik Horvath (Vodafone): them. But there are some shortcomings that now are going to be addressed, because we are basically forced to move to a dam.
+
+09:55:19 --> 09:55:20
+Karl Rumelhart: No.
+
+09:55:20 --> 09:55:22
+Patrik Horvath (Vodafone): Um, even though…
+
+09:55:22 --> 09:55:26
+Patrik Horvath (Vodafone): It's highly debatable, I would say.
+
+09:55:26 --> 09:55:28
+Karl Rumelhart: Ayanna, why don't you jump in?
+
+09:55:29 --> 09:55:41
+Ana-Maria Körner - Knauf: I had a little bit of an unrelated question, not to the DAM, so I think, yeah, I agree, it could be very helpful just because it's way more integrated and you manage it in one place.
+
+09:55:40 --> 09:55:44
+Karl Rumelhart: Love it. OK, bring your other question. We have lots to discuss.
+
+09:55:41 --> 09:55:42
+Ana-Maria Körner - Knauf: Uh, yep.
+
+09:55:43 --> 09:56:00
+Ana-Maria Körner - Knauf: Yeah, um, so my question was, and I don't know if maybe I've missed a beat here, if we have solved it, but I know one of our biggest pain points as we manage, um, I think over 90 different markets in different spaces, and even other labels, um, across, uh.
+
+09:56:01 --> 09:56:09
+Ana-Maria Körner - Knauf: our company, um, how can we more easily also share content templates and pages? Because I know it's… it's…
+
+09:56:07 --> 09:56:08
+Karl Rumelhart: Yeah.
+
+09:56:08 --> 09:56:09
+Karl Rumelhart: Yep.
+
+09:56:09 --> 09:56:28
+Ana-Maria Körner - Knauf: as a headless thing, it was meant to be more of a repository, in a way, of content that can be consumed agnostically by ex-apps. But the reality that we face today is that we're not able to easily propagate and replicate good quality content across.
+
+09:56:15 --> 09:56:16
+Karl Rumelhart: Yep.
+
+09:56:26 --> 09:56:28
+Karl Rumelhart: Yep.
+
+09:56:28 --> 09:56:32
+Ana-Maria Körner - Knauf: different entities in our company.
+
+09:56:31 --> 09:56:46
+Karl Rumelhart: Awesome. Okay, so, fantastic question, a totally correct question, and an item that I didn't have time to get into today, but we absolutely have functionality happening there. We actually… it's actually two.
+
+09:56:39 --> 09:56:41
+Ana-Maria Körner - Knauf: Okay, thank you.
+
+09:56:46 --> 09:57:04
+Karl Rumelhart: parts of it, so we need to be able to move content, and in this new world, also design elements, right? So we have this, we're calling it the design libraries, um, that become, you know, kind of where you can say, okay, and that, I think, is very interesting from a brand management point of view. It's like, okay, we have two brand libraries, or two domains, you know, these libraries, okay, who gets which one, and.
+
+09:56:51 --> 09:56:52
+Ana-Maria Körner - Knauf: Yes.
+
+09:57:04 --> 09:57:23
+Karl Rumelhart: but then also content elements, and ultimately the goal we have there is when you syndicate content like this, you also put restrictions on it. So I can syndicate content somewhere, and then say it's not editable when it gets there, or only this field can be changed, or it's just giving it to you and you can do what you want with it kind of notion.
+
+09:57:11 --> 09:57:12
+Ana-Maria Körner - Knauf: Mm-hmm.
+
+09:57:23 --> 09:57:51
+Karl Rumelhart: So we're internally calling that our collections project. I think that name is probably going to have to change. But the short answer is yes, we have that already in the basic form. We just need to kind of wrap it all up and get it out. And again, we've had a lot of hunger for engineering in other areas, as you can see. But yes, that is definitely on the way. And then I would go to the next level of that and say, I now need governance around that. And rather than a human doing that, how can I tell my automation to automate.
+
+09:57:29 --> 09:57:30
+Ana-Maria Körner - Knauf: Mm-hmm.
+
+09:57:51 --> 09:58:01
+Karl Rumelhart: automatically syndicate the content, but always in the right way and in the right place, and that's something we'll work towards. So, yes is the short answer, and a good push for us to get that done and out the door.
+
+09:58:01 --> 09:58:04
+Ana-Maria Körner - Knauf: Yes, yes, please, thank you.
+
+09:58:01 --> 09:58:02
+Karl Rumelhart: All right.
+
+09:58:02 --> 09:58:14
+Karl Rumelhart: Yes, yes, please. Okay, all right. Well, we will get you… I think Rodolphe can connect you with our team that works on that, and they will be, like, very excited to talk about it, because they're like… they also want to get it out the door.
+
+09:58:14 --> 09:58:17
+Karl Rumelhart: So, Karas, yes, go ahead.
+
+09:58:17 --> 09:58:18
+Kharis Eubanks: Oh.
+
+09:58:18 --> 09:58:25
+Kharis Eubanks: Quickly, my question was around governance. You talked about governance of the AI agents.
+
+09:58:21 --> 09:58:23
+Karl Rumelhart: Yes.
+
+09:58:25 --> 09:58:26
+Karl Rumelhart: Yes.
+
+09:58:25 --> 09:58:32
+Kharis Eubanks: We have a organizational-wide governance for all our AI agents.
+
+09:58:30 --> 09:58:31
+Karl Rumelhart: Mm-hmm.
+
+09:58:32 --> 09:58:39
+Kharis Eubanks: Do you foresee that we can import our own? Or, like, how might that work?
+
+09:58:39 --> 09:58:48
+Kharis Eubanks: You know, in conjunction with ones that we have, you know, company-wide, right? In terms of, you know, what can be included, what can't be included, what can be read, what can't be read, etc.
+
+09:58:39 --> 09:58:41
+Karl Rumelhart: Uh…
+
+09:58:43 --> 09:58:44
+Karl Rumelhart: Yeah, totally.
+
+09:58:48 --> 09:59:03
+Karl Rumelhart: Yeah, totally. Um, that would be the hope, um, that we would be able… we would certainly… no one… you can't be an island in these things. I think the devil's gonna be in the details, though, so if we could maybe get together and learn more about how that governance works for you, um…
+
+09:59:03 --> 09:59:15
+Karl Rumelhart: then we can make sure that as we go down this path, we're kind of aligned with what you need there. Uh, but directionally, 100%. That's totally what… how this needs to work, and in the details, let's… let's just… let's make sure that that's the case.
+
+09:59:14 --> 09:59:16
+Kharis Eubanks: Sounds good.
+
+09:59:16 --> 09:59:23
+Karl Rumelhart: Love it. All right, Jason, and then I think we're hitting up on our time, and I know folks have busy stuff. Jason, you want to jump in?
+
+09:59:23 --> 09:59:30
+Jason: Yeah, so I'm very excited about being able to feed more context for AI content generation, et cetera.
+
+09:59:30 --> 09:59:42
+Jason: What I've always struggled with is how Contentful's visions of taxonomies play into that for the Snap use case, and recognize that we are limited at time.
+
+09:59:43 --> 09:59:53
+Jason: Last time we spoke about this, taxonomies were at an org level. There wasn't a lot of options for customizing per space.
+
+09:59:53 --> 10:00:08
+Jason: we have multiple brands, multiple exist… multiple sections within our Contentful organization that should be very segregated. Have we moved anything forward in the taxonomies area? Maybe moved it to more space level, or…
+
+09:59:56 --> 09:59:57
+Karl Rumelhart: Mm-hmm.
+
+09:59:59 --> 10:00:00
+Karl Rumelhart: Yep.
+
+10:00:08 --> 10:00:16
+Jason: Given non-engineers, non-admins control over taxonomy definitions, so that we can start to make use of some of this?
+
+10:00:15 --> 10:00:34
+Karl Rumelhart: Yep. Uh, excellent, um, excellent topic, and definitely one that comes up. We don't have… we have not made those changes, uh, yet, but it is definitely a good topic, uh, for us, and, um, as we do this, more stuff will take… now, some of the stuff, it's good that it's at org level. If you're gonna, like, have taxonomies that map to spaces, obviously, you want it to be at the org level.
+
+10:00:23 --> 10:00:24
+Jason: Okay.
+
+10:00:34 --> 10:00:40
+Karl Rumelhart: But there isn't that option to do things at the space level, and that is something we want to look at.
+
+10:00:40 --> 10:00:46
+Karl Rumelhart: I don't… we don't have it imminent, though, just to be totally blunt about it, but I… I agree. I agree that makes.
+
+10:00:45 --> 10:00:48
+Jason: Appreciate the transparency. Thank you.
+
+10:00:46 --> 10:00:52
+Karl Rumelhart: Yeah, totally. Yeah, exactly. So, Alex, you're capturing, others are capturing the stuff. Okay, we got a hard stop. Guys.
+
+10:00:52 --> 10:00:59
+Karl Rumelhart: Pete, you wanna, you wanna close us out and just, uh, do your usual, uh, your great job with that, and then I know people have to drop, it'.
+
+10:00:56 --> 10:00:58
+Pete Pedersen: I'll, I'll, I'.
+
+10:00:58 --> 10:01:14
+Pete Pedersen: Absolutely. Karl, great work taking everyone through all of that content and those demos. Thank you all for a really rich and really frothy discussion. This is exactly what we were hoping to get out of this two hours. So, thank you, we appreciate it. And let's not stop the conversation here. Lots of follow-ups.
+
+10:01:14 --> 10:01:37
+Pete Pedersen: We'll either be reaching out to you or don't hesitate for a moment to reach out to us via the CAB team, and we'll get you routed to the right person. Thank you to the core team. Lots of work behind the scenes to pull this meeting together. Deborah, Jay, Matt, Scarlett, you guys are great. In the next couple of days we'll publish notes from this session based on, you know, the AI transcription, but also based on.
+
+10:01:21 --> 10:01:22
+Karl Rumelhart: Amazing.
+
+10:01:37 --> 10:01:58
+Pete Pedersen: the side chat here. So those notes will, you know, give us a couple of days to to clean those up, and we'll send those out and then forward looking statement. We do anticipate having another cab next quarter. So notionally consider late January, early February, and we'll be in touch on that. So with that, we're going to bring the meeting to a close, and everyone have a great afternoon and and rest of your week.
+
+10:01:59 --> 10:02:00
+Ana-Maria Körner - Knauf: Thank you.
