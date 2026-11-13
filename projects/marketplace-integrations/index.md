@@ -16,6 +16,8 @@ Tracking partner-facing work for Contentful Marketplace integrations — partner
 - [Drive Integration App Feedback (Asana — Bill Timpe) — September 3 2026](summaries/meetings/2026-09-03-drive-integration-asana-bill-timpe.md) — Asana stress-testing Drive Integration with real docs; large "dream test" doc hit an unknown/409 error at entry creation (diagnostics captured), simpler structured doc succeeded with correct nesting; gaps surfaced: no linking to existing entries/DAM assets (net-new only), painful manual content-type selection, confusing in-preview editing UX; separate thread opened on Zach's in-progress Asana ↔ Contentful sync app.
 - [Asana ↔ Contentful App Demo & Feedback (Bill Timpe, Rachel Rosin, Jessie Xu) — September 23 2026](summaries/meetings/2026-09-23-asana-contentful-app-bill-rachel.md) — Demo of Zach's Asana↔Contentful sync app; OAuth/PAT fallback and config UI reviewed; "don't over-build Asana logic in Contentful" architectural decision; Bill's status/custom-field mapping recommendations; nested content-reference and field-sharing config ideas; ~next-month timeline; Tony Lamb/Adam Weinstein partnerships follow-up thread.
 
+- [Citizens Advice — Drive Integration Testing Review — ~Nov 12 2026](summaries/meetings/2026-11-12-citizens-advice-drive-integration-testing.md) - 23/41 entries created on a large Advice page; all 18 nested Advisor callouts inside targeted rich-text entries missed; entry-type detection relies on square-bracket doc labels (which leak into output); ~1h → 20–30 min today, ~10 min if nesting fixed; add-entry UI + mid-Dec app-storage learning release; Content Ops agent binding roadmap. (Date estimated.)
+
 ## Decisions
 
 - Cloudinary will submit short-term app improvements via PRs to the existing repo; Zach reviews and releases.
@@ -61,6 +63,10 @@ Tracking partner-facing work for Contentful Marketplace integrations — partner
 - Whether/how to support a genuine multi-integration import path (Drive doc + Bynder DAM link in the same flow).
 - Whether the unexpected cursor/edit-mode-like UI behavior observed during Bill Timpe's review-screen walkthrough is a latent bug or an unintended side effect of existing keyboard-accessibility handling.
 - Where "import memory" (learning from prior similar imports) should draw the line between full automation and user confirmation for content-type/field mapping.
+
+- Can the Drive Integration "add missing entry" UI ship with or right after the mid-December app-storage learning release?
+- How should Drive Integration recursively detect nested embedded entries (entry-in-entry in rich text) without author annotations?
+
 
 ## Partners
 

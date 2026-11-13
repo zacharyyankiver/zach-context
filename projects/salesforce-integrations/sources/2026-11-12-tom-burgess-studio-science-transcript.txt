@@ -1,0 +1,734 @@
+09:31:10 --> 09:31:12
+Zachary Yankiver: Hey, Tom.
+
+09:31:12 --> 09:31:14
+Tom Burgess: How are ya?
+
+09:31:14 --> 09:31:22
+Zachary Yankiver: Not too bad. Bit of a scramble. I'm going to be off next week, so trying to get everything in order.
+
+09:31:22 --> 09:31:29
+Tom Burgess: Oh, yeah, I know that. I know that song and dance. Um, well, hopefully you can get it all figured out. Where are you heading somewhere?
+
+09:31:29 --> 09:31:32
+Tom Burgess: Good, or is it work related?
+
+09:31:31 --> 09:31:36
+Zachary Yankiver: No, seeing family and friends in Miami.
+
+09:31:35 --> 09:31:36
+Tom Burgess: Nice.
+
+09:31:36 --> 09:31:37
+Zachary Yankiver: Yeah.
+
+09:31:37 --> 09:31:53
+Zachary Yankiver: Uh, we used… we used to live out in Miami for, like, 10… I lived there for, like, 10 years, met my wife out there, and then we moved out here together. But we left for a reason. We're not, like, huge fans, and I hear after COVID, it's just gotten.
+
+09:31:45 --> 09:31:46
+Tom Burgess: Okay.
+
+09:31:53 --> 09:31:55
+Zachary Yankiver: Crazy out there, but…
+
+09:31:53 --> 09:31:55
+Tom Burgess: Crazy.
+
+09:31:55 --> 09:32:04
+Zachary Yankiver: Gotta, gotta visit the fam and see, see folks that we care about and introduce them to our son. So we're, we're making it out there.
+
+09:31:59 --> 09:32:01
+Tom Burgess: Yeah, yeah.
+
+09:32:04 --> 09:32:08
+Tom Burgess: That'll be awesome. Well, good luck in the traveling. How old's your son?
+
+09:32:05 --> 09:32:07
+Zachary Yankiver: Okay.
+
+09:32:07 --> 09:32:08
+Zachary Yankiver: Thank you.
+
+09:32:08 --> 09:32:11
+Zachary Yankiver: He's gonna be 2 in February.
+
+09:32:11 --> 09:32:15
+Tom Burgess: Nice. That's a fun age to bring on an airplane.
+
+09:32:14 --> 09:32:19
+Zachary Yankiver: Yeah, he's still like. Young enough. He doesn't need his own seat.
+
+09:32:19 --> 09:32:20
+Tom Burgess: Yep.
+
+09:32:20 --> 09:32:26
+Zachary Yankiver: But old enough that I don't know how comfortable that'll be, so we'll see.
+
+09:32:21 --> 09:32:22
+Tom Burgess: Wait.
+
+09:32:24 --> 09:32:29
+Tom Burgess: Yeah, I hear that. Bring plenty of snacks, plenty of distractions.
+
+09:32:29 --> 09:32:31
+Zachary Yankiver: Yeah, exactly.
+
+09:32:29 --> 09:32:31
+Tom Burgess: Oh.
+
+09:32:31 --> 09:32:35
+Tom Burgess: Well, I will… I can keep this pretty brief, um…
+
+09:32:36 --> 09:32:37
+Tom Burgess: So…
+
+09:32:38 --> 09:32:40
+Tom Burgess: I we have.
+
+09:32:41 --> 09:32:47
+Tom Burgess: Much like we did when you helped me out with One Magnify, when they were in office, where…
+
+09:32:44 --> 09:32:46
+Zachary Yankiver: Mm-hmm.
+
+09:32:47 --> 09:32:51
+Tom Burgess: you know, we we decided it would be good to break out and.
+
+09:32:51 --> 09:33:03
+Tom Burgess: maybe talk about… and granted, things have… might be changing just with Salesforce, and I don't really know, but… um… I'm tr… I have Studio Science coming in the Monday…
+
+09:33:03 --> 09:33:11
+Tom Burgess: as the onboarding or the the salesforce in person. Onboarding is kicking off like later that evening.
+
+09:33:12 --> 09:33:17
+Tom Burgess: for better, for worse, it actually works out with, like, some of the people that I need.
+
+09:33:17 --> 09:33:19
+Tom Burgess: in attendance.
+
+09:33:19 --> 09:33:20
+Tom Burgess: Um… you know.
+
+09:33:21 --> 09:33:36
+Tom Burgess: regardless, I wanted to… so the people coming from Studio Science are a mixture of, you know, my partnership contact, sales, and then their CTO and a DXP leader.
+
+09:33:36 --> 09:33:37
+Tom Burgess: um…
+
+09:33:37 --> 09:33:40
+Tom Burgess: My thought was…
+
+09:33:40 --> 09:33:58
+Tom Burgess: you know, at some point during the day, or the the kind of like early afternoon. I could break out their Cto as well as their Dxp leader, Jim, to maybe just get a sense of product where it's heading, you know whether it's Palmata Exo.
+
+09:33:59 --> 09:34:07
+Tom Burgess: So I wanted to get your thoughts on that, and just to note, Zach, I did… I did send a message to my contact earlier, um…
+
+09:34:07 --> 09:34:11
+Tom Burgess: Just like, hey, like, I'm talking with Zach from Product.
+
+09:34:11 --> 09:34:18
+Tom Burgess: Around potentially doing a quick session with a couple of you guys in office, if there's anything like burning on your mind.
+
+09:34:18 --> 09:34:19
+Zachary Yankiver: Mmhm.
+
+09:34:18 --> 09:34:29
+Tom Burgess: that you want to see, or thinking about, like, let me know as we kind of progress, so that I can really hone in on… on the potential for having someone from Product speak with them.
+
+09:34:29 --> 09:34:37
+Tom Burgess: So that's that's where we're at. The other thing that I I'll mention around studio science is that.
+
+09:34:37 --> 09:34:39
+Tom Burgess: they are…
+
+09:34:39 --> 09:34:41
+Tom Burgess: They are…
+
+09:34:41 --> 09:34:45
+Tom Burgess: massively leaning in with with us.
+
+09:34:45 --> 09:34:49
+Tom Burgess: We, we kind of revived this partnership a few months ago.
+
+09:34:49 --> 09:34:52
+Tom Burgess: Where we knew they had.
+
+09:34:52 --> 09:34:59
+Tom Burgess: very close ties to Salesforce, specifically around the Commerce Cloud, and maybe a couple of other fringe ones.
+
+09:34:59 --> 09:35:14
+Tom Burgess: And that has exploded into, um… you know, they've been… they are one of the top Salesforce partners in terms of storefront next migrations, which is massively important to them right now. Like, everyone on the digital team that we've talked to.
+
+09:35:14 --> 09:35:26
+Tom Burgess: around this on Salesforce is like, we know we have a problem. We know that Studio Science, amongst maybe one or two others, is at the tip of the spear for helping us solve that problem. So…
+
+09:35:26 --> 09:35:39
+Tom Burgess: now that we've re-engaged, you know, I think they were… they were… I don't know if it was Optimizely, I can go and figure out. Like, they were… they were… they haven't had a strong content or CMS partner in times past.
+
+09:35:40 --> 09:35:55
+Tom Burgess: once we started to re-engage, they're like, this is awesome. They… they are putting Contentful at the kind of, like, content and commerce intersect to be that… that layer. And now we're in…
+
+09:35:55 --> 09:36:07
+Tom Burgess: like, 5 opportunities within 4 weeks with, you know, both Studio Science, Salesforce, and now our team, based on just everything happening. Sonos, Zepp, Hallmark.
+
+09:36:07 --> 09:36:18
+Tom Burgess: uh, Conair, now Shark Ninja, so it's… it's happening, and this is certainly something that we're trying to position as we move forward, that, you know, at some point, they could…
+
+09:36:18 --> 09:36:29
+Tom Burgess: literally be the third leg of the stool to help us kind of just push into this new segment that has traditionally been kind of weak on Salesforce's end, but is.
+
+09:36:29 --> 09:36:33
+Tom Burgess: largely untapped now that we're part of Salesforce.
+
+09:36:33 --> 09:36:39
+Zachary Yankiver: Okay, yeah, yeah, so you said they're coming in on Monday, though, right? So…
+
+09:36:39 --> 09:36:49
+Zachary Yankiver: Unfortunately, it won't be me, but uh… but maybe I could tag somebody in, um, if you… if they want to have that, like, in-person sync product.
+
+09:36:47 --> 09:36:48
+Tom Burgess: Yeah.
+
+09:36:49 --> 09:36:51
+Zachary Yankiver: Um, so…
+
+09:36:50 --> 09:37:00
+Tom Burgess: And we could also do it digitally, too, Zach. Like, you know, yes, if someone from Product will be in office, great. We can, you know, put them in a room and kind of break out. If not.
+
+09:37:00 --> 09:37:07
+Tom Burgess: I can always do it virtually, too, with them in office. So, you know, there's flexibility and options.
+
+09:37:06 --> 09:37:12
+Zachary Yankiver: Okay, um, so specifically on the commerce piece.
+
+09:37:12 --> 09:37:19
+Zachary Yankiver: Have they leveraged our Commerce Cloud integration app at all, or played around with it? Because we just released…
+
+09:37:19 --> 09:37:27
+Zachary Yankiver: a new version of it. Um, we haven't, like, done any public communications yet. That'll be with our, like.
+
+09:37:27 --> 09:37:43
+Zachary Yankiver: November announcements, which is next week. But we've just expanded the app to like the different Api integration points, so that, like, you can pull more of your product data into.
+
+09:37:29 --> 09:37:30
+Tom Burgess: Okay.
+
+09:37:43 --> 09:37:48
+Zachary Yankiver: Contentful entry. So, like, storefront information.
+
+09:37:48 --> 09:37:49
+Tom Burgess: Yeah.
+
+09:37:48 --> 09:38:04
+Zachary Yankiver: Um, and all that stuff. So, it's just, like, a little bit more versatile with what data comes in from Commerce Cloud to put into an entry, but other than that, it does mostly what it already did before.
+
+09:38:04 --> 09:38:05
+Zachary Yankiver: for.
+
+09:38:05 --> 09:38:08
+Tom Burgess: I'll have to I'll have to ask them if they've.
+
+09:38:09 --> 09:38:18
+Tom Burgess: played around with… my gut tells me… this is funny. Like, my gut tells me no, but then I think back, like.
+
+09:38:18 --> 09:38:20
+Tom Burgess: Aaron, their CTO.
+
+09:38:20 --> 09:38:25
+Tom Burgess: Just, like, in terms of what they built in mere days and weeks.
+
+09:38:25 --> 09:38:29
+Tom Burgess: is kind of why I hesitate, where, like, he might just be.
+
+09:38:29 --> 09:38:37
+Tom Burgess: rocking out inside of the tool they they do, and maybe like, I don't know if you'll be able to check on this, but they do have a sandbox environment.
+
+09:38:38 --> 09:38:47
+Tom Burgess: I don't know if you can get in there and see if they're actually utilizing the new one. Yeah, my… I'm guessing they probably haven't, but it would be worth…
+
+09:38:47 --> 09:38:53
+Tom Burgess: it would be worth maybe showing them whether they have or have not anyway. The reason I say that is…
+
+09:38:54 --> 09:38:59
+Tom Burgess: The the what they put together from an acceleration standpoint around.
+
+09:38:59 --> 09:39:08
+Tom Burgess: Storefront Next migrations plus Contentful as their kind of like content layer. We haven't… they haven't necessarily…
+
+09:39:08 --> 09:39:21
+Tom Burgess: implemented any of that yet. Like, like I said, we're in 5 or 6 opportunities right now where that could change tomorrow if, you know, Shark Ninja signs on or Zep signs on, but, like, it's probably still…
+
+09:39:21 --> 09:39:24
+Tom Burgess: A month away, where they would have any…
+
+09:39:26 --> 09:39:27
+Tom Burgess: True…
+
+09:39:27 --> 09:39:32
+Tom Burgess: like, actual work around it. I might be wrong, but again.
+
+09:39:32 --> 09:39:35
+Zachary Yankiver: Yeah, I…
+
+09:39:32 --> 09:39:35
+Tom Burgess: They did build a demo site.
+
+09:39:35 --> 09:39:40
+Zachary Yankiver: If this is, like, their top of mind, top priority item.
+
+09:39:39 --> 09:39:41
+Tom Burgess: It is.
+
+09:39:40 --> 09:39:49
+Zachary Yankiver: Um, I would suggest actually reaching out to Luke Johnson, who is the Salesforce Commerce Cloud Director of Product.
+
+09:39:49 --> 09:39:54
+Zachary Yankiver: And he's the one that did the updates to the app. Um…
+
+09:39:54 --> 09:40:12
+Zachary Yankiver: and he's, like, a big, like… he loves Contentful, he was, like, super pumped when we got acquired, and uh… he, uh, he's worked in Contentful a lot prior to even working at Salesforce, um, so he could probably, like, really speak to…
+
+09:40:12 --> 09:40:31
+Zachary Yankiver: the use cases of, like, Storefront Next and Commerce Cloud and leveraging that with Contentful. Um, so he might be the best person if that is, like, the top thing they want to chat about, and you could just say, I gave you, uh, I gave you his name and that you've got this partnership.
+
+09:40:24 --> 09:40:26
+Tom Burgess: Okay.
+
+09:40:30 --> 09:40:31
+Tom Burgess: Yep.
+
+09:40:31 --> 09:40:40
+Zachary Yankiver: That's, like, really heavily focused on leveraging this integration and the two products, and, like, he can definitely talk to you about the benefits.
+
+09:40:40 --> 09:40:44
+Tom Burgess: Yeah, I just jotted a note down on that.
+
+09:40:44 --> 09:40:54
+Tom Burgess: good to know. The… the other thing that… I just like picking your brain on what would matter from a commerce…
+
+09:40:55 --> 09:40:58
+Tom Burgess: Um, focus, like…
+
+09:40:58 --> 09:41:06
+Tom Burgess: to me, experience orchestration, like, it might still be worth showing them that, like, I think it's certainly something big, but I would… I would lean on you.
+
+09:41:06 --> 09:41:15
+Tom Burgess: Just from a, you know, what's out there, what's coming, to then say they should, like, we should show them X, or we should show them Y.
+
+09:41:15 --> 09:41:17
+Zachary Yankiver: Yeah, I mean…
+
+09:41:17 --> 09:41:23
+Zachary Yankiver: From a commerce perspective, I think that's the big one. Experience orchestration…
+
+09:41:23 --> 09:41:29
+Zachary Yankiver: Um, I mean, it is gonna be the new Contentful, and I think it's… it's always worth…
+
+09:41:29 --> 09:41:40
+Zachary Yankiver: showing, like, how we're expanding the product for this experience layer, um, and we can definitely either… we could tap in Bethany, who did it last time, um…
+
+09:41:31 --> 09:41:33
+Tom Burgess: Sure.
+
+09:41:39 --> 09:41:40
+Tom Burgess: Okay.
+
+09:41:40 --> 09:41:53
+Zachary Yankiver: Or we can pull in Ben, um, and he… Ben Golden, and he could… he could chat with them. He's in Den… they're both in Denver, so I guess maybe you could reach out and just say, you spoke to me, but I'm out next week, and whoever's available.
+
+09:41:46 --> 09:41:47
+Tom Burgess: Yeah.
+
+09:41:53 --> 09:41:55
+Tom Burgess: Yeah, because the…
+
+09:41:53 --> 09:41:59
+Zachary Yankiver: Um, Nico can also do it if need be. Nico Barry. Um.
+
+09:41:57 --> 09:41:59
+Tom Burgess: Okay.
+
+09:41:59 --> 09:42:02
+Zachary Yankiver: But, I'd say…
+
+09:42:02 --> 09:42:07
+Zachary Yankiver: Yeah, I'd say between the three of them, whoever can make it happen on Monday might be worth reaching out to them.
+
+09:42:07 --> 09:42:08
+Tom Burgess: Yeah.
+
+09:42:07 --> 09:42:22
+Zachary Yankiver: Because I think… I think just, like, telling that same story we told, um, is always valuable for a partner to understand that, and, like, know how it will work with all their customers, and being able to speak to it, and, like, the value add.
+
+09:42:22 --> 09:42:24
+Tom Burgess: Right.
+
+09:42:22 --> 09:42:24
+Zachary Yankiver: Um…
+
+09:42:24 --> 09:42:29
+Zachary Yankiver: And then you mentioned Palmata.
+
+09:42:29 --> 09:42:32
+Tom Burgess: I can… and I can run the Palmata stuff.
+
+09:42:32 --> 09:42:34
+Tom Burgess: A little bit separate, um…
+
+09:42:33 --> 09:42:36
+Zachary Yankiver: Yeah, I know, like…
+
+09:42:36 --> 09:42:39
+Zachary Yankiver: Most of the product folks here are not, like…
+
+09:42:39 --> 09:42:50
+Zachary Yankiver: heavily involved with Palmata, although, like, um, we, you know, we can talk to it quite high level, but probably not much better than you could.
+
+09:42:47 --> 09:42:56
+Tom Burgess: Well, and again, like, it's not necessarily their sweet spot. Like, if I think about just…
+
+09:42:56 --> 09:42:58
+Tom Burgess: Contextually, how…
+
+09:42:58 --> 09:43:05
+Tom Burgess: I'm pushing them, or, you know, they're then pushing themselves. It's really around that commerce piece.
+
+09:43:05 --> 09:43:06
+Zachary Yankiver: Yeah.
+
+09:43:05 --> 09:43:08
+Tom Burgess: Um, you know, so, like, I think about…
+
+09:43:08 --> 09:43:22
+Tom Burgess: XO, or even personalization, for that matter, when it comes down to it. And, you know, like, read you loud and clear, like, I'll reach out to Luke Johnson, because I think, again, as I think about that Monday, I want to try and keep it as…
+
+09:43:22 --> 09:43:34
+Tom Burgess: specific focus to Contentful as possible, especially around the product, so if it's, you know, kind of what we did, where it's, like, XO and then personalization, and then I can… I can touch on the Palmata side separate. Again.
+
+09:43:34 --> 09:43:42
+Tom Burgess: It's not in their service book. It's something that they will probably utilize with a few of the customers, but, like.
+
+09:43:42 --> 09:43:52
+Tom Burgess: They're just so… they're so entrenched and picking up momentum just from, like, the Salesforce to us bisect that…
+
+09:43:51 --> 09:43:52
+Zachary Yankiver: Yeah.
+
+09:43:52 --> 09:43:56
+Tom Burgess: This to me seems more important.
+
+09:43:56 --> 09:43:59
+Tom Burgess: Um, just around our product and kind of where it's going.
+
+09:43:58 --> 09:44:04
+Zachary Yankiver: We are… we are delivering some other Salesforce integrations next month that aren't…
+
+09:44:04 --> 09:44:14
+Zachary Yankiver: commerce-specific, but more, like, uh, marketing automation and, like, Marketing Cloud integration-specific, if that's something they're interested in.
+
+09:44:12 --> 09:44:14
+Tom Burgess: Yes.
+
+09:44:14 --> 09:44:15
+Tom Burgess: Yes.
+
+09:44:14 --> 09:44:20
+Zachary Yankiver: Um, so we've got 4 new integrations coming out. Um…
+
+09:44:20 --> 09:44:25
+Zachary Yankiver: 3. 3 of them are specifically with marketing cloud next.
+
+09:44:25 --> 09:44:26
+Tom Burgess: Okay.
+
+09:44:25 --> 09:44:32
+Zachary Yankiver: One is just, like, a content sync, where you update your content in Contentful, and it syncs to a marketing object.
+
+09:44:32 --> 09:44:42
+Zachary Yankiver: in, uh, Marketing Cloud, uh, and then to piggyback that, you can also, um, bring your…
+
+09:44:42 --> 09:44:59
+Zachary Yankiver: whatever, um, forms you have, so the same way we have, like, the Adobe form, so Marketo form selector, um, so now you can bring whatever forms you have in Marketing Cloud over to an entry, and then it can surface on your front end via, like, a JSON field, and then it will.
+
+09:44:48 --> 09:44:49
+Tom Burgess: Yeah.
+
+09:44:59 --> 09:45:00
+Tom Burgess: Okay.
+
+09:45:00 --> 09:45:05
+Zachary Yankiver: Push it through, and then there's a…
+
+09:45:05 --> 09:45:16
+Zachary Yankiver: asset picker integration that we did, so, like, if you store your assets in Contentful, which, like, most customers probably use a DAM.
+
+09:45:15 --> 09:45:17
+Tom Burgess: Right.
+
+09:45:16 --> 09:45:31
+Zachary Yankiver: Don't really for asset picker, but for folks who do, uh, there is this integration where now you can use, uh, you can use an external, uh, link and access your Contentful assets within.
+
+09:45:32 --> 09:45:51
+Zachary Yankiver: uh, Marketing Cloud, and attach them into whatever channel you want to go into. Um, and then finally, it's the Marketing Cloud Engagement app, so it's just basically the same thing as the first one I mentioned, where it's the, you know, just taking content and syncing it into Marketing Cloud Engagement.
+
+09:45:34 --> 09:45:35
+Tom Burgess: Okay.
+
+09:45:51 --> 09:45:58
+Zachary Yankiver: Um, so just managing all your content in one place as well, which is Contentful. So those are…
+
+09:45:58 --> 09:46:05
+Zachary Yankiver: Or the four plus the Commerce Cloud integration, which will be the fifth, but that one already exists. Yeah.
+
+09:46:03 --> 09:46:04
+Tom Burgess: Sweet.
+
+09:46:05 --> 09:46:17
+Tom Burgess: do we have? Do we have anything that one could work? You know it's it's let me let me go back and and chat with them. And I'm just like browsing their site, because I know they have all their like their.
+
+09:46:17 --> 09:46:26
+Tom Burgess: cloud expertise layered out. So, commerce cloud, service, cloud sales, data, MuleSoft, and then public sector.
+
+09:46:26 --> 09:46:31
+Zachary Yankiver: Okay, so Marketing Cloud is not really a cloud that they're…
+
+09:46:28 --> 09:46:29
+Tom Burgess: Did…
+
+09:46:29 --> 09:46:31
+Tom Burgess: It's not, but I…
+
+09:46:31 --> 09:46:36
+Tom Burgess: Again, let me… let me confirm with them, because I don't want to…
+
+09:46:37 --> 09:46:39
+Tom Burgess: because they've never…
+
+09:46:39 --> 09:46:42
+Tom Burgess: I don't want to say never. They haven't…
+
+09:46:42 --> 09:46:47
+Tom Burgess: figured out. That's like the the Cms partner side they now have.
+
+09:46:47 --> 09:46:52
+Tom Burgess: Right? Contentful is it. So I I do believe that that marketing cloud might.
+
+09:46:52 --> 09:47:08
+Tom Burgess: become important to them as they kind of move forward. But let me get that confirmed. They like that before us like they were lightly, you know, referring and pushing optimizely. But it it was, you know, per their language.
+
+09:47:08 --> 09:47:12
+Tom Burgess: It just wasn't a partnership that was growth-minded.
+
+09:47:12 --> 09:47:20
+Tom Burgess: Uh, so take it for what it's worth, like, that has… they are fully invested in this relationship now, so…
+
+09:47:20 --> 09:47:28
+Tom Burgess: Um, you know, just thinking about, like, service, sales, or data, if there's anything coming around around that, and how it can… I mean, commerce, of course, is the big one.
+
+09:47:25 --> 09:47:27
+Zachary Yankiver: Yeah, okay.
+
+09:47:28 --> 09:47:35
+Zachary Yankiver: So, down in our, like, Roadmap pipeline, we do have a personal, like.
+
+09:47:35 --> 09:47:47
+Zachary Yankiver: Salesforce personalization integration that we are looking at as well, but I haven't really gotten too close to that yet. I've been focused on these other integrations, and I haven't had time.
+
+09:47:45 --> 09:47:46
+Tom Burgess: Yeah.
+
+09:47:47 --> 09:47:52
+Zachary Yankiver: But that, but, but that's something that we may be.
+
+09:47:52 --> 09:47:57
+Zachary Yankiver: you know, maybe like the next follow up integration.
+
+09:47:57 --> 09:47:58
+Tom Burgess: Sure.
+
+09:48:01 --> 09:48:05
+Zachary Yankiver: Other than that, those are, like, the key ones. There's not…
+
+09:48:05 --> 09:48:06
+Zachary Yankiver: Mmhm.
+
+09:48:06 --> 09:48:10
+Zachary Yankiver: Yeah, that's all I could think of at the moment.
+
+09:48:10 --> 09:48:13
+Tom Burgess: That's fine. How about I do this?
+
+09:48:13 --> 09:48:15
+Tom Burgess: Let's…
+
+09:48:16 --> 09:48:25
+Tom Burgess: Let me get word from them as Derek pings Aaron and Jim, who are their CTO DXP practice leads.
+
+09:48:25 --> 09:48:30
+Tom Burgess: Um, and see if they come back with anything. If not.
+
+09:48:30 --> 09:48:37
+Tom Burgess: what I will do is reach out to maybe Bethany next week, early next week, be like, hey, you know, I talked to Zach.
+
+09:48:38 --> 09:48:44
+Tom Burgess: give her the rundown. And I think the idea around.
+
+09:48:45 --> 09:48:59
+Tom Burgess: let me… let me… if… if there's marketing cloud kind of resonance there, then that would be a key one, and then maybe experience orchestration and the personalization stuff, and see if that is good enough to kind of get through it. Um… and then we'll go from there.
+
+09:48:59 --> 09:49:10
+Zachary Yankiver: Okay. Yeah, just keep me posted, let me know how I can support leading up to the end of this week, and then, also, I don't know how…
+
+09:49:10 --> 09:49:19
+Zachary Yankiver: interested they are, but since you're reaching out to Bethany, um, she does own, like, our translations product, and that's, like, a big…
+
+09:49:19 --> 09:49:28
+Zachary Yankiver: like, a big new bet that we're making on our roadmap. It's in beta right now, probably be GA in February.
+
+09:49:21 --> 09:49:22
+Tom Burgess: Ooh.
+
+09:49:28 --> 09:49:30
+Zachary Yankiver: Um…
+
+09:49:30 --> 09:49:32
+Zachary Yankiver: And that's, like…
+
+09:49:32 --> 09:49:34
+Zachary Yankiver: A big piece, if, like…
+
+09:49:34 --> 09:49:43
+Zachary Yankiver: Companies don't want to heavily invest in some, like, the big name translations, um, and they're… and they're more focused on.
+
+09:49:43 --> 09:49:52
+Zachary Yankiver: just, like, expediting some of that operations and having internal reviews. Um, it's a good product for that, so…
+
+09:49:48 --> 09:49:50
+Tom Burgess: Yeah.
+
+09:49:52 --> 09:49:54
+Tom Burgess: That, that…
+
+09:49:52 --> 09:49:57
+Zachary Yankiver: Maybe they have some interest there, but she could definitely speak to it and demo it if need be.
+
+09:49:57 --> 09:50:08
+Tom Burgess: Yeah, I'm happy you brought that up, because the sense that I get with the current ops that they're involved in, that that could be…
+
+09:50:08 --> 09:50:12
+Tom Burgess: a good piece to have them digest.
+
+09:50:12 --> 09:50:13
+Zachary Yankiver: Awesome.
+
+09:50:13 --> 09:50:20
+Tom Burgess: So let me let me get back to them and see kind of how far they tie out with a lot of these brands.
+
+09:50:13 --> 09:50:15
+Zachary Yankiver: Yeah.
+
+09:50:20 --> 09:50:31
+Tom Burgess: and I'll… I'll let you know. But yeah, let me… let me get some word from them… them and try and, you know, just condense what we would potentially show them and talk about, and then what I will…
+
+09:50:31 --> 09:50:34
+Tom Burgess: If I get answers from them by end of week.
+
+09:50:34 --> 09:50:44
+Tom Burgess: I'll ping you on the side and kind of keep you in the background as you get through PTO, and then I'll talk to Bethany and reach out to her next week, and then by the time you're back, we'll…
+
+09:50:44 --> 09:50:49
+Tom Burgess: We'll see where we're at and, you know, figure out what we're going to do with them.
+
+09:50:49 --> 09:50:53
+Zachary Yankiver: But you told me they'll be in office this coming Monday, right?
+
+09:50:52 --> 09:50:56
+Tom Burgess: No, no, no, sorry, December 7th. I… I didn't…
+
+09:50:54 --> 09:51:00
+Zachary Yankiver: Oh, okay. Okay, then hold on.
+
+09:50:58 --> 09:51:00
+Tom Burgess: Okay.
+
+09:51:00 --> 09:51:03
+Tom Burgess: I apologize, I didn't make that clear. I…
+
+09:51:00 --> 09:51:01
+Zachary Yankiver: But…
+
+09:51:02 --> 09:51:16
+Zachary Yankiver: Yeah, so then I… I can definitely speak to a lot of this stuff if need be. I thought it was, like, this coming Monday. I'll be… I'll be at… in town December 7th, we'll just be coming back from Berlin for our…
+
+09:51:03 --> 09:51:05
+Tom Burgess: December 7th, so the…
+
+09:51:08 --> 09:51:10
+Tom Burgess: No, no.
+
+09:51:16 --> 09:51:21
+Zachary Yankiver: We're doing our, um, harmonization there the week before.
+
+09:51:18 --> 09:51:20
+Tom Burgess: You are onboarding?
+
+09:51:21 --> 09:51:26
+Tom Burgess: That makes sense, because… so I… and so I'm doing harmonization…
+
+09:51:21 --> 09:51:23
+Zachary Yankiver: But…
+
+09:51:26 --> 09:51:34
+Tom Burgess: that Tuesday, December 8th through the 9th, so I have a lot of our, like, field org here, which was why, but I…
+
+09:51:34 --> 09:51:45
+Tom Burgess: I assumed, and wrongly, that you might be in the same one. That's why I was just saying, like, it's gonna be tight, like, we have to pick up our badges later that day, but if you guys are doing the Berlin one, and then you'.
+
+09:51:44 --> 09:51:47
+Zachary Yankiver: Yeah, yeah, so I'll…
+
+09:51:45 --> 09:51:48
+Tom Burgess: Um, so yeah, we have… we have a little bit of time.
+
+09:51:47 --> 09:52:01
+Zachary Yankiver: Okay, cool. I was like, damn, I really wish I could help with this, but, and it's a bit of a scramble. And then when you were talking about reaching out early next week, I was like, that might be too late. Okay.
+
+09:51:57 --> 09:52:05
+Tom Burgess: I apologize. Yeah, so just to back up. We do have some time to think about this. It'll be December 7.th.
+
+09:52:03 --> 09:52:05
+Zachary Yankiver: Okay.
+
+09:52:05 --> 09:52:11
+Tom Burgess: So, like I said, we can kind of work towards it as I get some news back, and then, um…
+
+09:52:12 --> 09:52:23
+Tom Burgess: you know, in a pinch, like I said, I'll message either Nico, Bethany, or Ben next week, just as you're out, but I'll try and get some answers, and I think we've got a good starting point.
+
+09:52:21 --> 09:52:29
+Zachary Yankiver: Yeah, I'll be back the following week, so if there's no rush, I'm happy to just own it, and uh…
+
+09:52:26 --> 09:52:27
+Tom Burgess: Yeah.
+
+09:52:28 --> 09:52:35
+Tom Burgess: There's… there's no major rush, and even you getting back the week of Thanksgiving, like, we, um…
+
+09:52:35 --> 09:52:36
+Tom Burgess: of…
+
+09:52:36 --> 09:52:39
+Tom Burgess: you know, a week and a half to kind of flesh it out.
+
+09:52:38 --> 09:52:40
+Zachary Yankiver: Okay.
+
+09:52:39 --> 09:52:47
+Tom Burgess: And and, you know, to that point, like I said, I'm pretty confident that I can carry, like, a a majority of, like, what we need to talk about and then just fill you in when you're back.
+
+09:52:47 --> 09:52:50
+Zachary Yankiver: All right, cool. Sounds good.
+
+09:52:49 --> 09:52:54
+Tom Burgess: Awesome. Well, thank you, Zach. Um, have a good, uh, trip in Miami.

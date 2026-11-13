@@ -12,6 +12,8 @@ Tracking the internal "Better Together" integration exploration between Contentf
 - [Applied AI Solutions Matrix Planning — ~November 6 2026](../applied-ai-solutions/summaries/meetings/2026-11-06-applied-ai-solutions-matrix-planning.md) — Jared to investigate OAuth auto-sync for MCN (no app identity; auditability); MCN deliverable pushed 1–2 weeks, release Nov 17; Commerce Cloud app moving to internal apps repo for FullStory; Hyperforce migration uncertainty.
 - [Zach / Emily Monthly 1:1 — ~November 2 2026](../applied-ai-solutions/summaries/meetings/2026-11-02-zach-emily-monthly-1-1.md) — MCN external client app stuck in AgentExchange security review (payment step); app works but shows unapproved warning.
 
+- [Zachary / Tom Burgess — Studio Science Product Roadmap Prep — ~Nov 12 2026](summaries/meetings/2026-11-12-tom-burgess-studio-science.md) - Studio Science (top Storefront Next migration partner) positioning Contentful as content layer; ~5–6 joint opps in 4 weeks (Sonos, Zepp, Hallmark, Conair, SharkNinja); Dec 7 Denver product breakout owned by Zach (ExO, 4 upcoming Marketing Cloud integrations, translations, Luke Johnson for Commerce Cloud/Storefront Next). (Date estimated.)
+
 ## Decisions
 
 - Take a reactive, signal-driven approach to further SFCC connector investment; SE/CSM feedback goes through JPD signals with a ping to Zach (2026-10-27).
@@ -47,3 +49,6 @@ Tracking the internal "Better Together" integration exploration between Contentf
 - **Deborah Herzberg** — Contentful; co-leading commerce discovery with James.
 - **Karsten (BER) Liskov** — Contentful; James's manager; relaying Karl's revenue-goal context.
 - **Luke** — Salesforce; adoption PM for new storefronts (Storefront Next); built the Salesforce-side Contentful connector app enhancements.
+- **Tom Burgess** — Contentful partnerships; owns the Studio Science relationship.
+- **Luke Johnson** — Salesforce Commerce Cloud Director of Product; recommended contact for Storefront Next + Contentful partner conversations.
+- **Aaron / Jim** — Studio Science CTO / DXP practice lead.

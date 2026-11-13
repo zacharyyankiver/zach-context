@@ -85,3 +85,7 @@
 - Knauf: share content, templates, and pages across 90+ market spaces.
 - Guardian Life: integrate SFMC Personalization like Ninetailed.
 - Harley-Davidson, Toast: want concrete Salesforce + Contentful synergy/architecture guidance; Toast wants to import org-wide AI governance.
+- Snap (~2026-11-12): hybrid Design Sets ownership (atomic variants in code, composed-level sets in Contentful); tree search by name, selection/expand persistence across tabs, block aliases, searchable token list, preview in new tab; merge alignment across nested cards without detaching fragments; editor vs. designer views; Design Libraries need space-specific content-type binding.
+- Meta, Halon (~2026-11-13): Contentful + external search index feeding sales agents. Formula One: Data360 delivery-time personalization via custom system.
+- Complet (Content Ops beta): confidence scores should drive auto-publish vs. flag-for-review.
+- Fin (Matt Middleton): partnership interest feeding Contentful content into Fin chatbots.

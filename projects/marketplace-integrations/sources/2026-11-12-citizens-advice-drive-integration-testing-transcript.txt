@@ -1,0 +1,1295 @@
+09:01:57 --> 09:01:58
+Tajinder Singh: Hi, Zach.
+
+09:01:58 --> 09:02:00
+Zachary Yankiver: Hey, how's it going?
+
+09:02:00 --> 09:02:03
+Tajinder Singh: Yeah, all good, all good. How are you?
+
+09:02:01 --> 09:02:02
+Matt HH: Oh.
+
+09:02:03 --> 09:02:05
+Zachary Yankiver: Not too bad.
+
+09:02:05 --> 09:02:09
+Tajinder Singh: You're just starting your day, right? So you're full of energy.
+
+09:02:08 --> 09:02:14
+Zachary Yankiver: Yeah, I mean, I've been at it for a couple hours. It's 9 AM, but I usually start around 7, so…
+
+09:02:14 --> 09:02:17
+Tajinder Singh: There we go.
+
+09:02:15 --> 09:02:17
+Zachary Yankiver: Mmhm.
+
+09:02:17 --> 09:02:18
+Matt HH: Fair play.
+
+09:02:18 --> 09:02:20
+Zachary Yankiver: Well…
+
+09:02:20 --> 09:02:25
+Tajinder Singh: We're just, uh, we're just waiting for, uh, Ceri to…
+
+09:02:20 --> 09:02:22
+Zachary Yankiver: Um, okay.
+
+09:02:25 --> 09:02:31
+Tajinder Singh: Figure out Zoom. I think we've got, we've got two Kerrys now. Uh, three Kerrys now.
+
+09:02:30 --> 09:02:31
+Matt HH: Ready?
+
+09:02:31 --> 09:02:33
+Tajinder Singh: Yeah, there we go.
+
+09:02:32 --> 09:02:36
+Zachary Yankiver: Can we make it four?
+
+09:02:32 --> 09:02:33
+Matt HH: Excellent.
+
+09:02:33 --> 09:02:36
+Tajinder Singh: More the merrier.
+
+09:02:36 --> 09:02:41
+Ceri Wild: Sorry about that. I'm hugging the party, guys, aren't I? Apologies.
+
+09:02:42 --> 09:02:48
+Ceri Wild: And for some reason the camera's not showing. I'm really sorry about that.
+
+09:02:47 --> 09:02:50
+Tajinder Singh: Can you hear us okay, Ceri?
+
+09:02:49 --> 09:02:51
+Ceri Wild: Yeah, can he, uh…
+
+09:02:52 --> 09:02:54
+Ceri Wild: I can hear you fine, actually.
+
+09:02:53 --> 09:02:55
+Tajinder Singh: Oh, we can see you now.
+
+09:02:54 --> 09:02:55
+Ceri Wild: Yep.
+
+09:02:55 --> 09:02:57
+Ceri Wild: Can you hear me okay?
+
+09:02:56 --> 09:02:57
+Matt HH: When?
+
+09:02:57 --> 09:02:58
+Tajinder Singh: Yes.
+
+09:02:57 --> 09:03:05
+Matt HH: We're all right. We can see and hear you, Kerry. And there's two other sort of quiet Kerrys there.
+
+09:03:05 --> 09:03:08
+Matt HH: As well, so probably doesn't matter.
+
+09:03:05 --> 09:03:07
+Ceri Wild: Yep.
+
+09:03:07 --> 09:03:12
+Ceri Wild: Sorry, I came en masse. Apologies.
+
+09:03:14 --> 09:03:21
+Tajinder Singh: No worries, no worries. Well, I think we're all here, unless we're waiting for anyone else from your side, Ceri and Matt.
+
+09:03:20 --> 09:03:32
+Ceri Wild: I think it's just me and Matt. I think other colleagues were unfortunately unable to make it. So great to see you, Tars, and good to see you again, Zachary.
+
+09:03:32 --> 09:03:40
+Zachary Yankiver: Yeah, good to see you too. Wish it was under better circumstances where you were telling me this app did everything you wanted, but uh…
+
+09:03:41 --> 09:03:50
+Zachary Yankiver: But all feedback is welcome and hoping that we can talk through some of these items and see what's going on.
+
+09:03:41 --> 09:03:43
+Ceri Wild: Yeah, I think it's…
+
+09:03:49 --> 09:03:56
+Ceri Wild: That would be great. I'm gonna hand over to Matt 'cause Matt's done all of the testing.
+
+09:03:55 --> 09:03:56
+Matt HH: Thank you.
+
+09:03:56 --> 09:04:03
+Matt HH: Yeah, um, thank you. Are we… so, have you been able to look at the sort of…
+
+09:04:03 --> 09:04:05
+Matt HH: um…
+
+09:04:05 --> 09:04:12
+Matt HH: list of issues I put together. I mean, I don't want to… I don't want to call them issues as such, but… yeah.
+
+09:04:08 --> 09:04:10
+Zachary Yankiver: Yeah, I…
+
+09:04:08 --> 09:04:10
+Tajinder Singh: Snack, the snack taste.
+
+09:04:10 --> 09:04:19
+Zachary Yankiver: I'll be honest, I haven't had time to, like, deep dive into it all, but I have… I have looked through…
+
+09:04:10 --> 09:04:13
+Tajinder Singh: The snack list, right?
+
+09:04:14 --> 09:04:17
+Matt HH: Oh no, that's okay.
+
+09:04:19 --> 09:04:20
+Zachary Yankiver: And, like.
+
+09:04:20 --> 09:04:31
+Zachary Yankiver: I see some pain points that I'm aware of, and others that I thought we may have already solved for, so I think maybe the best approach would be, like.
+
+09:04:31 --> 09:04:38
+Zachary Yankiver: If you could walk me through, like, the biggest pain point items, and maybe even…
+
+09:04:38 --> 09:04:47
+Zachary Yankiver: show or represent what that looks like. I know you've got some screenshots, too, but maybe giving some additional context might be helpful. Um…
+
+09:04:42 --> 09:04:44
+Matt HH: Yeah…
+
+09:04:45 --> 09:04:49
+Matt HH: I'll see if I can do that.
+
+09:04:48 --> 09:04:51
+Zachary Yankiver: And do you mind if I record this as well?
+
+09:04:51 --> 09:05:01
+Matt HH: Uh, no, I don't, um, because I don't have to listen back. When I have to listen back to myself, oh my god, I don't like that.
+
+09:04:54 --> 09:04:55
+Zachary Yankiver: Alright.
+
+09:05:00 --> 09:05:02
+Zachary Yankiver: Uh…
+
+09:05:01 --> 09:05:05
+Matt HH: But I won't be.
+
+09:05:02 --> 09:05:07
+Zachary Yankiver: Taj, can you record this, please, since you own the meeting?
+
+09:05:05 --> 09:05:07
+Matt HH: So…
+
+09:05:09 --> 09:05:13
+Tajinder Singh: I believe we are already recording. Yes, we're already recording our side. Yeah.
+
+09:05:11 --> 09:05:13
+Zachary Yankiver: Oh, perfect.
+
+09:05:13 --> 09:05:14
+Zachary Yankiver: All right, well then.
+
+09:05:14 --> 09:05:18
+Zachary Yankiver: Perfect. Then we got a recording.
+
+09:05:15 --> 09:05:17
+Matt HH: So, I've…
+
+09:05:17 --> 09:05:22
+Matt HH: I think I'm sharing a screen. Can you see it?
+
+09:05:20 --> 09:05:22
+Zachary Yankiver: Yep, I see it. Yep.
+
+09:05:22 --> 09:05:29
+Matt HH: Oh, that's good. I've not done that before in Zoom. Um, yeah, I think, I think, um…
+
+09:05:29 --> 09:05:39
+Matt HH: like, the tool is… it's kind of there, it's, like, completely sort of going in the right direction, but I think that there was just some things that weren't…
+
+09:05:39 --> 09:05:49
+Matt HH: I don't think a content designer would use it until we've sort of addressed those things. And so…
+
+09:05:49 --> 09:05:51
+Matt HH: I think…
+
+09:05:52 --> 09:06:00
+Matt HH: So that first one there, that says it's in, um… if I… can you see my mouse hovering over that at all?
+
+09:05:58 --> 09:06:00
+Ceri Wild: Yep.
+
+09:06:00 --> 09:06:01
+Zachary Yankiver: Yep.
+
+09:06:01 --> 09:06:06
+Matt HH: Oh, yeah, you can a little bit. It's very small on my video screen. Anyway, um…
+
+09:06:03 --> 09:06:05
+Zachary Yankiver: Yeah, and…
+
+09:06:05 --> 09:06:19
+Zachary Yankiver: And before you dive in, just to add some additional context from your end, um, when did you run all these? Was it a few weeks ago, a month ago? Just want to make sure, um, since we have released some.
+
+09:06:19 --> 09:06:21
+Zachary Yankiver: Uh…
+
+09:06:20 --> 09:06:22
+Matt HH: Oh, okay.
+
+09:06:21 --> 09:06:25
+Zachary Yankiver: some updates in in like past month.
+
+09:06:22 --> 09:06:24
+Matt HH: Well…
+
+09:06:25 --> 09:06:34
+Matt HH: Okay, so that very first one was a little while ago, but that was… that passed because it was a very simple page. The… the last one there, number 4…
+
+09:06:34 --> 09:06:40
+Matt HH: Um, that was just testing if a table could pull across. Um…
+
+09:06:40 --> 09:06:43
+Matt HH: That was probably…
+
+09:06:43 --> 09:06:49
+Matt HH: I don't know, 2 weeks ago. That is a good point, actually. I should have made a note of dates, but I didn't.
+
+09:06:44 --> 09:06:46
+Zachary Yankiver: Okay.
+
+09:06:49 --> 09:06:54
+Matt HH: But it's quite, quite recent, but probably, probably…
+
+09:06:49 --> 09:06:51
+Zachary Yankiver: That's okay, no problem.
+
+09:06:54 --> 09:06:57
+Matt HH: Two plus weeks ago, I think.
+
+09:06:57 --> 09:07:02
+Matt HH: I did the most recent one there.
+
+09:07:02 --> 09:07:04
+Matt HH: And…
+
+09:07:04 --> 09:07:14
+Matt HH: I think that I'm going to go to screenshots. Yeah, you can see that. I know that you've looked at these, but I think…
+
+09:07:09 --> 09:07:10
+Zachary Yankiver: Mm-hmm.
+
+09:07:14 --> 09:07:16
+Matt HH: Um…
+
+09:07:18 --> 09:07:23
+Matt HH: Trying to, it, I felt that.
+
+09:07:23 --> 09:07:26
+Matt HH: within the Google Doc.
+
+09:07:26 --> 09:07:28
+Matt HH: where we sort of.
+
+09:07:28 --> 09:07:35
+Matt HH: yeah, write our… write and design our content before pulling… bring… then rebuilding it in Contentful.
+
+09:07:36 --> 09:07:46
+Matt HH: unless I wrote, and I know I've put this in there, unless I told it, wrote in square brackets in the Google Doc by each content entry type.
+
+09:07:46 --> 09:07:48
+Matt HH: what it is…
+
+09:07:48 --> 09:08:01
+Matt HH: Drive Integration App wasn't always picking up that it was indeed a Advisor call-out, or it was a standard call-out, which is our, sort of, yellow box.
+
+09:08:01 --> 09:08:02
+Zachary Yankiver: Mm-hmm.
+
+09:08:01 --> 09:08:06
+Matt HH: It wasn't always picking up on that. That was…
+
+09:08:07 --> 09:08:16
+Matt HH: that… that… that was a big… when I say big issue, I don't mean, oh, that's, like, you know, really important. I mean, that's… that's…
+
+09:08:16 --> 09:08:17
+Matt HH: That's important.
+
+09:08:17 --> 09:08:37
+Matt HH: And I think you — so as I said to Ceri before, I quite often, when I lay out a page of content, an Advice content page, I quite often actually put in square brackets whether a subheading is, in fact, an H2 or an H3, and I will write.
+
+09:08:37 --> 09:08:54
+Matt HH: Um, in square brackets, this is an advisor box, because we have other people who are doing checks on the content, and I want them to be absolutely clear that this is a standard callout. This is a targeted bit of content, or it drops open and reveals more.
+
+09:08:54 --> 09:09:03
+Matt HH: But not all content designers in my team do that, and that's perfectly fine. I do.
+
+09:09:02 --> 09:09:09
+Zachary Yankiver: So you found that if you did that, the app recognized well, and if you didn't…
+
+09:09:05 --> 09:09:07
+Matt HH: It did.
+
+09:09:07 --> 09:09:15
+Matt HH: much, much better at creating an entry type, because I've written in the Google Doc, next to that content.
+
+09:09:15 --> 09:09:20
+Matt HH: What it is, in square brackets, uh…
+
+09:09:20 --> 09:09:22
+Matt HH: Yeah.
+
+09:09:22 --> 09:09:38
+Matt HH: So that's not an example. Yeah, that's not an example of the Google Doc as such. But yeah, it's much better as the hit rate of being correct. But then the only thing with that was then, as you can see — can you see, Mike? Yeah, you can.
+
+09:09:37 --> 09:09:40
+Zachary Yankiver: Yeah, it included the content.
+
+09:09:38 --> 09:09:42
+Matt HH: It would then, it would include, which you don't.
+
+09:09:42 --> 09:09:44
+Matt HH: Really want it to do.
+
+09:09:45 --> 09:10:02
+Matt HH: Uh, you want it to create the targeted content, great, and it did, which it didn't before, but, um, but you'd like it to create it, but not include the content of the square bracket. Uh, obviously, the designer, the content designer can… will go into that and just check.
+
+09:10:02 --> 09:10:05
+Matt HH: As you would, that the content…
+
+09:10:05 --> 09:10:16
+Matt HH: that's supposed to be in the targeted content is in there. Of course, you'd do that check, and you could then go into the title of the targeted content entry and just remove that content of the square bracket, but…
+
+09:10:16 --> 09:10:19
+Matt HH: It's not… it's a friction you don't really want.
+
+09:10:19 --> 09:10:24
+Matt HH: So that's one thing that's quite important. The other thing that was.
+
+09:10:24 --> 09:10:28
+Matt HH: Really, I would say number one at the moment.
+
+09:10:28 --> 09:10:37
+Matt HH: Uh, and… I mean, this isn't in order of, sort of, importance, but the…
+
+09:10:43 --> 09:10:44
+Matt HH: Where is it?
+
+09:10:45 --> 09:10:46
+Matt HH: Oh.
+
+09:10:47 --> 09:10:49
+Matt HH: I'll not show an example.
+
+09:10:51 --> 09:10:53
+Matt HH: I have written about it.
+
+09:10:53 --> 09:11:04
+Matt HH: Um, is the… you… you might have… I think I should probably send… ah, were you able to… these links to the docs here…
+
+09:11:03 --> 09:11:05
+Zachary Yankiver: No, I don't have access to them.
+
+09:11:05 --> 09:11:22
+Matt HH: Ah, didn't you? Ah, that might have helped. I will make sure we do that after this call. So you can actually see how we lay out a Google Doc. Although one of my colleagues has slightly improved how we do that, actually, just in the last week.
+
+09:11:10 --> 09:11:12
+Zachary Yankiver: Yeah, no problem.
+
+09:11:22 --> 09:11:40
+Matt HH: But, um, one of the main things that we probably ought to need to sort of try and get our head around, or get your head around first, is, say, a targeted content, one that opens up to reveal more content. The particular page that I threw at the app is this, um.
+
+09:11:40 --> 09:11:53
+Matt HH: uh, this one here, check how you can get housing benefits, because there's loads and loads of content entry types, lots of different ones, and some of those very long ones have got, uh, say, Callout.
+
+09:11:53 --> 09:12:07
+Matt HH: call-out entries within the targeted entry. Some of them have got maybe 7 or 8. They're actually content for just advisors to see within a targeted content.
+
+09:12:07 --> 09:12:20
+Matt HH: Um, partly why there's so many is because some are for only Scotland advisors, and some are for just England and Wales advisors, because the law can be slightly different. There's little differences.
+
+09:12:20 --> 09:12:26
+Matt HH: It wasn't a… the Drive… the Drive Integration app was not able to…
+
+09:12:26 --> 09:12:28
+Matt HH: Um…
+
+09:12:29 --> 09:12:39
+Matt HH: recognized that there were entry types within an entry type, as it were. So, I know an Advice Collection is an entry type.
+
+09:12:39 --> 09:12:47
+Matt HH: And it can build all the entries it sees within… it can do that, but when it's looking at the Google Doc.
+
+09:12:47 --> 09:13:03
+Matt HH: and there's lots and lots of callouts, Advisor callouts, eight of them in one targeted entry, it didn't recognize them, and it also didn't even bring across the body content within each of those.
+
+09:13:03 --> 09:13:11
+Matt HH: call-out advisors. It just… it's like it didn't… doesn't exist. Didn't… didn't… didn't see them at all.
+
+09:13:08 --> 09:13:10
+Zachary Yankiver: Okay.
+
+09:13:12 --> 09:13:14
+Matt HH: Uh, so that's…
+
+09:13:12 --> 09:13:14
+Zachary Yankiver: Thank you.
+
+09:13:14 --> 09:13:16
+Matt HH: That's the number one.
+
+09:13:16 --> 09:13:18
+Matt HH: Biggie.
+
+09:13:16 --> 09:13:29
+Zachary Yankiver: So, if I understand correctly, so you grabbed the document, you went through the import flow, you selected the content types related, that would be all the reference content types as well.
+
+09:13:25 --> 09:13:26
+Matt HH: Thank you.
+
+09:13:29 --> 09:13:30
+Matt HH: me…
+
+09:13:29 --> 09:13:36
+Zachary Yankiver: And then when you ran the import, it just didn't populate any content into those reference.
+
+09:13:36 --> 09:13:38
+Zachary Yankiver: Content types.
+
+09:13:37 --> 09:13:54
+Matt HH: Yeah, so when you hit run, or create, or whatever, it's great, does it? Did it in about 3 minutes, and this is a… this is a big, meaty page of Advice content with lots of entries, and it did it in 3 minutes, which is great.
+
+09:13:55 --> 09:14:03
+Matt HH: And when I ran this 2.5 one, where I'd put in square brackets to name all the entry types.
+
+09:14:03 --> 09:14:05
+Matt HH: Great. It created…
+
+09:14:06 --> 09:14:10
+Matt HH: I think I've written it here. Yeah, it created…
+
+09:14:11 --> 09:14:26
+Matt HH: There were 41 entry types, including the Big Advice collection, which is the body. It created 23, but it missed 18. And those 18 were entries inside an entry, as it were.
+
+09:14:17 --> 09:14:19
+Zachary Yankiver: Mm-hmm.
+
+09:14:28 --> 09:14:35
+Matt HH: Like, particularly advisor call-out entries, which are just specific for our advisors.
+
+09:14:35 --> 09:14:38
+Matt HH: who work all over the country.
+
+09:14:38 --> 09:14:46
+Matt HH: within a targeted entry. There were 18 and it missed all 18. But, you know, prior to that…
+
+09:14:44 --> 09:14:50
+Zachary Yankiver: Is it possible at all to show me what that looked like? Like, walk through?
+
+09:14:48 --> 09:14:51
+Matt HH: What… yeah, well, let's… let's…
+
+09:14:50 --> 09:14:54
+Zachary Yankiver: We don't have to create the draft entries at the end.
+
+09:14:54 --> 09:14:55
+Zachary Yankiver: Um…
+
+09:14:55 --> 09:14:57
+Ceri Wild: I'm just thinking…
+
+09:14:55 --> 09:14:57
+Zachary Yankiver: But I'm wondering.
+
+09:14:55 --> 09:14:57
+Matt HH: If I…
+
+09:14:57 --> 09:14:58
+Matt HH: Yeah, if…
+
+09:14:57 --> 09:15:09
+Ceri Wild: Matt, would it be… would it be helpful to actually go to the live page to show Zachary, in effect, where the nested… you've got nested… you've got nested entries in nested entries, in effect.
+
+09:15:03 --> 09:15:06
+Matt HH: Yeah, I'm just…
+
+09:15:07 --> 09:15:18
+Matt HH: Yeah, nested is what you could say. Yeah, um, if I… because I've not… I'm not… I've never shared screens on Zoom before, but if I tap on this, is it gonna…
+
+09:15:19 --> 09:15:22
+Matt HH: God, what's all this Gemini stuff that comes up?
+
+09:15:20 --> 09:15:26
+Zachary Yankiver: So, in the bottom, or on the top, there should be a share…
+
+09:15:26 --> 09:15:29
+Matt HH: It's not…
+
+09:15:26 --> 09:15:28
+Zachary Yankiver: Ah, here we go.
+
+09:15:29 --> 09:15:32
+Matt HH: So, I've clicked on that, um…
+
+09:15:32 --> 09:15:37
+Ceri Wild: Yeah, it's opened it separately, hasn't it? I can see on the right-hand side.
+
+09:15:35 --> 09:15:37
+Matt HH: Yeah.
+
+09:15:37 --> 09:15:39
+Matt HH: Let me just, um…
+
+09:15:39 --> 09:15:43
+Matt HH: Go back to share again and see if I can find.
+
+09:15:43 --> 09:15:46
+Matt HH: that tab that I've just opened.
+
+09:15:47 --> 09:15:50
+Matt HH: Hang on a minute. It's opened it.
+
+09:15:50 --> 09:15:56
+Matt HH: It's opened it within the dock, which is a new sort of thing that Chrome seems to do.
+
+09:15:56 --> 09:16:00
+Matt HH: Um, hang on, if I just, um…
+
+09:16:00 --> 09:16:04
+Matt HH: I'll just see if I can copy that, put it into a tab up there.
+
+09:16:09 --> 09:16:12
+Matt HH: Let's just cancel that.
+
+09:16:15 --> 09:16:16
+Matt HH: And tab.
+
+09:16:17 --> 09:16:19
+Matt HH: There we go.
+
+09:16:20 --> 09:16:26
+Matt HH: Okay, so first of all, Rob, this is the… this isn't the actual live page.
+
+09:16:26 --> 09:16:30
+Matt HH: I can show you that in a minute. This is the… See, it's very long.
+
+09:16:30 --> 09:16:34
+Matt HH: This is… this is how we've sort of built it in…
+
+09:16:34 --> 09:16:37
+Matt HH: In, uh, in a Google Doc.
+
+09:16:37 --> 09:16:54
+Matt HH: Um, you know, where we can sort of draft, redraft, and people feed into the sort of the quality of it. Um, so there's an advisor box, for example, and it recreated this as an entry in Contentful. Great, I'd put that there.
+
+09:16:55 --> 09:16:56
+Zachary Yankiver: Mmhm.
+
+09:16:55 --> 09:17:05
+Matt HH: Um, but when you get down to… and look, there's another one that's Scotland only, and it… do you know what? It was good. It identified this…
+
+09:17:05 --> 09:17:18
+Matt HH: as a Scotland-only Advisor call-out, so within a… within all entries, we can select country, little radio button, and it's… it created that.
+
+09:17:14 --> 09:17:16
+Zachary Yankiver: Mm-hmm.
+
+09:17:18 --> 09:17:35
+Matt HH: and selected for Scotland only, didn't select England and Wales, so that was great. These are these targeted ones that, for the user, you open them up to reveal more content, and then, for example, this one here, if you're not a UK citizen, yeah, it recreated.
+
+09:17:36 --> 09:17:49
+Matt HH: it created this targeted content, but the only content when you then go into it was the body content here. It missed that one, which is inside this one, nested.
+
+09:17:49 --> 09:17:51
+Zachary Yankiver: Got it.
+
+09:17:50 --> 09:18:01
+Matt HH: Got, got, got that content there, made all the links superb, but it missed that one. Now, the thing is with this, this is a meaty page, and we don't, you know, I thought, let's, let's throw it a big one, you know.
+
+09:18:01 --> 09:18:08
+Matt HH: Here's another one here, though. We've got one… there's one that it missed. There's another that it missed.
+
+09:18:08 --> 09:18:11
+Zachary Yankiver: So would you say it got you, like…
+
+09:18:08 --> 09:18:12
+Matt HH: There's a Scotland only applies my nest mess.
+
+09:18:11 --> 09:18:17
+Zachary Yankiver: 60 to 70% of the way there, and then you had to go into the draft entries, and then…
+
+09:18:17 --> 09:18:21
+Zachary Yankiver: create those nested pieces of content afterwards.
+
+09:18:20 --> 09:18:21
+Matt HH: Well…
+
+09:18:21 --> 09:18:38
+Matt HH: I… I was just using this as a test, this… this content. It's… two of my colleagues were working on this separately. Uh, I just… I just did a call-out. So, has anyone got a massive Google Doc that's got loads and loads of entry types that I can throw at this app that we're testing?
+
+09:18:37 --> 09:18:38
+Zachary Yankiver: Mm-hmm.
+
+09:18:38 --> 09:18:51
+Matt HH: Um, so I didn't… I didn't go in and then recreate them, because I didn't need to, I was just testing it. However, what I did do, but this is more for us, I did time how long it took me to build this.
+
+09:18:51 --> 09:18:54
+Matt HH: in Contentful without using the app.
+
+09:18:54 --> 09:18:58
+Matt HH: And I think it was just over an hour. And using the app.
+
+09:18:59 --> 09:19:08
+Matt HH: the Drive Integration app, even with the 18 that it missed, um, I think it… that probably brings it down to about…
+
+09:19:08 --> 09:19:11
+Matt HH: 20 minute, 25 minutes.
+
+09:19:11 --> 09:19:12
+Zachary Yankiver: Okay.
+
+09:19:11 --> 09:19:17
+Matt HH: Well, maybe half an hour, and then if… but if it was able to recreate all of the entries…
+
+09:19:17 --> 09:19:23
+Matt HH: I think you're going from an hour of manually building it down to, I think it might be about 10 minutes.
+
+09:19:23 --> 09:19:24
+Zachary Yankiver: So…
+
+09:19:23 --> 09:19:25
+Matt HH: So…
+
+09:19:24 --> 09:19:27
+Zachary Yankiver: So these nested entries…
+
+09:19:25 --> 09:19:28
+Matt HH: But yeah, that's the main one. Yeah.
+
+09:19:27 --> 09:19:28
+Zachary Yankiver: I'm sorry.
+
+09:19:28 --> 09:19:31
+Matt HH: Yeah, I missed these, and there's a lot there.
+
+09:19:28 --> 09:19:29
+Zachary Yankiver: So these nuts.
+
+09:19:31 --> 09:19:37
+Zachary Yankiver: And are they basically nested in a rich text field, or are they references?
+
+09:19:38 --> 09:19:39
+Matt HH: Oh.
+
+09:19:38 --> 09:19:55
+Zachary Yankiver: So what would the main content entry look like in Contentful? Would it be like one main entry with reference entries, and then this would be a bunch of rich text with reference entries in the rich text?
+
+09:19:55 --> 09:19:57
+Matt HH: Um…
+
+09:19:58 --> 09:20:02
+Matt HH: I think the best thing for me to do is just go in and show you.
+
+09:20:01 --> 09:20:03
+Zachary Yankiver: Yeah, please.
+
+09:20:03 --> 09:20:12
+Matt HH: So if I go to… I think it's going to be out on there. Right, let's see if I can share that.
+
+09:20:17 --> 09:20:21
+Matt HH: Ooh, look at that. Trying tab. Here we go.
+
+09:20:26 --> 09:20:29
+Matt HH: Hang on, what's happening there? Let's try again.
+
+09:20:30 --> 09:20:31
+Zachary Yankiver: No problem.
+
+09:20:35 --> 09:20:36
+Matt HH: Oh yeah.
+
+09:20:36 --> 09:20:38
+Matt HH: Is that coming up?
+
+09:20:38 --> 09:20:39
+Ceri Wild: Yep.
+
+09:20:38 --> 09:20:40
+Zachary Yankiver: There it is. Yep.
+
+09:20:40 --> 09:20:51
+Matt HH: So this is the Advice Collection, the full body where everything goes in. So flat content, great.
+
+09:20:51 --> 09:20:54
+Matt HH: Um…
+
+09:20:55 --> 09:21:02
+Matt HH: The… that's interesting, actually, those square bracket things, aren't there? But I think I went in and changed the titles for my own…
+
+09:21:01 --> 09:21:07
+Zachary Yankiver: Yeah, so these are all nested within the rich text field, correct?
+
+09:21:04 --> 09:21:06
+Matt HH: Okay.
+
+09:21:07 --> 09:21:11
+Matt HH: Yeah, oh, so you call the main body the rich text field.
+
+09:21:10 --> 09:21:15
+Zachary Yankiver: Yeah, that's the field type, right? So if you look at the content model…
+
+09:21:12 --> 09:21:18
+Matt HH: Right, and we call it Advice Collection, yeah. I mean, I do realize that…
+
+09:21:15 --> 09:21:18
+Zachary Yankiver: Yeah, if you look at the content…
+
+09:21:18 --> 09:21:20
+Zachary Yankiver: Sorry.
+
+09:21:18 --> 09:21:28
+Matt HH: yeah, with Contentful, we've… we've built it to suit our own purposes, which might be completely alien to you. Um, yeah, so within the rich text.
+
+09:21:26 --> 09:21:32
+Zachary Yankiver: You're not the only ones. That's the point of Contentful, right?
+
+09:21:28 --> 09:21:31
+Matt HH: No, no, it's… that's…
+
+09:21:31 --> 09:21:42
+Matt HH: Exactly, yeah. Um, uh, yeah, so you can see Callout Advisor, and then they do become quite nested, and sometimes they can be six layers deep, which can be a little…
+
+09:21:42 --> 09:21:55
+Matt HH: easy to lose yourself, but although that they do… they do layer up here, which is very handy visual. So, if we go down to… I don't know, there's one a bit further down. So, you go into edit, and then it…
+
+09:21:55 --> 09:22:05
+Matt HH: so you get that sort of great nested layered view thing, which I really like. Uh, and there you go, there's… there's… so that was that one that just had one within it, but…
+
+09:21:57 --> 09:21:59
+Zachary Yankiver: Mm-hmm.
+
+09:22:06 --> 09:22:18
+Matt HH: Um, now, that's created there, because I think… was this the one that I built manually, just to test how long it took? It… it… but…
+
+09:22:18 --> 09:22:23
+Matt HH: But when you… but when you run the Drive Integration app, it runs for about 3 minutes.
+
+09:22:23 --> 09:22:35
+Matt HH: And the next thing it shows you is… is a whole list of the entry types it created, and you just say, yeah, accept all. But there are 18 missing. So…
+
+09:22:36 --> 09:22:40
+Matt HH: You… yeah, you'd have to… you'd have to build them manually, but this… but this is…
+
+09:22:40 --> 09:22:47
+Matt HH: Yeah, so say that Callout Advisor wasn't created, but that's where you'd expect to see it.
+
+09:22:47 --> 09:22:55
+Matt HH: That's where you'd have to manually build it, because that's where it is in that… in this… in this targeted content.
+
+09:22:55 --> 09:23:00
+Matt HH: Um, that's where you would want the Drive Integration app to…
+
+09:23:03 --> 09:23:06
+Matt HH: Yeah, I'm just trying to remember…
+
+09:23:06 --> 09:23:08
+Matt HH: When it… when it's…
+
+09:23:08 --> 09:23:16
+Matt HH: done it, and it's created them all. The main one is the Advice Collection one, that's the main area, the main, sort of, page.
+
+09:23:16 --> 09:23:24
+Matt HH: It creates that, it's created all of the ones, and they're in place where they should be, but these ones that are nested within entries…
+
+09:23:25 --> 09:23:28
+Matt HH: It hasn't created them. That's right. Yeah.
+
+09:23:28 --> 09:23:35
+Matt HH: You go into it, and it's blank. It's just not there. It'll just be this flat content.
+
+09:23:35 --> 09:23:50
+Zachary Yankiver: Okay, so the second layer deeper nested entry is what's missing. And when you're going through the app flow, this is not a content type it's creating, right?
+
+09:23:36 --> 09:23:38
+Matt HH: It's just…
+
+09:23:40 --> 09:23:43
+Matt HH: It's just… yeah.
+
+09:23:50 --> 09:23:52
+Matt HH: Yeah.
+
+09:23:52 --> 09:23:57
+Zachary Yankiver: At all, like, it doesn't even see it as a potential content type. Now…
+
+09:23:56 --> 09:24:02
+Matt HH: it doesn't even see the rich text within it, even though it's there in the Google Doc.
+
+09:24:03 --> 09:24:07
+Matt HH: It just doesn't see it. Yeah.
+
+09:24:05 --> 09:24:13
+Zachary Yankiver: And then, was there not a place within the work… within the app flow where you can…
+
+09:24:13 --> 09:24:17
+Zachary Yankiver: Highlight the content and then apply it.
+
+09:24:17 --> 09:24:19
+Zachary Yankiver: It didn't even, or…
+
+09:24:19 --> 09:24:22
+Zachary Yankiver: Give you the option to add that content type, right?
+
+09:24:22 --> 09:24:26
+Matt HH: Or you could go… you could go in and build…
+
+09:24:23 --> 09:24:24
+Zachary Yankiver: So I think.
+
+09:24:26 --> 09:24:29
+Matt HH: Yeah, I could go in and create that, but…
+
+09:24:28 --> 09:24:33
+Zachary Yankiver: No, no, I meant in the flow of the app itself, not in…
+
+09:24:32 --> 09:24:34
+Matt HH: No.
+
+09:24:33 --> 09:24:35
+Zachary Yankiver: No? Okay. Yeah, the…
+
+09:24:34 --> 09:24:35
+Matt HH: No.
+
+09:24:35 --> 09:24:47
+Zachary Yankiver: See, that… that's, uh… that's probably a next iteration we just haven't gotten to yet, and I am… I'm sorry, I haven't touched the app in a bit, so I'm trying to remember where we kinda…
+
+09:24:38 --> 09:24:40
+Matt HH: Thanks, mate.
+
+09:24:47 --> 09:24:49
+Zachary Yankiver: Stopped on it. I'm I'm.
+
+09:24:48 --> 09:24:50
+Matt HH: Don't apologize.
+
+09:24:49 --> 09:25:00
+Zachary Yankiver: I'm going through my own, kind of, import right now, um, to see if that functionality was added in one of our lower environments. Um…
+
+09:25:00 --> 09:25:08
+Zachary Yankiver: But I think the goal there was, like, we recognized that the app is not gonna create all the different entries that you…
+
+09:25:08 --> 09:25:13
+Zachary Yankiver: want, it might miss some. So we need to add in a feature to.
+
+09:25:13 --> 09:25:18
+Zachary Yankiver: After it's done the analysis and added all the entries.
+
+09:25:18 --> 09:25:32
+Zachary Yankiver: We had another feature in place where you can add an additional entry and then nest it wherever you wanted it to be nested, and then select which content you wanted to put in there via the workflow of the app.
+
+09:25:32 --> 09:25:34
+Matt HH: Yeah.
+
+09:25:34 --> 09:25:35
+Zachary Yankiver: Um…
+
+09:25:34 --> 09:25:35
+Matt HH: I…
+
+09:25:35 --> 09:25:37
+Matt HH: Yeah.
+
+09:25:37 --> 09:25:49
+Matt HH: To me, to me, that, that and having to tell it in square brackets what type of entry it is, is, is, um, the two, the two biggest things.
+
+09:25:50 --> 09:25:57
+Matt HH: Um, there were some cases where I think… I mean, the rest are sort of slightly smaller cases.
+
+09:25:57 --> 09:26:02
+Matt HH: where it hasn't created an H2 or an H3.
+
+09:26:02 --> 09:26:03
+Zachary Yankiver: Okay.
+
+09:26:02 --> 09:26:11
+Matt HH: It was just sort of just standard body size. So there's a few sort of things that we would want.
+
+09:26:11 --> 09:26:14
+Matt HH: to be ironed out, but I think…
+
+09:26:14 --> 09:26:21
+Matt HH: The two ones that I've gone into a bit of depth there are the two most important things, I think.
+
+09:26:20 --> 09:26:22
+Zachary Yankiver: Barry, did you have a question?
+
+09:26:22 --> 09:26:23
+Matt HH: Try that.
+
+09:26:22 --> 09:26:34
+Ceri Wild: Yeah, Zach, you almost, I think you've answered it actually. I suppose, and forgive my ignorance in terms of I have little coding experience, but I suppose.
+
+09:26:34 --> 09:26:43
+Ceri Wild: Would it be, in terms of the feature that you need to integrate into the app as an amendment, would that be in effect.
+
+09:26:43 --> 09:26:52
+Ceri Wild: a sort of request to investigate whether there are any further nested elements to a nested piece of.
+
+09:26:52 --> 09:26:57
+Ceri Wild: content, and then the fact that, you know, it's just a sense of the code would…
+
+09:26:57 --> 09:27:09
+Ceri Wild: would be inserted into the app in order to investigate whether there's a possible… possibility of further content, which in effect, I suppose, is rich text content, which is in effect concealed within.
+
+09:27:09 --> 09:27:16
+Ceri Wild: the document that's going to be drawn into the app. Is that… is that…
+
+09:27:14 --> 09:27:24
+Zachary Yankiver: Yeah, if you don't mind, let me share my screen, and I could walk you through the, like, UI feature, and then I'll talk to you a little bit about, um…
+
+09:27:24 --> 09:27:33
+Zachary Yankiver: what will be happening in the near future that I think will really get us closer to what you're looking for, so I just need to…
+
+09:27:32 --> 09:27:34
+Ceri Wild: That'd be really helpful, thanks.
+
+09:27:33 --> 09:27:36
+Zachary Yankiver: I'm gonna share my screen here.
+
+09:27:36 --> 09:27:38
+Zachary Yankiver: Um, okay.
+
+09:27:38 --> 09:27:46
+Zachary Yankiver: So, I just ran through a quick, um, import. This is just a blog post, but, like, say I wanted…
+
+09:27:46 --> 09:27:48
+Zachary Yankiver: some additional…
+
+09:27:48 --> 09:27:53
+Zachary Yankiver: content type to be — content to be created.
+
+09:27:53 --> 09:27:54
+Ceri Wild: Yep.
+
+09:27:53 --> 09:27:55
+Zachary Yankiver: Uh, we have…
+
+09:27:55 --> 09:28:05
+Zachary Yankiver: a feature in the backlog that, in this section, we'll have, like, an Add button, where you can add, select what content type it is, and then…
+
+09:28:05 --> 09:28:21
+Zachary Yankiver: uh, create the entry based on content in the document. So that's, like… and so then you'd be able to, like, add it, and then search which content type you'd want it in. This specific import only used one content type, but if we added another one.
+
+09:28:21 --> 09:28:34
+Zachary Yankiver: You'd have that option and then tell which field to put it in. So I think, um, that will get you to the next step, I believe, where we can…
+
+09:28:34 --> 09:28:49
+Zachary Yankiver: kind of manipulate how those deeply referenced, uh, deeply nested references work. The other thing that I think you'll be happy to hear about is we are also working on a.
+
+09:28:50 --> 09:28:57
+Zachary Yankiver: a… making it smarter, so leveraging what we're calling App Storage to…
+
+09:28:57 --> 09:29:08
+Zachary Yankiver: store not content details specifically, like, we don't want to store any, like, you know, proprietary information about an organization and their content. But what we do want to store is.
+
+09:29:09 --> 09:29:15
+Zachary Yankiver: Where a piece of content lives within a document.
+
+09:29:16 --> 09:29:32
+Zachary Yankiver: what changes were made, where it was moved to. Eventually, if you add additional content and then put it into a specific entry within the flow, capturing all that information, so then for future imports.
+
+09:29:32 --> 09:29:47
+Zachary Yankiver: The next time you go through the flow, it's going to learn from the original one. So any edits that you make to move content around, even, Matt, you were mentioning, you have to put in that kind of bracket title.
+
+09:29:47 --> 09:30:04
+Zachary Yankiver: If your first import doesn't include a title for those content types and the app misses, but then you assign it via the app, in a future import, it'll learn this type of content belongs in this entry, and it should do a better job at recognizing that, and then.
+
+09:30:04 --> 09:30:20
+Zachary Yankiver: progressively, as you continue to use the app, um, there should be less touchpoints to then get the content into Contentful as a draft. So that's… that's our goal, that's, like, what we've been heavily focused on the past several months, has been.
+
+09:30:20 --> 09:30:31
+Zachary Yankiver: that learning and storing those learnings as a mechanism to improve the experience, but I do think these additional features to be able to.
+
+09:30:31 --> 09:30:36
+Zachary Yankiver: to add whatever entries that were not…
+
+09:30:36 --> 09:30:46
+Zachary Yankiver: created via the… the flow of the app definitely needs to be put into place as well. So I think… I think we'll get there. Um, it's just a matter of…
+
+09:30:46 --> 09:30:48
+Zachary Yankiver: when, not if.
+
+09:30:48 --> 09:30:54
+Ceri Wild: I was going to ask that question, Zach, in terms of the timeline for that.
+
+09:30:54 --> 09:30:59
+Ceri Wild: When do you anticipate potentially that going live for us to test?
+
+09:30:58 --> 09:31:00
+Zachary Yankiver: Um…
+
+09:31:00 --> 09:31:15
+Zachary Yankiver: So, the actual, like, app storage learning mechanism, um, we're expecting that to go live next month. And then we can probably fast follow or try and include in that release that.
+
+09:31:15 --> 09:31:30
+Zachary Yankiver: that adding mechanism, um, that I… that adding feature and UI that I was talking about, it's just a matter of capacity, and with the holidays coming up, so hopefully we can get that in as well, but I'll have to talk to my team and see when we can get that in. But…
+
+09:31:30 --> 09:31:32
+Zachary Yankiver: All that to be said.
+
+09:31:32 --> 09:31:40
+Zachary Yankiver: I know these are great call-outs and good pain points we need to address, as well as just…
+
+09:31:40 --> 09:31:53
+Zachary Yankiver: just great feedback that we'll leverage to continue to improve the app. But it seems like in its current state, it's still really diminishing at least by 50% the amount of time it takes to.
+
+09:31:53 --> 09:31:57
+Zachary Yankiver: to complete some of these larger tasks, right?
+
+09:31:57 --> 09:32:04
+Matt HH: Yeah, I mean, I think if, um, I was to build… I had to build a page that big.
+
+09:32:05 --> 09:32:11
+Matt HH: I would want to… I would hit… I'd be hitting that Drive Integration button.
+
+09:32:12 --> 09:32:17
+Matt HH: Or going into the app and hitting the create button, because, you know, creating 23…
+
+09:32:17 --> 09:32:18
+Matt HH: Out of 41.
+
+09:32:18 --> 09:32:31
+Matt HH: and laying it all out would be beneficial, yeah. But I think to roll this out to the rest of the team, I think they'd want to have it a little bit more spick and span than that.
+
+09:32:31 --> 09:32:36
+Matt HH: Um, to use a possibly colloquial term.
+
+09:32:36 --> 09:32:42
+Matt HH: Um, I don't know if Swick and Span is an American thing at all, but yeah, I think it would need to be…
+
+09:32:41 --> 09:32:44
+Zachary Yankiver: I've heard it. Yeah.
+
+09:32:42 --> 09:32:44
+Matt HH: Yeah, cool.
+
+09:32:44 --> 09:32:50
+Matt HH: I mean, I can't wait to showcase this to the rest of the team.
+
+09:32:44 --> 09:32:46
+Zachary Yankiver: Um, yeah.
+
+09:32:50 --> 09:32:51
+Zachary Yankiver: Mm-hmm.
+
+09:32:50 --> 09:32:58
+Matt HH: So, yeah, I think, yeah, it's definitely, definitely, it's there, it's there for sure.
+
+09:32:58 --> 09:33:06
+Zachary Yankiver: Yeah, to give you a little bit more of a peek behind the curtains on our roadmap as well.
+
+09:33:06 --> 09:33:12
+Zachary Yankiver: I don't know if you all have heard, but we have a content ops agent that is.
+
+09:33:12 --> 09:33:22
+Zachary Yankiver: going live fairly soon. Taj, I don't know if you've shared that information. Um, I believe it's in beta right now. I think we're targeting a GA release, like.
+
+09:33:22 --> 09:33:40
+Zachary Yankiver: in the coming days, which very much is just an in-the-web app agent that, like, helps you with some of your content management stuff. However, I'm working with that product manager on the potential of.
+
+09:33:40 --> 09:33:49
+Zachary Yankiver: binding that content ops agent with this Drive integration app, so that you can now, through natural language, try and.
+
+09:33:49 --> 09:34:05
+Zachary Yankiver: sort through all this as well, and not have to go through this, like, heavy UI experience, now that everybody's so familiar with, like, leveraging LLMs to do a lot of these things. Um, now it'll take us a bit more time to get there, but just… just thought I'd give you a…
+
+09:34:01 --> 09:34:02
+Matt HH: Hmm.
+
+09:34:05 --> 09:34:20
+Zachary Yankiver: a little extra insights into what we're thinking and how we plan to move forward with this. So, that being said, it might diminish how heavily we invest in the UI of this app, so that we can pull that experience into that agent.
+
+09:34:21 --> 09:34:23
+Matt HH: Yeah.
+
+09:34:23 --> 09:34:26
+Zachary Yankiver: Um, so…
+
+09:34:24 --> 09:34:25
+Matt HH: Good stuff.
+
+09:34:26 --> 09:34:41
+Zachary Yankiver: I'm happy to reach out to you as soon as our app storage and, like, learning mechanism goes live and is in place, which our goal is mid-December. Um, so I could give you a heads up there, hopefully that.
+
+09:34:41 --> 09:34:47
+Zachary Yankiver: can get you somewhere closer to where you want to be. Um…
+
+09:34:47 --> 09:34:56
+Zachary Yankiver: and then… and then I'll just keep you in the loop on… on some of these other features that… that are called out via, um…
+
+09:34:56 --> 09:35:15
+Zachary Yankiver: your issues you logged, I'm going to share them directly with the team and make sure we can try and address them as closely as possible to meet your needs. And also, Matt, if you could give me access to your docs, that would be really helpful. And then, Matt or Ceri, if.
+
+09:35:11 --> 09:35:13
+Matt HH: Yep.
+
+09:35:15 --> 09:35:30
+Zachary Yankiver: Somehow we can get a load. I think there's like a way you can give us like a JSON file of your content model. That way we can like try and actually recreate.
+
+09:35:31 --> 09:35:33
+Zachary Yankiver: the content types.
+
+09:35:33 --> 09:35:44
+Zachary Yankiver: and… that you have, that you're using for these imports, I can put that in my lower environment and, like, fully recreate your pain points and try and, like, really tackle them.
+
+09:35:43 --> 09:35:44
+Matt HH: Hmm.
+
+09:35:44 --> 09:35:51
+Zachary Yankiver: So if you need some documentation on how to do that, I'm happy to share it. It's in our public docs, but…
+
+09:35:45 --> 09:35:47
+Matt HH: Hmm.
+
+09:35:51 --> 09:35:53
+Zachary Yankiver: Yep.
+
+09:35:53 --> 09:36:08
+Ceri Wild: Thanks, Zach. That would be really helpful. We can check out with our technical lead. It's a lady called Chris Northwood. So we can have that chat. So that, in effect, will be some sort of…
+
+09:35:54 --> 09:35:56
+Matt HH: Yeah.
+
+09:35:57 --> 09:35:58
+Matt HH: It's doing that.
+
+09:36:09 --> 09:36:21
+Ceri Wild: batched up, Jason, sort of, that you would be able to translate and effectively replicate our environment and the problems that we've experienced with that, in a sense, is that how…
+
+09:36:22 --> 09:36:27
+Ceri Wild: Again, I'm being rudimentary, but it's how you'd see it. In effect, you'd be recreating.
+
+09:36:25 --> 09:36:41
+Zachary Yankiver: Yeah, it's just a JSON file format that we see your content model, and then we could import that into our environment, just… we don't need any of the content itself, you can… there's directions on how to leave out the actual content, we just want the content model.
+
+09:36:41 --> 09:36:53
+Zachary Yankiver: And then the documents, the actual Google documents, and we can run the import and try and recreate all the pain points that you're seeing, and then, like, as we…
+
+09:36:41 --> 09:36:42
+Ceri Wild: Okay.
+
+09:36:48 --> 09:36:50
+Matt HH: Mm-hmm. Mm.
+
+09:36:53 --> 09:36:59
+Zachary Yankiver: start chipping away at it, we can see if our fixes are actually working.
+
+09:36:58 --> 09:37:09
+Ceri Wild: Okay, we can certainly look into that. I'm sure we'll be able to provide you with that. So just to recap this app storage model and learning mechanism you anticipate.
+
+09:37:09 --> 09:37:14
+Ceri Wild: Um, so we're going live sometime in December. You'll keep us appraised at that date.
+
+09:37:14 --> 09:37:18
+Ceri Wild: And we can take a look at that.
+
+09:37:18 --> 09:37:33
+Ceri Wild: Um, but it might be worth us having a sort of separate chat about, you know, next steps in the interim before that release, and whether we feel it'd be beneficial to sort of preview the app currently to the team, and the benefits.
+
+09:37:32 --> 09:37:33
+Matt HH: Mm-hmm.
+
+09:37:33 --> 09:37:35
+Ceri Wild: Um…
+
+09:37:33 --> 09:37:34
+Matt HH: Yep.
+
+09:37:35 --> 09:37:45
+Ceri Wild: And yeah, in terms of that, I suppose that that that major sort of from that perspective, that major sort of I suppose in quotes.
+
+09:37:45 --> 09:37:49
+Ceri Wild: Snag is, um…
+
+09:37:49 --> 09:37:57
+Ceri Wild: yeah, the nested sort of feature. Um, and if there's… if what we send you helps to…
+
+09:37:57 --> 09:38:01
+Ceri Wild: get to that solution, then that sounds great. Um…
+
+09:38:01 --> 09:38:07
+Ceri Wild: Okay. Well, that sounds a really productive meeting from my perspective. Matt, have you got any other queries?
+
+09:38:06 --> 09:38:26
+Matt HH: I'm just going to… no queries, I'm just going to say that looking… looking back at one or two of the notes I've made in that, um, sort of feedback testing thing, I don't quite understand the point I was making, so I'm going to go… so if I don't, looking back at it two or three weeks later, I'm… you… you won't at all, so I'm going to go back and just.
+
+09:38:26 --> 09:38:29
+Matt HH: Fill those out a bit, because…
+
+09:38:29 --> 09:38:32
+Matt HH: That's that's not very helpful at the moment.
+
+09:38:31 --> 09:38:32
+Zachary Yankiver: Perfect.
+
+09:38:32 --> 09:38:34
+Matt HH: Okay.
+
+09:38:33 --> 09:38:36
+Zachary Yankiver: I appreciate it. And I just, uh, gave quick…
+
+09:38:36 --> 09:38:52
+Zachary Yankiver: three-step directions on how to export your content model in the chat. If you could share that with your technical counterpart, that'd be great. If they have any questions, have them email me, and I'll…
+
+09:38:45 --> 09:38:47
+Matt HH: Oh, cool. Yeah.
+
+09:38:53 --> 09:38:54
+Zachary Yankiver: Let them know.
+
+09:38:54 --> 09:38:56
+Matt HH: Good stuff.
+
+09:38:54 --> 09:38:56
+Zachary Yankiver: how to get there.
+
+09:38:55 --> 09:38:59
+Ceri Wild: Thanks, I've got a copy of that, thank you.
+
+09:38:58 --> 09:39:02
+Zachary Yankiver: No problem. All right.
+
+09:39:00 --> 09:39:03
+Matt HH: All right. Excellent.
+
+09:39:03 --> 09:39:12
+Zachary Yankiver: really, again, appreciate the feedback. It's always welcomed and very useful. We want to make sure that what we're building supports our customers' needs, so…
+
+09:39:12 --> 09:39:18
+Zachary Yankiver: Thank you again, and look forward to giving you some updates as we progress here.
+
+09:39:18 --> 09:39:20
+Matt HH: Good stuff. Thanks, Zach.
+
+09:39:18 --> 09:39:20
+Ceri Wild: Okay.
+
+09:39:20 --> 09:39:25
+Ceri Wild: Thanks, Zach, and thanks for facilitating the meetings, Tarj. That's really helpful.
+
+09:39:24 --> 09:39:25
+Matt HH: Okay.
+
+09:39:25 --> 09:39:29
+Tajinder Singh: No worries at all. No worries. Perfect. Thanks. Thank you, everyone.
+
+09:39:27 --> 09:39:28
+Matt HH: Okay.
+
+09:39:29 --> 09:39:31
+Zachary Yankiver: Have a good one.
+
+09:39:32 --> 09:39:33
+Matt HH: Okay.

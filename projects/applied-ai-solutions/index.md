@@ -256,3 +256,15 @@
 ## Applied AI Solutions Matrix Planning - 2026-11-06 (estimated)
 
 - [Applied AI Solutions Matrix Planning](summaries/meetings/2026-11-06-applied-ai-solutions-matrix-planning.md) - Staffing into DSI beta rotation / Secure Self-Serve Extensibility / Translations (TW → SSFSE, Ryun straddles DSI+Translations, Pinero owns DSI); Jared investigating OAuth auto-sync for MCN; FullStory automatic in internal apps repo (move Commerce Cloud); app-section IA proposal; DSI → skill(s) plan with CMA-token options to share in DSI channel; Design Sets alignment with architecture skeptics; Hyperforce uncertainty.
+
+## ExO Design Sets Architecture Review - 2026-10-29 (estimated)
+
+- [ExO Design Sets Architecture Review](summaries/meetings/2026-10-29-exo-design-sets-arch-review.md) - Chris Dun/Daniel Werner/Manuel Spagnolo review of Tyler Pina's RFC; need agreed, timing/solution contested (DTCG sets/modifiers, semantic design properties, union type vs. separate entity); Ben: optimize for customer maintainability; next step prototype all options and validate with DPP customers.
+
+## Snap & Contentful — ExO Design Part 2 - 2026-11-12 (estimated)
+
+- [Snap ExO Design Part 2](summaries/customers/2026-11-12-snap-exo-design-part-2.md) - Code-first variant alternative presented; Snap leans hybrid (atomic variants in code, composed-level sets in Contentful); tree navigation/search/selection-persistence UX feedback; Inspector Mode POC; Design Libraries versioned distribution; async direction pending Andrew's Loom + Tyler's doc.
+
+## AI PM Team Meeting — Opportunity Pitches - 2026-11-13 (estimated)
+
+- [AI PM Team Opportunity Pitches](summaries/meetings/2026-11-13-ai-pm-team-opportunity-pitches.md) - SKU go-live Feb 23 (sell a month later), AI ToS overhaul, proposal that this group owns "the Contentful agent" (3 domains: our agents, BYO agent, customer agents); pitches: ContentForce context layer (Wake), governed knowledge for customer-service agents (Zach), human+agentic reviews platform (Bethany), process context (Stephen); async 1–5 voting; "only what helps sell" + focus mandate.

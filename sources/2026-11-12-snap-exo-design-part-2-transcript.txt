@@ -1,0 +1,1769 @@
+10:00:43 --> 10:00:44
+Zachary Yankiver: Hello.
+
+10:00:44 --> 10:00:45
+Denise Stokowski: And me.
+
+10:00:47 --> 10:00:49
+Denise Stokowski: It's so dark.
+
+10:00:49 --> 10:00:51
+Denise Stokowski: in Berlin.
+
+10:00:52 --> 10:00:53
+Zachary Yankiver: Mmhm.
+
+10:00:52 --> 10:00:54
+BER Hopper: Yep.
+
+10:00:54 --> 10:00:58
+BER Hopper: And it'll be for the next 5 months, so…
+
+10:00:56 --> 10:00:58
+Denise Stokowski: Yep.
+
+10:01:00 --> 10:01:07
+Denise Stokowski: What time is sunset now? I'm just trying to calibrate how much further north you guys are.
+
+10:01:06 --> 10:01:11
+BER Hopper: We got to the point where it's just dark 24/7.
+
+10:01:10 --> 10:01:12
+Zachary Yankiver: Mmhm. Mmhm. Mm.
+
+10:01:11 --> 10:01:18
+BER Hopper: 4pm I would say? Yeah, yeah. 4:30, it's already getting darkish.
+
+10:01:18 --> 10:01:19
+Denise Stokowski: Okay.
+
+10:01:20 --> 10:01:26
+Zachary Yankiver: But Gil's high spirits and positive attitude brightens everything up there, right?
+
+10:01:20 --> 10:01:22
+Denise Stokowski: That's…
+
+10:01:25 --> 10:01:29
+BER Hopper: Always, always, I'm here to make you smile.
+
+10:01:28 --> 10:01:29
+Zachary Yankiver: Okay.
+
+10:02:20 --> 10:02:21
+Steve: Hey, guys.
+
+10:02:23 --> 10:02:25
+Denise Stokowski: Hello, hello.
+
+10:02:28 --> 10:02:30
+Steve: Nice to see you all again.
+
+10:02:31 --> 10:02:34
+Denise Stokowski: Good to see you, for sure.
+
+10:02:34 --> 10:02:37
+Denise Stokowski: We're waiting for Tanya too, right?
+
+10:02:38 --> 10:02:40
+Steve: Yeah, I think, uh…
+
+10:02:40 --> 10:02:46
+Steve: She's pretty key to this one. She is in today. I can just tag her.
+
+10:02:42 --> 10:02:43
+Denise Stokowski: Yep.
+
+10:02:43 --> 10:02:45
+Denise Stokowski: Okay.
+
+10:03:23 --> 10:03:25
+Denise Stokowski: Hey, Tanya.
+
+10:03:25 --> 10:03:26
+Tanya: Hi, everyone.
+
+10:03:29 --> 10:03:34
+Denise Stokowski: Did you want to kick us off, Rodolphe?
+
+10:03:32 --> 10:03:35
+BER Hopper: Yeah, definitely. I think we complete.
+
+10:03:38 --> 10:03:50
+BER Hopper: Everyone. Yeah. So let's maybe I think we can probably get started. There's a few I think, agenda items to cover. We'd love to definitely hear about more on the.
+
+10:03:50 --> 10:04:03
+BER Hopper: Uh, like, your feedback on the experience from the design side. We do have, um, on our end, uh, Zach, who, uh, is joining us on the product team, who had some…
+
+10:04:03 --> 10:04:20
+BER Hopper: uh, specific discovery and feature to show, um, and we were thinking to do that in the first place, because Zach has to drop later. I think that feature actually relates to some of the feedback you had shared last time, so it could be a good starting point, and then we can move on to, um, to some more of your feedback.
+
+10:04:20 --> 10:04:29
+BER Hopper: Josh joined as well on the call, who also is hopefully trying to get some feedback about the.
+
+10:04:29 --> 10:04:38
+BER Hopper: Global Design Library, but let's maybe start from, um, uh, from Zach, your, your part, and, uh, and then we can take it from there. So, yeah, over to you.
+
+10:04:38 --> 10:04:53
+Zachary Yankiver: Awesome. Thanks so much, and great to see you all again. We don't want to take up too much time on this meeting. It's actually Tyler needs to drop a little early. I'll stick around to hear some of the other feedback. But I wanted to just.
+
+10:04:53 --> 10:05:07
+Zachary Yankiver: kind of bring back up what we chatted about last time we were with this group. Uh, we were going through a UI solution for what we were calling design sets, and really being able to take away that pain point of.
+
+10:05:07 --> 10:05:16
+Zachary Yankiver: When you are assigning a token to a prop in a component, you are getting this large list of these, you know.
+
+10:05:17 --> 10:05:34
+Zachary Yankiver: weird, unique identifiers that didn't mean much to, like, a marketer who would have to, like, leverage them in order to assign them and then create what the experience should look like. Um, so we took your feedback. I think we made some great enhancements to what the UI could do.
+
+10:05:34 --> 10:05:50
+Zachary Yankiver: But given we're short on timing today, what we did want to do is propose or bring forward a technical solution to solve the same problem. And actually, this technical solution can be implemented today.
+
+10:05:50 --> 10:06:04
+Zachary Yankiver: it's just a matter of changing some of your front-end code and how you handle components. Um, and what we're looking for is answers on, do we want to move forward with the UI and, and, um…
+
+10:06:04 --> 10:06:21
+Zachary Yankiver: enabling the designer persona to own creating those design sets? Or do we want to keep this in the hands of your engineers and developers to do this in code, primarily being able to manage how you.
+
+10:06:21 --> 10:06:37
+Zachary Yankiver: your design props in what could be variants, and then you'll get that same kind of UI experience by default, where when you're selecting how you want to represent a component, a composed component.
+
+10:06:37 --> 10:06:51
+Zachary Yankiver: that drop-down will be based out of what lives in your code. So, Tyler, I'll hand it off to you, and you could kind of talk through what that would look like, and how you would change your components in your front-end code, and then what we'd look for is just.
+
+10:06:51 --> 10:07:05
+Zachary Yankiver: Is that something that would be a heavy lift? Would there be too much friction there? Or is this a better solution than actually what we showed you a few weeks ago with managing that within the Exo UI?
+
+10:07:05 --> 10:07:15
+Tyler Collins: Yeah. Cool. Thanks, Scott. Thanks, Zach. Tyler Collins, for anyone I haven't met here, technical lead on…
+
+10:07:15 --> 10:07:26
+Tyler Collins: parts of this project and, uh, based here on Zach's team, you know, our Denver office and Contentful. So, I'm gonna show you all… I'm just gonna bring up a document here.
+
+10:07:26 --> 10:07:36
+Tyler Collins: Um, this is not an official document, this is kind of something that I made to help me talk about this point. We are working on official guidance.
+
+10:07:36 --> 10:07:40
+Tyler Collins: For this. So stay tuned for that.
+
+10:07:40 --> 10:07:55
+Tyler Collins: But in the meantime, you know, Zach mentioned, like, I think we, through some of these calls, we've realized that there is a gap in providing this guidance on how you might solve this problem from a purely code point of view without this.
+
+10:07:55 --> 10:08:02
+Tyler Collins: this new feature that, uh, that we're considering as well. So, um, this… so I'm gonna go over how you…
+
+10:08:02 --> 10:08:04
+Tyler Collins: Would, um…
+
+10:08:05 --> 10:08:21
+Tyler Collins: Basically, this is what we're talking about here, is giving our editorial team, our marketers, more meaningful controls when they're configuring their experiences, as opposed to a giant list of tokens, or, you know, other kind of more, uh.
+
+10:08:21 --> 10:08:35
+Tyler Collins: nitty-gritty technical values that they may not have, um, great insights to. So one thing I want to call out here as just kind of before I jump in into this is, um, there are pros and cons to this solution.
+
+10:08:35 --> 10:08:40
+Tyler Collins: Uh, the pros are… are that, um…
+
+10:08:41 --> 10:08:44
+Tyler Collins: Basically, this one is that…
+
+10:08:44 --> 10:08:56
+Tyler Collins: From a development point of view, from a technical point of view, you keep the contract of your components that you're providing to the system clear, concise, and minimal.
+
+10:08:56 --> 10:09:13
+Tyler Collins: The downside with that is that you are inherently providing less flexibility. So you can see those both as positives. Some customers do see that as a positive where not exposing a thousand controls to the marketers is.
+
+10:09:13 --> 10:09:24
+Tyler Collins: is a good thing, or designers for that matter, is a good thing. Some may also see that as a downside of just making these components.
+
+10:09:24 --> 10:09:31
+Tyler Collins: more constrained in their use cases. So just kind of keep that in mind. There's pros and cons to everything here.
+
+10:09:31 --> 10:09:38
+Tyler Collins: So I just want to show you just basically the gist of the idea here is, say, for example, you have a button.
+
+10:09:38 --> 10:09:39
+Tyler Collins: And…
+
+10:09:39 --> 10:09:52
+Tyler Collins: You know, maybe in another kind of more ultimately flexible configuration of this button, you might expose all of these different design properties, aspects of the component.
+
+10:09:52 --> 10:10:02
+Tyler Collins: Um, as properties of the component itself. So you might have, like, a background property, a color property, a border property, an outline property, things like that, all at the component props level.
+
+10:10:03 --> 10:10:18
+Tyler Collins: What this kind of alternate way of building is suggesting is that instead you provide a very small set of properties that then turn into the more granular properties underneath and the component itself is in charge of.
+
+10:10:18 --> 10:10:32
+Tyler Collins: taking this more meaningful variant word that, you know, the more non-technical user of Contentful might be able to understand better, and then turn that into the actual.
+
+10:10:32 --> 10:10:37
+Tyler Collins: You know, the design token values, CSF values, underneath the hood.
+
+10:10:38 --> 10:10:50
+Tyler Collins: So what this looks like in Exo is you have your design properties. Again, you have these very small set of constrained values, variants in size in this case, and these just have.
+
+10:10:50 --> 10:10:54
+Tyler Collins: Human readable names as the options, small, large, primary, secondary.
+
+10:10:56 --> 10:10:58
+Tyler Collins: Um…
+
+10:10:58 --> 10:10:59
+Tyler Collins: And…
+
+10:11:00 --> 10:11:09
+Tyler Collins: So you can also use this pattern for Compose components as well. If, for example, you have…
+
+10:11:09 --> 10:11:16
+Tyler Collins: three, kind of, more atomic components, and… and you do this pattern here. Um, in this case, I'm gonna use…
+
+10:11:16 --> 10:11:19
+Tyler Collins: the, uh, property called Emphasis.
+
+10:11:19 --> 10:11:26
+Tyler Collins: And, um, say each of those more atomic components have an emphasis property, and then you have one above it.
+
+10:11:26 --> 10:11:30
+Tyler Collins: You can you can actually merge these.
+
+10:11:30 --> 10:11:31
+Tyler Collins: these…
+
+10:11:31 --> 10:11:36
+Tyler Collins: properties in Exo, and so that, ultimately, the marketer still only has one.
+
+10:11:36 --> 10:11:46
+Tyler Collins: One drop down to select when they're creating experience, as opposed to going through each level of the components and selecting emphasis, emphasis, emphasis, emphasis.
+
+10:11:46 --> 10:12:00
+Tyler Collins: You can also compose the components in the code base itself. Oh, sorry. That's my next slide. This one is going to talk about the kind of implications of what…
+
+10:12:00 --> 10:12:06
+Tyler Collins: Um, what you might need to do to accomplish this is, if you already have an existing design system, that maybe…
+
+10:12:06 --> 10:12:16
+Tyler Collins: you, uh, you can't change the atomic-level components' properties themselves. Uh, you know, just like a… as a contrived example, say you're…
+
+10:12:16 --> 10:12:31
+Tyler Collins: You're importing the Google Material Design System. You don't have, you know, you can't change the props on the button in the Google Material Design System. So in this case, you would create your own wrapper on top of that that does that.
+
+10:12:31 --> 10:12:38
+Tyler Collins: You know, that provides that kind of more simple interface and then turns that into the more granular design properties underneath.
+
+10:12:39 --> 10:12:47
+Tyler Collins: Okay, so this is what I was going to show. So you can also compose components in your code base as well. So say, for example.
+
+10:12:47 --> 10:12:58
+Tyler Collins: you, um, you know, kind of going this… this flexibility as positive or negative. Um, say, for example, you only want to provide your editorial team.
+
+10:12:58 --> 10:13:09
+Tyler Collins: The ability to work with the hero as a composition by itself, as opposed to allowing them the ability to compose the hero surface.
+
+10:13:09 --> 10:13:30
+Tyler Collins: the heading, the emphasis button, anything else that might be in that on their own. You only want to provide them with the hero as it is, but still provide them the ability to change how it looks and how it renders on the page with design properties. This is how you would do that. You would just import this component here. You have this, again, this kind of simple interface.
+
+10:13:30 --> 10:13:40
+Tyler Collins: And then that simple interface, we inject the props down through the tree here, and that turns into the design properties underneath.
+
+10:13:40 --> 10:13:46
+Tyler Collins: So this is like, you know, this kind of example I've gone through here. This is what those.
+
+10:13:46 --> 10:13:48
+Tyler Collins: those various, um…
+
+10:13:48 --> 10:13:59
+Tyler Collins: like, the kind of matrix of these design properties might look like on the other side. So you can still have… you can still build the same experiences, um…
+
+10:13:59 --> 10:14:09
+Tyler Collins: but with the benefit of, you know, providing that simple… that more simple interface to marketers. So, I know we're short on time, so I'll cap it there.
+
+10:14:09 --> 10:14:14
+Tyler Collins: Happy to field any questions on that or can kinda turn it over to to the next.
+
+10:14:16 --> 10:14:20
+Tanya: Just to clarify, I have the question.
+
+10:14:20 --> 10:14:32
+Tanya: That what you are saying basically is that we can create like component variants, right? Basically, instead of exposing all the properties.
+
+10:14:32 --> 10:14:38
+Tanya: of a component could be big, like the hero component, instead of…
+
+10:14:37 --> 10:14:39
+Tyler Collins: Mmhm.
+
+10:14:38 --> 10:14:49
+Tanya: just exposing all the properties, we… I mean, the approach, the best approach is to create component variants, like, tailored for specific layouts.
+
+10:14:49 --> 10:14:51
+Tanya: Um…
+
+10:14:51 --> 10:14:53
+Tanya: And in that way.
+
+10:14:53 --> 10:15:04
+Tanya: I mean, the users, the design content editors will just use that layout instead of trying to figure out how to get to that layout combination.
+
+10:15:04 --> 10:15:05
+Tyler Collins: Mm-hmm.
+
+10:15:04 --> 10:15:07
+Tanya: with all the properties of the component.
+
+10:15:06 --> 10:15:19
+Tyler Collins: Yeah. Yeah, so you can do it that way. You can create components or compositions of components in your code that encode a specific variant.
+
+10:15:07 --> 10:15:08
+Tanya: Sounds good.
+
+10:15:19 --> 10:15:25
+Tyler Collins: Or, you can… you can make your components and your… your composite components in your codebase.
+
+10:15:25 --> 10:15:29
+Tyler Collins: Um, adaptable to any variant. Uh, so…
+
+10:15:29 --> 10:15:34
+Tyler Collins: Your component would accept a, um…
+
+10:15:34 --> 10:15:51
+Tyler Collins: like, you know, a property of the variant type, and then that would yield different design property combinations underneath. But yeah, so you can. You can. You can either encode those those design property combinations as separate components, or just make the.
+
+10:15:51 --> 10:15:56
+Tyler Collins: The kind of root component do that, uh, proliferation of design properties for you.
+
+10:15:56 --> 10:15:57
+BER Hopper: Okay.
+
+10:15:58 --> 10:16:09
+Tanya: Okay, and I think we tried to do that, but with fragments, if I'm not wrong, Steve. We created fragments with, like, predefined layout.
+
+10:16:09 --> 10:16:25
+Tanya: templates that we used to just detach in our tests for the experiences just to quickly edit the content. So I think we found a workaround to do that. But I mean.
+
+10:16:25 --> 10:16:28
+Tanya: If that is possible to…
+
+10:16:28 --> 10:16:38
+Tanya: to make on the code side first and just deliver those variations of the components. I think that's a good idea. Steve, do you have?
+
+10:16:39 --> 10:16:43
+Steve: Yeah, I think what we did before is we, like…
+
+10:16:43 --> 10:16:44
+BER Hopper: Thank you.
+
+10:16:43 --> 10:16:47
+Steve: Kind of merged the properties together, so if it was like…
+
+10:16:47 --> 10:16:53
+Steve: title alignment across multiple components, we merged them in, but they're all the same.
+
+10:16:53 --> 10:16:55
+Steve: underlying token, right?
+
+10:16:54 --> 10:16:56
+Tyler Collins: Mm-hmm.
+
+10:16:56 --> 10:16:59
+Steve: So I think with the sets…
+
+10:17:00 --> 10:17:05
+Steve: Am I right in thinking we can create a set, a bit like a binding set?
+
+10:17:05 --> 10:17:12
+Steve: in Contentful. So say emphasis, but it maps to different design tokens on different components.
+
+10:17:12 --> 10:17:16
+Tyler Collins: Right, right, yeah, so what… what, um…
+
+10:17:13 --> 10:17:14
+Steve: How does that…
+
+10:17:14 --> 10:17:21
+Steve: How does that come in in the data though? Do you get emphasis or do you get it expanded into the separate tokens?
+
+10:17:22 --> 10:17:28
+Tyler Collins: Yeah, yeah, great question. So what I just showed you on the code side is…
+
+10:17:22 --> 10:17:23
+Steve: Or both.
+
+10:17:28 --> 10:17:38
+Tyler Collins: how Exo works today without this… this new design sets feature that… that we're kind of considering. So, any… everything that I just showed you, how you…
+
+10:17:38 --> 10:17:45
+Tyler Collins: how you structure your, uh, your component, you know, properties, and how you get it into Exo, and then you can kind of.
+
+10:17:45 --> 10:17:51
+Tyler Collins: do some other tricks, like merge those properties if they're the same. That'll exist in Exo today, and so that's kind of…
+
+10:17:51 --> 10:17:59
+Tyler Collins: You would use that scenario when you want your development team to be more in the driver's seat than.
+
+10:17:59 --> 10:18:04
+Tyler Collins: Those, you know, the users, like, they're, like, they're kind of more designer persona.
+
+10:18:04 --> 10:18:14
+Tyler Collins: So this design sets feature is the opposite. It would allow… You would basically have all of your components expose on the…
+
+10:18:14 --> 10:18:29
+Tyler Collins: raw design properties, so like I mentioned, background, color, you know, border, alignment, things like that. Each component would expose all of those, and then the designer in Exo would then create those compositions of, hey, this.
+
+10:18:30 --> 10:18:33
+Tyler Collins: variant primary turns into.
+
+10:18:33 --> 10:18:39
+Tyler Collins: You know, border radius values and a certain color.
+
+10:18:39 --> 10:18:46
+Tyler Collins: Different combinations of those things. So to answer your question, on the API side, how it turns into data.
+
+10:18:46 --> 10:18:50
+Tyler Collins: When you make the delivery request, what you would get is.
+
+10:18:50 --> 10:19:00
+Tyler Collins: For each design property, either the design token that it maps to or the manual design value. That's what would come through the API.
+
+10:19:01 --> 10:19:12
+Steve: Okay, yeah, I think this makes perfect sense then. So for example, for like a button primary or secondary, that would be controlled in code via primary or secondary 'cause you wouldn't want…
+
+10:19:12 --> 10:19:23
+Steve: in Contentful to be able to change the padding or anything like that, but you might have a group for something like how a button fits into another.
+
+10:19:23 --> 10:19:24
+Steve: Compose component.
+
+10:19:24 --> 10:19:28
+Steve: So you may have, like, a primary card or secondary card.
+
+10:19:29 --> 10:19:32
+Steve: And that would be configurable in Contentful.
+
+10:19:32 --> 10:19:34
+Tyler Collins: Yeah, yeah.
+
+10:19:33 --> 10:19:35
+Steve: Yeah, I think that makes sense.
+
+10:19:36 --> 10:19:38
+Steve: Thank you.
+
+10:19:41 --> 10:19:47
+Tyler Collins: All right. Yeah, I guess I'll turn it over, Zach or Andrew. I don't know if y'all had anything more to add there.
+
+10:19:48 --> 10:19:59
+Zachary Yankiver: No, I think for me, it's just based on what Tyler shared versus what we shared a few weeks ago with the UI solve here. I think it'd just be…
+
+10:19:59 --> 10:20:15
+Zachary Yankiver: a good signal to understand what direction your team would prefer to move in going forward, and where you want that ownership to live. You could give it some thought, you don't need to answer now, you can respond in the Slack channel.
+
+10:20:15 --> 10:20:30
+Zachary Yankiver: But we just want to make sure we're making the right investment in the UI, if that's the direction folks need us to go in. But without that, we still have this technical solution that we can definitely share and.
+
+10:20:30 --> 10:20:33
+Zachary Yankiver: And have folks pursue.
+
+10:20:35 --> 10:20:51
+Denise Stokowski: And I guess I was just gonna add maybe one use case to consider as well, even in the composition with variance is thinking through are there, there still are like higher level compositions like.
+
+10:20:51 --> 10:21:00
+Denise Stokowski: templates or bigger sections to really think about. If what we presented around design sets, which is grouping.
+
+10:21:00 --> 10:21:08
+Denise Stokowski: kind of grouping these values to move, like, together in a certain way would be applicable.
+
+10:21:08 --> 10:21:22
+Denise Stokowski: Because I think I could see Zach and Tyler, even at the higher level, there are use cases where you're trying to control multiple things, even at the very end level, within a bigger composition.
+
+10:21:26 --> 10:21:28
+Denise Stokowski: And Jason.
+
+10:21:31 --> 10:21:34
+Randy's Donuts - SMBP 3100 - 2FL: Alright. Can folks hear me?
+
+10:21:34 --> 10:21:42
+Randy's Donuts - SMBP 3100 - 2FL: Excellent. Alright. So 2 things, one want to clarify for the design tokens feature.
+
+10:21:42 --> 10:21:49
+Randy's Donuts - SMBP 3100 - 2FL: Will we have the opportunity to map those to specific content models?
+
+10:21:49 --> 10:22:03
+Randy's Donuts - SMBP 3100 - 2FL: groupings and experiences. So, for example, for the hero, maybe we want to have one set of design, uh, sets available, but for another version of a hero, for a different experience, completely different set of design sets.
+
+10:22:05 --> 10:22:07
+Randy's Donuts - SMBP 3100 - 2FL: Yes. Okay.
+
+10:22:06 --> 10:22:11
+Tyler Collins: Yes, uh, yeah, that is… that is kind of the intention.
+
+10:22:07 --> 10:22:12
+Randy's Donuts - SMBP 3100 - 2FL: And how is that defined? Is that in code or is that within Contentful?
+
+10:22:07 --> 10:22:08
+Zachary Yankiver: Okay.
+
+10:22:12 --> 10:22:29
+Tyler Collins: So you can do both. So what I showed you is, like, the no new feature as it exists today way to do it. You would do that. You could do it in code. If you don't want to do it in code, like I said, if you want, like, kind of designers to be more at the driver's seat, this new design sets feature would allow you to set it.
+
+10:22:29 --> 10:22:45
+Tyler Collins: In Contentful, it would be, like, um, it would be represented as data, so, you know, queryable and manageable through the API, as well as some design sets entity, and that would be tied to, um, how we've planned it, at least so far.
+
+10:22:45 --> 10:22:59
+Tyler Collins: is that that would be associated at the component level. And so that could be either, like, a base-level component, or, you know, you kind of think, um, greater levels of composition. It could be at, kind of, any of those layers.
+
+10:22:59 --> 10:23:01
+Randy's Donuts - SMBP 3100 - 2FL: Excellent. Thank you.
+
+10:23:01 --> 10:23:02
+Tyler Collins: Yep.
+
+10:23:01 --> 10:23:04
+Randy's Donuts - SMBP 3100 - 2FL: And now the second, I'll go for it.
+
+10:23:02 --> 10:23:03
+Andrew Westgard: Go ahead.
+
+10:23:03 --> 10:23:19
+Andrew Westgard: I can. I have a I have a design prototype. I don't know. We have a lot to pack in today, but what I can do is record a loom right after this call and send it over to all of you to solicit feedback like Async and and get your opinions there. From a.
+
+10:23:20 --> 10:23:24
+Andrew Westgard: From a, yeah, from a design side, so we don't, you know…
+
+10:23:24 --> 10:23:31
+Andrew Westgard: We can allow other people to provide feedback, but I'm happy to do that as well. So yeah, that can be something we can do.
+
+10:23:30 --> 10:23:32
+Randy's Donuts - SMBP 3100 - 2FL: Yep.
+
+10:23:30 --> 10:23:43
+Zachary Yankiver: Yeah, that's what I was gonna suggest. We'll record a loom, Andrew will record a loom and share it in the channel, and then Tyler, we can share that document as well, and then you can compare the two solutions side by side.
+
+10:23:43 --> 10:23:46
+Randy's Donuts - SMBP 3100 - 2FL: Okay, excellent. Thank you.
+
+10:23:55 --> 10:24:00
+BER Hopper: Jason, I think you had a second point, or did we…
+
+10:24:00 --> 10:24:05
+Randy's Donuts - SMBP 3100 - 2FL: My second point was that I was going to ask for the demo that Andrew had offered.
+
+10:24:05 --> 10:24:08
+Randy's Donuts - SMBP 3100 - 2FL: And then he offered it. So we got there.
+
+10:24:08 --> 10:24:09
+BER Hopper: Great.
+
+10:24:09 --> 10:24:25
+BER Hopper: Awesome. Cool. So if one thing that I just want to make sure, because we're we only spend a couple of minutes last time on the design feedback. I wonder if it's worth going into more depth into some of the specifics.
+
+10:24:25 --> 10:24:35
+BER Hopper: Um, I don't know if there's any things you'd like to show or to share, uh, would be super helpful on our end, and then maybe if we have time, we'll cover a few more topics on our side to get your input.
+
+10:24:36 --> 10:24:40
+Tanya: Sure. I think it's a good idea. I'm going to share my screen.
+
+10:24:41 --> 10:24:44
+Tanya: Um, so you can…
+
+10:24:44 --> 10:24:56
+Tanya: see what… what I mean in what I'm talking about. Um, I think one of the frictions that we had in the… in the tripanel… ah, can you see my screen, first of all? Okay.
+
+10:24:55 --> 10:24:58
+BER Hopper: Yes.
+
+10:24:56 --> 10:25:04
+Tanya: Yeah, as you can see, the three nested navigation.
+
+10:25:04 --> 10:25:15
+Tanya: could get pretty complex, right? Or complex, sorry. Um, the thing is that we would like to have, like, a way to… once you select something in the tree panel.
+
+10:25:15 --> 10:25:23
+Tanya: To have, like, a jump, uh, in the preview panel, or the preview mode, to see what element are you trying to…
+
+10:25:23 --> 10:25:39
+Tanya: And the other way around, if you select this section to have it selected in the tree navigation, that might be better for just a better user experience on the design side or even on the content side.
+
+10:25:39 --> 10:25:41
+Tanya: editors side.
+
+10:25:41 --> 10:25:42
+BER Hopper: J… J…
+
+10:25:41 --> 10:25:42
+Tanya: Um, mm-hmm.
+
+10:25:42 --> 10:26:01
+BER Hopper: Just a quick note on that. I think we we it's probably best to let you run through the other pieces, but I think we have some. Something to show you that actually supports this. That might be going to the spine. So if we, if we have time, we'll we'll do that. Otherwise we'll do a loom approach just async.
+
+10:25:53 --> 10:25:55
+Tanya: No?
+
+10:26:02 --> 10:26:09
+Tanya: Okay, and I don't know if that is… that might be related to the solution that you mentioned, but…
+
+10:26:09 --> 10:26:15
+Tanya: It would be helpful also to once you select an element.
+
+10:26:15 --> 10:26:30
+Tanya: Not in this way. Maybe you just want to edit this block, right? And if you want to go to the design tab and make the changes for that element, you lose the selection.
+
+10:26:30 --> 10:26:33
+Tanya: And you need to look for it again. So.
+
+10:26:33 --> 10:26:39
+Tanya: That might be helpful also, if possible, to keep the selection between the tabs.
+
+10:26:38 --> 10:26:40
+BER Hopper: Mm-hmm.
+
+10:26:42 --> 10:26:45
+Tanya: Okay, I think that's a small one.
+
+10:26:45 --> 10:26:52
+Tanya: What else? The collapse and expand feature, also, uh, if I remember…
+
+10:26:52 --> 10:26:58
+Tanya: Um, we can just expand all or collapse all, right? And let's say…
+
+10:26:58 --> 10:27:05
+Tanya: It is similar to the same problem. If I have all these elements.
+
+10:27:05 --> 10:27:07
+Tanya: Um, expanded.
+
+10:27:07 --> 10:27:10
+Tanya: And I go to the design tab.
+
+10:27:10 --> 10:27:20
+Tanya: The way the elements are presented, either collapsed or expanded, is not maintained.
+
+10:27:20 --> 10:27:26
+Tanya: Or it's not the same, right? So I need to, again, look for the element that I wanted to edit.
+
+10:27:27 --> 10:27:35
+Tanya: That I think are like some small things that can improve the experience of editing the content and the design.
+
+10:27:35 --> 10:27:36
+Tanya: Um… no.
+
+10:27:37 --> 10:27:41
+Tanya: Let me check the other parts of the feedback.
+
+10:27:41 --> 10:27:43
+Tanya: I think…
+
+10:27:43 --> 10:27:48
+Tanya: It's about filtering, the filtering mechanism we have here.
+
+10:27:48 --> 10:27:50
+Tanya: Looks like you…
+
+10:27:50 --> 10:27:54
+Tanya: Can, uh, filter by…
+
+10:27:54 --> 10:28:04
+Tanya: like, content type… I mean, component type, right? You can filter slots, experience fragments, or fields in this case, because I have…
+
+10:28:04 --> 10:28:10
+Tanya: those elements in here, but I would like to probably search for a name.
+
+10:28:10 --> 10:28:15
+Tanya: Right? Of the component. Maybe I'm looking for this.
+
+10:28:15 --> 10:28:21
+Tanya: Online sales success blog. So if I could just write that name.
+
+10:28:21 --> 10:28:23
+Tanya: And find it might be.
+
+10:28:23 --> 10:28:25
+Tanya: Easier to.
+
+10:28:25 --> 10:28:27
+Tanya: to find it. Um…
+
+10:28:27 --> 10:28:31
+Tanya: What else? Let me just check other notes.
+
+10:28:31 --> 10:28:39
+Tanya: Yeah, I think the last item is for the component composability, but I think it's related to the…
+
+10:28:39 --> 10:28:45
+Tanya: To the new way of working or this idea of using.
+
+10:28:45 --> 10:28:55
+Tanya: uh, sets for the components, right? So it's… it's that. That is the solution for that. So I think it's… it's helpful, because as I said before, we have using.
+
+10:28:55 --> 10:28:57
+Tanya: Fragments.
+
+10:28:56 --> 10:28:58
+BER Hopper: And…
+
+10:28:57 --> 10:29:01
+Tanya: As, like, for templates of component layouts.
+
+10:29:01 --> 10:29:12
+Tanya: And then if we wanted to edit the fragment or the content, we needed to detach the fragment and make the edits, right?
+
+10:29:12 --> 10:29:21
+Tanya: So I think that's not the way to go. Might be easier to do it with the component sets, as you said, or token sets.
+
+10:29:19 --> 10:29:20
+BER Hopper: Thank you.
+
+10:29:22 --> 10:29:30
+Tanya: And I think that's everything on my side. Victor, do you have any other important piece of feedback?
+
+10:29:28 --> 10:29:42
+victor: No, I think you covered it. Like, I think mostly the pain points are around navigating that left-side panel, right? Like, how do we modify design elements, how do we modify the content, and being able to hop around and just…
+
+10:29:42 --> 10:29:58
+victor: visually having those signposts to know where I'm at on the page, right? And we discussed, I think, briefly, one-time tiny words, like, sometimes you just have a whole bunch of blocks in there, and you don't know what block it is, so maybe, like, having an alias to, like, be able to know what piece of content that is.
+
+10:29:58 --> 10:30:07
+victor: in that in that stack of of blocks might be helpful. But, yeah, I think you've covered most of the things that we've discussed.
+
+10:30:03 --> 10:30:04
+Tanya: Mmhm.
+
+10:30:08 --> 10:30:13
+Tanya: Yeah, basically it's the user experience itself of the tool.
+
+10:30:16 --> 10:30:22
+Steve: Um, Victor and Tanya, did you have any issues around setting the tokens in the…
+
+10:30:22 --> 10:30:24
+Steve: component editor screen.
+
+10:30:25 --> 10:30:28
+Steve: You know, when you're doing, like, a composed component.
+
+10:30:25 --> 10:30:27
+Tanya: I think they…
+
+10:30:28 --> 10:30:30
+Tanya: Let me check.
+
+10:30:28 --> 10:30:31
+Steve: I think there may have been some difficulties around that.
+
+10:30:31 --> 10:30:34
+Steve: Activating particular tokens.
+
+10:30:31 --> 10:30:33
+Tanya: I think…
+
+10:30:31 --> 10:30:46
+victor: Was… was it a searchable list? I think I… I know you guys are always shipping, like, new updates to it, so, like, I feel like it's changed a lot since we first looked at the… this experience, um, but I remember it being a… just a straight-up, uh, drop-down list.
+
+10:30:46 --> 10:30:54
+victor: Uh, not searchable. I don't know if that's changed now, but yeah, I remember that being a pain point with, like, looking through the tokens.
+
+10:30:52 --> 10:30:53
+Tanya: Mmhm.
+
+10:31:00 --> 10:31:05
+Denise Stokowski: I think we don't have anything planned on that front. Just…
+
+10:31:00 --> 10:31:02
+Tanya: What?
+
+10:31:05 --> 10:31:12
+Denise Stokowski: Gil and Rodolphe, because I don't know if you remember this, it was really when you go into tokens, the list can be quite long.
+
+10:31:12 --> 10:31:14
+BER Hopper: Mm-hmm.
+
+10:31:12 --> 10:31:20
+Denise Stokowski: And there's no way to, like, search within that listing. That's the one you're referring to, right, Tanya?
+
+10:31:12 --> 10:31:14
+Tanya: Mm-hmm.
+
+10:31:17 --> 10:31:18
+BER Hopper: I see.
+
+10:31:19 --> 10:31:21
+Tanya: Yeah.
+
+10:31:20 --> 10:31:21
+Denise Stokowski: Yeah.
+
+10:31:20 --> 10:31:21
+victor: Yep.
+
+10:31:21 --> 10:31:22
+Tanya: Exactly.
+
+10:31:22 --> 10:31:28
+Tanya: Yeah, this list could get really long if you have a lot of tokens.
+
+10:31:28 --> 10:31:37
+BER Hopper: Yeah, that's a good point. I think that's a good amount of feedback we can… we can take away. Um, and note it also on the navigation between…
+
+10:31:37 --> 10:31:46
+BER Hopper: between design and content, I think that's something that's surfaced a number of times as well. Um, so maybe something we…
+
+10:31:46 --> 10:31:49
+BER Hopper: We need to look into as well.
+
+10:31:49 --> 10:31:51
+BER Hopper: Mmhm.
+
+10:31:51 --> 10:32:04
+Tanya: Okay. Well, and I think one last piece of feedback that might help this experience of editing an experience is to be able to open the preview mode.
+
+10:32:04 --> 10:32:08
+Tanya: the preview screen on an external device.
+
+10:32:09 --> 10:32:19
+Tanya: Um, window, right? Because, or tab, because this could get, well, sometimes we have desktop wide, super wide, um, layouts.
+
+10:32:19 --> 10:32:21
+BER Hopper: Yep.
+
+10:32:19 --> 10:32:24
+Tanya: It would be a little hard to see the whole page.
+
+10:32:24 --> 10:32:33
+BER Hopper: You just mean like a link to open a new tab, the preview environment? No, it's a good one.
+
+10:32:27 --> 10:32:28
+Tanya: Okay.
+
+10:32:29 --> 10:32:30
+Tanya: Mmhm.
+
+10:32:31 --> 10:32:39
+Tanya: I know we can do this, but it would be helpful to just see it in another screen even.
+
+10:32:34 --> 10:32:35
+BER Hopper: Yeah.
+
+10:32:37 --> 10:32:39
+BER Hopper: Yeah, yeah, yeah.
+
+10:32:39 --> 10:32:40
+Tanya: Okay.
+
+10:32:39 --> 10:32:47
+BER Hopper: So you would want, basically, that when… like, you open right now, desktop, uh, for example, view, you would want to have that and just say, open in a new tab.
+
+10:32:48 --> 10:32:54
+Tanya: Yeah, I think it could be another button, small button here, but yeah.
+
+10:32:48 --> 10:32:50
+BER Hopper: For example…
+
+10:32:56 --> 10:32:58
+BER Hopper: So good feedback.
+
+10:33:00 --> 10:33:02
+Tanya: That's everything on my side.
+
+10:33:04 --> 10:33:09
+BER Hopper: Thank you so much. Maybe if I could ask you.
+
+10:33:09 --> 10:33:11
+BER Hopper: general question.
+
+10:33:11 --> 10:33:13
+BER Hopper: um…
+
+10:33:13 --> 10:33:24
+BER Hopper: What would you say compared to the current experience that you have in Contentful? What are the things that are easier, and what are the things that are harder compared to how you build pages today?
+
+10:33:28 --> 10:33:37
+Tanya: I was… I would say we are used to the old experience, right? I like doing all the manual process of creating.
+
+10:33:37 --> 10:33:40
+Tanya: Uh, a blog or a piece of content.
+
+10:33:40 --> 10:33:51
+Tanya: Um, the good thing of this new experience is that you have separate… separation of concerns, right? The content and the design side, so you can tie or bind.
+
+10:33:51 --> 10:33:56
+Tanya: any piece of content to different components, so I think that's a…
+
+10:33:56 --> 10:34:08
+Tanya: pretty good thing to do. I mean, an improvement of the way Contentful works in general for managing the content. On the design side, I…
+
+10:34:08 --> 10:34:20
+Tanya: I feel like it's quite hard, and since this might be… this tool might be used, at least at this level, might be used by the content editors.
+
+10:34:20 --> 10:34:23
+Tanya: I'm just wondering if they will…
+
+10:34:23 --> 10:34:26
+Tanya: Have, like, more problems, or…
+
+10:34:26 --> 10:34:31
+Tanya: Experience more frustration in the way they need to.
+
+10:34:31 --> 10:34:38
+Tanya: To toggle on and off, or change all the properties within a component in this view.
+
+10:34:38 --> 10:34:46
+Tanya: Again, because it's pretty complex, the way everything is nested in might be hard to.
+
+10:34:46 --> 10:34:50
+Tanya: to navigate. So those are the main.
+
+10:34:50 --> 10:35:00
+Tanya: Things that I'm worried about, but I'm pretty sure that you can, you probably would solve some of these problems or just help with some.
+
+10:35:00 --> 10:35:05
+Tanya: Visual cues, right? What element are you editing?
+
+10:35:05 --> 10:35:10
+Tanya: I mean, within the preview mode and the tripod view.
+
+10:35:11 --> 10:35:26
+BER Hopper: Do you have any ideas or thoughts what could be changed to make that aspect better besides the inspection that you say would give you some support? When you say the tree on the left is becoming too long at some point and hard to keep on track.
+
+10:35:25 --> 10:35:26
+Tanya: Mm-hmm.
+
+10:35:26 --> 10:35:30
+BER Hopper: Do you have things that you believe would make it easier for you?
+
+10:35:31 --> 10:35:42
+Tanya: I think one of those could be the filtering experience that I mentioned before. If we can just look for the component that we wanted to edit.
+
+10:35:41 --> 10:35:43
+BER Hopper: Mm-hmm.
+
+10:35:42 --> 10:35:44
+Tanya: That might be a thing.
+
+10:35:44 --> 10:35:46
+Tanya: The other one is…
+
+10:35:46 --> 10:35:54
+Tanya: And you are solving for that the way you can, we can probably in the future create the component sets.
+
+10:35:54 --> 10:35:58
+Tanya: For variants, variations of the components, so that might be.
+
+10:35:58 --> 10:36:07
+Tanya: easier, so we don't need to… to create fragments for each block and detach it in order to edit it. Um…
+
+10:36:07 --> 10:36:13
+Tanya: And I think another improvement is, well, actually, as we are doing it.
+
+10:36:13 --> 10:36:18
+Tanya: At some point in here, we are renaming those fragments, so we can know better.
+
+10:36:18 --> 10:36:23
+Tanya: What are those blocks that we are editing?
+
+10:36:23 --> 10:36:28
+Tanya: I think mainly the filtering system might be helpful.
+
+10:36:28 --> 10:36:30
+Tanya: And…
+
+10:36:30 --> 10:36:37
+Tanya: Yeah, just being able to switch between the tabs and have the same content that.
+
+10:36:37 --> 10:36:41
+Tanya: Content selection might be helpful.
+
+10:36:39 --> 10:36:40
+BER Hopper: Thank you.
+
+10:36:42 --> 10:36:48
+Tanya: Victor, do you have any other idea on how to improve the experience here?
+
+10:36:52 --> 10:37:04
+victor: No, I mean, like, I know the problems, I don't know the solutions, you know, it's like, I feel the pain points, but yeah, I can't provide you, like, how to fix it.
+
+10:37:00 --> 10:37:02
+Tanya: Mm-hmm.
+
+10:37:07 --> 10:37:14
+Josh Purcell: There was just one follow-up question, if you don't mind me asking, just to build on what Rudolph said.
+
+10:37:14 --> 10:37:28
+Josh Purcell: So he was asking, like, was there anything here that, like, you could see being improved? But I'm curious, what was, like, the previous tool that you used for, like, your layouts and, like, web building previously?
+
+10:37:28 --> 10:37:35
+Josh Purcell: Particularly, I'm just interested, is there anything when using this tool that you've had, like, that you would have expected?
+
+10:37:35 --> 10:37:39
+Josh Purcell: Or that you use in a different tool that we're missing here.
+
+10:37:41 --> 10:37:50
+Steve: I can probably answer that. So I think it's just somewhat a case of just we're used to the way things have been built.
+
+10:37:51 --> 10:37:55
+Steve: All the fields, including the design fields, are exposed.
+
+10:37:55 --> 10:37:57
+Steve: on the entries.
+
+10:37:57 --> 10:38:03
+Steve: So, we do kind of rely on help text and training guides for people not to…
+
+10:38:03 --> 10:38:10
+Steve: to change those in error. So in that respect, this is a much better system.
+
+10:38:10 --> 10:38:14
+Steve: I think having the templates as well to be able to lock things down.
+
+10:38:14 --> 10:38:16
+Steve: Um, on the design tab.
+
+10:38:17 --> 10:38:20
+Steve: Could you click onto the design tab, Tanya?
+
+10:38:20 --> 10:38:21
+Tanya: Yes.
+
+10:38:22 --> 10:38:28
+Steve: So I suppose one way we could clean this up is to remove some of the…
+
+10:38:29 --> 10:38:32
+Steve: these sections that don't actually have design properties.
+
+10:38:33 --> 10:38:35
+Steve: I can see why it…
+
+10:38:33 --> 10:38:36
+Tanya: This one? Mm-hmm.
+
+10:38:35 --> 10:38:39
+Steve: Yeah, do you sort of mean, like, it adds additional…
+
+10:38:39 --> 10:38:49
+Steve: layers that might just be confusing for content editors. I'm wondering if there's any way that a content editor could see a slightly different experience from.
+
+10:38:49 --> 10:38:51
+Steve: The design team.
+
+10:38:52 --> 10:39:00
+Steve: And so for the design team, it might be useful to be able to see which blocks are in there that don't have designs, design tokens.
+
+10:39:00 --> 10:39:03
+Steve: But the content editor doesn't necessarily care about those, right?
+
+10:39:09 --> 10:39:12
+Josh Purcell: Yeah, that makes sense.
+
+10:39:12 --> 10:39:18
+Steve: I think also as the design sets come in, actually we just gradually simplify these.
+
+10:39:18 --> 10:39:21
+Steve: It probably will become a simpler experience overall.
+
+10:39:21 --> 10:39:24
+Steve: It's just at the moment we've been trying to recreate.
+
+10:39:24 --> 10:39:26
+Tanya: Mmhm.
+
+10:39:24 --> 10:39:27
+Steve: The pages that we currently have.
+
+10:39:28 --> 10:39:31
+Steve: Which are built in a very custom system.
+
+10:39:31 --> 10:39:38
+Steve: So I think, as you progress with something like this, where you can lock down layouts a bit better.
+
+10:39:38 --> 10:39:41
+Steve: It will just get a little bit simpler over time.
+
+10:39:50 --> 10:39:52
+Tanya: Yeah, for example, just a…
+
+10:39:52 --> 10:40:00
+Tanya: To show you what is our experience currently, I know we are using fragments, right, for this.
+
+10:40:00 --> 10:40:09
+Tanya: these blocks just for easier creation of the pages, but if I would like to change the text alignment.
+
+10:40:09 --> 10:40:14
+Tanya: of the three elements instead of being centered aligned to left aligned.
+
+10:40:14 --> 10:40:24
+Tanya: Of course, I might need to… I think I might need to detach it, right? Well, I need to first find what is the component. I think it's this, because it's matching the title.
+
+10:40:24 --> 10:40:26
+Tanya: So I would say…
+
+10:40:26 --> 10:40:35
+Tanya: I need to detach it first, because I don't see the design properties exposed, since it is a fragment, right?
+
+10:40:35 --> 10:40:42
+Tanya: So, um, let's detach it. In that way, I think I could…
+
+10:40:43 --> 10:40:45
+Tanya: Make the changes.
+
+10:40:45 --> 10:40:47
+Tanya: Text alignment.
+
+10:40:47 --> 10:40:49
+Tanya: Start.
+
+10:40:49 --> 10:40:53
+Tanya: But that needs to happen on each level.
+
+10:40:53 --> 10:40:58
+Tanya: Content row. So I think that's that is related to the.
+
+10:40:58 --> 10:41:07
+Tanya: the improvement of the experience by creating the component sets, right? We can just manage text alignment on the three elements on a…
+
+10:41:07 --> 10:41:11
+Tanya: On an upper property of the block.
+
+10:41:12 --> 10:41:16
+Tanya: To match, or to control the three different text alignment options.
+
+10:41:16 --> 10:41:18
+Tanya: Is that true?
+
+10:41:19 --> 10:41:26
+Denise Stokowski: There is an option available today, Tanya, I think Steve alluded to it a little bit earlier, where you can…
+
+10:41:26 --> 10:41:33
+Denise Stokowski: Um, merge, like, if this is… if you had a, uh, 3-up.
+
+10:41:33 --> 10:41:43
+Denise Stokowski: um, as a Compose component, like, that you were using, you could say, actually, alignment, I'm gonna set it once, and applies to, like.
+
+10:41:43 --> 10:41:46
+Denise Stokowski: The whole set.
+
+10:41:47 --> 10:41:53
+Denise Stokowski: Um, but it looks like here, where you pulled the three up together is…
+
+10:41:53 --> 10:41:58
+Denise Stokowski: You have a component, right? I'm imagining that you're three up. Is that right?
+
+10:41:57 --> 10:42:01
+Tanya: Mm-hmm. Yes, this is… we can see it.
+
+10:41:59 --> 10:42:07
+Denise Stokowski: So there is a way to merge those properties in the 3UP definition itself.
+
+10:42:07 --> 10:42:12
+Denise Stokowski: So, if you actually go to Design…
+
+10:42:12 --> 10:42:19
+Denise Stokowski: And, um, your alignment, so if you use that merge, uh, icon.
+
+10:42:19 --> 10:42:22
+Denise Stokowski: The one, yeah, that one there.
+
+10:42:22 --> 10:42:28
+Denise Stokowski: You can pick for all the blocks, like, to use the same.
+
+10:42:28 --> 10:42:30
+Denise Stokowski: um, alignments.
+
+10:42:30 --> 10:42:31
+Denise Stokowski: Setting.
+
+10:42:32 --> 10:42:34
+Tanya: Mm, mm-hmm.
+
+10:42:34 --> 10:42:37
+Tanya: But each…
+
+10:42:37 --> 10:42:47
+Tanya: I mean, the block has a nested component, which is the content, right, Steve? So we might need to merge them within the content, not at the block level.
+
+10:42:47 --> 10:42:49
+Tanya: I'm not sure.
+
+10:42:47 --> 10:42:51
+Steve: I think they're there as well. They're there in that list.
+
+10:42:47 --> 10:42:49
+Denise Stokowski: I.
+
+10:42:51 --> 10:42:54
+Tanya: Oh, yeah. Content body, content…
+
+10:42:52 --> 10:42:54
+Denise Stokowski: Yeah. Yeah.
+
+10:42:54 --> 10:42:56
+Tanya: Yeah, body.
+
+10:42:55 --> 10:42:56
+Denise Stokowski: Yeah.
+
+10:42:57 --> 10:42:59
+Denise Stokowski: You have mobile, desktop…
+
+10:43:00 --> 10:43:04
+Denise Stokowski: Oh, all the title and subtitles, right?
+
+10:43:01 --> 10:43:02
+Tanya: But they…
+
+10:43:05 --> 10:43:07
+Tanya: Yeah.
+
+10:43:07 --> 10:43:09
+Steve: So I think they're already merged.
+
+10:43:11 --> 10:43:13
+Steve: You can see in the text that I need.
+
+10:43:11 --> 10:43:15
+Denise Stokowski: Blocking content is already merged, yes.
+
+10:43:11 --> 10:43:13
+Tanya: Mm-hmm.
+
+10:43:14 --> 10:43:18
+Steve: Yeah, but not all three of them together, right?
+
+10:43:15 --> 10:43:16
+Tanya: Mm-hmm.
+
+10:43:17 --> 10:43:18
+Denise Stokowski: Yeah.
+
+10:43:19 --> 10:43:26
+Tanya: So, how to do that? The three of them? How to merge the three content text alignment options?
+
+10:43:27 --> 10:43:32
+Tanya: I think in general, the binding experience is hard for us.
+
+10:43:28 --> 10:43:34
+Denise Stokowski: Yeah, we might have to take that one. It might be worth like looking into it a little more in detail.
+
+10:43:34 --> 10:43:35
+Tanya: Mmhm.
+
+10:43:34 --> 10:43:36
+Denise Stokowski: Yeah.
+
+10:43:37 --> 10:43:42
+Tanya: Okay, so might happen at this level of configuration.
+
+10:43:40 --> 10:43:46
+Denise Stokowski: And just one quick question, just so I'm clear, your content component is for, like.
+
+10:43:46 --> 10:43:48
+Denise Stokowski: Text blocks, basically.
+
+10:43:48 --> 10:43:49
+Denise Stokowski: Is that right?
+
+10:43:49 --> 10:43:51
+Tanya: It's basically this…
+
+10:43:51 --> 10:43:56
+Tanya: This element, the image, the title, the body.
+
+10:43:52 --> 10:43:53
+victor: Also has an image.
+
+10:43:54 --> 10:43:57
+Denise Stokowski: Oh, it's the whole thing, okay.
+
+10:43:56 --> 10:44:03
+Tanya: Yeah, this thing. And it can have, like, their own buttons also.
+
+10:44:05 --> 10:44:15
+Steve: Yeah, the contents are more, like, horizontal, and the blocks are stacked under each other to build the page, and then the contents go inside the blocks.
+
+10:44:15 --> 10:44:17
+Denise Stokowski: Yeah, okay.
+
+10:44:17 --> 10:44:24
+Denise Stokowski: So the content, yeah, I think in mine, I call them cards all the time, but, like, it's that idea. Okay.
+
+10:44:24 --> 10:44:25
+Tanya: Mmhm.
+
+10:44:28 --> 10:44:29
+Tanya: Okay.
+
+10:44:29 --> 10:44:30
+BER Hopper: Okay.
+
+10:44:30 --> 10:44:31
+BER Hopper: Em?
+
+10:44:32 --> 10:44:49
+BER Hopper: Maybe since we were on the topic of inspection, I saw there was a question in the chat. Might be worth, Gil, you have some things to share that would be good to discuss, I think. I love that without planning, you also talked about the idea of inspection.
+
+10:44:49 --> 10:44:55
+BER Hopper: That is the next task for my team, and I'd love to show you just the idea of what we want to have.
+
+10:44:55 --> 10:45:05
+BER Hopper: It's a 30-second video, but I do believe it will help answer a lot of your questions. Let's see. Let me just share for a second.
+
+10:45:10 --> 10:45:28
+BER Hopper: Welcome to what we perceive as Inspector Mode that allows you to interact between what you see on the canvas and the tree on the left, where exactly like you want, you are able to go over the tree itself and you will highlight on the canvas exactly where you are and what it is.
+
+10:45:29 --> 10:45:44
+BER Hopper: And of course, bi-directional from the canvas to the tree and both sides. And that is the first step that we want to implement as we move forward to also enable you the option to move it and also to interact with it on the fly later on as we move.
+
+10:45:44 --> 10:45:47
+BER Hopper: It's going to be 30 seconds, but it's interesting.
+
+10:45:50 --> 10:45:53
+BER Hopper: As you can see, you can automatically identify.
+
+10:45:53 --> 10:45:59
+BER Hopper: And also show also the nested aspect of the tree itself.
+
+10:46:14 --> 10:46:37
+BER Hopper: We felt that this is one of the aspects that as you have more and more uses of the tree, it becomes impossible to track where everything comes, and that is one of the core problems we'd want to fix with this. And of course, the idea is also that when you inspect it on the canvas and click, it will also travel on the tree itself and navigate to where it is, which is one of the other aspects you've asked, Tanya.
+
+10:46:37 --> 10:46:44
+BER Hopper: Uh, that is the next thing we want taken right now, and I see the smile on your face, and how much it fixes that problem for you.
+
+10:46:37 --> 10:46:38
+Tanya: Yeah.
+
+10:46:40 --> 10:46:44
+Tanya: Yeah, I think it's really…
+
+10:46:44 --> 10:46:47
+Tanya: Um, a better experience.
+
+10:46:47 --> 10:46:48
+Tanya: Nice.
+
+10:46:48 --> 10:47:01
+BER Hopper: Yes, I fully agree. We will also share this short video with you, so you can also add comments and feedback if you think something is missing, or some minor changes you think would just make your experience much better. We'll…
+
+10:47:01 --> 10:47:05
+BER Hopper: We're looking to hear for any feedback you have about that.
+
+10:47:02 --> 10:47:11
+Tanya: Yeah, so it's basically a little more WYSIWYG experience. I mean, not fully, probably, but just like…
+
+10:47:11 --> 10:47:16
+Tanya: Uh, in the way you can select the elements and have the…
+
+10:47:16 --> 10:47:29
+Tanya: the context within the tree and the other way around. It's kind of a WYSIWYG experience. Could you also edit the text? I'm not sure if that is possible. Probably not, right?
+
+10:47:22 --> 10:47:24
+BER Hopper: Exactly.
+
+10:47:29 --> 10:47:47
+BER Hopper: Not right now. We are inspecting that for a later phase, but this is just the fundamental part that we need to have in order to inspect deeper and check what we can have. So the goal right now is to implement this and then later enable the option to drag and drop and move them.
+
+10:47:37 --> 10:47:38
+Tanya: Mm-hmm.
+
+10:47:47 --> 10:47:53
+BER Hopper: Then later on, be able to double or triple click in order to try to edit things.
+
+10:47:52 --> 10:47:54
+Tanya: Sounds perfect.
+
+10:47:54 --> 10:47:55
+Tanya: Thank you.
+
+10:47:57 --> 10:47:59
+BER Hopper: Happy to share.
+
+10:47:59 --> 10:48:04
+Steve: I assume this requires code changes in the components, right?
+
+10:48:04 --> 10:48:06
+Steve: So we would have to…
+
+10:48:06 --> 10:48:09
+Steve: Have some kind of code that tells you which.
+
+10:48:10 --> 10:48:12
+Steve: Which… I don't know this.
+
+10:48:10 --> 10:48:24
+BER Hopper: So, I know that currently, uh, the base code already allows this, and we're checking exactly right now what is needed for the implementation itself. This is just a proof of concept that we have right now, based on the current implementation.
+
+10:48:22 --> 10:48:23
+Steve: Yep.
+
+10:48:24 --> 10:48:28
+Steve: Okay, and will that extend into fragments as well?
+
+10:48:28 --> 10:48:30
+BER Hopper: That is the goal.
+
+10:48:30 --> 10:48:32
+Steve: Okay, yeah, it looks great.
+
+10:48:33 --> 10:48:48
+BER Hopper: Maybe, uh, it might be good, one, if you have a point of view, to share a sync, some of the thoughts on integration path, because that could be a good thing to give us feedback on as well, depending on, um…
+
+10:48:48 --> 10:48:50
+BER Hopper: I don't know, it's funny.
+
+10:48:51 --> 10:48:58
+Josh Purcell: Sorry, Gil, would you mind just showing that video again? There's one thing — sorry to cut across to Jason, but there's just one thing I want to double check.
+
+10:48:58 --> 10:48:59
+BER Hopper: Of course.
+
+10:48:58 --> 10:49:00
+Josh Purcell: That would be good to get feedback on.
+
+10:49:02 --> 10:49:04
+Josh Purcell: So, within the…
+
+10:49:04 --> 10:49:07
+Josh Purcell: Filter settings, uh…
+
+10:49:07 --> 10:49:11
+Josh Purcell: So if you skip to the end when you choose the options, yeah, here.
+
+10:49:12 --> 10:49:23
+Josh Purcell: Uh, and you say show implementation components, and then it… so at the moment in the tree, you have stuff hidden, and then when you say show implementation components, you show the whole tree? Is that correct?
+
+10:49:23 --> 10:49:24
+BER Hopper: Yes.
+
+10:49:25 --> 10:49:31
+Josh Purcell: Yeah, I'd just be curious to get feedback from everyone as to.
+
+10:49:31 --> 10:49:35
+Josh Purcell: Like, would they want the whole tree shown or just?
+
+10:49:35 --> 10:49:39
+Josh Purcell: Or, like, here where we hide we hide some stuff that isn't being used.
+
+10:49:39 --> 10:49:47
+BER Hopper: I think that's a big part of the reason why we allow it as a toggle to show, you know, only if you would want to actually inspect that.
+
+10:49:47 --> 10:49:52
+BER Hopper: Are you asking about a hybrid solution in between?
+
+10:49:51 --> 10:49:55
+Josh Purcell: Well, I'm just wondering if, um…
+
+10:49:55 --> 10:50:01
+Josh Purcell: If it should be defaulted on or off, just curious to hear from Steve or Tanya.
+
+10:50:01 --> 10:50:02
+Josh Purcell: Uh, on that.
+
+10:50:04 --> 10:50:10
+Randy's Donuts - SMBP 3100 - 2FL: I would definitely say leave it to the user, put it in local storage, let keep their previous selection.
+
+10:50:11 --> 10:50:16
+Randy's Donuts - SMBP 3100 - 2FL: There's gonna be users that want it always on, and there's gonna be people who don't want to see that level of…
+
+10:50:16 --> 10:50:17
+Randy's Donuts - SMBP 3100 - 2FL: Detail.
+
+10:50:20 --> 10:50:23
+BER Hopper: Thank you. Valid input.
+
+10:50:21 --> 10:50:22
+Tanya: Oh, okay.
+
+10:50:23 --> 10:50:27
+Randy's Donuts - SMBP 3100 - 2FL: This is very exciting, guys.
+
+10:50:27 --> 10:50:43
+Randy's Donuts - SMBP 3100 - 2FL: And I'm excited about the idea that we probably won't have to handwrite the integration for this inspector mode the way we have with the live preview behavior, since a lot of that's going to be running through the experiences SDK. I believe that is what you were saying, Gil.
+
+10:50:43 --> 10:50:45
+BER Hopper: Yes.
+
+10:50:44 --> 10:50:46
+Randy's Donuts - SMBP 3100 - 2FL: Beautiful.
+
+10:50:46 --> 10:50:53
+Randy's Donuts - SMBP 3100 - 2FL: You also mentioned that you are putting in more interactive elements with the inspector.
+
+10:50:53 --> 10:50:57
+Randy's Donuts - SMBP 3100 - 2FL: Um, do you envision it always being used from the…
+
+10:50:57 --> 10:51:02
+Randy's Donuts - SMBP 3100 - 2FL: Editor and the experiences preview.
+
+10:51:02 --> 10:51:16
+Randy's Donuts - SMBP 3100 - 2FL: Uh, window as we're seeing it right now, or is there a path where it would be enabled on, say, a staging site for someone to make a quick change to, say, button text without going into the full, uh, editor?
+
+10:51:18 --> 10:51:33
+BER Hopper: I'd say it's a good question. We haven't gotten that far yet. This is, uh, we just started investigating what we could do and what could it be used, but I will follow that through with my team and say, let's look into it.
+
+10:51:33 --> 10:51:35
+Randy's Donuts - SMBP 3100 - 2FL: Excellent.
+
+10:51:35 --> 10:51:40
+Randy's Donuts - SMBP 3100 - 2FL: To speak a little bit to Josh's point.
+
+10:51:40 --> 10:51:46
+Randy's Donuts - SMBP 3100 - 2FL: We are… we have some folks who are a lot more focused on just.
+
+10:51:46 --> 10:51:52
+Randy's Donuts - SMBP 3100 - 2FL: Building out pages, and they have a very explicit template they use for blog posts.
+
+10:51:52 --> 10:52:05
+Randy's Donuts - SMBP 3100 - 2FL: And they just want to be able to clone a blog post, put in the stuff that they're announcing, and move on. They are looking for the absolute fewest number of toggles, so that they just focus on.
+
+10:52:05 --> 10:52:12
+Randy's Donuts - SMBP 3100 - 2FL: putting in the copy, which they've largely drafted somewhere else, adding assets, hitting publish, and being done.
+
+10:52:12 --> 10:52:18
+Randy's Donuts - SMBP 3100 - 2FL: Optimizing for the fewest number of clicks for that user group is going to be very, very valuable.
+
+10:52:18 --> 10:52:30
+Randy's Donuts - SMBP 3100 - 2FL: But at the same time, we have our more dedicated marketing pages that are full SEM, that have a design team that really want to have a high level of flexibility.
+
+10:52:30 --> 10:52:44
+Randy's Donuts - SMBP 3100 - 2FL: So, it is one of these things where, as a customer, we know it's not easy for you, but we're asking for both extremes, both the very, very minimal, extreme hand-holding, very few options, just let me get it done.
+
+10:52:44 --> 10:52:58
+Randy's Donuts - SMBP 3100 - 2FL: but also high flexibility, high control for the groups and pages where we need it. And so having this kind of toggle where users can select which experience they're going to be getting by default, I think is going to be really, really helpful.
+
+10:53:01 --> 10:53:14
+BER Hopper: I'm really happy to hear that. That is what we are trying to tackle. We know we have different types of clients, and each one needs something else to be successful, and we want to offer all those options.
+
+10:53:15 --> 10:53:17
+Randy's Donuts - SMBP 3100 - 2FL: Nice. Thank you.
+
+10:53:21 --> 10:53:31
+BER Hopper: How much is the time? I see we have about 7 min left, and there was. One topic that we have Josh on to cover that relates to.
+
+10:53:31 --> 10:53:39
+BER Hopper: management of templates across your organization. I know, Jason, in the early stages, we had discussed your, um…
+
+10:53:39 --> 10:53:51
+BER Hopper: custom-built solution to manage templates and distribute templates. Um, so Josh had something in that, uh, vein to get your feedback on. Uh, so Josh, I'll hand it over to you, but, uh, yeah.
+
+10:53:51 --> 10:53:55
+Josh Purcell: Okay, cool. I'll see. Hopefully I can cover everything.
+
+10:53:55 --> 10:53:57
+Josh Purcell: In seven minutes.
+
+10:53:57 --> 10:54:12
+Josh Purcell: But we, on our team, uh, we're looking particularly at this thing of, like, how can we help teams on a higher level than what we were described today? So, what we're looking to introduce is this idea called design libraries.
+
+10:54:12 --> 10:54:27
+Josh Purcell: Which is like a central repository for managing core things that you want to do. And so, in order to do that, we want to dedicate a source of truth, and that source of truth would be a space with one environment.
+
+10:54:28 --> 10:54:44
+Josh Purcell: And the idea is that you would have your components, your templates, you would import your tokens or your kind of core design system into this library for most use cases. You could have a number of like design libraries within here. And then this is the place that you distribute from.
+
+10:54:44 --> 10:54:52
+Josh Purcell: So you would have, like, one source of truth that you would share across, uh, different spaces, which we would assume you would, like, how teams would be managed.
+
+10:54:52 --> 10:55:06
+Josh Purcell: And so the idea is that, uh, within these libraries, um, you have, uh… it's like a package of everything together, so you have, like, your templates, your components, your tokens, everything that makes up that, uh…
+
+10:55:06 --> 10:55:11
+Josh Purcell: Like, that package of design, entities that you want to share with your team.
+
+10:55:11 --> 10:55:29
+Josh Purcell: And so, you can create within the library, you can, like, go into your folders and move stuff into the library, or within the library itself, you can also add stuff in here as well. Once you're happy with everything, it's currently in the draft state, we haven't shared it with any spaces.
+
+10:55:29 --> 10:55:46
+Josh Purcell: And we have forty six entities in here which haven't been shared. But when you are happy with it, you can create every time you share it, you have to create a a version. So to help, like, version control. So, and when we create a version.
+
+10:55:46 --> 10:55:50
+Josh Purcell: And we're we're creating a snapshot of that of that library in time.
+
+10:55:51 --> 10:56:07
+Josh Purcell: And here, what we do is you share it to a space. And when you're sharing it to a space, you're not installing it, you're just making it available. And when you share it to a space, it can be used in any environment. And eventually, what we want to introduce is the ideal of.
+
+10:56:07 --> 10:56:11
+Josh Purcell: idea of additional governance on each version.
+
+10:56:11 --> 10:56:28
+Josh Purcell: So, you can lock, a version, which would mean that all the components, all the templates, all the tokens can't be changed within that, within that space environment. So things like tokens or core entities can't be changed or or or, like, edited.
+
+10:56:28 --> 10:56:36
+Josh Purcell: Um, yeah, once you've kind of gone through this… actually, sorry, I forgot to check what spaces I'm installing into. So, uh…
+
+10:56:36 --> 10:56:39
+Josh Purcell: Nowhere, Luna.
+
+10:56:39 --> 10:56:43
+Josh Purcell: And then once you share them into that space.
+
+10:56:45 --> 10:56:47
+Josh Purcell: When you go to the…
+
+10:56:47 --> 10:56:58
+Josh Purcell: the available space for it, you go to the same design system tab. We can see here that we have this. It isn't installed yet.
+
+10:56:58 --> 10:56:59
+Josh Purcell: And…
+
+10:56:59 --> 10:57:07
+Josh Purcell: And this can be only done by certain user types, but when you're ready to install it, you can…
+
+10:57:07 --> 10:57:17
+Josh Purcell: review. In this case, our content model has also been moved with our with because there's bindings attached to these content types.
+
+10:57:17 --> 10:57:32
+Josh Purcell: error to these components and templates, but there was no issues. So we will have, like, a way to, like, help you… help you, like, make sure that you don't introduce any breaking changes. But in this instance, there's nothing to, like, manage, so we can just install it into this. And so here, then, we have…
+
+10:57:33 --> 10:57:52
+Josh Purcell: all the… everything moves into this version. And then if… this one isn't locked, but if we wanted to say a new version where everything's locked, we can create a new version and make it available, and then the local team installs it when they're ready. And then there's a version history as well, so that if there's any issues, you can always roll back to the.
+
+10:57:52 --> 10:58:06
+Josh Purcell: to the previous one as well. So, the core of the idea is, like, having a central library as a source of truth that you can govern and distribute, and then eventually probably start layering in other asks in regards to, like.
+
+10:58:06 --> 10:58:16
+Josh Purcell: having specific, um, locking elements for certain components, or it's being able to make, uh, changes for certain entities they can distribute.
+
+10:58:16 --> 10:58:20
+Josh Purcell: Everything is duplicated, so…
+
+10:58:20 --> 10:58:33
+Josh Purcell: what happens in the source environment versus the target environment doesn't matter. In order to make a change, you need to make a snapshot, make it available, and then the local team has to install it then.
+
+10:58:33 --> 10:58:40
+Josh Purcell: um so it any there's no like uh any change has to be deliberate essentially.
+
+10:58:41 --> 10:58:42
+Josh Purcell: And.
+
+10:58:42 --> 10:58:48
+Josh Purcell: So that's an extreme whistle-stop tour of the concept.
+
+10:58:48 --> 10:58:50
+Josh Purcell: Yeah.
+
+10:58:50 --> 10:58:56
+Josh Purcell: I think, Rodolphe, you mentioned that there was an ask for something similar to this, so if there's…
+
+10:58:56 --> 10:59:03
+Josh Purcell: bits missing or bits resonating, uh, I'd love to hear, and then also I can delve into more details or any information that's missing.
+
+10:59:04 --> 10:59:06
+Steve: I think C would be useful, Josh.
+
+10:59:06 --> 10:59:08
+Steve: That would be really useful for us.
+
+10:59:08 --> 10:59:17
+Randy's Donuts - SMBP 3100 - 2FL: Yeah, that's very exciting. Couple questions. You mentioned that the content type is part of the library binding.
+
+10:59:17 --> 10:59:23
+Randy's Donuts - SMBP 3100 - 2FL: What happens if there is a custom content type that's specific to a single space?
+
+10:59:23 --> 10:59:35
+Randy's Donuts - SMBP 3100 - 2FL: And do we then have to copy that into the core library, or is there an opportunity to, say, clone the library template and then point it to that space-specific content type?
+
+10:59:35 --> 10:59:41
+Josh Purcell: So currently at the moment, it's just duplication. So the content type will be copied as well.
+
+10:59:41 --> 10:59:44
+Josh Purcell: and then moved into the target environment.
+
+10:59:44 --> 10:59:53
+Randy's Donuts - SMBP 3100 - 2FL: I think the question though is more about if there is a space specific content type that we don't want to be part of a core library.
+
+10:59:54 --> 10:59:59
+Josh Purcell: Unless you want to do a cross-space reference, maybe, to point…
+
+10:59:59 --> 11:00:02
+Josh Purcell: To that content type, uh…
+
+11:00:03 --> 11:00:06
+Josh Purcell: I'm not entirely sure if that would work, but…
+
+11:00:05 --> 11:00:07
+Steve: Would that matter?
+
+11:00:05 --> 11:00:14
+Denise Stokowski: Yeah. But Jason, is your question is more like maybe, Josh, it's similar to maybe questions I raised too.
+
+11:00:06 --> 11:00:07
+Josh Purcell: Alright.
+
+11:00:14 --> 11:00:20
+Denise Stokowski: Basically, what you would want, Jason, is, like, the component.
+
+11:00:20 --> 11:00:25
+Denise Stokowski: is, like, the same component, but I want to bind it…
+
+11:00:25 --> 11:00:29
+Denise Stokowski: differently in that space. Is that the scenario?
+
+11:00:29 --> 11:00:32
+Denise Stokowski: you're articulating.
+
+11:00:30 --> 11:00:44
+Randy's Donuts - SMBP 3100 - 2FL: Yeah, there's two ways I can see it, and Josh, I think you're already going down the cloning route, which I think is probably the better fit here. You would build out the library with an assumption about the content model that it binds to.
+
+11:00:44 --> 11:00:57
+Randy's Donuts - SMBP 3100 - 2FL: As long as when it's in the space, there's an opportunity to clone the template and at the space, then point the cloned copy to the space specific content model, I'm good.
+
+11:00:57 --> 11:01:03
+Randy's Donuts - SMBP 3100 - 2FL: But as long as we have a way, a path forward to do that, because there are definitely going to be cases where we have.
+
+11:01:03 --> 11:01:10
+Randy's Donuts - SMBP 3100 - 2FL: space-specific things that we want to map to a core UI design without having to do a lot of work.
+
+11:01:10 --> 11:01:17
+Josh Purcell: And I guess is the concern that you might have is that if you have this specific content type to this certain space.
+
+11:01:17 --> 11:01:30
+Josh Purcell: every time you want to make a change to that or keep it succinct across your spaces, then every time you have to create a version and make it available to those spaces, is that right? Okay, yeah.
+
+11:01:27 --> 11:01:29
+Randy's Donuts - SMBP 3100 - 2FL: Yep.
+
+11:01:30 --> 11:01:37
+Randy's Donuts - SMBP 3100 - 2FL: Yeah. And so that's the duplicative work that I'd love to avoid. But, you know, I recognize that there is an inherent challenge to that.
+
+11:01:34 --> 11:01:35
+Josh Purcell: Yeah.
+
+11:01:37 --> 11:01:44
+Josh Purcell: Yeah, we basically had a fork in the road at the start of this journey, where it's like, do we have point of reference or duplication?
+
+11:01:43 --> 11:01:45
+Randy's Donuts - SMBP 3100 - 2FL: Mm-hmm.
+
+11:01:44 --> 11:01:49
+Josh Purcell: And I think the starting point made sense for control to have duplication, but…
+
+11:01:49 --> 11:01:57
+Josh Purcell: It is something that's come up in regards to things like tokens and different things where you want to make a change once and populate everywhere.
+
+11:01:57 --> 11:02:00
+Josh Purcell: Um, so yeah, the more use cases you can share.
+
+11:02:00 --> 11:02:03
+Josh Purcell: The hardest to get on the priority list.
+
+11:02:03 --> 11:02:06
+Josh Purcell: And the other thing that I forgot to mention is that.
+
+11:02:06 --> 11:02:08
+Josh Purcell: Uh, although the…
+
+11:02:08 --> 11:02:22
+Josh Purcell: the kind of UI element of this isn't available in the web app, the APIs are available, so if it is something that you want to kind of test around yourselves, or if there's specific use cases and a need that, like.
+
+11:02:22 --> 11:02:35
+Josh Purcell: It's still available to build on your side and to be able to move things around, particularly around that idea of you can now copy and move things across spaces, which is still helpful. You just need maybe some developer help with that.
+
+11:02:35 --> 11:02:38
+Randy's Donuts - SMBP 3100 - 2FL: Okay, excellent. Thank you, sir.
+
+11:02:41 --> 11:02:43
+BER Hopper: Oh, right.
+
+11:02:43 --> 11:02:53
+BER Hopper: I think we're at time. Just any last questions or things that we should cover before we wrap this one?
+
+11:02:57 --> 11:03:04
+Josh Purcell: I guess, just from my side, if you do have interest in the topic, if you want us to send on stuff around.
+
+11:03:04 --> 11:03:13
+Josh Purcell: API documentation or anything like that, let us know. We can try to connect you with someone on our team as well, if you want to do a POC or something like that.

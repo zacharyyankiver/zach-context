@@ -1,0 +1,749 @@
+07:00:45 --> 07:00:48
+Zachary Yankiver: It's black winter hat time.
+
+07:00:49 --> 07:00:51
+Tyler Pina: Aaron Lee, good morning.
+
+07:00:51 --> 07:00:52
+Zachary Yankiver: Good morning.
+
+07:00:53 --> 07:00:58
+Zachary Yankiver: I just like to see we're coming to this meeting as a united front.
+
+07:00:58 --> 07:01:01
+Zachary Yankiver: On the same team.
+
+07:01:02 --> 07:01:05
+Zachary Yankiver: There we go. Yeah.
+
+07:01:13 --> 07:01:16
+Zachary Yankiver: How's the day been for you, Manuel?
+
+07:01:15 --> 07:01:26
+Manuel Spagnolo: It's alright. I've been preparing a demo for Mercedes. I want to know what we're doing with Exo next week, and why we're not fixing CMS for them.
+
+07:01:26 --> 07:01:27
+Manuel Spagnolo: So.
+
+07:01:28 --> 07:01:31
+Manuel Spagnolo: I have to make it interesting.
+
+07:01:29 --> 07:01:30
+Zachary Yankiver: Mmhm.
+
+07:01:33 --> 07:01:36
+Zachary Yankiver: Exo is your solution.
+
+07:01:34 --> 07:01:40
+Manuel Spagnolo: Yeah, or the reason why we're not fixing your CMS. So, you know, I have to set it both ways.
+
+07:01:36 --> 07:01:38
+Zachary Yankiver: It'll fix it all.
+
+07:01:42 --> 07:01:44
+Jared Jolton: It's.
+
+07:01:45 --> 07:01:50
+Zachary Yankiver: Chris, have you joined us in Colorado? Is that the background you got there?
+
+07:01:50 --> 07:01:56
+Chris Dun: I have not, no. I lived in Canada a while ago, and this is, yeah.
+
+07:01:56 --> 07:01:58
+Chris Dun: Hold home down for a while.
+
+07:01:56 --> 07:01:58
+Zachary Yankiver: Ah, okay.
+
+07:01:58 --> 07:02:00
+Zachary Yankiver: So, the Rocky.
+
+07:01:58 --> 07:02:00
+Chris Dun: Other end of the rock is from you guys.
+
+07:02:00 --> 07:02:04
+Zachary Yankiver: Yeah, other part of the Rockies. A piece of us.
+
+07:02:06 --> 07:02:12
+Zachary Yankiver: Alright, we… I think we have mostly everyone just waiting on Ben to join, and then we could get started.
+
+07:02:14 --> 07:02:16
+Zachary Yankiver: There he is.
+
+07:02:16 --> 07:02:23
+Zachary Yankiver: All right. I think we've got everyone we need to get this going.
+
+07:02:24 --> 07:02:26
+Zachary Yankiver: Ben, you look confused.
+
+07:02:29 --> 07:02:32
+Zachary Yankiver: Can you hear us? Is that the problem?
+
+07:02:31 --> 07:02:34
+Ben Golden: Yeah, I can hear. What's up?
+
+07:02:32 --> 07:02:39
+Zachary Yankiver: Okay, sorry, you looked really confused for a second, so I just wanted to make sure you were good.
+
+07:02:38 --> 07:02:43
+Ben Golden: I woke up, like, 2 minutes ago. I went to a concert last night. Sorry.
+
+07:02:43 --> 07:02:53
+Zachary Yankiver: That's fair. Yeah, you you have a better reason to be tired. My son was up with a fever all night, so that that's that was fun.
+
+07:02:53 --> 07:02:54
+Ben Golden: Significantly.
+
+07:02:53 --> 07:02:54
+Zachary Yankiver: Uh…
+
+07:02:54 --> 07:02:56
+Ben Golden: That's fun.
+
+07:02:56 --> 07:02:59
+Ben Golden: It was Macklemore Manuel.
+
+07:03:02 --> 07:03:06
+Ben Golden: All right. I think everybody's here, yeah?
+
+07:03:05 --> 07:03:09
+Zachary Yankiver: Yeah, do you want me to kick it off, or do you want to?
+
+07:03:07 --> 07:03:10
+Ben Golden: Sure. Fire away, Zach.
+
+07:03:10 --> 07:03:14
+Zachary Yankiver: Yeah. So just want to.
+
+07:03:15 --> 07:03:32
+Zachary Yankiver: have a conversation, have a little bit more back and forth in real time, as opposed to going back and forth on comments on the RFC, because we all know that could take a little bit of time. But appreciate Daniel and Manuel for reviewing.
+
+07:03:32 --> 07:03:43
+Zachary Yankiver: what Tyler put together. I think, um, you know, your feedback is important, and we want to make sure we address it. Seemed like most of the pushback was related to.
+
+07:03:43 --> 07:03:48
+Zachary Yankiver: product decisions, um, not necessarily the technical side of it, so…
+
+07:03:48 --> 07:04:04
+Zachary Yankiver: figured we can use this time to kind of talk through, um, what your pushback was, and give you our take on why we think it's still valuable and important to move forward. Um, so a little bit of background on Design Sets, if you're not.
+
+07:04:04 --> 07:04:20
+Zachary Yankiver: If you weren't made aware, or if it wasn't clear in the PRD, this came out of the DPP program. Multiple customers were asking for ways to… Sorry, and for you, Chris, as well. I didn't mean to leave you out there.
+
+07:04:20 --> 07:04:28
+Zachary Yankiver: Um, so the, the, this, the feedback came from DPP to, that they needed a way to, um, assign and group.
+
+07:04:29 --> 07:04:38
+Zachary Yankiver: uh, design properties in a way that makes it a lot easier on the experience-building side for the marketers. So…
+
+07:04:38 --> 07:04:48
+Zachary Yankiver: the persona here that we're trying to serve is not just the marketer, where they can now go into a component in the Experience Builder and just select a.
+
+07:04:48 --> 07:05:08
+Zachary Yankiver: what would essentially be a variant of that component to assign it and display it on the experience, but also give the flexibility to the designer to be able to go into the component or template and be able to start structuring what we're calling these Design Sets.
+
+07:05:08 --> 07:05:23
+Zachary Yankiver: Um, and figuring out all the different, let's call it, say, variants of what a component could look like, but it could be from a coded component all the way up through a composed component, um, and making sure that.
+
+07:05:23 --> 07:05:38
+Zachary Yankiver: We can have those props set to specific tokens and then trickling down to that marketer experience I was talking about. So that is the purpose and the pain we're trying to alleviate.
+
+07:05:38 --> 07:05:40
+Zachary Yankiver: Um, and…
+
+07:05:40 --> 07:05:51
+Zachary Yankiver: based on your feedback, uh, I think one thing I want to call out is, although we are fully aware that those variant props could be set up in.
+
+07:05:51 --> 07:06:02
+Zachary Yankiver: uh, customer code base and their front-end code base, um, we're not seeing a lot of that. I would say, like, a lot of our ICP, uh, they're…
+
+07:06:02 --> 07:06:08
+Zachary Yankiver: design system is not at that level of maturity. However.
+
+07:06:08 --> 07:06:19
+Zachary Yankiver: That is definitely another way it could be accomplished, but we want to be able to give that flexibility to the designer to be able to make those decisions so that we can.
+
+07:06:20 --> 07:06:26
+Zachary Yankiver: um, make the process of designer designing the different variants in.
+
+07:06:26 --> 07:06:41
+Zachary Yankiver: Figma passing that on to developers who need to put it into code, and then designers going back and creating those templates. I think this solution really shrinks that end-to-end process and alleviates some of that friction.
+
+07:06:41 --> 07:06:46
+Zachary Yankiver: Um, and so that's why we wanted to move forward. Ben, if you wanted to add anything?
+
+07:06:46 --> 07:06:52
+Ben Golden: Not much. Just one little thing I wanted to add is, like, essentially…
+
+07:06:53 --> 07:06:58
+Ben Golden: like, the… one of the distillations of what Zach was saying is that.
+
+07:06:58 --> 07:07:08
+Ben Golden: Yes, absolutely. You could just update your design system to accomplish the same thing that Design Sets is doing, but what we're trying to do is avoid.
+
+07:07:08 --> 07:07:11
+Ben Golden: forcing you to do that to adopt Exo.
+
+07:07:11 --> 07:07:21
+Ben Golden: Like, design systems in general are a representation, at least today, are a representation of kind of, like, a collaboration between designers and engineers.
+
+07:07:21 --> 07:07:39
+Ben Golden: this is the design system that I need, this is the front-end implementation of that. Those two things meet up in a design system. We're introducing a new persona, right, who needs a much more simplified understanding of how to interact with that design system, and we just don't want to force you to have to.
+
+07:07:39 --> 07:07:53
+Ben Golden: you know, kind of make changes to your design system before you can even import it and start using Exo. While that would work, while you could absolutely do that, we're trying to not create that overhead, um, to adopt Exo.
+
+07:07:57 --> 07:07:59
+Ben Golden: Chris?
+
+07:08:00 --> 07:08:01
+Zachary Yankiver: Chris?
+
+07:08:00 --> 07:08:10
+Chris Dun: Sorry, I'm juggling. I have children running around for extra requests for time on devices and crap. And yeah, I know you're sympathetic.
+
+07:08:08 --> 07:08:13
+Manuel Spagnolo: I think you're muted. I don't know if it's me.
+
+07:08:10 --> 07:08:11
+Chris Dun: this…
+
+07:08:13 --> 07:08:15
+Ben Golden: I can hear him.
+
+07:08:13 --> 07:08:15
+Chris Dun: It's…
+
+07:08:14 --> 07:08:16
+Zachary Yankiver: Yeah, I hear him.
+
+07:08:15 --> 07:08:17
+Chris Dun: Yeah, it should be okay.
+
+07:08:15 --> 07:08:17
+Manuel Spagnolo: Oh, I cannot hear anybody, sorry, it's me then.
+
+07:08:19 --> 07:08:34
+Chris Dun: Um, I just want to talk based off of the point you guys made, because it is literally… I wrote a bunch of notes before we stepped into this meeting, because we had a conversation, I think, nearly a month ago now. Tyler, Jared, you guys and I had sat down with Thomas and Mark.
+
+07:08:34 --> 07:08:42
+Chris Dun: And this was one of the big points, right? Um, this has come up in a couple of different places. Like, one of the other things we talked about here is…
+
+07:08:42 --> 07:08:59
+Chris Dun: better articulating to customers the trade-off you make about which level of granularity you model in the design system and which you model in Exo, right? Like, one of the examples I tend to use when we talk about this stuff is the Porsche one, um, because it spans both of these.
+
+07:08:59 --> 07:09:13
+Chris Dun: Former, I think, is a bad example. In this case, it is a very granular component system. If you go to the Porsche one, um, effectively, you've got everything down in atomic design language from, like, just atoms of text.
+
+07:09:13 --> 07:09:19
+Chris Dun: All the way up to these real high-level partials where there's entire, uh, sorry, not partials, uh…
+
+07:09:21 --> 07:09:27
+Chris Dun: templates, where they have, like, entire pages and admin panels and stuff like this. It spans the full spectrum.
+
+07:09:27 --> 07:09:33
+Chris Dun: Like, it very much changes the kind of day-to-day experience you have in Exo.
+
+07:09:33 --> 07:09:40
+Chris Dun: depending on whether you go to the really granular stuff, like text, at which point all the composition happens in Exo.
+
+07:09:40 --> 07:09:53
+Chris Dun: And you've got a lot more room to eject from your design system, right? Like, this is a lot of freedom and flexibility versus bringing in these bigger pre-configured things, um, where there are more, like, organisms or molecules where.
+
+07:09:53 --> 07:10:03
+Chris Dun: The kind of side walls, the guards around the design system are a lot more strict, but also you lose the flexibility, obviously, as a result, right?
+
+07:10:03 --> 07:10:10
+Chris Dun: And I think, to your point, this is exactly the same problem, right? Like, you can do this in the DSM.
+
+07:10:10 --> 07:10:26
+Chris Dun: If we tell customers all of a sudden that, hey, we're gonna support it in Exo as well as we have done with composed components, the chance or the door opens here to, you can back yourself into a corner like this is content modeling all over again, where if you get the schema wrong and these decisions are.
+
+07:10:26 --> 07:10:34
+Chris Dun: bad. Actually, as time goes on, the product is going to get harder for you to use to maintain all of this stuff.
+
+07:10:34 --> 07:10:41
+Chris Dun: That's not to say we shouldn't do it, but I think we have to be very, very clear about the fact that you are trading off.
+
+07:10:41 --> 07:10:44
+Chris Dun: Quite a lot by doing so.
+
+07:10:44 --> 07:10:45
+Chris Dun: Um…
+
+07:10:45 --> 07:10:52
+Chris Dun: my starting point on this would be the DSM is the better place to solve this. Like, I was reading back through.
+
+07:10:52 --> 07:10:58
+Chris Dun: the DTCG spec this morning, just refreshing my memory on tokens and stuff like that.
+
+07:10:58 --> 07:11:14
+Chris Dun: And there is a lot of provenance already there for these things. Like you can create sets of tokens together. And I learned this morning, I, I will raise my hand and say, I have no idea. They also support this concept of modifiers and contexts. So things like I have this.
+
+07:11:14 --> 07:11:30
+Chris Dun: group of design tokens that represent button or button primary. There is that for a set. There is also another modifier that or another construct in DTCG that allows you to apply variants over the top. So this would be like light or dark.
+
+07:11:30 --> 07:11:33
+Chris Dun: called high contrast style theming.
+
+07:11:33 --> 07:11:38
+Chris Dun: And that is so close to what we're trying to solve here that I think it is…
+
+07:11:38 --> 07:11:48
+Chris Dun: Like, we have to be very careful whereabout this gets solved, right? And part of my objection to this right now, to be honest, is the level at which we're solving it, and also…
+
+07:11:48 --> 07:11:56
+Chris Dun: the part in the process. I appreciate we do have signal on this, but it is from a very small cohort of customers.
+
+07:11:56 --> 07:11:58
+Chris Dun: Um, so…
+
+07:11:58 --> 07:12:14
+Chris Dun: It's great that we have feedback. It's good that people are asking for it. I would pause and just ask, what specifically are they asking for? Like, is it actually the solution we're delivering here, or is this just something that goes in a backlog of, we know people need this?
+
+07:12:14 --> 07:12:23
+Chris Dun: Like, if customer signal is the prioritization metric, like, we have a bunch of things where there are several million of ARR parked against those in an ideas board where we don't touch them.
+
+07:12:24 --> 07:12:25
+Chris Dun: So…
+
+07:12:25 --> 07:12:37
+Chris Dun: I… to come back to, I guess, a couple of the points that are in the original doc and the original conversation here, which is I wholly support the idea of it. I can totally buy that we need to do something to do this.
+
+07:12:37 --> 07:12:46
+Chris Dun: I'm not confident that I can point at this as a solution right now and say that will solve the best set of problems for customers' needs going forward.
+
+07:12:46 --> 07:12:54
+Chris Dun: And if we have the luxury of the time to wait for that, I would prefer to wait for it and to make sure that we are clear we're delivering the right solution to the problem.
+
+07:12:59 --> 07:13:12
+Ben Golden: Yeah, I mean, I guess the… it's true that DPP is a relatively small set of customers. I think what gives us so much confidence on the product side that we do need to build this is that it's been…
+
+07:13:14 --> 07:13:19
+Ben Golden: Like, it's a very high percentage of the small cohort that we do have.
+
+07:13:19 --> 07:13:30
+Ben Golden: And the kind of conversations that we've had to them have been very explicit and clear about the kind of need that they have.
+
+07:13:30 --> 07:13:43
+Ben Golden: I don't know, makes it very hard for me to believe that even if that cohort… even if we had a much larger cohort, that we wouldn't still be looking at a very large portion of… of…
+
+07:13:43 --> 07:13:46
+Ben Golden: Customers, like, asking for the same thing.
+
+07:13:46 --> 07:13:57
+Ben Golden: Um, just, you know, just from the sort of qualitative and quantitative, um, you know, kind of emphasis and ubiquity of this request.
+
+07:13:57 --> 07:14:01
+Zachary Yankiver: Yeah, um, to pile on there, uh, like…
+
+07:14:02 --> 07:14:12
+Zachary Yankiver: we had a call with Snap recently, a couple of weeks ago, um, and, like, their big nitpick around Exo was…
+
+07:14:12 --> 07:14:31
+Zachary Yankiver: when they were trying to sort through the tokens that they need to assign, like, the list of tokens and the way that they named the tokens, um, behind the scenes just, like, made it very, um, difficult for a marketer to make a decision on what to select.
+
+07:14:31 --> 07:14:36
+Zachary Yankiver: In the experience editor, and that was… so it wasn't, like.
+
+07:14:36 --> 07:14:52
+Zachary Yankiver: the request was not specifically, hey, we need a way to, like, name and group these, um, but it was more so, like, this experience is extremely painful. So, Chris, to your question, like, is this the exact solution?
+
+07:14:52 --> 07:15:09
+Zachary Yankiver: Um, maybe not, like, there's a possibility that this might not be the exact thing that folks are asking for. This is our assumption as to, like, what will solve this and solve other pain points around that experience. So, like, this is our.
+
+07:15:09 --> 07:15:24
+Zachary Yankiver: best educated guess on what the solution could be. Now, if we've got, uh, some… some pushback around this solution itself, then, like, open to that conversation as well, but I think this is just what… what we think.
+
+07:15:24 --> 07:15:27
+Zachary Yankiver: So we'll we'll give the best experience going forward.
+
+07:15:30 --> 07:15:44
+Chris Dun: I just want to pick up on that one. Is this actually the ideal… like, if I took away all the time constraints and budget and all the rest of that for a second, is this the ideal solution to put things on components?
+
+07:15:44 --> 07:15:59
+Chris Dun: Because my understanding was that if we were doing a clean slate, infinite blue sky kind of thing on this, it would be to centralize where these variant sets happen, and you could kind of have another entity that backs it, and you reuse these things by assigning them onto components.
+
+07:15:59 --> 07:16:11
+Chris Dun: So, again, part of the question here is, like, I'm not challenging the idea necessarily that we need some way to represent this. Is it… do we know enough now to take a swing at this, and will I be confident.
+
+07:16:11 --> 07:16:15
+Chris Dun: Like, if we put this out there, that we're not backing ourselves into a corner.
+
+07:16:15 --> 07:16:17
+Zachary Yankiver: Yeah.
+
+07:16:15 --> 07:16:18
+Chris Dun: or adding complexity, right?
+
+07:16:18 --> 07:16:34
+Zachary Yankiver: Correct me if I'm wrong, Tyler, but I think the direction we went with is that exactly, we're not, like, attaching them strictly to components, but we're creating those entities, and then that gives us more of that flexibility depending on.
+
+07:16:34 --> 07:16:39
+Zachary Yankiver: And what further feedback and and signals we get right.
+
+07:16:39 --> 07:16:53
+Tyler Pina: Not quite. Chris, last time we spoke, I think you're right. The solution that we were kind of proposing from this side was to go with that new entity approach. We create this idea of a design set and CF entities, use a bunch of references to tie those to components and.
+
+07:16:53 --> 07:17:03
+Tyler Pina: properties and whatever else that we need to make this happen. And we had a lot of conversations over the last couple weeks to kind of decide whether that level of complexity was.
+
+07:17:03 --> 07:17:18
+Tyler Pina: really necessary for this solution. And we ended up coming to the conclusion that this, in our opinion, like simplified approach of just adding the idea of a design set to the design property union might be a better way to go about it just because.
+
+07:17:18 --> 07:17:29
+Tyler Pina: and some of the mocked JSON and types that I put together, kind of painting the picture for both solutions. Those for the third type.
+
+07:17:29 --> 07:17:37
+Tyler Pina: or a lot simpler, and in our opinion, easier to maintain than setting up a whole new entity structure for this idea of sets.
+
+07:17:37 --> 07:17:40
+Chris Dun: In fact, that's on me. I just lost it.
+
+07:17:39 --> 07:17:55
+Tyler Pina: Yeah, no worries. I think it's worth still having these conversations about if there is some pushback from this solution, because I totally recognize that could be the case, if there's a different direction that makes more sense. And as you said or mentioned, solves.
+
+07:17:55 --> 07:18:01
+Tyler Pina: more of the problems that customers are asking for in a better way. Totally open to having those conversations.
+
+07:18:03 --> 07:18:06
+Ben Golden: I'll admit I'm a bit, um…
+
+07:18:06 --> 07:18:16
+Ben Golden: a bit outside on this particular detail. I had no idea one way or the other. I actually assumed as well as Zach did, or, you know, kind of the flip-flopping that confused Zach.
+
+07:18:16 --> 07:18:26
+Ben Golden: that we were doing it as separate entities. I mean, one comment that you just made there, Tyler, concerns me a little bit, that, like, you know, we came to the conclusion that this was easier to maintain.
+
+07:18:26 --> 07:18:37
+Ben Golden: like, in general, I would say we want to do what is easier for the customer to maintain before we care about what's easier for us to maintain.
+
+07:18:37 --> 07:18:38
+Ben Golden: Um…
+
+07:18:38 --> 07:18:44
+Ben Golden: you know, from a product standpoint, that is definitely, like, the axiom that I think we should be following.
+
+07:18:44 --> 07:18:56
+Ben Golden: Um, and it intuitively makes more sense to me that there would be separate entities. That seems easier to manage from a customer standpoint, and closer to kind of some of the feedback that we've heard, um, but…
+
+07:18:56 --> 07:18:59
+Ben Golden: I don't know, there's maybe some nuance that I don't have.
+
+07:19:02 --> 07:19:19
+Tyler Pina: Yeah, fair enough. I mean, a new entity also means new endpoints. You're, you know, all this, but like, customers would really have to treat this idea of sets as its own separate thing. They go build their sets, then they tie those back to the component in an experience that's very similar to content binding.
+
+07:19:19 --> 07:19:30
+Tyler Pina: Which I know that hasn't or is very complex and people haven't quite wrapped their heads around it yet. With the third property type idea.
+
+07:19:30 --> 07:19:46
+Tyler Pina: It could be clear for people that you build a design set for this particular component. It can bubble up through the composed layers to reach the top. You're still doing that one selection thing as opposed to us going with the entity and customers have to kind of wade through.
+
+07:19:46 --> 07:19:50
+Tyler Pina: a nest of references and…
+
+07:19:50 --> 07:19:53
+Tyler Pina: other semantics too.
+
+07:19:53 --> 07:19:57
+Tyler Pina: correctly define all this stuff. Yeah, Daniel, I'm interested to hear what you have to say.
+
+07:19:58 --> 07:20:05
+Daniel Werner: Yeah, um, maybe I also want to share the screen. So this is something Scott Rouse shared a long time ago.
+
+07:20:05 --> 07:20:16
+Daniel Werner: I think he wanted to lead us to the same problem and thinking about that at the time. So there has been this whole exploration about what we call semantic design properties.
+
+07:20:17 --> 07:20:31
+Daniel Werner: I don't know if everyone's seen that, but there's a wiki page I can share later, I also linked in the comments, but essentially, um, so you started talking about coded components, and how it's already a problem in the coded components, because.
+
+07:20:31 --> 07:20:42
+Daniel Werner: Maybe coded components look like this thing here. Uh, there's a heading size, icon size, um, you know, very granular design properties.
+
+07:20:42 --> 07:20:51
+Daniel Werner: for each aspect of the rendered thing, right? The rendered thing is just icon, heading, another icon, and a smaller heading.
+
+07:20:51 --> 07:21:08
+Daniel Werner: in a card form, and you have very granular properties to control the visuals of that where Scott says, ideally in your design system, you would do something like that, or at least that is something you would import from your coded design system.
+
+07:21:08 --> 07:21:20
+Daniel Werner: Um, you have a heading, and then you have an emphasis just to control all of the visual aspects of that thing here. So, this is what you also do with your design set. You have one knob.
+
+07:21:20 --> 07:21:30
+Daniel Werner: That allows you to change various aspects of the presentation here, and then maybe have another knob to switch the icon.
+
+07:21:30 --> 07:21:33
+Daniel Werner: And I think Scott made the point, um…
+
+07:21:34 --> 07:21:44
+Daniel Werner: even for the coded component, right, this is what I want to do, what I want to import. So, when I read your RFC, I thought, this is more about composite.
+
+07:21:44 --> 07:21:49
+Daniel Werner: Component types, and maybe how… in a composite now, because you.
+
+07:21:49 --> 07:21:54
+Daniel Werner: create from the smaller components, this bigger component.
+
+07:21:54 --> 07:21:56
+Daniel Werner: Um…
+
+07:21:56 --> 07:22:05
+Daniel Werner: And the way design properties hoist up, bubble up, you don't have the chance to just wrap that in an emphasis, right?
+
+07:22:05 --> 07:22:07
+Daniel Werner: To me, it's even…
+
+07:22:08 --> 07:22:18
+Daniel Werner: important to understand, do we see this as a problem mainly on the composites, or even already on the coded? And if we say it's also a problem on the coded.
+
+07:22:18 --> 07:22:25
+Daniel Werner: Couldn't we just tell customers to wrap their coded components in a way that they get?
+
+07:22:25 --> 07:22:29
+Daniel Werner: The things that they want to expose to designers and marketers.
+
+07:22:29 --> 07:22:39
+Daniel Werner: in the system. And, um… I mean, based on these questions, I guess there is different solutions, I would see, like…
+
+07:22:39 --> 07:22:47
+Daniel Werner: Yes, you could create a new entity, and I think that entity in principle would be very similar to.
+
+07:22:47 --> 07:23:03
+Daniel Werner: assemblies, pre-binding sets, right? You would have a new set of design property inputs, and you map that to an output that matches the more complex imported or composite component knobs.
+
+07:23:03 --> 07:23:13
+Daniel Werner: Or we could again talk about this idea of semantic design properties where you can just in a composite component.
+
+07:23:13 --> 07:23:16
+Daniel Werner: And there is already UX mocks.
+
+07:23:16 --> 07:23:19
+Daniel Werner: By the way, Amr already…
+
+07:23:19 --> 07:23:26
+Daniel Werner: created some mocks, and they are on the same page. Like, if I close this, you can scroll down here.
+
+07:23:26 --> 07:23:30
+Daniel Werner: I think it's that one, maybe take a look at it. Um…
+
+07:23:30 --> 07:23:33
+Daniel Werner: You could put it in…
+
+07:23:33 --> 07:23:46
+Daniel Werner: well, yeah, it would be a new concept, right? You had a way to group these things together into this semantic property. And I think from a data model point of view.
+
+07:23:46 --> 07:23:56
+Daniel Werner: maybe it's a bit similar to what you already outlined in the ROC, but in my mind, it could be achieved with less complexity. We don't need to introduce a new.
+
+07:23:56 --> 07:24:03
+Daniel Werner: type of design property, and I think that was also a minor pushback by Manuel, that…
+
+07:24:03 --> 07:24:16
+Daniel Werner: Well, overall, the complexity creeps up. We introduce new concepts, I think, with a semantic design property. We could do it in a way that we don't really have to introduce that many new.
+
+07:24:16 --> 07:24:19
+Daniel Werner: Customer-facing concepts, in a way.
+
+07:24:21 --> 07:24:33
+Andrew Westgard: Yeah, I can answer some of that and talk to some of those points because I've worked very much directly with Scott and Amr on this thing.
+
+07:24:33 --> 07:24:51
+Andrew Westgard: looking at that doc, like, I'm fully aware of, kind of, like, the problem that it solved. I think one of the key things you mentioned is the importance of this at the coded or at the composite, and I think through conversation, right, if you have your coded component and you are importing with your enums and your variants and your size, right.
+
+07:24:51 --> 07:25:06
+Andrew Westgard: you do not want to do this at a coded component level, right? Like, you do not want to make a set if you already have, right, those semantic groupings, you are make… you have your button with your variant enum and your size enum, you should just use those as that.
+
+07:25:07 --> 07:25:17
+Andrew Westgard: as they are, and not try to create a primary set for your button or a style or style variance in sets for your button. This is very much.
+
+07:25:17 --> 07:25:39
+Andrew Westgard: to your point with like Scott at a composed component level, we are creating and trying to. Maybe it's not exact, but we're trying to get to this idea of a variant or statefulness, as Scott has maybe mentioned to you for a variant or for a composed component. And so I think that's really where some of the key kind of value is at the composed level.
+
+07:25:39 --> 07:25:43
+Andrew Westgard: Um, you can do this at the button level.
+
+07:25:43 --> 07:25:49
+Andrew Westgard: I don't know if you have that stuff, I probably wouldn't recommend it.
+
+07:25:49 --> 07:26:08
+Andrew Westgard: yeah, so there's that point, very much at the composer point, and then the Amr level, looking at his mocks in a UX perspective with design sets and how we're approaching them. It works in a very, very similar way, um, and yeah, working closely with, with him from a, from a UX perspective that.
+
+07:26:08 --> 07:26:16
+Andrew Westgard: The product, this idea of Design Sets is very much along the lines of how he's been thinking.
+
+07:26:17 --> 07:26:20
+Zachary Yankiver: So I just want to jump in.
+
+07:26:20 --> 07:26:29
+Zachary Yankiver: we just have 4 minutes left. I think we can continue to talk about the appropriate solution. I think the goal of this meeting was more so, like.
+
+07:26:30 --> 07:26:43
+Zachary Yankiver: getting alignment on the need for this and moving forward. I do want to, like, call out… I don't know if, like, timing was clear, um, and if that was part of the pushback, but, like, this isn't…
+
+07:26:43 --> 07:26:50
+Zachary Yankiver: something that, uh, we're looking to, like, release right away? Like, this is something we're just trying to get, um…
+
+07:26:50 --> 07:27:04
+Zachary Yankiver: you know, everybody aligned on the solution so we can start working on it and get it… get it moving, but it's not, like, the highest priority Exo urgency. Um, so, that all being said, um, do…
+
+07:27:04 --> 07:27:08
+Zachary Yankiver: Is there any other concerns around just…
+
+07:27:08 --> 07:27:19
+Zachary Yankiver: moving forward? Have we addressed some of the questions and concerns around that before we decide if we want to continue figuring out what this solution looks like?
+
+07:27:21 --> 07:27:36
+Manuel Spagnolo: I think the need is clear. It's a clear gap. And I think there are two points. One seems to be, is now the right time to be solving this? Do we want to see…
+
+07:27:36 --> 07:27:46
+Manuel Spagnolo: more of, like, you know, let it to people in Ingenuity for a bit and see what they come up with, and then we build something that works for what they're doing, kind of, like, meeting them where they are.
+
+07:27:46 --> 07:27:56
+Manuel Spagnolo: And the other one is, like, is the solution the right solution? Is it done at the right level? Should it be token-based or property-based? Like, all of that, I think that seems like a secondary point.
+
+07:27:56 --> 07:28:07
+Manuel Spagnolo: I'm still, like, I do understand, like, the problem is clear, right? You know, I built stuff with Exo, and I've been clicking through 50 dropdowns to do one thing myself, so I know exactly what you're talking about.
+
+07:28:07 --> 07:28:12
+Manuel Spagnolo: Uh, the, but, but it, it, it feels like.
+
+07:28:13 --> 07:28:22
+Manuel Spagnolo: I I don't know if now is the right time to be looking at this. That that's kind of like I don't know if, like, that is what you had in mind, Chris, as well.
+
+07:28:22 --> 07:28:27
+Manuel Spagnolo: Just because we have some signal and we have like important signal that I acknowledge.
+
+07:28:27 --> 07:28:33
+Manuel Spagnolo: Uh… it's, like, I would just maybe, like, push a little bit back on that, and kind of, like, have…
+
+07:28:33 --> 07:28:41
+Manuel Spagnolo: a little bit more of, like, what people are doing with this problem right now so that we can meet them where they are. That's kind of, like, where I'm…
+
+07:28:41 --> 07:28:43
+Manuel Spagnolo: Uh, where I'm sitting.
+
+07:28:43 --> 07:28:45
+Manuel Spagnolo: Oh.
+
+07:28:45 --> 07:29:00
+Manuel Spagnolo: That said, I'm happy to be told otherwise, right? It just doesn't feel like the… I understand it's painful, but it feels like, for many things, it's kind of like a one-off cost, because once things are set up, it's mostly about.
+
+07:29:00 --> 07:29:08
+Manuel Spagnolo: like, tweaking with things, so I don't know if it's, like, also the highest urgency problem of all the things, I don't know, like…
+
+07:29:08 --> 07:29:15
+Manuel Spagnolo: our APIs take one second to respond. And there's like a lot of other problems that we have there. Right.
+
+07:29:15 --> 07:29:21
+Manuel Spagnolo: Yeah. So I again align on the problem. I'm not aligned on the timing that that's Dtldr, if that makes sense.
+
+07:29:24 --> 07:29:31
+Ben Golden: Yeah, I mean, not to over… Well, I guess we only have one minute left, so maybe I shouldn't go into that.
+
+07:29:31 --> 07:29:32
+Ben Golden: I…
+
+07:29:32 --> 07:29:41
+Ben Golden: maybe, uh, I… one thing that certainly makes sense to me, Zach, is for us to sort of…
+
+07:29:41 --> 07:29:42
+Ben Golden: um…
+
+07:29:44 --> 07:30:00
+Ben Golden: take the solution proposal that we have, and get some feedback, some direct feedback on how this would work from customers, and we've definitely talked to, like, Snap and, um, NYOB a fair bit on, like, the problem, but I don't know, you can correct me if I'm wrong, Zach, if we've said.
+
+07:30:00 --> 07:30:03
+Ben Golden: Hey, this is our proposed solution.
+
+07:30:03 --> 07:30:10
+Ben Golden: Let us explain it to you and now give us some feedback on that. I think that's time well spent. Yeah.
+
+07:30:09 --> 07:30:15
+Zachary Yankiver: Yeah, we did do that with Snap, um, but, like, I think the UI…
+
+07:30:15 --> 07:30:21
+Zachary Yankiver: was more so, like, what we share with them. I don't know if it's not, you know, the actual, like, like…
+
+07:30:21 --> 07:30:29
+Zachary Yankiver: how we're going to set up these design sets as entities or tied to components, like, I don't think that that really matters to…
+
+07:30:29 --> 07:30:47
+Zachary Yankiver: them. It's more so how easy it is once they can build out the design sets, and I guess maybe that ties into it, because if it is built as an entity, then there is binding involved, and I'm not sure we've decided what that fully looks like yet, but.
+
+07:30:47 --> 07:30:54
+Zachary Yankiver: Um, so, yeah, we could take that a step further, um, for sure, but, um…
+
+07:30:54 --> 07:31:00
+Zachary Yankiver: So yeah, if we think we need to go in that direction, we can continue to have those conversations.
+
+07:31:03 --> 07:31:09
+Ben Golden: I think it would assuage a lot of concerns that we might build in the wrong direction.
+
+07:31:09 --> 07:31:11
+Ben Golden: Which…
+
+07:31:11 --> 07:31:23
+Ben Golden: is, yeah, time well spent. So, maybe that should be our takeaway here. Like, I think, you know, as Manuel said, it sounds, and, you know, Chris or Daniel, correct me if I'm wrong, it sounds like we are all aligned, we want to build this.
+
+07:31:23 --> 07:31:31
+Ben Golden: Um, you know, Manuel said it as, I'm not aligned on the timing, but I feel like the nuance of that is kind of, like.
+
+07:31:31 --> 07:31:48
+Ben Golden: We just want to measure twice, cut once here, and make sure that we are really confident that we're doing the right thing. So, you know, I think that's a fair pushback, and we should take some care and make sure that we do have confidence that this is the right solution before we get too far down building.
+
+07:31:48 --> 07:32:04
+Ben Golden: Um, so why don't we walk away with that, that we'll, we'll do a little more validation, um, now that we have a proposed solution, um, and also address any of the more tactical feedback on, on the design, um, and kind of.
+
+07:32:04 --> 07:32:09
+Ben Golden: Iterate a little bit on the solution design before we finalize it and move forward to build.
+
+07:32:12 --> 07:32:30
+Tyler Pina: I like that idea. I can put together some, like, prototypes that could potentially be shared with customers as well, that kind of outline the paths they might have to take, depending on which solution we end up choosing. Could build one for the proposed solution, new entity as well, and potentially even the semantic design properties too.
+
+07:32:12 --> 07:32:14
+Zachary Yankiver: Yep.
+
+07:32:30 --> 07:32:33
+Tyler Pina: So if that helps, I'm happy to do that.
+
+07:32:31 --> 07:32:41
+Zachary Yankiver: Yeah, Tyler, let's work, uh, me, you, and Andrew on what those prototypes look like, um, and then we'll start sharing them with DPP customers.
+
+07:32:41 --> 07:32:48
+Tyler Pina: Yeah, I think it's important to note, though, that, like, whatever route we go down at that level is going to be very…
+
+07:32:48 --> 07:32:53
+Tyler Pina: Like, it's going to impact the developers, but not the marketers, designers, like, regardless of which.
+
+07:32:53 --> 07:33:09
+Tyler Pina: storage solution that we choose, Andrew's UX is going to look the same, behave the same, and designers and marketers will kind of get the same experience regardless. So it really is just a question of what we feel the most comfortable doing and what makes developers lives the easiest.
+
+07:33:09 --> 07:33:12
+Zachary Yankiver: Yeah. Chris, do you have your hand up?
+
+07:33:12 --> 07:33:30
+Chris Dun: Yeah, I actually ended the last time we spoke about this with a similar point, but I do think it bears repeating here, which is first I want to just kind of loudly applaud taking a step back here and kind of doubting our own confidence for a second. That is something we're sorely missing, I think, a lot of the time in the way we ship stuff here.
+
+07:33:30 --> 07:33:48
+Chris Dun: So, thank you, um, first of all for that, and secondly, uh, just to reiterate the point that none of what was said here is a critique of where you guys are going with the proposal, because I'm fully on board with the fact we need something here. You guys have poured a ton of effort into this, and I think it's the right direction.
+
+07:33:48 --> 07:33:51
+Chris Dun: I think it is still worth the double click on why.
+
+07:33:51 --> 07:33:53
+Chris Dun: What a cow.
+
+07:33:56 --> 07:34:04
+Zachary Yankiver: Sounds good. All right, so I think we've all… Yeah, we've all got some good actions. We'll keep running with it. We'll get…
+
+07:33:56 --> 07:33:59
+Tyler Pina: Yes, we will get there.
+
+07:34:04 --> 07:34:22
+Zachary Yankiver: uh, the solution… multiple solutions in front of customers, get some feedback, and we'll… and we'll push forward. Appreciate, uh, the comments, reviewing the documents. Tyler, great job, um, working through the RFC and coming up with all the different options. Really appreciate it.
+
+07:34:22 --> 07:34:28
+Zachary Yankiver: So we'll keep pushing forward and open to hear more feedback as it comes in.
+
+07:34:29 --> 07:34:31
+Zachary Yankiver: Thanks, everyone.

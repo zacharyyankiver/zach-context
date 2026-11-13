@@ -1,0 +1,1463 @@
+08:01:09 --> 08:01:10
+Alex Wake: I don't know.
+
+08:01:12 --> 08:01:14
+Alex Wood: Hi, Steven. Hi, Zach.
+
+08:01:12 --> 08:01:13
+Alex Wake: Okay.
+
+08:01:13 --> 08:01:14
+Stephen Gormley: All right, let's…
+
+08:01:16 --> 08:01:19
+Zachary Yankiver: I can't tell if Wake is wearing a cardigan or a robe.
+
+08:01:20 --> 08:01:23
+Alex Wake: Yes.
+
+08:01:22 --> 08:01:24
+Stephen Gormley: Is there a difference?
+
+08:01:24 --> 08:01:28
+Zachary Yankiver: You just rolling out of bed, Wake? I thought it's later for you.
+
+08:01:28 --> 08:01:32
+Alex Wood: Roll out of bed, I mean, he sleeps in his dressing gown, yeah.
+
+08:01:32 --> 08:01:37
+Alex Wake: Yeah, yeah, it's risky. I've been asked that before on a call.
+
+08:01:37 --> 08:01:46
+Zachary Yankiver: Me too, when I wear my cardigan, always. So I thought I'd bounce that off to somebody else this time around.
+
+08:01:45 --> 08:01:53
+Alex Wake: Yeah. Is it that time of the year, Zach, where you're in the garage and it's freezing and you've got your beanie and your yeah.
+
+08:01:53 --> 08:02:05
+Zachary Yankiver: Yep, yep, um, I'm, like, still not pulling the trigger on some sort of temperature control in here, I'm… but, like, it's just straight up…
+
+08:01:53 --> 08:01:54
+Alex Wake: Okay.
+
+08:02:01 --> 08:02:02
+Alex Wood: Thank you.
+
+08:02:05 --> 08:02:11
+Zachary Yankiver: Being too lazy to figure out which one to buy has nothing to do with anything else.
+
+08:02:11 --> 08:02:14
+Bethany Thorn: Wait, you don't even have a space heater or anything?
+
+08:02:13 --> 08:02:19
+Zachary Yankiver: I have a little space heater, like, a little tower that's a fan and a heater, but, like.
+
+08:02:19 --> 08:02:21
+Zachary Yankiver: It's still quite cold.
+
+08:02:21 --> 08:02:24
+Bethany Thorn: Yeah, it's not gonna heat up a whole garage.
+
+08:02:24 --> 08:02:29
+Zachary Yankiver: Yeah, I was looking into one of those, like, split units that they have in Europe.
+
+08:02:29 --> 08:02:30
+Zachary Yankiver: And, like…
+
+08:02:30 --> 08:02:35
+Zachary Yankiver: apparently I need to get a permit, because it runs gas, and then it's just…
+
+08:02:35 --> 08:02:37
+Zachary Yankiver: Way too much money.
+
+08:02:35 --> 08:02:39
+Bethany Thorn: A mini-split? Is that what you're talking about? Mini-spl.
+
+08:02:37 --> 08:02:40
+Zachary Yankiver: Yeah, yeah, the mini split, yeah.
+
+08:02:42 --> 08:02:43
+Zachary Yankiver: So.
+
+08:02:44 --> 08:02:45
+Zachary Yankiver: We'll see.
+
+08:02:46 --> 08:02:48
+Zachary Yankiver: I'll either freeze my bottle.
+
+08:02:46 --> 08:02:49
+Alex Wake: Done. It's early November, Zach. It's gonna get worse. Yeah.
+
+08:02:48 --> 08:02:55
+Zachary Yankiver: Yeah, I know. I just need to… that's what… I need to wait for, like, a really bad day and be like, alright, fine, I'm just gonna get one now.
+
+08:02:55 --> 08:02:56
+Alex Wake: Yeah.
+
+08:02:57 --> 08:03:05
+Alex Wake: Um, yeah, I guess, would Gordon, do you have any, um, announcements, any things to cover at the beginning, or do you want to jump straight into it?
+
+08:03:06 --> 08:03:08
+Alex Wood: Um…
+
+08:03:08 --> 08:03:20
+Alex Wood: I guess a couple of things just worth flagging to folks and then slacking the background. So one, just want to flag that the date for.
+
+08:03:20 --> 08:03:21
+Alex Wood: Ah.
+
+08:03:21 --> 08:03:36
+Alex Wood: go-live of SKUs is slightly being adjusted next year. Uh, it doesn't make a big difference. I think SKUs now are live on the 23rd of February still, as I think we already had talked about. But, um…
+
+08:03:36 --> 08:03:38
+Alex Wood: They don't need to do some…
+
+08:03:38 --> 08:03:56
+Alex Wood: testing, which probably means that they didn't have a plan to go live on that date, but whatever. It'll be the next month at which we can actually quote and sell the new SKUs in Org62. I don't think that directly affects anyone much, because I think the SKUs and everything still need to be ready. I just thought I'd flag if.
+
+08:03:56 --> 08:03:58
+Alex Wood: Case that does affect anyone.
+
+08:04:00 --> 08:04:02
+Ben Golden: It also means we…
+
+08:04:02 --> 08:04:07
+Ben Golden: Don't see results for, kind of, a month later, right?
+
+08:04:06 --> 08:04:20
+Alex Wood: Yeah, no, I think what they're hand-wavingly saying is it's fine because you can quote on that and then just sell a month later, but there'll be some horrible period where some customers need to sign in that period and have to buy on old SKUs or something. Anyway…
+
+08:04:20 --> 08:04:21
+Ben Golden: Yeah.
+
+08:04:20 --> 08:04:37
+Alex Wood: I think other update which Alex is definitely familiar with. But maybe you others are or not as part of the Content Ops. Ga, big like celebration for all of the hustle to get there. Thank you. We got AI terms of service quite dramatically updated.
+
+08:04:37 --> 08:04:47
+Alex Wood: So what this means now is we have terms of service that are fit for purpose for us actually managing agents and being able to look at what customers type in. Salesforce had a pretty…
+
+08:04:47 --> 08:05:01
+Alex Wood: robust… like, our problem was small player, go to market, oh no, we can't talk about AI, remove AI as much as possible. Salesforce were big enough to have decent AI terms of service, and they've also evolved them over time, so we can now look at.
+
+08:05:01 --> 08:05:11
+Alex Wood: content, and we can look at quite a lot that goes through our AI products for the purposes of improving our AI products. So, if people are…
+
+08:05:11 --> 08:05:14
+Alex Wood: I've been struggling with that.
+
+08:05:14 --> 08:05:18
+Alex Wood: Like, yeah, we can now do a lot more, so…
+
+08:05:18 --> 08:05:26
+Alex Wood: That was also a good win. Quite impressive turnaround, actually, from those guys. I was like, we're going to be blind for months, but we're not. It's amazing.
+
+08:05:27 --> 08:05:34
+Alex Wood: Um, other things to update on… the only other thing, really, is, I think…
+
+08:05:34 --> 08:05:40
+Alex Wood: Probably some of you are aware that we have this like squad model going on in Berlin.
+
+08:05:40 --> 08:05:58
+Alex Wood: Right? Okay. So what basically happened was, to ship XO, we were like, okay, we're gonna have to organize around temporary squads to go and build stuff, pull everyone out of the existing team structure. Engineering don't like that. They like having permanent ownership of systems and teams, and where does my support ticket route and stuff?
+
+08:05:58 --> 08:06:03
+Alex Wood: And to be fair, it is only a temporary thing, because right now we've got no one looking after other pieces.
+
+08:06:03 --> 08:06:12
+Alex Wood: The engineering teams in Berlin are wanting to reel that back into something in pretty short order over the next few weeks.
+
+08:06:12 --> 08:06:13
+Alex Wood: Um…
+
+08:06:13 --> 08:06:16
+Alex Wood: What that probably means is…
+
+08:06:17 --> 08:06:21
+Alex Wood: Still a bunch of conversations going on about it. That…
+
+08:06:21 --> 08:06:23
+Alex Wood: Probably means that…
+
+08:06:23 --> 08:06:43
+Alex Wood: Maybe whoever who owns certain things on the other side might change who we're interacting with. But more importantly, it's an opportunity for us also to talk and we've been starting to talk about with Carl. Okay, well, if we're doing this, are there other things that we need to realign around mission?
+
+08:06:43 --> 08:06:54
+Alex Wood: I would candidly much prefer that we do any reshuffling of domains and stuff around January time, when we actually have a better view of what's going to happen next year.
+
+08:06:54 --> 08:07:01
+Alex Wood: I think we have some opportunity. So I'm flagging this because I want to maybe just touch on a little bit about what Ben and I have been talking about.
+
+08:07:01 --> 08:07:10
+Alex Wood: For our domains, one big question I'm asking is, are other teams going to have capacity and drive roadmap about agents?
+
+08:07:10 --> 08:07:19
+Alex Wood: Short answer right now is I'm not seeing that. So I'm kind of mooting the idea that maybe we own the Contentful agent.
+
+08:07:19 --> 08:07:27
+Alex Wood: We call it an agent. It's actually the umbrella term for all of them. The implementation detail of multiple agents or not might be behind that scene.
+
+08:07:27 --> 08:07:41
+Alex Wood: we collaborate with other teams, like, it's not like… the model where, Steven, in AI platform, you now need to deeply understand how to use every single feature in Contentful so that you can write skills doesn't seem to work, right? But…
+
+08:07:41 --> 08:07:58
+Alex Wood: Okay, now almost being part of definition of done of you're introducing this new capability in CMS. Let's think about collaborate with the agent team to define your skills, test your skills, help us implement some of the tools. Something like that might become a working model where.
+
+08:07:58 --> 08:08:11
+Alex Wood: we can have overview of the agents. We still support… try to support other teams, like Monica's building an agent, but we try to own the overall experience, rather than it be, like, federated out to multiple different agent teams.
+
+08:08:11 --> 08:08:23
+Alex Wood: Very squinty-eyed view of that. I think, in terms of domains, I think there's 3 domains for customers that we're trying to support. There's our agents, our internal agents, there's bring your own agent.
+
+08:08:24 --> 08:08:37
+Alex Wood: I might split that into developers and marketers, because they have slightly different needs, but that's, like, Claude plugins, which are more than just MCP, his tools, maybe the skills stuff, and then also you have, like, customer agents, where they…
+
+08:08:37 --> 08:08:43
+Alex Wood: Want to deploy their agent, but using content in Contentful, and that has a full slice all the way down to, like.
+
+08:08:43 --> 08:08:45
+Alex Wood: Content semantics and search.
+
+08:08:47 --> 08:08:57
+Alex Wood: We're probably going to be iterating over the next few weeks, and I don't know if we'll make any big change or not. Probably not. Probably we end up…
+
+08:08:57 --> 08:09:02
+Alex Wood: starting to realign missions, but I wanted to just float this with people, get any immediate reactions, and say.
+
+08:09:03 --> 08:09:06
+Alex Wood: We should probably talk about this more next week.
+
+08:09:11 --> 08:09:14
+Alex Wood: Immediate reactions, thoughts?
+
+08:09:12 --> 08:09:13
+Alex Wake: Interesting.
+
+08:09:13 --> 08:09:17
+Stephen Gormley: Makes sense. I think you'd have to bring Suki in.
+
+08:09:16 --> 08:09:19
+Alex Wood: Yeah, totally. Yeah.
+
+08:09:17 --> 08:09:24
+Stephen Gormley: And then there's the question of automations, whether or not they live here, but other than that, yeah, it makes sense.
+
+08:09:20 --> 08:09:22
+Alex Wood: Correct.
+
+08:09:23 --> 08:09:30
+Alex Wood: Yeah, automations and so The reason I talk about the three domains is the fuzzy bits of stuff are.
+
+08:09:30 --> 08:09:47
+Alex Wood: If you take those three domains and go full stack what you need for those things for Agentic Enterprise, I suddenly start carrying, which we're going to talk about probably today, safe operations, which probably is around workflows and automations and the mission of that being very strongly aligned to this. Don't care where that all goes, but the mission needs to be aligned.
+
+08:09:47 --> 08:10:02
+Alex Wood: Similarly, I start to question things around search, like, hey, if we're trying to enable these external agents, how do I define context and search? So there's a bunch of squishiness in exactly what it means in shuffling deck chairs, but I'd like to kind of come in and assert.
+
+08:10:02 --> 08:10:08
+Alex Wood: If those are the 3 customer outcomes with agents we're trying to support, what's the full stack stuff we need, and then we can…
+
+08:10:08 --> 08:10:13
+Alex Wood: Make sure that it's either part of someone's mission or at least is triaged.
+
+08:10:15 --> 08:10:30
+Alex Wake: So I can see how the Application Foundations teams fit into this quite nicely. I can't see how the CMS team, I don't know what they're called, like the XO, the ones that are doing like heavy XO Rudolph's group, basically, how do they fit, apart from Suki, which is a bit obvious, how the others.
+
+08:10:26 --> 08:10:28
+Alex Wood: Yeah. Okay.
+
+08:10:30 --> 08:10:33
+Alex Wake: like what they're doing, how they fit into this as well.
+
+08:10:32 --> 08:10:45
+Alex Wood: Agreed, which is kind of why I'm like, I'm not seeing Rodolfo or his group go, we should own the overall agent strategy. Same question came up when I speak with Tom today, right? Candidly, Tom Burgess about stuff was like.
+
+08:10:45 --> 08:10:52
+Alex Wood: Right now, we're doing the ContentOps agent with us. We've not had much collaboration with that group.
+
+08:10:52 --> 08:11:00
+Alex Wood: I kind of think part of this is because of the EXO push and the like pressure and squads and stuff. But that's where I…
+
+08:11:00 --> 08:11:17
+Alex Wood: if I look at this model and I say, no, okay, I'm not going to try to enable other teams to build fully the agents, we're going to own them. What I need to do is I need all of those teams to be involved in the product work of defining the persona and the workflows that the agents are trying to support, and as they bring on new features. So it shifts from being.
+
+08:11:17 --> 08:11:35
+Alex Wood: You guys should develop agents. Why are you not developing agents, too? We create the agents, but we have a strong collaboration model of features should be as almost as part of definition of done. You think about the Agentic piece of it. They collaborate in some way. It's not all on our teams to do it.
+
+08:11:35 --> 08:11:39
+Alex Wood: Like that piece would be a much stricter collaboration model.
+
+08:11:39 --> 08:11:41
+Alex Wood: But that's where I kind of have my head.
+
+08:11:47 --> 08:11:49
+Alex Wood: Doesn't look like you're all vomiting.
+
+08:11:49 --> 08:11:56
+Stephen Gormley: Nah, it makes sense. I think we said about six months ago to get rid of the platform team and just go and build agents. So.
+
+08:11:54 --> 08:12:09
+Alex Wood: And we build… and the good news… and the thing is, if we then actually say, no, no, we are the architects of the agents, we can build the platform and the agents as we go, and we can navigate that within our group without this, like, federated whose priorities are whose.
+
+08:12:09 --> 08:12:16
+Alex Wood: So things like, we own the agent experience and that means we need to make the agents talk stops being a.
+
+08:12:16 --> 08:12:25
+Alex Wood: a battle of priorities across two groups, and we have the scope to define and drive that, which is why I quite like it as an idea.
+
+08:12:26 --> 08:12:27
+Stephen Gormley: Yep.
+
+08:12:28 --> 08:12:29
+Alex Wood: Okay.
+
+08:12:30 --> 08:12:35
+Alex Wood: Did I say anything that you disagreed with, Ben? I can't really have spoken a bit about it, but.
+
+08:12:34 --> 08:12:47
+Ben Golden: No, no, I mean, I might add one thing, though, which is that, like, another thing that Alex and I have been talking about and thinking about is sort of the agent extensibility side of things. And so, like.
+
+08:12:37 --> 08:12:39
+Alex Wood: Yep.
+
+08:12:45 --> 08:12:46
+Alex Wood: Mmhm.
+
+08:12:47 --> 08:13:02
+Ben Golden: part of this more centralized agent building, uh, org structure enables is that we create a pipeline for skills, like you've already been doing, Steven, but, like, also sort of, you know.
+
+08:12:58 --> 08:12:59
+Alex Wood: Yep.
+
+08:13:02 --> 08:13:19
+Ben Golden: own that more completely, and have more engineering support, and all that good stuff. And so, like, when we add skills to agent behavior on platform, we also publish those skills in the repo, the open source repo, and we also push them into plugins on the frontier providers, and.
+
+08:13:04 --> 08:13:05
+Alex Wood: Yeah.
+
+08:13:12 --> 08:13:13
+Alex Wood: Yep.
+
+08:13:19 --> 08:13:24
+Ben Golden: you know, along with the MCP and all that, sort of harmonizes nicely.
+
+08:13:22 --> 08:13:23
+Alex Wood: Yeah.
+
+08:13:23 --> 08:13:39
+Alex Wood: Yeah, yeah, very good point. Like, I… certainly, as we think about why are we building agents, like, part of it is that, like, common foundational skills development, and what should it do in workflows, and where we build a skills pipeline, we're gonna need to fork at some point from.
+
+08:13:39 --> 08:13:54
+Alex Wood: descriptions that our agent understands with the system context that our agent has, and the tool names that are our internal tool names to external, but the more we can do common and not try to, like, gate, I think the better, because currently it's a question of.
+
+08:13:54 --> 08:14:00
+Alex Wood: We will see, based on adoption, which of the two horses ends up winning in enterprises, whether the people want.
+
+08:14:00 --> 08:14:15
+Alex Wood: agents owned by our platform because they have some governance context or whether they want skills and plugins. And I think running both those sources in parallel with as much shared work as possible enables us to support both of those tracks until we see which one wins in the market.
+
+08:14:18 --> 08:14:31
+Bethany Thorn: Do you have line of sight? Is everybody, like, when you say that the engineering teams want to kind of, like, go back to the old way, are they thinking of, like, going back into exactly the product area teams they had, or is it new?
+
+08:14:28 --> 08:14:29
+Alex Wood: No.
+
+08:14:29 --> 08:14:46
+Alex Wood: There's obviously a whole new surface of product area that's come with EXO, so that's exactly why in that CMS and EMS group, they're needing to think about, okay, great, well, what actually is a rational long-term ownership of services? Um, so yes, there needs to be a core CMS group, there needs to be some now new.
+
+08:14:46 --> 08:14:48
+Alex Wood: Experience management stuff.
+
+08:14:48 --> 08:15:00
+Alex Wood: Where does dynamic experiences go in that? And then all of the other things. So it's not like for like, we're just going back to how things were. But yeah, so they're trying to triage what domains go across which things.
+
+08:15:01 --> 08:15:10
+Alex Wake: Yeah, I've got to imagine like Codexo is still going to be raw and fresh. Like it still needs a whole group basically focused on just that.
+
+08:15:06 --> 08:15:08
+Alex Wood: Totally.
+
+08:15:09 --> 08:15:25
+Alex Wood: And importantly, I think it needs to be multiple teams focused on it, like, you know, not be… we have the XO team, which is completely squashed, and they do everything that's new. Like, some of those things should be moved across other teams, right? And that's… that's the balancing act. I haven't seen a good.
+
+08:15:25 --> 08:15:33
+Alex Wood: iteration on yet, but that's kind of where they are. And in the short term, resources will be probably piled more into the EXO.
+
+08:15:33 --> 08:15:43
+Alex Wood: couple of teams rather than federated, but at least in terms of ownership, when we… when the peak goes down and it's now longer term, there's more of a spread. So, yeah.
+
+08:15:44 --> 08:15:46
+Alex Wake: It's correct.
+
+08:15:47 --> 08:15:54
+Alex Wake: What were the three outcome focus? Because that sounded pretty good as well, like organizing around the three kind of outcomes we're shooting for.
+
+08:15:52 --> 08:15:53
+Alex Wood: Up.
+
+08:15:53 --> 08:16:09
+Alex Wood: I'm trying to in in now. Yeah, okay, I'll cover this. And then we'll get on to time, because I want to make sure that we've got time to do what we're going to do. I think it's contentful. If I think about the Agentic enterprise, what agents are we talking about? Contentful agents, content, ops, experiences.
+
+08:16:09 --> 08:16:26
+Alex Wood: Optimization, I'm going to just leave to one side for now. We'll worry about that later. Brand, the other things that we want to build, like, okay, there's a core agent stuff. Then there is bring your own agent, which is Claude Force, AI Force, the whole you can work in any surface. So plugins.
+
+08:16:12 --> 08:16:14
+Ben Golden: Okay.
+
+08:16:24 --> 08:16:25
+Alex Wake: Mm-hmm.
+
+08:16:26 --> 08:16:45
+Alex Wood: uh, etc. That's probably, like, agent extensibility, right? So, different skills, MCPs, but nevertheless, like, more commonalities you can. And then the final one is customer agents, i.e. how we provide on our platform the ability for our customers to deploy agents that use information that's in our platform.
+
+08:16:45 --> 08:17:02
+Alex Wood: So that would be the whole content semantics, progressing that, context pools defined for agents, all the real-time stuff, stuff more on delivery side. I don't have a good view on… obviously, that's not what our current teams can do. I'd start with that as our strategy, and then I'd work down into.
+
+08:16:49 --> 08:16:50
+Alex Wake: Hmm.
+
+08:16:54 --> 08:16:55
+Alex Wake: Yep.
+
+08:17:02 --> 08:17:18
+Alex Wood: great, well, we need some teams supporting those things, we need some strategy around those, we need some safe operations underneath it all, which then touches quite a large portion of Contentful, and so the question is, where do you draw lines, and how do you align missions? But that's… I have a.
+
+08:17:18 --> 08:17:32
+Alex Wood: really shitty, scrappy version of this in a mirror board I'll put into a doc for us all to collaborate on and comment on. But I'd like to focus on that as the first thing, what's the customer outcome that's needed in the Agentic Enterprise, and then the org stuff falls out of that, rather.
+
+08:17:33 --> 08:17:39
+Alex Wake: Yeah, I think we've made the mistake of doing the reorgs without that horn in it.
+
+08:17:37 --> 08:17:39
+Alex Wood: Correct.
+
+08:17:38 --> 08:17:41
+Ben Golden: Just a couple times.
+
+08:17:39 --> 08:17:40
+Alex Wake: Okay.
+
+08:17:40 --> 08:17:45
+Alex Wood: Just a couple of times, and probably at least once more. But, you know, we'll try.
+
+08:17:40 --> 08:17:42
+Alex Wake: Yeah.
+
+08:17:47 --> 08:18:07
+Alex Wake: All right, cool. Let's get on to the fun stuff, anyway, which is my section. we'll do this round robin of pitches. It's roughly 1 min. It does like, I think I put the message in yesterday. It doesn't need to be polished. It's really just communicating what the opportunity is about, and why you believe it is a the top opportunity that that we should be going after and focusing on. So.
+
+08:17:47 --> 08:17:48
+Alex Wood: Cool.
+
+08:18:08 --> 08:18:14
+Alex Wake: I'm assuming Konstantin is going to drop in at some point and Niko, is Niko around today?
+
+08:18:15 --> 08:18:16
+Alex Wake: Anyone know?
+
+08:18:15 --> 08:18:19
+Ben Golden: I pinged him like five minutes ago. I've not heard back.
+
+08:18:18 --> 08:18:23
+Alex Wake: Okay, well, we've got the best four here anyway, so it's fine.
+
+08:18:23 --> 08:18:27
+Alex Wake: Um, yeah, so I don't know if there's any volunteers, if…
+
+08:18:25 --> 08:18:29
+Alex Wood: Niko can just take all the actions, right? So, yeah.
+
+08:18:29 --> 08:18:40
+Alex Wake: Yeah. So there's there's 4 of us. Does anyone particularly want to go first? st It doesn't. There's no it doesn't really matter. But if anyone's really keen to go first, st then they can.
+
+08:18:41 --> 08:18:44
+Alex Wake: All right, nice one. So I'm going first.
+
+08:18:45 --> 08:18:56
+Alex Wake: So, uh, yeah, what we'll do is we'll do, uh, one minute, um, each. There'll be a couple of questions, um, at the end, but then…
+
+08:18:56 --> 08:19:07
+Alex Wake: once everyone's done their pitch, there'll be, like… there's a very basic spreadsheet here, just where we can kind of score each opportunity, and then it's just going to be kind of open discussion at the end. So…
+
+08:19:07 --> 08:19:27
+Alex Wake: Yeah, I'm I'm back to beating the drum on this idea of contemptful as as a context layer. And it's the salesforce thing has helped me bring it into focus a little bit, and I've I've rebranded it. We're going with new branding this year, and it's going to be content force, which I think is well aligned with where we belong now.
+
+08:19:27 --> 08:19:42
+Alex Wake: Um, but the reason I think this is a nice opportunity now is because we're seeing Salesforce have products like, uh, Piper and Hunter and Fin and Data360, and all of these different things that they sell.
+
+08:19:42 --> 08:20:01
+Alex Wake: And they also have, like, they have a whole knowledge management business. But I think that the problem we're seeing with customers is that they want to deploy agents in the enterprise. And at the moment, they have very siloed information. So there is no centralized source of truth that these agents can draw from to perform all the various activities that they might want.
+
+08:20:01 --> 08:20:19
+Alex Wake: And so they end up purchasing all these different systems like you have a learning management system, a knowledge management system. You might have separate things for support. You might have separate customer portals that you buy. You have a CMS. So you end up having all these different sources of information. They're all maintained at different levels.
+
+08:20:19 --> 08:20:36
+Alex Wake: and for agents to actually reason over them and come up with a factual, accurate answer that can be delivered in any of these use cases across sales, support marketing and others. They kind of need this.
+
+08:20:36 --> 08:20:50
+Alex Wake: Context layer. They need to draw from a central pool of content that is customized and organized in a way that allows accurate information retrieval. So it kind of boils down to knowledge slash information retrieval.
+
+08:20:50 --> 08:21:12
+Alex Wake: we still see like we've seen enough signal without too much in-depth research on customers like Meta, who want to use contemptful for automating their sales agents to find the right information. And they've got Halon who wants to do the same thing. And they're dumping all the information into contemptful. But then they're pulling from different sources, dumping it into a search index.
+
+08:21:12 --> 08:21:28
+Alex Wake: and they're using that search index to retrieve information. F. 1 have wanted to do something quite similar with data, 360, where they're personalizing at delivery point to give custom information to their different audiences on race days and other events.
+
+08:21:28 --> 08:21:47
+Alex Wake: But they're having real trouble getting this organically, so they've had to build a custom system to do it. And what my proposal is, is that we expand Contentful from focusing on just the marketing use cases to really be that knowledge slash content layer that's available at delivery time for a whole bunch of agents and.
+
+08:21:47 --> 08:22:03
+Alex Wake: there, I think why, I think it's a good opportunity is because we now have very effective. Go to market motions with all of these different products and teams that salesforce offer and sell. So when you, when they're selling their service solution, when they're selling Piper and Hunter, if we can position ourselves so that.
+
+08:22:03 --> 08:22:15
+Alex Wake: We're also Contentful as part of that deal because it provides all of this kind of current context that is available to all the different teams. That's where I think the opportunity is to sell more Contentful.
+
+08:22:16 --> 08:22:22
+Alex Wake: Cool. That was a bit over a minute, but that's my pitch. Does anyone have any kind of immediate questions?
+
+08:22:25 --> 08:22:41
+Stephen Gormley: Yeah, my big one in this has always been, like, why Contentful to do that? And it's a really hard thing to do to get people to put everything in one place. So, like, I get it. In the last company I was in when we were building agents, we built, like, a very rudimentary CMS to manage our.
+
+08:22:41 --> 08:22:47
+Stephen Gormley: instruction sets and so on, so, like, there's definite signal and all for it there. I guess I would just…
+
+08:22:47 --> 08:23:02
+Stephen Gormley: my thing has always been, why do we… how do we think we'll win in here, and what is it that will make us win in, like, a kind of a defensible manner over a long period of time? That might be delivery APIs, availability, or something. I'm not familiar enough with that part of our business, but yeah, that would be my main…
+
+08:23:03 --> 08:23:06
+Stephen Gormley: Question on this. Yes.
+
+08:23:04 --> 08:23:05
+Alex Wake: Yeah. Okay.
+
+08:23:05 --> 08:23:17
+Alex Wake: Yep, and I think it's… the difficulty is structuring that information, I think, like, different teams could dump different information into Contentful, but it's still disorganized, like, it's still just then…
+
+08:23:16 --> 08:23:18
+Stephen Gormley: Hmm.
+
+08:23:17 --> 08:23:31
+Alex Wake: data that doesn't really make sense to an agent who might be processing or trying to identify the right bit of information to retrieve. So yeah, I think it is a it is a legitimate concern with this opportunity. And it's why, I think.
+
+08:23:31 --> 08:23:43
+Alex Wake: taxonomy, search platform, and then background agents are kind of the three key things to this. I don't… it's not necessarily a differentiated approach. I think the approach comes from… well, the advantage we would have is the joint go-to-market, potentially.
+
+08:23:36 --> 08:23:37
+Stephen Gormley: There.
+
+08:23:43 --> 08:23:48
+Stephen Gormley: Yeah, yeah, distribution is a fair. Now that we're with Salesforce, that's a fair call, for sure.
+
+08:23:48 --> 08:23:49
+Alex Wake: Zach.
+
+08:23:53 --> 08:23:54
+Alex Wake: Uh, Zach?
+
+08:23:56 --> 08:24:07
+Zachary Yankiver: I'm just speaking to myself here. Um, I think it just always comes back to, like, the same problems we have when pitching platform technologies, which is, like.
+
+08:24:07 --> 08:24:18
+Zachary Yankiver: how do we, like, focus on the customer value for a specific use case and, like, really dive into it? And, like, this supports the brand audit.
+
+08:24:18 --> 08:24:23
+Zachary Yankiver: Capability that was already prioritized, and so why is this not kind of, like.
+
+08:24:23 --> 08:24:41
+Zachary Yankiver: a platform piece that we can, like, iterate on ContentForce, but, like, bundle it with some other BRD that already exists. And then, to that point, I think my pitch will also be very dependent on this as well, so I'm wondering if this is more of a…
+
+08:24:41 --> 08:24:43
+Zachary Yankiver: we…
+
+08:24:43 --> 08:24:48
+Zachary Yankiver: build it in an iterative way to support, like, not just the overall.
+
+08:24:48 --> 08:24:50
+Zachary Yankiver: Um, you know…
+
+08:24:50 --> 08:25:05
+Zachary Yankiver: wide… cast a wide net on, like, anything that's context that will support your agents, but, like, let's hone in on, like, the specific brand, or, uh, don't want to spoil my pitch, so that's… that's what I'm thinking.
+
+08:25:05 --> 08:25:08
+Zachary Yankiver: might be more successful.
+
+08:25:07 --> 08:25:09
+Alex Wake: Yeah.
+
+08:25:09 --> 08:25:21
+Alex Wake: Yeah, I think this by itself, like, if we were to say, hey, our next Dreamforce presentation is going to be on Contentful, I don't think it moves the needle, because it is coming across as platform-centric, I think.
+
+08:25:21 --> 08:25:36
+Alex Wake: the end-to-end use case needs to be figured out either through a marketing lens, or a sales lens, or a commerce lens, or a Data360 lens. I think the combination of those two things is the powerful, like, sales story. This by itself probably doesn't do that, so it's… I think it's a fair call out, yeah.
+
+08:25:37 --> 08:25:39
+Alex Wake: Alex.
+
+08:25:39 --> 08:25:46
+Alex Wood: No one else has any other questions. I want to make sure that I don't consume question time. And I'm going to only ask one thing or comment and then.
+
+08:25:46 --> 08:26:03
+Alex Wood: Okay, I sold on, like, generally the direction and idea. I think back to the business outcome thing, I think there's a couple of things. So one thing I'd mention on the what's our right to win? I think we have a pretty strong right to win in some areas of where we already basically have a lot of the content and context in that could be extended, right?
+
+08:26:03 --> 08:26:18
+Alex Wood: if I go and say, I'm now going to be the context layer for stuff that is nowhere near Contentful, maybe not, but Formula One, really good example. They have all of their marketing context and information about what's happening in races and stuff in Contentful.
+
+08:26:18 --> 08:26:33
+Alex Wood: And it's now about accessing that via external agents. I also am interested in getting a bit crisper on like what are the customer use cases that we're supporting? Is this context for customers deploying agents that do things for their customers?
+
+08:26:33 --> 08:26:47
+Alex Wood: Is this context for agents earlier in the marketing lifecycle, like the content agent that's going to create net new content, but based on a foundation of information? I think that lens might help us narrow down where we focus first.
+
+08:26:47 --> 08:27:01
+Alex Wood: Um, but yes, generally sold. Our pitch is… we give you the content layer, which is… governed, managed, curated, classified, readable by agents, consistent. We currently don't do that very well.
+
+08:27:01 --> 08:27:16
+Alex Wood: And then the question is, how is that used? And I think my current thinking is it's either used to drive agents that are building more content and experiences, or it's used to drive customer agents. I think the needs are slightly different, and the business opportunity is slightly different, even though I think there are common needs, so…
+
+08:27:16 --> 08:27:25
+Alex Wood: I think getting crisp on that and how we prioritize that makes… makes sense. It might make it a bit easier to answer that business opportunity question, because now we have.
+
+08:27:25 --> 08:27:32
+Alex Wood: A big pile of customers deploying agents. Currently, they're building their own RAG pipelines. Question, do we provide something out of the box?
+
+08:27:34 --> 08:27:35
+Alex Wake: Yep.
+
+08:27:35 --> 08:27:38
+Alex Wake: Nice. Okay. Who's next?
+
+08:27:38 --> 08:27:41
+Zachary Yankiver: I'll go next since I think…
+
+08:27:41 --> 08:27:53
+Zachary Yankiver: my pitch kinda is one direction we can go, uh, to answer Alex's question. So, um, after a bit of research yesterday and today, um, I think…
+
+08:27:53 --> 08:28:04
+Zachary Yankiver: a strong direction and position we could take is being that governed knowledge source and context for customer service agents in AI. Um…
+
+08:28:04 --> 08:28:20
+Zachary Yankiver: From my research, I'm seeing a lot of customers are already storing a lot of their help docs blogs, a lot of that other existing content that customer service agents can pull.
+
+08:28:20 --> 08:28:32
+Zachary Yankiver: context from and then represent it, but there's still that missing piece on how do we service that, how do we manage it to actually support those agents. Also, given.
+
+08:28:32 --> 08:28:48
+Zachary Yankiver: Salesforce Agentforce, along with, um, the acquisition of Finn, I think there's, like, some good opportunity to, um, leverage our content with some additional context to service those agents, and.
+
+08:28:48 --> 08:28:55
+Zachary Yankiver: And I think there's a really, uh, strong opportunity when it comes to, like, target market as well, because, like.
+
+08:28:55 --> 08:29:01
+Zachary Yankiver: Right now, any company with an online presence has some sort of help.
+
+08:29:01 --> 08:29:17
+Zachary Yankiver: agent AI experience. It's no longer an individual, so I think, like, we are not pigeonholed into, like, a specific market or a specific, um, industry. It's just, like, if you have an online presence and you want to have context.
+
+08:29:17 --> 08:29:32
+Zachary Yankiver: that supports these agents and chatbots that you service, uh, surface on your websites. Now, it can all be managed in one place, um, governed in one place, and then served up there. So that's my one-minute pitch.
+
+08:29:36 --> 08:29:58
+Alex Wake: Yeah, okay, cool. I got in first.st Yeah, I I like this as well. I think the the support angle is quite an interesting one, and I think companies are looking to make this more public quickly as well because of Chachi Bt. And Claude, like, if you think about if you have a problem at your house. Now I've done this like I point. Take a picture of my thermostat. Send it to Claude and say, what is wrong with this? What do I do to fix it?
+
+08:29:58 --> 08:30:03
+Alex Wake: like that information being public. Nsa support.
+
+08:30:03 --> 08:30:22
+Alex Wake: public support-facing, like, help center or via a chatbot, I think is a very good use case that I think a lot of… there's a big market for it, obviously, and I think Salesforce already sell into that market as well, like, they already have a service type of business that they sell. I think it's, like, Agentforce service or something like that. So, yeah, it's an interesting one.
+
+08:30:23 --> 08:30:38
+Zachary Yankiver: Yeah, another thing, Stephen, since you said plus one on FIN, like, also, our good old friend Matt Middleton, like, as soon as he was a part of FIN, had already reached out about, like, a partnership opportunity and leveraging Contentful to, like.
+
+08:30:38 --> 08:30:53
+Zachary Yankiver: store some of that, or use some of that content to feed into Fin to what those chatbots can represent. Now, I think we need to take it to that next level and expand it, but I still think there's an opportunity to leverage that integration as well.
+
+08:30:54 --> 08:31:05
+Stephen Gormley: One kind, and it's probably the same, it's similar to something with Alex's pieces, like, I think if we were to go this route, we'd need to do some validation on the.
+
+08:31:05 --> 08:31:14
+Stephen Gormley: like, is structured content actually that important anymore, um, for agents, right? They're all trained on unstructured content, frankly, so…
+
+08:31:14 --> 08:31:18
+Stephen Gormley: They don't necessarily need it, um…
+
+08:31:18 --> 08:31:24
+Stephen Gormley: You know what I mean? So, like, that will be one thing that I think will be interesting, right? Like, it's…
+
+08:31:24 --> 08:31:26
+Stephen Gormley: What is…
+
+08:31:26 --> 08:31:36
+Stephen Gormley: valuable in terms of structured content when it comes to these context plays. You know what I mean? Like, these things are built to traverse.
+
+08:31:36 --> 08:31:52
+Zachary Yankiver: Yeah, I think it's just an additional layer of context, right? Like, the structured content is a piece of it, and then you layer on additional context and, like, workflows and personas and, like, if-then statements based on, like.
+
+08:31:36 --> 08:31:39
+Stephen Gormley: copyrighted documents.
+
+08:31:53 --> 08:31:59
+Zachary Yankiver: what type of questions could be asked and point folks into the right direction.
+
+08:32:00 --> 08:32:02
+Zachary Yankiver: What?
+
+08:32:02 --> 08:32:07
+Alex Wood: Yeah, interesting opportunity like a.
+
+08:32:07 --> 08:32:11
+Alex Wood: I think what you're sort of saying is.
+
+08:32:11 --> 08:32:16
+Alex Wood: Fin will sit on top of any thing and does its own vectorization and training and stuff.
+
+08:32:16 --> 08:32:23
+Alex Wood: But the point that I think was interesting here is it's about consistency. Right? So.
+
+08:32:23 --> 08:32:38
+Alex Wood: What is your external facing docs or knowledge management or support page information? How is that served to your fin agent or internal service cloud agent? And also, how is that then?
+
+08:32:38 --> 08:32:56
+Alex Wood: um… serve to humans and ChatGPT and Claude to answer the same questions. So it feels like it's the unified content lab piece beneath that that might be the interesting connection point of, like, don't just have internal information for your agents, actually make sure the internal and external information is more the same.
+
+08:32:56 --> 08:33:00
+Alex Wood: Definitely needs some validation, but like, it could be interesting.
+
+08:33:00 --> 08:33:02
+Alex Wood: I don't know…
+
+08:33:02 --> 08:33:09
+Alex Wood: I don't know where we're at in terms of like hypothesis and what you need to build to do that. Like maybe that's way too far over our skis.
+
+08:33:11 --> 08:33:19
+Alex Wake: Yeah, I think the idea here is like discuss the opportunities, which ones do we see the most opportunity and then we come up with that next step too.
+
+08:33:14 --> 08:33:15
+Alex Wood: Yep.
+
+08:33:16 --> 08:33:18
+Alex Wood: Yeah, yeah, good.
+
+08:33:18 --> 08:33:28
+Alex Wood: Yeah. And the only caveat or risk. But maybe it's a good thing is it? You may well find there's a bunch of other stuff that we need to do to access that opportunity, which is great. I think we should do that.
+
+08:33:28 --> 08:33:40
+Alex Wood: But it may descend into a trade up of marketing use case versus knowledge management use case pretty quickly. We should pursue it and see.
+
+08:33:41 --> 08:33:43
+Alex Wood: But yeah, cool.
+
+08:33:44 --> 08:33:49
+Alex Wake: Well, next up, Stephen or Bethany, any strong desire?
+
+08:33:49 --> 08:33:51
+Stephen Gormley: Done.
+
+08:33:49 --> 08:33:52
+Zachary Yankiver: Konstantin's here too.
+
+08:33:52 --> 08:33:55
+Alex Wake: I know I'm giving him a minute to orientate the.
+
+08:33:54 --> 08:33:56
+Bethany Thorn: I mean… Okay.
+
+08:33:55 --> 08:33:57
+Stephen Gormley: I can, uh…
+
+08:33:57 --> 08:34:00
+Bethany Thorn: I'll ramble for a minute.
+
+08:33:57 --> 08:33:59
+Stephen Gormley: Or if you want to go up.
+
+08:34:00 --> 08:34:15
+Bethany Thorn: I don't know exactly what we call this. Names are important, but I don't have one right now. Reviews, platform, staging place, whatever. This is something that's, like, come up, obviously, a lot in translations.
+
+08:34:15 --> 08:34:32
+Bethany Thorn: AI creates a lot of translations on a ton of content very quickly, and then people are like, great, how do I very easily review this? How do I even know what needs to be reviewed versus what maybe is, like, okay for me to just, like, auto-publish and kind of, like, auto-accept?
+
+08:34:32 --> 08:34:34
+Bethany Thorn: Um…
+
+08:34:34 --> 08:34:49
+Bethany Thorn: And it's come up as, like, quite a… actually, the review process that we've made more robust via translations has come up as quite a winning call-out in the beta research, as people saying that it's actually.
+
+08:34:49 --> 08:35:07
+Bethany Thorn: sped them up quite a bit, which is so interesting, because you think making humans review a lot of content would slow them down, and it's quite the opposite. And it's also building trust with them, because, you know, we've got people that have come from AI actions, we've got people that have come from TMS, and everybody has these, um…
+
+08:35:07 --> 08:35:22
+Bethany Thorn: kind of preconceived notions, good or bad, about how AI is actually going to perform for them, and the reviews process that is actually like converting them all to be very positive on what AI can do. So I think.
+
+08:35:22 --> 08:35:42
+Bethany Thorn: whether it's human review, Agentic review, like, whether it's caused by a human change, an agent change, like, it doesn't matter. There is a reviews platform that needs to exist to build that trust, like, governance layer within Contentful, and the right to win is, like, the content is already in Contentful, so, like.
+
+08:35:42 --> 08:35:52
+Bethany Thorn: it makes sense that we would review said content within our platform. And, I mean, external too, like, we could plug this into MCP and all these things. Um, but I think this is, like, maybe a little more…
+
+08:35:53 --> 08:36:09
+Bethany Thorn: foundational that, like, I think that we could bury this in any of the pitches that have come up so far, like, we have to deliver this in order to get those things, and so I think there's an amount of how do we want to position what the customer value is, though I do think.
+
+08:36:09 --> 08:36:15
+Bethany Thorn: it can stand on its own. It's like it is Agentic like trust layer and governance.
+
+08:36:22 --> 08:36:24
+Bethany Thorn: Yes, Alex.
+
+08:36:25 --> 08:36:28
+Alex Wood: Anyone else has a question, go.
+
+08:36:28 --> 08:36:43
+Alex Wake: No, no, not really question. But yeah, no, I mean, I completely agree. It's needed. And I think it goes beyond like the marketing use cases as well, like kind of the Cms use cases, I should say, because I think there's we're getting to a point now where, like you're getting.
+
+08:36:43 --> 08:36:58
+Alex Wake: dynamic uis being rendered inside chat engines itself. And if we have these components that can be rendered dynamically. But we have a robust review system like you've suddenly got quite a differentiated feature for like customers wanting to work inside their own agents.
+
+08:36:52 --> 08:36:54
+Alex Wood: Yep.
+
+08:36:56 --> 08:36:59
+Bethany Thorn: Mm-hmm. Agree.
+
+08:37:00 --> 08:37:02
+Alex Wood: Yeah.
+
+08:37:03 --> 08:37:11
+Alex Wood: Shall I go? Okay, I'll go. 100% agree. I think that one possible way of framing.
+
+08:37:11 --> 08:37:16
+Alex Wood: There's two ways of framing this. I think I left a comment in Stephen's doc earlier.
+
+08:37:16 --> 08:37:26
+Alex Wood: One is, what do we need to do to make using agents safe, i.e, it's about putting the brakes on and giving humans the opportunity to review, which could.
+
+08:37:26 --> 08:37:30
+Alex Wood: Expand it. Perhaps the other one is to point out that…
+
+08:37:30 --> 08:37:36
+Alex Wood: AI is going to be great at enabling you to create a lot more stuff a lot faster.
+
+08:37:36 --> 08:37:46
+Alex Wood: If you force… you need to have the ability for humans to review, but if you force humans to review everything, suddenly your entire marketing team is reviewers rather than creators.
+
+08:37:46 --> 08:38:02
+Alex Wood: And I think solving that problem by saying, well, what you need is this mix of human and Agentic reviews, so that you can decide. Some things are automatically approved. Some things are not based on the rules and configurations, and whether review scoring and all this type of stuff.
+
+08:38:02 --> 08:38:13
+Alex Wood: you're solving the review bottleneck that AI is going to create, or is already starting to create for customers, which I think is a massive bottleneck to potentially solve. So, like, you could frame.
+
+08:38:13 --> 08:38:14
+Bethany Thorn: No.
+
+08:38:13 --> 08:38:29
+Alex Wood: that piece, not just safe AI, because humans can review. But the no, no, we're going to enable you to do reviews in a mature way with AI and automation, so that it doesn't become a bottleneck, I think, is potentially quite a novel market solving problem.
+
+08:38:28 --> 08:38:48
+Bethany Thorn: Yeah, that's come up quite a bit in the beta. We haven't rolled out our confidence scoring to the beta yet, but we've talked about it a lot and people's wheels are already spinning. Like I just got off a call this morning with Complet, who I think is also in the COPS beta. Marius is great, he's awesome.
+
+08:38:46 --> 08:38:48
+Alex Wake: Wait.
+
+08:38:48 --> 08:39:16
+Bethany Thorn: But he was talking about, like, hey, could the confidence score be a way that, like, we say, all right, if it's high confidence, like, just send it through, like, yay, we're good, versus, like, flag to us that this one is like, oh my god, yikes, what did the LLM do, somebody needs to put eyes on this, like, giving them some more automated ways to say, like, what do I need to care about versus what can I say, like, that's probably pretty good, and I have X, Y, and Z reasons to believe it's good.
+
+08:39:18 --> 08:39:22
+Bethany Thorn: I don't know who was next between Ben and Alex, sorry.
+
+08:39:23 --> 08:39:25
+Alex Wake: Bye.
+
+08:39:24 --> 08:39:33
+Ben Golden: I'll I'll just do a little mini ramble like one of the things that I think of was thinking about as you were talking about this Bethany is like external reviewing.
+
+08:39:31 --> 08:39:32
+Bethany Thorn: Mm-hmm.
+
+08:39:33 --> 08:39:48
+Ben Golden: like, thinking back to Zach, the Google Drive, uh, BRD long, long ago, we originally talked about, like, import and export, and the motivation for export was the, like, external review thing, that, like, it is not uncommon.
+
+08:39:48 --> 08:39:57
+Ben Golden: for there to be content getting published in Contentful that needs to be reviewed by someone who has no idea what the fuck Contentful is. Uh…
+
+08:39:54 --> 08:39:56
+Bethany Thorn: Uh-huh.
+
+08:39:57 --> 08:40:14
+Ben Golden: and you know you, Alex, you touched on this with the like, you know, reviewing via MCP agents sort of in your own interface thing. There's… there's… I wonder if there's maybe, like, two subsets of external review. One where it's like.
+
+08:40:14 --> 08:40:30
+Ben Golden: a user that interacts with our system, so, like, you know, you're doing it via an MCP in your local cloud or whatever, and two, like, when you don't even have a user on Contentful, I wonder if that's part of that opportunity of, like.
+
+08:40:30 --> 08:40:48
+Ben Golden: we can make Contentful more broadly accessible to people who have neither the time nor interest to log into Contentful and have a user and all that sort of shit. You know, some sort of, like, pseudo-authentication process where you can mark your review as, like.
+
+08:40:49 --> 08:41:00
+Ben Golden: public, and then, like, you know, you can share the link around, and people can review it, and it sort of, like, logs some information about who their year was, but it doesn't have to be authenticated and a Contentful user and stuff.
+
+08:40:58 --> 08:41:13
+Bethany Thorn: Yeah, that's come up a lot with translations because oftentimes like somebody who you might call like a linguist is not inside of Contentful. And it's not that people are like necessarily opposed to putting them inside Contentful as a licensed user.
+
+08:41:13 --> 08:41:28
+Bethany Thorn: you know, a small amount of permissions, but it's like, does that add extra value, or is it just better for us to be like, hey, review it over here, wherever you're already working. So that definitely has emerged for me as an obvious thing where we need to make it where.
+
+08:41:28 --> 08:41:35
+Bethany Thorn: people can interact between Contentful and external systems on a review.
+
+08:41:37 --> 08:41:44
+Konstantin Shtondenko: Imagine if Google Drive or Dropbox worked like that, that you need to invite a person as a user before you could share a link with them.
+
+08:41:41 --> 08:41:43
+Stephen Gormley: Mm-hmm.
+
+08:41:42 --> 08:41:45
+Bethany Thorn: Yeah, what a mess that would be.
+
+08:41:44 --> 08:41:47
+Konstantin Shtondenko: That's that's our reality.
+
+08:41:45 --> 08:41:46
+Bethany Thorn: Mm-hmm.
+
+08:41:46 --> 08:41:48
+Bethany Thorn: Uh, yes.
+
+08:41:48 --> 08:41:58
+Alex Wake: Uh, so business value would be sell… gives us the ability to sell more Contentful, because it gives us kind of a bit of true differentiation in how…
+
+08:41:48 --> 08:41:50
+Bethany Thorn: Alex.
+
+08:41:58 --> 08:42:03
+Alex Wake: People can interact with content and agent based kind of content operations.
+
+08:42:03 --> 08:42:28
+Bethany Thorn: Yeah, I think there's like, I think you could argue that it sort of supercharges us being able to sell any AI thing 'cause it's like differentiating us on this governance trust collaboration even is like probably to Ben's point, like a huge draw of like, all right, you've got AI, great, but how do you actually collaborate with people on it? Which I think we're all suffering from.
+
+08:42:10 --> 08:42:11
+Alex Wake: Yeah.
+
+08:42:28 --> 08:42:32
+Bethany Thorn: General right now and like how our work workflows are going.
+
+08:42:33 --> 08:42:38
+Alex Wood: And in particular, like the workflows thing in every single.
+
+08:42:38 --> 08:42:49
+Alex Wood: pitch, deck, and slides for, like… Contentful gives you your governed, managed content, and we give you all your workflows, and then the adoption of actual workflows features are pretty low, because it doesn't do what you need it to do.
+
+08:42:40 --> 08:42:41
+Ben Golden: Yes.
+
+08:42:43 --> 08:42:44
+Bethany Thorn: Is that true?
+
+08:42:46 --> 08:42:48
+Ben Golden: And it's…
+
+08:42:49 --> 08:43:06
+Alex Wood: So I think there's a big strong connection to no, no, yes, we should own at least the platform foundation and governance of the content workflow rather than just be the place where once the workflow is complete, someone comes in and pastes the thing in and publishes in Contentful, which is candidly where we are today. So I think it would be.
+
+08:43:06 --> 08:43:07
+Ben Golden: Yep.
+
+08:43:06 --> 08:43:12
+Alex Wood: Making us dramatically more sticky and critical for enterprise in this whole, like, Claude Force world. Yeah.
+
+08:43:11 --> 08:43:14
+Bethany Thorn: Yeah, I'll say one. Oh, go ahead, Ben.
+
+08:43:12 --> 08:43:14
+Ben Golden: Yeah, it's like…
+
+08:43:15 --> 08:43:22
+Ben Golden: I was just gonna say the govern thing is sometimes feels a little bit vaporware-y, you know? And, like, if we could fix that, that seems pretty huge.
+
+08:43:21 --> 08:43:38
+Bethany Thorn: Yeah, yeah. I'll say one last thing before we move on, which is someone has to get their arms around this because like everyone's building little one off shit all over the place. I'm like, we must stop the bleeding, in my opinion, because I think if we do it in a very disjointed way.
+
+08:43:22 --> 08:43:23
+Alex Wake: There.
+
+08:43:38 --> 08:43:53
+Bethany Thorn: there's not a chance that we stick the landing, and, like, we might miss the moment of ever being able to stick the landing. Like, it's hard to reel it back in, um, and regain trust, so I think we should just, like, say we're gonna do it, and then do it once and do it right.
+
+08:43:53 --> 08:43:55
+Bethany Thorn: Okay, popcorn, Steven.
+
+08:43:56 --> 08:43:57
+Bethany Thorn: Oh.
+
+08:43:57 --> 08:44:09
+Stephen Gormley: Yeah, it's actually a nice segue in that I think my thing is kind of the same as your thing. So maybe went a layer higher. So it was.
+
+08:44:09 --> 08:44:17
+Stephen Gormley: Uh, to help marketing teams deliver approved content changes across teams and tools without manually coordinating every step.
+
+08:44:17 --> 08:44:18
+Stephen Gormley: Um…
+
+08:44:19 --> 08:44:26
+Stephen Gormley: So, yeah, it's maybe slightly bigger than reviews, but reviews is, like, an integral part of it, right?
+
+08:44:26 --> 08:44:35
+Stephen Gormley: But yeah, I guess right now, you can do individual things fairly easy, you know, whether it's an external agent you choose to use, or one of…
+
+08:44:35 --> 08:44:51
+Stephen Gormley: Contentful's agents, but, like, the hard work then is, like, reaching out to the various people that you need to approve these things, um, helping them to understand what it is you did when you… what it is you…
+
+08:44:52 --> 08:45:09
+Stephen Gormley: why you did what you did, right? Like, that internal monologue that we all have when we kind of create stuff. So, yeah, that was kind of it. I guess the outcome is proprietary data that we can then think about structuring and using for, like, proactive suggestions about, like, here's a bottleneck in your current process, or whatever.
+
+08:45:09 --> 08:45:23
+Stephen Gormley: um, reduced churn. Like, if we are a more… if we are the place that this data flows through and is pushed out from, um, we become stickier, um, and not just a…
+
+08:45:23 --> 08:45:36
+Stephen Gormley: a kind of a database, basically, and it can drive revenue, as we talked about, right? Like, with our kind of native agents, if we monetize them, then, you know, this lowers the barrier for production. So, yeah, I guess that was the kind of…
+
+08:45:36 --> 08:45:38
+Stephen Gormley: And…
+
+08:45:38 --> 08:45:48
+Stephen Gormley: thinking behind it, and it covers, kind of, a lot of our capabilities from, you know, kind of, MCP through to, kind of, memory, longer-running agents, integrations, and so on.
+
+08:45:49 --> 08:45:52
+Stephen Gormley: So yeah, that's my little pitch.
+
+08:45:55 --> 08:46:00
+Stephen Gormley: If anyone wants to read it, it's actually in the notes, but like it was, it's only a sentence.
+
+08:46:01 --> 08:46:04
+Ben Golden: You get a gold star for brevity, Steven.
+
+08:46:04 --> 08:46:05
+Stephen Gormley: Thank you.
+
+08:46:05 --> 08:46:08
+Stephen Gormley: Yeah, yeah. Go on, Alex.
+
+08:46:07 --> 08:46:10
+Alex Wood: What would you call it? Like.
+
+08:46:09 --> 08:46:10
+Stephen Gormley: Huh?
+
+08:46:10 --> 08:46:12
+Alex Wood: How would you describe this?
+
+08:46:10 --> 08:46:21
+Stephen Gormley: I don't think… I don't know if we need to necessarily call it anything, um, because I don't know if it's… I don't think it's necessarily one thing, right? But if you think about, um…
+
+08:46:21 --> 08:46:29
+Stephen Gormley: I think if you look at, like, Carl wrote a context document and things like that before, right? Like, institutional knowledge is…
+
+08:46:30 --> 08:46:50
+Stephen Gormley: is implicit, right? So if we're talking about helping people coordinate work, how can we make that knowledge explicit? How can we be the source for its kind of storage and then use it to actively help people with their ship process? So we kind of become an operational center for.
+
+08:46:50 --> 08:47:00
+Stephen Gormley: Um, content work, experience work. Um, so yeah, maybe there's some sort of naming in there. But yeah, it's just a set of capabilities that allow us to…
+
+08:47:00 --> 08:47:01
+Stephen Gormley: And…
+
+08:47:02 --> 08:47:12
+Stephen Gormley: move around, um, context in order to help coordination. That context is reviews is, um, some of these things that we've already talked about.
+
+08:47:14 --> 08:47:20
+Alex Wake: Are we talking like almost like GitHub for marketers, like GitHub for content?
+
+08:47:20 --> 08:47:22
+Alex Wake: Or is that an oversimplification?
+
+08:47:20 --> 08:47:35
+Stephen Gormley: Uh, I don't… no, I don't think so. GitHub doesn't necessarily record institutional context, right? Like, um, so you want to release a set of products for Black Friday. Um…
+
+08:47:35 --> 08:47:51
+Stephen Gormley: There's a whole set of operations around them, right? Can I get legal to sign it off? Can I get the growth marketers to review the experiments I'm suggesting? Can I get the actual content created and edited and consistent with my brand guidelines? All this type of stuff.
+
+08:47:52 --> 08:48:06
+Stephen Gormley: Um, so what we want to do is figure out all of that, if there's friction there, right? Whether you choose to use OpenAI, right, even as powerful as that is, or you choose Claude, or you choose us, um, and the idea will be, well, how can we…
+
+08:48:07 --> 08:48:27
+Stephen Gormley: Uh, make it easier and reduce that friction, that coordination friction. It might be that we want to drive people to our platform and do more of it there, but maybe there's a bunch of things, like, um, I suggested, for example, like, uh, adding, uh, exposing our agent memory as part of our skills, so as when you have a conversation with an agent that, that.
+
+08:48:27 --> 08:48:38
+Stephen Gormley: creates a set of content bindings. It's got somewhere to push that conversation that, you know, was used to drive those decisions in content binding.
+
+08:48:38 --> 08:48:43
+Stephen Gormley: creation. Right? Like, so these types of things, I guess, is is kinda where I'm going with it.
+
+08:48:45 --> 08:48:48
+Stephen Gormley: I don't know who had to handle first or second there.
+
+08:48:46 --> 08:48:47
+Konstantin Shtondenko: Oh.
+
+08:48:49 --> 08:49:08
+Konstantin Shtondenko: Stephen, what you were talking about somehow connected me to this idea of, like, a planning canvas, where you collect together the resources that you need to publish or update for doing a certain change, like all the relevant people, stakeholder, to sign off on things, like.
+
+08:49:08 --> 08:49:21
+Konstantin Shtondenko: people been managing it in, like, project management software. Some, um, content management platforms did have, like, a native canvas functionality. We never had that. We never been, like, a…
+
+08:49:12 --> 08:49:14
+Stephen Gormley: Mm-hmm.
+
+08:49:21 --> 08:49:35
+Konstantin Shtondenko: project management, uh, organization space, which made us, like, uh, sort of like a publishing tool, right? Like, you're not… it's not a place where you coordinate, uh, among your peers while you…
+
+08:49:22 --> 08:49:24
+Stephen Gormley: Mm-hmm.
+
+08:49:35 --> 08:49:50
+Konstantin Shtondenko: try to pin down, uh, the entries you need to update, or author, or what needs to be written. Uh, did I connect it to the right thing, or, like, did you… because you, you connected yours to AI, uh, and memory and stuff.
+
+08:49:45 --> 08:49:47
+Stephen Gormley: Yeah, possible.
+
+08:49:48 --> 08:49:50
+Stephen Gormley: Yeah, it could be.
+
+08:49:50 --> 08:50:05
+Stephen Gormley: Possibly, yeah. So I'm not saying that we need to become a project management tool. I think we need to become the place that stores signals from wherever people want to work, whether that be within our space or within their own tools.
+
+08:50:05 --> 08:50:12
+Stephen Gormley: So that would be the thing. I think there's a… there's a similarity to the context layer that Alex…
+
+08:50:12 --> 08:50:23
+Stephen Gormley: was… was talking about, right? Like, we talk about content specifically, um… but I guess, yeah, operational information around that, um…
+
+08:50:23 --> 08:50:25
+Stephen Gormley: Is… is, um…
+
+08:50:25 --> 08:50:42
+Stephen Gormley: is a valuable angle to making that useful, I guess. And we're the last mile, like we're that last publishing mile. So people have to come, if they're with us, they have to come to us before they publish things. So I guess that's why it might make sense for us to become a place where all of that is collected.
+
+08:50:44 --> 08:50:47
+Bethany Thorn: Steven, is it like…
+
+08:50:45 --> 08:50:46
+Stephen Gormley: Yo.
+
+08:50:47 --> 08:50:54
+Bethany Thorn: Let's store the playbook for how different roles complete work.
+
+08:50:54 --> 08:51:10
+Stephen Gormley: Not a playbook, no, just signals from different systems, right? So if you want to… if you're reviewing things, you're not always, as you said, the reviewer, right? And the only reason you're reviewing things is because you don't trust the automation that's run on the thing, or you might have to check some sort of…
+
+08:51:04 --> 08:51:05
+Bethany Thorn: Oh.
+
+08:51:10 --> 08:51:18
+Stephen Gormley: minimum amount in order to make sure that you might catch some errors and then rectify them, right? But, um…
+
+08:51:18 --> 08:51:23
+Stephen Gormley: Ultimately, that's kind of like a bigger collaboration style issue.
+
+08:51:23 --> 08:51:33
+Stephen Gormley: You know what I mean? Like, the reviewing is part of that, but I think review in and of itself is a solution to a bigger problem.
+
+08:51:33 --> 08:51:41
+Stephen Gormley: Which is, like, getting work done safely and things like that, right? Um, so that's why I guess I didn't explicitly call out.
+
+08:51:41 --> 08:51:58
+Stephen Gormley: stage, review, and merge, which was kind of where my head originally went. But then I was like, well, if this is a B or D, maybe think a little bit broader. Um, so yeah, it's not… not playbooks. We allow people to work wherever they want to work, but as we're the last mile of publishing, um, we can bring together all of the…
+
+08:51:58 --> 08:52:01
+Stephen Gormley: Context that allowed content to be…
+
+08:52:02 --> 08:52:05
+Stephen Gormley: In the state it's currently in.
+
+08:52:05 --> 08:52:13
+Stephen Gormley: And allow that to help drive review efficiency, and then learn from that going forward, so as the amount of time people spend in reviews decreases.
+
+08:52:18 --> 08:52:34
+Alex Wood: I'll have one comment, and then I'll shut up. Sounds like… I'm a bit confused as to exactly where the opportunity is, because it's quite a broad space you just outlined. I think we're sort of saying… One angle is, it's an Adobe Workfront compete. I don't think we're saying that. Like, I think you're explicit.
+
+08:52:31 --> 08:52:32
+Stephen Gormley: Nope.
+
+08:52:34 --> 08:52:46
+Alex Wood: We should store process context for how content has become in the state it is in, inside the system near the content, rather than inside other systems, because that gives us certain abilities to.
+
+08:52:46 --> 08:52:51
+Alex Wood: act either agentically or with automations to do that. So, like, is this process context?
+
+08:52:51 --> 08:53:03
+Stephen Gormley: Yeah, basically. And it's not stored anywhere right now, right? Like, if you… if you… if you have a big, long-ass conversation in Claude, and then, you know, publish whatever it is you want to publish.
+
+08:52:54 --> 08:52:56
+Alex Wood: Correct.
+
+08:53:03 --> 08:53:14
+Stephen Gormley: All of that context, or how you came to the conclusion you came to, or how the thing exists the way it exists, um, isn't available to any system anywhere unless you choose to explicitly share it.
+
+08:53:14 --> 08:53:31
+Stephen Gormley: Um, so that's why… and I don't know if we necessarily need, like, some of Contentful's capabilities to do it, like, I don't know if it needs to be structured or anything like that, do you know what I mean? I think we just need a database to store it in, and it makes sense beside the content, because, um…
+
+08:53:31 --> 08:53:37
+Stephen Gormley: As we serve it, we can provide some of those, some of that context that's relevant and so on.
+
+08:53:37 --> 08:53:38
+Stephen Gormley: Chat.
+
+08:53:38 --> 08:53:41
+Alex Wake: Nice, right. Better jump, Konstantin.
+
+08:53:41 --> 08:53:43
+Alex Wake: Your turn.
+
+08:53:42 --> 08:53:54
+Konstantin Shtondenko: Yeah, Alex, uh, folks, I'm dropping the ball this week. I… I was sick two days last week, and my whole focus was, uh, dynamic experiences roadmap. Sorry, I'm not prepared today.
+
+08:53:54 --> 08:53:55
+Konstantin Shtondenko: No.
+
+08:53:54 --> 08:53:57
+Alex Wake: Good. Oh, good.
+
+08:53:57 --> 08:54:00
+Bethany Thorn: Do you want to vote for someone else's?
+
+08:53:57 --> 08:53:59
+Ben Golden: Your whole focus…
+
+08:54:00 --> 08:54:06
+Ben Golden: Konstantin, your whole focus was the number one priority at the company? The fuck are you doing?
+
+08:54:00 --> 08:54:02
+Konstantin Shtondenko: Okay.
+
+08:54:03 --> 08:54:06
+Konstantin Shtondenko: Yeah, I guess. Yeah.
+
+08:54:06 --> 08:54:10
+Konstantin Shtondenko: Looks like I dropped two balls.
+
+08:54:08 --> 08:54:10
+Stephen Gormley: Yeah, that's good.
+
+08:54:11 --> 08:54:12
+Stephen Gormley: I am.
+
+08:54:12 --> 08:54:29
+Alex Wake: Right. So while I'm just preparing this because I think we'll do this like scoring afterwards. But I guess, Ben, Alex, any comments from what you've heard today? Are we touching on any things that you think are strategically aligned with where we want to go? Where would you steer us as a group to focus on?
+
+08:54:29 --> 08:54:36
+Alex Wake: Um, if we were to kind of say, you know, what was the top opportunity? What are the top two things that we as a group, as a… for BRDs, would focus on?
+
+08:54:37 --> 08:54:52
+Alex Wood: I can try without referencing any of the actual things, uh, to give you some context, like, I think I come back to what I said at the start, which is, I think what we're trying to enable for companies is our agents and AI capabilities to do stuff.
+
+08:54:41 --> 08:54:42
+Alex Wake: Mm-hmm.
+
+08:54:52 --> 08:55:07
+Alex Wood: Uh, people to be able to do stuff inside their own agents, uh, on Contentful safely. That includes quite a lot of context about things, like maybe I've got an employee that has approved things badly in the past, and I need to go and find everything.
+
+08:55:07 --> 08:55:15
+Alex Wood: that they approved, so it does relate to what Stephen was talking about, and doing all of that safely with a governed foundation of.
+
+08:55:15 --> 08:55:19
+Alex Wood: Safe, governed, approved, consistent content.
+
+08:55:19 --> 08:55:23
+Alex Wood: Content slash context as one thing. Um, so…
+
+08:55:23 --> 08:55:24
+Stephen Gormley: Can I…
+
+08:55:23 --> 08:55:27
+Alex Wood: I would just make sure we think of it through that lens of what we're trying to enable for customers.
+
+08:55:27 --> 08:55:34
+Stephen Gormley: Just on, like, voting and stuff, I know that was the idea, but, like, I don't know if, like, all the ideas are so…
+
+08:55:35 --> 08:55:37
+Stephen Gormley: Um…
+
+08:55:37 --> 08:55:39
+Stephen Gormley: Directionally different, that, like…
+
+08:55:39 --> 08:55:49
+Stephen Gormley: You know what I mean? I'm wondering if a reasonable next step might be to just kind of refine them a bit more, and kind of see… because there's quite a lot of overlap with a bunch of them, right?
+
+08:55:49 --> 08:55:55
+Stephen Gormley: Unless… unless I'm seeing things, like, way different, you know what I mean?
+
+08:55:55 --> 08:56:10
+Bethany Thorn: No, I agree. I kind of think that they're all things that perhaps have to happen. And the question is really, it's like a sequencing question, like which thing has to come first or which thing would make the biggest splash if it came first is like how it's.
+
+08:56:10 --> 08:56:12
+Bethany Thorn: In my mind, but…
+
+08:56:11 --> 08:56:13
+Stephen Gormley: Hmm.
+
+08:56:13 --> 08:56:16
+Alex Wood: I think there's sequencing and clarification, right?
+
+08:56:16 --> 08:56:18
+Alex Wood: Some are more here than others.
+
+08:56:18 --> 08:56:31
+Alex Wood: We need to kind of decide with these directions like Okay, how do we carve out meaningful chunks of stuff that are in the pursuit of a broader whole? So I think we can still do the voting, maybe. I think it would be helpful.
+
+08:56:31 --> 08:56:39
+Alex Wood: But I kind of agree, like, I don't think that's the end of it. Like, oh, top number one, that's what we swarm on. We need to have some other conversation around.
+
+08:56:39 --> 08:56:42
+Alex Wood: What do we do about the parts that we need from other things?
+
+08:56:42 --> 08:56:46
+Alex Wood: What was the intent of the voting? Was it we pursue one thing?
+
+08:56:47 --> 08:57:00
+Alex Wake: No, no. Well, it's it's to help shape that. But it's really just to get some insights from the group on like, are we looking at the right stuff? Rather than no, we're gonna take. We're gonna do some fancy calculation of priority and just take the top one.
+
+08:56:54 --> 08:56:55
+Alex Wood: Yep.
+
+08:56:59 --> 08:57:01
+Alex Wood: Yep, cool.
+
+08:57:01 --> 08:57:12
+Stephen Gormley: Yeah, like, I think, like, when you look at, like, you know, context, full brand reviews and the process around that stuff, like, that's all, you know.
+
+08:57:01 --> 08:57:03
+Alex Wake: But yeah.
+
+08:57:12 --> 08:57:20
+Stephen Gormley: Is it… is it… is it separable? Like, if we're… if we're talking BRD, BRDs are okay to be a little large, right? Like, I wonder if…
+
+08:57:21 --> 08:57:23
+Stephen Gormley: Yeah, if they're all…
+
+08:57:22 --> 08:57:32
+Alex Wake: Yeah, we just… the one thing I want to make sure is we avoid the mistakes of the… I don't want to be taking any more platform BRDs into those conversations, like, it has to have some…
+
+08:57:28 --> 08:57:30
+Stephen Gormley: To hold your defense, yeah.
+
+08:57:32 --> 08:57:43
+Alex Wake: we have to just be clear on the end-to-end value and the thing that we sell, um, at the end of this, or the thing that brings us new revenue by… because Contemple now has a differentiator.
+
+08:57:43 --> 08:57:45
+Stephen Gormley: Mmhm.
+
+08:57:44 --> 08:58:01
+Alex Wood: That's the number that what you just said. That's the only other context. I'll leave you with organizationally next year. We either we need to focus on things that are going to help us sell like meaningfully help us sell. Everything else is noise, because what the trajectory of this next year, if we can.
+
+08:58:01 --> 08:58:16
+Alex Wood: hockey stick revenue and grow and have defensible differentiators inside a Salesforce world, where now there are Agentforce agents and other clouds and things operating, and so we can focus on being a governed content layer, so it's not like I need a net new revenue line to sell, necessarily. It can be.
+
+08:58:16 --> 08:58:33
+Alex Wood: What differentiates the sell? Anything that doesn't move us on that line is not worth us focusing on prioritising. So anything that moves along that line, because if we do well this year and next year we become masters of our own destiny, we're big enough P&L item, Mark gives a crap and we're good.
+
+08:58:33 --> 08:58:45
+Alex Wood: If we don't do that, and we kind of fuck around doing things that we think are nice, but there's no easy path to how we sell the damn thing, or how it helps us in sales, we become a cost line item.
+
+08:58:48 --> 08:58:59
+Ben Golden: I was going to add that, like, I think Contentful product as an organization in general, our Achilles heel is lack of focus.
+
+08:58:59 --> 08:59:15
+Ben Golden: Like we, we prioritize too many things. We kind of, you know, say like, yeah, all this stuff is good and thus kind of work on too many things and don't focus on the most important thing. So while I do agree with the point you're making earlier, Steven, that there is a ton of overlap in these things.
+
+08:59:15 --> 08:59:21
+Ben Golden: I think the more we can focus in specifically, the better we're gonna do.
+
+08:59:22 --> 08:59:28
+Stephen Gormley: Yeah, I just wondered, so from a voting standpoint, like, I'd find it very hard to put.
+
+08:59:28 --> 08:59:36
+Stephen Gormley: like, Bar Alex has won, because there was a lot of prep and that. Like, I guess it's just a… is the initial round of voting a bit more of a…
+
+08:59:36 --> 08:59:42
+Stephen Gormley: Uh, like, a little write-up, like, because my initial thoughts, like, with some of the steering from this are…
+
+08:59:42 --> 08:59:45
+Stephen Gormley: Maybe we should really just focus on…
+
+08:59:45 --> 08:59:52
+Stephen Gormley: Maturing what we have in order to, like, kind of drive the adoption of, say.
+
+08:59:52 --> 09:00:03
+Stephen Gormley: content ops and translations, which will drive revenue, and then, you know, reducing some of the churny-style stuff, maybe. You know what I mean? I'd almost want to be able to put, like, a qualitative…
+
+09:00:02 --> 09:00:03
+Alex Wood: Yeah. Okay.
+
+09:00:03 --> 09:00:08
+Stephen Gormley: write-up for each thing, maybe before, but maybe I could do that myself, and then I could put…
+
+09:00:05 --> 09:00:06
+Alex Wood: Agreed.
+
+09:00:06 --> 09:00:20
+Alex Wood: Yeah, I was gonna say, given I have to go, uh, because I'm presenting to analysts, I think we should vote. I think I agree with you. I'd like people to think about comments and reflect on it. The voting's not, like, the final thing. It's not like, great, this one's won.
+
+09:00:20 --> 09:00:32
+Alex Wood: Um, but I think it would be great to get a pulse check of where people are in the voting, and I'd also love your qualitative feedback about what will the different pitches help you think. To Ben's point, how does it help us narrow down into focus of a couple of things that we need to do.
+
+09:00:32 --> 09:00:44
+Alex Wood: like, context, what piece of context do we focus on, like, rather than very, very broad BRDs. But yeah, let's do the voting, and then add your qualitative comments, and maybe we can discuss next week how we move forwards.
+
+09:00:44 --> 09:00:48
+Alex Wake: Yeah. Nice one. All right. Cool. Thank you, everybody.
+
+09:00:46 --> 09:00:48
+Stephen Gormley: Thanks, folks. Mm-hmm.
+
+09:00:48 --> 09:00:50
+Alex Wood: Thank you, folks.
+
+09:00:48 --> 09:00:50
+Alex Wake: See you in a bit.
+
+09:00:49 --> 09:00:51
+Ben Golden: And thank you for leading, Alex.
+
+09:00:50 --> 09:00:55
+Konstantin Shtondenko: Alex or Ben, is this your meeting? Can you share the transcript?
+
+09:00:54 --> 09:01:00
+Alex Wake: We'll cut off the first bit where we were talking about you, but yeah, no worries. We'll share it after. Yeah.
+
+09:00:55 --> 09:00:57
+Konstantin Shtondenko: Like I would read things I missed.
+
+09:00:58 --> 09:01:02
+Alex Wood: Yeah. Yeah, and thank you, Alex, for leading us through that.
+
+09:00:59 --> 09:01:01
+Bethany Thorn: So wait, are we…
+
+09:01:02 --> 09:01:05
+Bethany Thorn: Are we voting async? Like, what's happening?
+
+09:01:03 --> 09:01:08
+Alex Wake: Yeah, yeah, we'll do it async and then we'll put it in the channel. Yep.
+
+09:01:04 --> 09:01:06
+Alex Wood: Yeah, we'll talk about it next week.
+
+09:01:07 --> 09:01:10
+Bethany Thorn: Okay, is one good or is one bad?
+
+09:01:07 --> 09:01:08
+Alex Wood: Perfect.
+
+09:01:09 --> 09:01:17
+Alex Wake: One bad, five big, five yes, five lots, one small. Yeah, yeah.
+
+09:01:10 --> 09:01:12
+Bethany Thorn: One pack.
+
+09:01:12 --> 09:01:15
+Bethany Thorn: Good. Bigger is better.
+
+09:01:15 --> 09:01:18
+Alex Wood: Does it go up to 11?
+
+09:01:16 --> 09:01:17
+Bethany Thorn: Okay, so.
+
+09:01:17 --> 09:01:21
+Alex Wake: One to five. Basic one to five.

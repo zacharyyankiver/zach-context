@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "next_id": 166,
+  "next_id": 176,
   "items": [
     {
       "id": "A0002",
@@ -2122,6 +2122,136 @@
       "notes": "",
       "created_at": "2026-11-06",
       "updated_at": "2026-11-06"
+    },
+    {
+      "id": "A0166",
+      "title": "Score AI PM opportunity pitches (1-5) in Alex Wake's sheet and add qualitative comments",
+      "status": "todo",
+      "owner": "Zachary Yankiver",
+      "project": "applied-ai-solutions",
+      "category": "planning",
+      "priority": "high",
+      "source": "/Users/zachary.yankiver/personal-context/projects/applied-ai-solutions/summaries/meetings/2026-11-13-ai-pm-team-opportunity-pitches.md",
+      "notes": "",
+      "created_at": "2026-11-13",
+      "updated_at": "2026-11-13"
+    },
+    {
+      "id": "A0167",
+      "title": "Refine customer-service-agent knowledge pitch: validate structured-content/consistency value and bundling with Brand Audit or context layer",
+      "status": "todo",
+      "owner": "Zachary Yankiver",
+      "project": "applied-ai-solutions",
+      "category": "research",
+      "priority": "medium",
+      "source": "/Users/zachary.yankiver/personal-context/projects/applied-ai-solutions/summaries/meetings/2026-11-13-ai-pm-team-opportunity-pitches.md",
+      "notes": "",
+      "created_at": "2026-11-13",
+      "updated_at": "2026-11-13"
+    },
+    {
+      "id": "A0168",
+      "title": "Share Citizens Advice Drive Integration issue log with team; prioritize nested-entry and entry-type detection fixes",
+      "status": "todo",
+      "owner": "Zachary Yankiver",
+      "project": "marketplace-integrations",
+      "category": "Google Docs Importer",
+      "priority": "high",
+      "source": "/Users/zachary.yankiver/personal-context/projects/marketplace-integrations/summaries/meetings/2026-11-12-citizens-advice-drive-integration-testing.md",
+      "notes": "",
+      "created_at": "2026-11-13",
+      "updated_at": "2026-11-13"
+    },
+    {
+      "id": "A0169",
+      "title": "Confirm ship timing for Drive Integration 'add missing entry' UI (with/after mid-Dec app-storage release)",
+      "status": "todo",
+      "owner": "Zachary Yankiver",
+      "project": "marketplace-integrations",
+      "category": "Google Docs Importer",
+      "priority": "medium",
+      "source": "/Users/zachary.yankiver/personal-context/projects/marketplace-integrations/summaries/meetings/2026-11-12-citizens-advice-drive-integration-testing.md",
+      "notes": "",
+      "created_at": "2026-11-13",
+      "updated_at": "2026-11-13"
+    },
+    {
+      "id": "A0170",
+      "title": "Import Citizens Advice content model JSON into lower env and reproduce Drive Integration issues with their docs",
+      "status": "todo",
+      "owner": "Zachary Yankiver",
+      "project": "marketplace-integrations",
+      "category": "Google Docs Importer",
+      "priority": "medium",
+      "source": "/Users/zachary.yankiver/personal-context/projects/marketplace-integrations/summaries/meetings/2026-11-12-citizens-advice-drive-integration-testing.md",
+      "notes": "Waiting on content model JSON (Ceri/Chris Northwood) and doc access (Matt)",
+      "created_at": "2026-11-13",
+      "updated_at": "2026-11-13"
+    },
+    {
+      "id": "A0171",
+      "title": "Notify Citizens Advice (Matt, Ceri) when Drive Integration app-storage learning release goes live (~mid-Dec)",
+      "status": "todo",
+      "owner": "Zachary Yankiver",
+      "project": "marketplace-integrations",
+      "category": "comms",
+      "priority": "low",
+      "source": "/Users/zachary.yankiver/personal-context/projects/marketplace-integrations/summaries/meetings/2026-11-12-citizens-advice-drive-integration-testing.md",
+      "notes": "",
+      "created_at": "2026-11-13",
+      "updated_at": "2026-11-13"
+    },
+    {
+      "id": "A0172",
+      "title": "Build Design Sets solution-option prototypes with Tyler Pina and Andrew and validate with DPP customers",
+      "status": "todo",
+      "owner": "Zachary Yankiver",
+      "project": "applied-ai-solutions",
+      "category": "ExO",
+      "priority": "high",
+      "source": "/Users/zachary.yankiver/personal-context/projects/applied-ai-solutions/summaries/meetings/2026-10-29-exo-design-sets-arch-review.md",
+      "notes": "",
+      "created_at": "2026-11-13",
+      "updated_at": "2026-11-13"
+    },
+    {
+      "id": "A0173",
+      "title": "Share Tyler Collins's code-first doc and Andrew's Design Sets Loom in Snap channel; follow up on Snap's preferred direction",
+      "status": "todo",
+      "owner": "Zachary Yankiver",
+      "project": "applied-ai-solutions",
+      "category": "ExO",
+      "priority": "high",
+      "source": "/Users/zachary.yankiver/personal-context/projects/applied-ai-solutions/summaries/customers/2026-11-12-snap-exo-design-part-2.md",
+      "notes": "",
+      "created_at": "2026-11-13",
+      "updated_at": "2026-11-13"
+    },
+    {
+      "id": "A0174",
+      "title": "Support Tom Burgess with Studio Science session prep through end of week",
+      "status": "todo",
+      "owner": "Zachary Yankiver",
+      "project": "salesforce-integrations",
+      "category": "Partner Follow-up",
+      "priority": "medium",
+      "source": "/Users/zachary.yankiver/personal-context/projects/salesforce-integrations/summaries/meetings/2026-11-12-tom-burgess-studio-science.md",
+      "notes": "",
+      "created_at": "2026-11-13",
+      "updated_at": "2026-11-13"
+    },
+    {
+      "id": "A0175",
+      "title": "Own Dec 7 Studio Science product session (ExO, Marketing Cloud integrations, translations, Commerce Cloud w/ Luke Johnson)",
+      "status": "todo",
+      "owner": "Zachary Yankiver",
+      "project": "salesforce-integrations",
+      "category": "Partner Follow-up",
+      "priority": "high",
+      "source": "/Users/zachary.yankiver/personal-context/projects/salesforce-integrations/summaries/meetings/2026-11-12-tom-burgess-studio-science.md",
+      "notes": "",
+      "created_at": "2026-11-13",
+      "updated_at": "2026-11-13"
     }
   ]
 }
