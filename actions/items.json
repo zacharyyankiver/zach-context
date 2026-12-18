@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "next_id": 176,
+  "next_id": 184,
   "items": [
     {
       "id": "A0002",
@@ -2252,6 +2252,110 @@
       "notes": "",
       "created_at": "2026-11-13",
       "updated_at": "2026-11-13"
+    },
+    {
+      "id": "A0176",
+      "title": "Share Luke's SFCC connector recording in the joint Commerce Cloud Slack channel",
+      "status": "todo",
+      "owner": "Zachary Yankiver",
+      "project": "salesforce-integrations",
+      "category": "Partner Follow-up",
+      "priority": "medium",
+      "source": "/Users/zachary.yankiver/personal-context/projects/salesforce-integrations/summaries/meetings/2026-12-17-exo-commerce-cloud-alignment.md",
+      "notes": "",
+      "created_at": "2026-12-18",
+      "updated_at": "2026-12-18"
+    },
+    {
+      "id": "A0177",
+      "title": "Get a Salesforce Commerce Cloud demo instance to demo the SFCC app end to end",
+      "status": "todo",
+      "owner": "Zachary Yankiver",
+      "project": "salesforce-integrations",
+      "category": "Demo Enablement",
+      "priority": "medium",
+      "source": "/Users/zachary.yankiver/personal-context/projects/salesforce-integrations/summaries/meetings/2026-12-17-exo-commerce-cloud-alignment.md",
+      "notes": "",
+      "created_at": "2026-12-18",
+      "updated_at": "2026-12-18"
+    },
+    {
+      "id": "A0178",
+      "title": "Drive backend data/referencing workstream with Alice + Commerce (native external references, SCAPI, customer groups)",
+      "status": "todo",
+      "owner": "Zachary Yankiver",
+      "project": "salesforce-integrations",
+      "category": "Integration Discovery",
+      "priority": "medium",
+      "source": "/Users/zachary.yankiver/personal-context/projects/salesforce-integrations/summaries/meetings/2026-12-17-exo-commerce-cloud-alignment.md",
+      "notes": "",
+      "created_at": "2026-12-18",
+      "updated_at": "2026-12-18"
+    },
+    {
+      "id": "A0179",
+      "title": "Productionize Teddy's Contentful to Service Cloud knowledge/agent prototype (OAuth, security) for the Nestle carousel use case",
+      "status": "todo",
+      "owner": "Zachary Yankiver",
+      "project": "salesforce-integrations",
+      "category": "Integration Build",
+      "priority": "high",
+      "source": "/Users/zachary.yankiver/personal-context/projects/salesforce-integrations/summaries/meetings/2026-12-17-nestle-service-cloud-integration.md",
+      "notes": "",
+      "created_at": "2026-12-18",
+      "updated_at": "2026-12-18"
+    },
+    {
+      "id": "A0180",
+      "title": "Join Nestle use-case alignment call with Peter Chung (chat) as Contentful PM before the January Nestle meeting",
+      "status": "todo",
+      "owner": "Zachary Yankiver",
+      "project": "salesforce-integrations",
+      "category": "Customer Follow-up",
+      "priority": "high",
+      "source": "/Users/zachary.yankiver/personal-context/projects/salesforce-integrations/summaries/meetings/2026-12-17-nestle-service-cloud-integration.md",
+      "notes": "",
+      "created_at": "2026-12-18",
+      "updated_at": "2026-12-18"
+    },
+    {
+      "id": "A0181",
+      "title": "Sync Contentful data extensions into Steve's MCE org and tell Steve when ready for the email demo",
+      "status": "todo",
+      "owner": "Zachary Yankiver",
+      "project": "salesforce-integrations",
+      "category": "Demo Enablement",
+      "priority": "high",
+      "source": "/Users/zachary.yankiver/personal-context/projects/salesforce-integrations/summaries/meetings/2026-12-17-mce-email-demo-setup.md",
+      "notes": "",
+      "created_at": "2026-12-18",
+      "updated_at": "2026-12-18"
+    },
+    {
+      "id": "A0182",
+      "title": "Prototype Salesforce Personalization app with rules/decisions authored in Contentful (using Teddy's repo + Ninetailed app code)",
+      "status": "todo",
+      "owner": "Zachary Yankiver",
+      "project": "salesforce-integrations",
+      "category": "Integration Build",
+      "priority": "medium",
+      "source": "/Users/zachary.yankiver/personal-context/projects/salesforce-integrations/summaries/meetings/2026-12-15-sf-personalization-contentful-app.md",
+      "notes": "",
+      "created_at": "2026-12-18",
+      "updated_at": "2026-12-18"
+    },
+    {
+      "id": "A0183",
+      "title": "Follow up with Tyler Collins on whether the design-variants best-practice docs were published",
+      "status": "todo",
+      "owner": "Zachary Yankiver",
+      "project": "applied-ai-solutions",
+      "category": "Design Sets",
+      "priority": "low",
+      "source": "/Users/zachary.yankiver/personal-context/projects/applied-ai-solutions/summaries/meetings/2026-12-16-weekly-figma-checkin.md",
+      "notes": "",
+      "created_at": "2026-12-18",
+      "updated_at": "2026-12-18"
     }
   ]
 }

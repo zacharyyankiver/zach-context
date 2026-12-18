@@ -1,0 +1,980 @@
+13:31:39 --> 13:31:41
+Andrew Westgard: Hello, can I give me like?
+
+13:31:41 --> 13:31:46
+Andrew Westgard: Like, a minute or two. Something I forgot to do before this call that I gotta do real quick.
+
+13:31:45 --> 13:31:47
+Zachary Yankiver: Good.
+
+13:31:47 --> 13:31:49
+Zachary Yankiver: Do your thing.
+
+13:32:07 --> 13:32:09
+Andrew Westgard: How was all your time off?
+
+13:32:10 --> 13:32:14
+Zachary Yankiver: It was nice. I need a vacation now.
+
+13:32:14 --> 13:32:20
+Andrew Westgard: That's true. The day you get back, you're like, I need a break from all this, man.
+
+13:32:20 --> 13:32:22
+Zachary Yankiver: Yeah, I feel like…
+
+13:32:22 --> 13:32:30
+Zachary Yankiver: The time off was nice, but it wasn't like a vacation. It wasn't like a go get away, relax, do nothing.
+
+13:32:30 --> 13:32:38
+Zachary Yankiver: You know, I was visiting the family in New York City and all the craziness of New York and.
+
+13:32:38 --> 13:32:47
+Zachary Yankiver: bringing the kiddo around, and going to a bunch of museums, and things like that. So, pleasant, but definitely not…
+
+13:32:45 --> 13:32:48
+Andrew Westgard: At a break.
+
+13:32:47 --> 13:33:02
+Zachary Yankiver: Not a break, not relaxing. And then coming back to, like, the craziness to catch up on everything, which I planned it accordingly, because I figure I'll be back now, and everyone's about to take off, so I'll just catch up with everyone while they're out.
+
+13:33:03 --> 13:33:12
+Andrew Westgard: That's the… that is a good way to do that, yeah. You'll have, like, 3 days of everybody here, and then 2 weeks of nobody here.
+
+13:33:11 --> 13:33:13
+Zachary Yankiver: Exactly.
+
+13:33:14 --> 13:33:17
+Zachary Yankiver: We got Denise's iPhone.
+
+13:33:17 --> 13:33:23
+Denise's iPhone: Yeah, hold on, I'm… I realized I haven't set up Bluetooth…
+
+13:33:23 --> 13:33:28
+Denise's iPhone: Matching with my, uh, Salesforce laptop, so…
+
+13:33:28 --> 13:33:31
+Denise's iPhone: All these little, little things.
+
+13:33:31 --> 13:33:33
+Zachary Yankiver: Right.
+
+13:33:34 --> 13:33:37
+Zachary Yankiver: Are you still in the tower?
+
+13:33:36 --> 13:33:39
+Denise's iPhone: I am, yeah.
+
+13:33:40 --> 13:33:50
+Denise's iPhone: moving around in different places. I'm kind of in the Marketing Cloud neighborhood, but I don't think there's any Marketing Cloud people here.
+
+13:33:51 --> 13:33:52
+Zachary Yankiver: Got it.
+
+13:33:53 --> 13:33:55
+Zachary Yankiver: Is it nice?
+
+13:33:56 --> 13:34:02
+Denise's iPhone: It is nice. I would say, like, our Contempl office had better snacks, though.
+
+13:34:02 --> 13:34:04
+Zachary Yankiver: Yes.
+
+13:34:04 --> 13:34:11
+Andrew Westgard: I've heard that from Denver as well, that there are snacks in the Denver Salesforce office, they are not as good.
+
+13:34:11 --> 13:34:13
+Denise's iPhone: Yeah.
+
+13:34:13 --> 13:34:19
+Denise's iPhone: I feel like we had more varieties of, like, real food that you could eat, you know?
+
+13:34:20 --> 13:34:22
+Zachary Yankiver: Exactly.
+
+13:34:20 --> 13:34:25
+Denise's iPhone: Like eggs and cheese and hummus and that kind of stuff.
+
+13:34:25 --> 13:34:28
+Denise's iPhone: So, I'll have to explore, like…
+
+13:34:26 --> 13:34:31
+Zachary Yankiver: This is more just like chips and chocolate and junk.
+
+13:34:31 --> 13:34:41
+Denise's iPhone: Well, chips and fruit, I would say. It's not all junk. There doesn't seem much junk food.
+
+13:34:34 --> 13:34:36
+Zachary Yankiver: Okay.
+
+13:34:40 --> 13:34:41
+Zachary Yankiver: Okay.
+
+13:34:41 --> 13:34:45
+Denise's iPhone: It's mostly like chips and fruit.
+
+13:34:41 --> 13:34:45
+Zachary Yankiver: Yeah, I'm upset I missed our…
+
+13:34:45 --> 13:34:47
+Zachary Yankiver: Our visit to the office.
+
+13:34:48 --> 13:34:50
+Zachary Yankiver: That would've…
+
+13:34:49 --> 13:34:57
+Denise's iPhone: Oh, yeah, there was something last week, right? Did you guys have, like, a party or something? Like, a little get-together?
+
+13:34:51 --> 13:34:53
+Zachary Yankiver: Yeah.
+
+13:34:57 --> 13:35:06
+Andrew Westgard: I think, yeah, last week there was, like, the Denver onboarding celebration, and then Tuesday, a lot of people from.
+
+13:35:06 --> 13:35:10
+Andrew Westgard: ProdDev went into the office and just checked it out.
+
+13:35:09 --> 13:35:11
+Denise's iPhone: Ah.
+
+13:35:10 --> 13:35:18
+Andrew Westgard: I'm planning to go tomorrow to be in the Salesforce office. I'm going to start biking because our transport subsidy is gone.
+
+13:35:18 --> 13:35:23
+Andrew Westgard: I'm going to get my exercise in and free transport. Yeah.
+
+13:35:20 --> 13:35:22
+Denise's iPhone: Ah, right, right.
+
+13:35:22 --> 13:35:24
+Denise's iPhone: Yeah.
+
+13:35:23 --> 13:35:32
+Zachary Yankiver: Yeah, but you're gonna put all that money back into warm biking clothing that you don't freeze to get in in the morning.
+
+13:35:24 --> 13:35:25
+Denise's iPhone: Yeah, yeah.
+
+13:35:28 --> 13:35:30
+Andrew Westgard: Okay.
+
+13:35:30 --> 13:35:32
+Denise's iPhone: Yeah.
+
+13:35:30 --> 13:35:35
+Andrew Westgard: I have, I have plenty of winter clothing from.
+
+13:35:35 --> 13:35:40
+Andrew Westgard: athletic clothing from ice climbing and winter climbing and skiing, I will be…
+
+13:35:39 --> 13:35:41
+Denise's iPhone: Oh.
+
+13:35:40 --> 13:35:46
+Andrew Westgard: I'll be… I'm good on that front. My glove selection is quite large.
+
+13:35:45 --> 13:35:54
+Zachary Yankiver: Nice, nice. Yeah, I'm thinking about taking my scooter in tomorrow, my little Vespa thing, and I'm like, oh, that's gonna be brutal.
+
+13:35:55 --> 13:35:57
+Denise's iPhone: Yep.
+
+13:35:56 --> 13:36:02
+Zachary Yankiver: But I'm planning to go to our office, not… are people, like, kind of going to either or now?
+
+13:36:03 --> 13:36:07
+Andrew Westgard: I think it's… yeah, it just depends on…
+
+13:36:07 --> 13:36:14
+Andrew Westgard: Yeah, I think a lot of it… I think a few people are trying to transition to Denver, or the Salesforce one, but…
+
+13:36:14 --> 13:36:20
+Andrew Westgard: Yeah. I'm just gonna go to check it out. I wanna… I heard the gym is nice on the third floor, so I'm gonna…
+
+13:36:20 --> 13:36:23
+Andrew Westgard: Maybe go check that out too.
+
+13:36:22 --> 13:36:26
+Zachary Yankiver: Yeah, that's good to know. I'd like to take advantage of that, too.
+
+13:36:27 --> 13:36:28
+Andrew Westgard: Cool.
+
+13:36:28 --> 13:36:30
+Andrew Westgard: Right.
+
+13:36:29 --> 13:36:30
+Zachary Yankiver: Okay.
+
+13:36:30 --> 13:36:35
+Andrew Westgard: Figma stuff. We have a few updates, I think.
+
+13:36:35 --> 13:36:36
+Andrew Westgard: We…
+
+13:36:36 --> 13:36:41
+Andrew Westgard: Met with Nico yesterday, because as we've kind of been talking about.
+
+13:36:41 --> 13:36:46
+Andrew Westgard: kind of ideating, and Denise and I have been ideating since you've been away a little bit.
+
+13:36:46 --> 13:36:55
+Andrew Westgard: is trying to maybe adapt the work that we're doing with Figma to be maybe less Figma-focused and more…
+
+13:36:55 --> 13:37:10
+Andrew Westgard: supportive of the entire, kind of, Agentic designer experience, and so, like, designers are working in so many different ways, and Claude, Codex, all these tools have so much power to, like.
+
+13:37:01 --> 13:37:02
+Denise's iPhone: Yeah.
+
+13:37:10 --> 13:37:24
+Andrew Westgard: kind of smooth out the journey and make it so there's less developer redundancy and things like that. So, like, if someone is prototyping in Claude with a design system, can we also support.
+
+13:37:24 --> 13:37:32
+Andrew Westgard: maybe going directly from prototype to Contentful? Can we also support Figma design system import? Can we figure out, like.
+
+13:37:32 --> 13:37:39
+Andrew Westgard: is maybe the way as we get code mode and the Figma MCP and Contentful skills.
+
+13:37:39 --> 13:37:49
+Andrew Westgard: coding skills? Can we go from Figma, make a PR into a repo, and then import via our DSI tool? Like, there's all of these different things that are…
+
+13:37:49 --> 13:37:51
+Andrew Westgard: Related to Figma.
+
+13:37:51 --> 13:37:54
+Andrew Westgard: The new way designers are working.
+
+13:37:54 --> 13:38:07
+Andrew Westgard: how do we sort of create a mesh of skills in the Contentful MCP, and maybe MCP apps, which are… I don't know if you know a ton about them, but are, like, little UIs within Claude, GitHub Copilot.
+
+13:38:07 --> 13:38:13
+Andrew Westgard: cursor, et cetera. Like, can we leverage that to make this experience better?
+
+13:38:13 --> 13:38:18
+Andrew Westgard: We're just in the process. We met with Nico, and we are sort of…
+
+13:38:18 --> 13:38:20
+Andrew Westgard: I'm working on, sort of.
+
+13:38:20 --> 13:38:23
+Andrew Westgard: Mapping out that journey and that experience and then.
+
+13:38:24 --> 13:38:34
+Andrew Westgard: Yeah, kind of going from there and making adjustments to the PRD and the BRD. That's just a high level. Denise, you can interject where I went off and where I went wrong. Yeah.
+
+13:38:31 --> 13:38:33
+Denise's iPhone: Yeah, I guess…
+
+13:38:33 --> 13:38:41
+Denise's iPhone: Yeah, I guess the… the net is Zach just kind of leaning more into, like, uh…
+
+13:38:41 --> 13:38:45
+Denise's iPhone: Kind of agent-first workflow?
+
+13:38:45 --> 13:38:52
+Denise's iPhone: versus kind of where we had gone in, like, August, and maybe a little bit…
+
+13:38:52 --> 13:39:00
+Denise's iPhone: Um, like, Scott's widget was working, which was kind of more, like, UI workflow-centric, um…
+
+13:39:00 --> 13:39:16
+Denise's iPhone: And the change, like, a couple things, um, you know, is looking a little bit into… I think Andrew and I first talked about this, like, a little bit ago, um, but also looking into… I looked into a little bit of what.
+
+13:39:16 --> 13:39:18
+Denise's iPhone: um…
+
+13:39:18 --> 13:39:34
+Denise's iPhone: the storefront next, so, like, the commerce team. I know you missed… I don't know if you saw the recording for the first meeting, Zach, um, but, like, they basically have a page designer that is very similar conceptually to…
+
+13:39:34 --> 13:39:51
+Denise's iPhone: what we're doing with XO. A couple, like, technical differences. It's React only. They ship with some kind of out-of-the-box components, but it does run in that machine runtime that we were talking about.
+
+13:39:51 --> 13:40:01
+Denise's iPhone: today, but you have components, you have content, and, um, I think it was Deborah pinged me, she said, hey, you know, they have a Figma integration.
+
+13:40:01 --> 13:40:13
+Denise's iPhone: with this thing, too, so I just took a look at that, and it was just much more, like, centered on leveraging MCP pretty directly, so that was kind of the discussion.
+
+13:40:13 --> 13:40:20
+Denise's iPhone: we had with Nico last week to, like, prototype that kind of flow.
+
+13:40:20 --> 13:40:31
+Zachary Yankiver: Yeah, I'm 100% aligned on that. I think that was… I mean, we've had some conversations a while back where we were having that same discussion where we don't want…
+
+13:40:31 --> 13:40:45
+Zachary Yankiver: we don't think the value is in this, like, Figma integration, leveraging some, like, UI to map out whatever you need to pull in from Figma and create components or templates or…
+
+13:40:45 --> 13:40:52
+Zachary Yankiver: whatever other piece of the EXO puzzle. I think… I think we're all on the right track. I guess…
+
+13:40:52 --> 13:41:03
+Zachary Yankiver: Given, Andrew, you're working on some sort of workflow right now, have, uh, have we started talking to any customers yet about, like, what they do today, and seeing what…
+
+13:41:03 --> 13:41:09
+Zachary Yankiver: what best practices might look like for them, like, because it's… I'm sure every customer is now.
+
+13:41:10 --> 13:41:18
+Zachary Yankiver: experimenting and figuring out what they want to do. Um, but maybe we need to, like, understand…
+
+13:41:11 --> 13:41:13
+Denise's iPhone: Totally.
+
+13:41:18 --> 13:41:27
+Zachary Yankiver: more about, like, I know in-house, a lot of, like, Andrew and our designers are using Claude Design.
+
+13:41:27 --> 13:41:29
+Zachary Yankiver: I'm assuming…
+
+13:41:29 --> 13:41:36
+Zachary Yankiver: OpenAI has their own version of that, and maybe we, like, explore it that way. But I also, like, had to…
+
+13:41:32 --> 13:41:34
+Denise's iPhone: Yeah.
+
+13:41:35 --> 13:41:45
+Denise's iPhone: And I know, like, Salesforce is using, I think, Claude Design as well, like, their own team, less Figma. There was also, like…
+
+13:41:42 --> 13:41:54
+Zachary Yankiver: Yeah, my only hesitation on that piece of, like, Claude design straight to components or templates in Exo is, like.
+
+13:41:54 --> 13:41:59
+Zachary Yankiver: I feel like it's great from a prototyping perspective.
+
+13:41:59 --> 13:42:08
+Zachary Yankiver: But when it comes to, like, actually building out the UI, we're not really leveraging the exact same design, right?
+
+13:42:07 --> 13:42:09
+Denise's iPhone: Agree, yeah.
+
+13:42:07 --> 13:42:19
+Andrew Westgard: Oh, and I… I think what I was saying, I was… I was meaning less of Claude design and more of Claude code, because, like, when we… oftentimes, like.
+
+13:42:19 --> 13:42:37
+Andrew Westgard: when I'm prototyping, I'm using the exact thing from Forma36. I have the repo running the Forma36 library locally. The components are going to be the exact same. Of course, that's different than, like, the web app, but, like, this kind of fits with what we were talking about. Who was it?
+
+13:42:37 --> 13:42:43
+Andrew Westgard: Applied Digital, maybe it was, in… in Denver, right? Like, they are using…
+
+13:42:43 --> 13:42:53
+Andrew Westgard: That's a partner use case, so it's a little bit different than maybe, like, an internal customer, but, like, they have a bunch of white-labeled systems that they're using that.
+
+13:42:53 --> 13:43:10
+Andrew Westgard: That code, that repo, that design system running locally where they prototype and build, and then they have that, then they try and move that to production. The designers are very much a Agentic code first approach using design systems and code, all of that kind of as the median that they're working in.
+
+13:43:10 --> 13:43:11
+Denise's iPhone: Yeah.
+
+13:43:10 --> 13:43:14
+Andrew Westgard: And so kind of my initial thought with all of this is.
+
+13:43:14 --> 13:43:20
+Andrew Westgard: if the design system in Contentful is the design system we're prototyping in with Claude Code or with Codex.
+
+13:43:20 --> 13:43:29
+Andrew Westgard: Design is a little bit different. Cloud design is a little bit different. It doesn't use the repo quite right. It is going to be a lot harder.
+
+13:43:29 --> 13:43:41
+Andrew Westgard: But if you're using that system in your prototype, I can see a world. I might be disjointed here, but.
+
+13:43:41 --> 13:43:46
+Andrew Westgard: That recreating those templates and those designs.
+
+13:43:46 --> 13:43:48
+Andrew Westgard: Kind of in a…
+
+13:43:48 --> 13:43:58
+Andrew Westgard: state would be not super difficult because all the systems and components should be very much aligned. Yeah, that's my thought there.
+
+13:43:58 --> 13:44:00
+Zachary Yankiver: And, like…
+
+13:43:58 --> 13:44:01
+Andrew Westgard: Specifically around prototypes.
+
+13:43:58 --> 13:44:18
+Denise's iPhone: The other… the other one that's coming up, I don't know if you saw, like, um… because I think what Salesforce did is they… they do some of the design work with Claude Design, and then as they move to code, like, their repo of… they have their repo, of course, but they also leverage.
+
+13:44:00 --> 13:44:01
+Zachary Yankiver: Start.
+
+13:44:18 --> 13:44:25
+Denise's iPhone: Storybook pretty heavily when he when they just shared their.
+
+13:44:25 --> 13:44:42
+Denise's iPhone: components for, like, the homepage work that they're working on to go live with XO. Basically, the way they share it is via Storybook, so I don't know if that… to your point, I think we have to have more conversations, because this.
+
+13:44:37 --> 13:44:39
+Zachary Yankiver: Okay.
+
+13:44:38 --> 13:44:39
+Andrew Westgard: Yeah.
+
+13:44:42 --> 13:44:46
+Denise's iPhone: Area is changing, like, so fast.
+
+13:44:46 --> 13:45:03
+Denise's iPhone: It's just changing a lot even from a year ago what processes people are following. I think we can definitely connect. There was another one actually in the EXO notes, UCB, I think came up too.
+
+13:44:53 --> 13:44:55
+Zachary Yankiver: But, and…
+
+13:45:03 --> 13:45:05
+Denise's iPhone: Um, in terms of…
+
+13:45:05 --> 13:45:10
+Denise's iPhone: I'm not sure if it was Figma-specific or Storybook, like, one of those.
+
+13:45:10 --> 13:45:12
+Denise's iPhone: Two.
+
+13:45:12 --> 13:45:16
+Denise's iPhone: Um, but I agree, Zach, that, like.
+
+13:45:12 --> 13:45:14
+Zachary Yankiver: Damn.
+
+13:45:13 --> 13:45:14
+Andrew Westgard: Yep.
+
+13:45:16 --> 13:45:21
+Denise's iPhone: Getting a better pulse on, like, where customers really are in that…
+
+13:45:21 --> 13:45:22
+Denise's iPhone: cycle.
+
+13:45:24 --> 13:45:29
+Zachary Yankiver: I also like as as you both talk through it and like the workflow.
+
+13:45:24 --> 13:45:26
+Denise's iPhone: You know.
+
+13:45:29 --> 13:45:31
+Zachary Yankiver: Figma didn't really come up much.
+
+13:45:31 --> 13:45:33
+Denise's iPhone: No.
+
+13:45:31 --> 13:45:33
+Zachary Yankiver: So, like…
+
+13:45:33 --> 13:45:38
+Zachary Yankiver: Are designers starting to move away from Figma? Do we even want to, like…
+
+13:45:33 --> 13:45:36
+Denise's iPhone: It's kind of like a side thing.
+
+13:45:38 --> 13:45:45
+Zachary Yankiver: Invest in that area and, like, just skip over the middleman.
+
+13:45:41 --> 13:45:43
+Andrew Westgard: I can…
+
+13:45:45 --> 13:45:50
+Andrew Westgard: I can kind of give some context where I think Figma is so important.
+
+13:45:51 --> 13:46:06
+Andrew Westgard: Like I'm getting closer to the systems designs here at Contentful even and talking to Daniel because I want to contribute more to our design system as well. But like we are still using Figma very much as a exploratory piece for components.
+
+13:46:06 --> 13:46:24
+Andrew Westgard: create components in Figma, and designers often will go Figma first, then we'll use Claude to build that component, contribute to the repo, make a PR, and so we go to, like, make the components themselves. That workflow for designers is very much rooted inside of Figma, because, like.
+
+13:46:24 --> 13:46:40
+Andrew Westgard: And I can imagine if you're working in a organization where you're creating maybe a new hero or whatever it might be, you might do that work in Figma. And I think like where Storybook and all of these workflows come in is like designers, we need to see and preview.
+
+13:46:40 --> 13:46:41
+Andrew Westgard: like.
+
+13:46:41 --> 13:46:57
+Andrew Westgard: We create something in Figma. We refine it. We build it. It's a component. We do all that jazz. And then go to Storybook. You can view your Storybook. You can make sure it's a robust component. You can test it. You can do all that. And then you can make a PR to a repo.
+
+13:46:57 --> 13:47:02
+Andrew Westgard: and then import it into Contentful. That's, in my mind, from, like, a designer-specific.
+
+13:47:00 --> 13:47:02
+Denise's iPhone: Hmm.
+
+13:47:02 --> 13:47:07
+Andrew Westgard: workflow of how Figma might still be of use.
+
+13:47:07 --> 13:47:23
+Andrew Westgard: but might not be the end all be all. And you might also just skip it and just start in Claude and have that component in Storybook and just iterate via Claude and not even touch Figma. But I think there are going to be orgs and things that you still use it and it's a valuable context.
+
+13:47:14 --> 13:47:15
+Zachary Yankiver: Yeah.
+
+13:47:18 --> 13:47:20
+Zachary Yankiver: Yeah, it's…
+
+13:47:23 --> 13:47:30
+Zachary Yankiver: I think it brings, like, two separate workflows. It's the net new component workflow, where it's, like.
+
+13:47:30 --> 13:47:35
+Zachary Yankiver: I'm built… I need to build something that includes net new components and have that.
+
+13:47:35 --> 13:47:44
+Zachary Yankiver: be available… those components be available within a template already created for me in XO, and then I've got.
+
+13:47:44 --> 13:47:59
+Zachary Yankiver: I've already built all these components, I've already done my design system import, and now I'm using Claude to, like, put together what this visual experience looks like, and I want it to just automatically be created in XO for me, given.
+
+13:47:58 --> 13:47:59
+Denise's iPhone: Mm-hmm.
+
+13:47:59 --> 13:48:00
+Zachary Yankiver: whatever.
+
+13:47:59 --> 13:48:01
+Denise's iPhone: Mm-hmm.
+
+13:48:00 --> 13:48:02
+Zachary Yankiver: I have. I think…
+
+13:48:02 --> 13:48:04
+Zachary Yankiver: The latter is like.
+
+13:48:04 --> 13:48:11
+Zachary Yankiver: In my opinion, a good, like, probably lower hanging fruit and easier to, like, figure out.
+
+13:48:09 --> 13:48:11
+Denise's iPhone: Start.
+
+13:48:11 --> 13:48:15
+Zachary Yankiver: a good starting point, and I think it also solves.
+
+13:48:11 --> 13:48:12
+Denise's iPhone: Yeah, okay.
+
+13:48:15 --> 13:48:29
+Zachary Yankiver: the, like, the gap in the use cases that we need to figure out. Um, but I don't want to make those assumptions. I do think… I don't know how our beta program is doing, and how much participation we're getting, and how much feedback we're getting, but, like.
+
+13:48:29 --> 13:48:31
+Zachary Yankiver: I'd love to, like…
+
+13:48:31 --> 13:48:42
+Zachary Yankiver: set up time with some of these customers, and we can just start having this conversation. I think that was kind of what I had proposed last time we chatted about all this, is, like.
+
+13:48:34 --> 13:48:36
+Denise's iPhone: Yeah.
+
+13:48:42 --> 13:48:58
+Zachary Yankiver: Let's just start, 'cause we could sit here and make all the assumptions we want or say, this is how we do the thing, but I promise you five different customers are gonna look at it all differently, but probably have the same pain point they're trying to solve for. And then, then we could start putting the pieces together and like.
+
+13:48:45 --> 13:48:46
+Denise's iPhone: Thank you.
+
+13:48:58 --> 13:49:03
+Zachary Yankiver: what we need to solve for. Andrew, I don't want you to, like, sit here and, like.
+
+13:49:03 --> 13:49:08
+Zachary Yankiver: Put a bunch of time and effort into a workflow that, like, makes sense.
+
+13:49:08 --> 13:49:14
+Zachary Yankiver: Theoretically, but not necessarily actually gonna, like…
+
+13:49:14 --> 13:49:18
+Zachary Yankiver: be the workflow for majority of customers, right? Unless you're, like, 100%.
+
+13:49:17 --> 13:49:21
+Andrew Westgard: I was gonna spend an… I was gonna spend an hour on it.
+
+13:49:17 --> 13:49:19
+Denise's iPhone: Right.
+
+13:49:21 --> 13:49:22
+Andrew Westgard: um…
+
+13:49:21 --> 13:49:22
+Zachary Yankiver: Okay.
+
+13:49:22 --> 13:49:30
+Andrew Westgard: and see how far I get, just kind of time box it in an hour, screenshot stuff. I think, like…
+
+13:49:30 --> 13:49:32
+Denise's iPhone: And I can set up.
+
+13:49:30 --> 13:49:37
+Andrew Westgard: The workflow that, like, I'm imagining is it's very much into that, like, when we have customers ask for Figma DSI.
+
+13:49:37 --> 13:49:40
+Andrew Westgard: That's kind of the the use case, like, what?
+
+13:49:40 --> 13:49:45
+Andrew Westgard: I've started on is that use case specifically. Sorry, Denise, there you go.
+
+13:49:46 --> 13:49:52
+Denise's iPhone: I was just going to say there's I just pasted in the chat that like our most recent.
+
+13:49:52 --> 13:50:09
+Denise's iPhone: kind of analysis of, like, our XO customer calls did highlight these three, obviously, slaloms, a partner, but would be good, like, it's kind of vague, like, obviously UCB brought up the syncing with Storybook.
+
+13:50:10 --> 13:50:22
+Denise's iPhone: piece, um, and I would imagine, Zach, that leans way more to the component use case, right? Obviously, versus… but…
+
+13:50:22 --> 13:50:38
+Denise's iPhone: Like, if all they're saying is, like, hey, if we have our components from Storybook, and those options are available in XO, I'm gonna build out my experiences in XO, and I'm gonna, like, skip Figma. That's, I think, what we need to understand, but these are…
+
+13:50:36 --> 13:50:44
+Zachary Yankiver: Yeah, but even if their components are in Storybook, their components also exist in code. And so I don't know what they're…
+
+13:50:45 --> 13:50:48
+Zachary Yankiver: why they're pushing storybooks so hard.
+
+13:50:45 --> 13:50:57
+Denise's iPhone: I mean, that's why I would want to chat with them, like, what is the significance there? But those are 3 I'm thinking we should reach out to.
+
+13:50:53 --> 13:50:55
+Zachary Yankiver: I think…
+
+13:50:56 --> 13:51:10
+Zachary Yankiver: Yeah, I think we can close the gap and not necessarily — I think that's why we didn't go with the Storybook integration early days is because we — like, eventually that code lives in code.
+
+13:51:10 --> 13:51:14
+Zachary Yankiver: I mean, sorry, those components live in code. However, I think like.
+
+13:51:14 --> 13:51:23
+Zachary Yankiver: The gap might be the different variants of those components and how do they look in different scenarios?
+
+13:51:19 --> 13:51:26
+Denise's iPhone: Yeah, that's what I'm thinking. It's, like, variance and visualization.
+
+13:51:26 --> 13:51:28
+Zachary Yankiver: Yeah, yeah.
+
+13:51:26 --> 13:51:28
+Denise's iPhone: Storybook gives you.
+
+13:51:26 --> 13:51:28
+Andrew Westgard: My guess is…
+
+13:51:28 --> 13:51:33
+Andrew Westgard: And some of those orgs are using Storybook, as I said.
+
+13:51:33 --> 13:51:37
+Andrew Westgard: Figma is the use case, right, where you're ideating, testing.
+
+13:51:38 --> 13:51:55
+Andrew Westgard: stress testing your component with real content, like the stuff that Scott's doing with his Figma integration, where you can test your component with Contentful stuff, stress test it, make sure it fits your use cases, and then do that. They're doing that in Storybook instead of Figma. That's my gut reaction to that.
+
+13:51:39 --> 13:51:40
+Denise's iPhone: Yeah.
+
+13:51:52 --> 13:51:54
+Zachary Yankiver: Potentially.
+
+13:51:54 --> 13:51:56
+Zachary Yankiver: Okay.
+
+13:51:56 --> 13:51:59
+Zachary Yankiver: Yeah, potentially. I think…
+
+13:51:59 --> 13:52:08
+Zachary Yankiver: I think it's worth just having these conversations, and maybe having both sides of the coin, similar, like, what we did with design sets, where it's like…
+
+13:52:08 --> 13:52:12
+Zachary Yankiver: Let's come to them and not lead the witness and just say, you know.
+
+13:52:12 --> 13:52:15
+Zachary Yankiver: Uh, how do you get…
+
+13:52:15 --> 13:52:26
+Zachary Yankiver: how do you operationalize everything that you're building, how designers are working in Cloud Code and whatever tooling they're using to then bring those into.
+
+13:52:26 --> 13:52:36
+Zachary Yankiver: an experience in Contentful? Like, what do you imagine, like, the simplest way to do that? And maybe they tell us we want to use Figma, or we want to use…
+
+13:52:35 --> 13:52:37
+Denise's iPhone: Yeah.
+
+13:52:36 --> 13:52:51
+Zachary Yankiver: like, a skill via Claude Code to pull everything, or we need to, like, have this storybook integration. And then it could also tell us a little bit more about, like, are they leveraging, um, their design system?
+
+13:52:51 --> 13:53:00
+Zachary Yankiver: more and more, or are they building the one-off components, and how do we have to… and do we have to solve for those one-off component scenarios? Um…
+
+13:53:00 --> 13:53:02
+Zachary Yankiver: And then we can say, well.
+
+13:53:03 --> 13:53:10
+Zachary Yankiver: I think this is really helpful, but this is, you know, here's a… and then we can compile, like, a prototype of, like.
+
+13:53:10 --> 13:53:17
+Zachary Yankiver: the end-to-end scenario as we envision it, and then get some feedback on that if we feel like…
+
+13:53:17 --> 13:53:21
+Zachary Yankiver: Kind of providing both sides of the coin is helpful.
+
+13:53:22 --> 13:53:32
+Zachary Yankiver: But I think most importantly, I feel like it's just a black box because everybody's doing things so differently now. We need it. We can't just make these assumptions anymore.
+
+13:53:32 --> 13:53:34
+Denise's iPhone: I agree.
+
+13:53:32 --> 13:53:34
+Andrew Westgard: Another thing that…
+
+13:53:32 --> 13:53:33
+Zachary Yankiver: We got a good thing.
+
+13:53:36 --> 13:53:44
+Andrew Westgard: Oh, sorry, Denise, we started off at this exact same time. I was just thinking about something that you mentioned.
+
+13:53:44 --> 13:54:00
+Andrew Westgard: when I was… early on, when Scott was doing his Blueprints import from Figma and code into Excel, he figured out a lot of unique ways to do so. So I set up some time to talk to him specifically before he is gone forever on Friday.
+
+13:54:00 --> 13:54:15
+Andrew Westgard: Um, just to walk through exactly what he did, because that is a Figma to Exo DSI journey, and so going from Figma to full experiences inside of Exo, like, I feel like there could be some really great insights there, uh, from someone who's kind of.
+
+13:54:03 --> 13:54:04
+Denise's iPhone: Okay.
+
+13:54:14 --> 13:54:15
+Denise's iPhone: Okay.
+
+13:54:15 --> 13:54:19
+Andrew Westgard: Done this. Yeah, I'm gonna do that. Yeah. Anyways, that's my.
+
+13:54:16 --> 13:54:18
+Denise's iPhone: Great.
+
+13:54:19 --> 13:54:21
+Andrew Westgard: Next… another next step.
+
+13:54:19 --> 13:54:22
+Denise's iPhone: So is that tomorrow, then?
+
+13:54:21 --> 13:54:24
+Andrew Westgard: I'll do that tomorrow. Yeah.
+
+13:54:23 --> 13:54:28
+Denise's iPhone: Okay, because I was like, I didn't realize this last day was Friday.
+
+13:54:27 --> 13:54:30
+Zachary Yankiver: Yeah, it's crazy.
+
+13:54:27 --> 13:54:29
+Andrew Westgard: Yeah.
+
+13:54:30 --> 13:54:34
+Zachary Yankiver: Is he going somewhere else? Does he have a game plan?
+
+13:54:36 --> 13:54:42
+Andrew Westgard: I'm thinking he might just be hanging out in Madison, but…
+
+13:54:43 --> 13:54:46
+Zachary Yankiver: Okay, um, so I think we've got, like.
+
+13:54:44 --> 13:55:01
+Denise's iPhone: But I'll reach out to, I'll reach out to these three, like Slalom's a partner so I can coordinate with the group I've been working a ton with. And then I think Broadal's been working with UCB. I'll find out about Orkin, that one I'm not.
+
+13:55:01 --> 13:55:03
+Denise's iPhone: Too in tune with.
+
+13:55:04 --> 13:55:05
+Denise's iPhone: But…
+
+13:55:05 --> 13:55:15
+Zachary Yankiver: Yeah, I mean, we could probably get with some of our DPP customers, too, that have been… that are, like, further along, that maybe… are there any of them that are, like…
+
+13:55:15 --> 13:55:18
+Zachary Yankiver: Far enough along now where, like, the, like…
+
+13:55:18 --> 13:55:27
+Zachary Yankiver: They're past the, like, setup pain points, and now they're, like, starting to explore it further, and what can, like, improve the experience.
+
+13:55:21 --> 13:55:24
+Denise's iPhone: Yeah, I mean, I would…
+
+13:55:26 --> 13:55:32
+Denise's iPhone: I mean, MYOB and SNAP would be the core ones, and I know we've talked with.
+
+13:55:32 --> 13:55:38
+Denise's iPhone: Snap about some of the design stuff that they were more concerned about.
+
+13:55:38 --> 13:55:41
+Denise's iPhone: Um, like, more the design sets.
+
+13:55:41 --> 13:55:48
+Denise's iPhone: side of things. How can they better control these things in Excel? It was a little bit less about.
+
+13:55:48 --> 13:55:55
+Denise's iPhone: Figma, but NYOB is one I don't think we've had the conversation with, to be honest, Zach.
+
+13:55:48 --> 13:55:50
+Zachary Yankiver: Yeah.
+
+13:55:55 --> 13:56:11
+Zachary Yankiver: Yeah, I mean, we could also go back to Snap. I mean, we've already kind of given them the technical solution for design sets, so I think they're on the right path there. I think, like, we can just show them we're thinking about the next iteration of how to.
+
+13:55:59 --> 13:56:01
+Denise's iPhone: Totally.
+
+13:56:11 --> 13:56:20
+Zachary Yankiver: automate and simplify a lot of this process and consider their software development life cycle.
+
+13:56:20 --> 13:56:30
+Denise's iPhone: Yeah. Yeah. And, and Zach, just so I'm clear, are we, like, are we doing anything with design sets still? Like, where is that on the…
+
+13:56:21 --> 13:56:23
+Zachary Yankiver: Um, so…
+
+13:56:28 --> 13:56:44
+Zachary Yankiver: No, so we're sit… now we're just sitting and waiting on feedback to see if people are looking for something in the UI. I don't know where we left off on, like, the actual, like, dev docs and stuff like that. Last I heard before Berlin was…
+
+13:56:33 --> 13:56:35
+Denise's iPhone: Okay.
+
+13:56:44 --> 13:56:54
+Zachary Yankiver: that we were gonna publish those docs that… that, uh, Tyler Collins put together, and, like, have that be best practices on how you can manage…
+
+13:56:52 --> 13:56:55
+Denise's iPhone: Okay, okay.
+
+13:56:54 --> 13:56:57
+Zachary Yankiver: Variants, uh, within EXO.
+
+13:56:57 --> 13:57:00
+Denise's iPhone: I can… I can follow up on that.
+
+13:56:57 --> 13:56:58
+Zachary Yankiver: Um…
+
+13:57:00 --> 13:57:02
+Zachary Yankiver: Yeah, I mean…
+
+13:57:00 --> 13:57:05
+Denise's iPhone: side, but it's quite in line with, honestly, the doc that Scott had written.
+
+13:57:05 --> 13:57:07
+Zachary Yankiver: Yeah.
+
+13:57:06 --> 13:57:14
+Denise's iPhone: That took me a while to, like, interpret, but I think the meta point is, like, use variants. Like…
+
+13:57:14 --> 13:57:25
+Denise's iPhone: in your code, and then those are the things that you're allowing people to choose from in that way. It's the best way to ensure, like, your brand design system compliance.
+
+13:57:26 --> 13:57:34
+Zachary Yankiver: Yeah, and we didn't want to, like, invest in building and re-architecting until we got signals that proved otherwise.
+
+13:57:33 --> 13:57:35
+Denise's iPhone: Okay, okay.
+
+13:57:34 --> 13:57:41
+Zachary Yankiver: Um, so unless we hear from beta preview program customers that.
+
+13:57:35 --> 13:57:36
+Denise's iPhone: Fair enough.
+
+13:57:41 --> 13:57:48
+Zachary Yankiver: they're struggling and they don't want to do it in code, then we won't really do much about it.
+
+13:57:46 --> 13:57:48
+Denise's iPhone: Yeah.
+
+13:57:48 --> 13:58:00
+Denise's iPhone: Okay, got it. So I'll reach out to those… these ones here, but also maybe MYOB, to your point, Zach, because I don't think we've… just really haven't had that conversation with them.
+
+13:58:00 --> 13:58:11
+Denise's iPhone: Um, so worth understanding how they're looking at it now, right? Because I feel like the research I did in March, April, I'm not even sure, like.
+
+13:58:01 --> 13:58:02
+Zachary Yankiver: Yes?
+
+13:58:11 --> 13:58:16
+Denise's iPhone: It's probably not totally irrelevant, but I think things are changing very quickly.
+
+13:58:16 --> 13:58:18
+Zachary Yankiver: Yep.
+
+13:58:18 --> 13:58:23
+Denise's iPhone: You know, because back in March, April, everybody 100% was using Figma.
+
+13:58:23 --> 13:58:27
+Denise's iPhone: And it just seems, like, to be a little bit, like…
+
+13:58:27 --> 13:58:31
+Denise's iPhone: softer noise now.
+
+13:58:31 --> 13:58:35
+Denise's iPhone: you know, not as much of a clear signal is how I feel right now.
+
+13:58:35 --> 13:58:51
+Zachary Yankiver: Yeah, I agree. And like I said, I think it could be use case specific, but like for net new, they're probably still using Figma, but for anything that's like reusing components to build a structured page of some sort.
+
+13:58:48 --> 13:58:50
+Denise's iPhone: Yeah.
+
+13:58:51 --> 13:58:53
+Zachary Yankiver: Probably…
+
+13:58:53 --> 13:59:08
+Zachary Yankiver: Probably worth exploring that path a little bit further and figuring that out. Okay, so I think we've got some good next steps. I mean, I could also follow up with Tyler Collins and see if that doc ever got published. I'll double check with him.
+
+13:58:56 --> 13:58:58
+Denise's iPhone: Yeah, agree.
+
+13:58:59 --> 13:59:01
+Denise's iPhone: Cool.
+
+13:59:06 --> 13:59:09
+Denise's iPhone: Oh, okay, yeah, that'd be great.
+
+13:59:08 --> 13:59:10
+Zachary Yankiver: Um…
+
+13:59:10 --> 13:59:20
+Zachary Yankiver: And then, uh… and then we can… I mean, we've got this call, so we can regroup, but I… I figure we won't get any of these meetings on the calendar until after the holidays, given…
+
+13:59:20 --> 13:59:23
+Zachary Yankiver: It's the holidays, but we could try.
+
+13:59:22 --> 13:59:31
+Denise's iPhone: Yeah, that's my assumption. I'll try to get maybe, like, MYOB, like, because I know they're kind of aggressively trying to get things.
+
+13:59:31 --> 13:59:34
+Denise's iPhone: Up and running, um…
+
+13:59:34 --> 13:59:39
+Denise's iPhone: So, but I agree with you, it's likely January.
+
+13:59:38 --> 13:59:42
+Zachary Yankiver: Are you both taking time off for the holidays?
+
+13:59:44 --> 13:59:47
+Denise's iPhone: I'm only taking a few days, yeah.
+
+13:59:44 --> 13:59:45
+Andrew Westgard: Yeah, next week.
+
+13:59:48 --> 13:59:54
+Andrew Westgard: Oh, I'm out for, like, 9. I'm out for the whole two weeks, but, like, from Monday until…
+
+13:59:51 --> 13:59:53
+Denise's iPhone: Okay.
+
+13:59:54 --> 14:00:01
+Andrew Westgard: Wednesday, and then two days, and then New Year's. So I'm only in two days for the next two weeks, is what I should say.
+
+14:00:00 --> 14:00:03
+Zachary Yankiver: Well, I'll be around, I'm only…
+
+14:00:00 --> 14:00:03
+Denise's iPhone: What's your schedule, Zach?
+
+14:00:03 --> 14:00:05
+Zachary Yankiver: I'm only taking the, like…
+
+14:00:05 --> 14:00:08
+Zachary Yankiver: whatever we're getting off from Salesforce, so, like…
+
+14:00:08 --> 14:00:12
+Zachary Yankiver: Christmas Eve, Christmas Day, and then New Year's Day.
+
+14:00:12 --> 14:00:14
+Denise's iPhone: Yeah, okay.
+
+14:00:14 --> 14:00:19
+Zachary Yankiver: All right. All right, well, then we'll regroup. Thank you.
+
+14:00:15 --> 14:00:18
+Denise's iPhone: Cool. Thank you.

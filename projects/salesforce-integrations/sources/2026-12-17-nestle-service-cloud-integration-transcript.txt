@@ -1,0 +1,3047 @@
+10:03:11 --> 10:03:14
+Unknown: where they have the content from Contentful displayed,
+
+10:03:14 --> 10:03:16
+Unknown: so they can scroll through.
+
+10:03:16 --> 10:03:20
+Unknown: This is something that might be interesting for them.
+
+10:03:20 --> 10:03:20
+Speaker 1: Or,
+
+10:03:20 --> 10:03:21
+Speaker 1: for example,
+
+10:03:21 --> 10:03:23
+Speaker 1: service email with an answer,
+
+10:03:23 --> 10:03:26
+Speaker 1: but also then the Contentful content embedded.
+
+10:03:27 --> 10:03:28
+Speaker 1: This is completely something new.
+
+10:03:28 --> 10:03:35
+Speaker 1: They're super happy to test it out with us to work on this proof of concept.
+
+10:03:35 --> 10:03:37
+Speaker 1: We can also propose further ideas,
+
+10:03:37 --> 10:03:43
+Speaker 1: but this is more or less the ideas that we also as account team discovered together.
+
+10:03:46 --> 10:03:49
+Unknown: Everything understood?
+
+10:03:49 --> 10:03:51
+Unknown: Okay.
+
+10:03:51 --> 10:03:52
+Speaker 1: For the January meeting,
+
+10:03:52 --> 10:03:56
+Speaker 1: so they know a little bit what is content for,
+
+10:03:56 --> 10:03:56
+Speaker 1: however,
+
+10:03:56 --> 10:03:59
+Speaker 1: I would like to do another introduction.
+
+10:03:59 --> 10:03:59
+Speaker 1: So,
+
+10:03:59 --> 10:04:01
+Speaker 1: in beginning of January,
+
+10:04:01 --> 10:04:02
+Speaker 1: if we could do.
+
+10:04:02 --> 10:04:04
+Speaker 1: I don't know,
+
+10:04:04 --> 10:04:06
+Speaker 1: 15 to… maybe 15 minutes,
+
+10:04:06 --> 10:04:06
+Speaker 1: again,
+
+10:04:06 --> 10:04:07
+Speaker 1: what is Contentful,
+
+10:04:07 --> 10:04:12
+Speaker 1: and what is Contentful… how could we leverage Contentful in the service?
+
+10:04:12 --> 10:04:13
+Speaker 1: side,
+
+10:04:13 --> 10:04:15
+Speaker 1: not only on the marketing side,
+
+10:04:15 --> 10:04:17
+Speaker 1: from what we understood now.
+
+10:04:17 --> 10:04:19
+Speaker 1: Then we could work on,
+
+10:04:19 --> 10:04:22
+Speaker 1: or present some potential use cases.
+
+10:04:22 --> 10:04:22
+Speaker 1: So,
+
+10:04:22 --> 10:04:24
+Speaker 1: we could ask for feedback,
+
+10:04:24 --> 10:04:25
+Speaker 1: and so on.
+
+10:04:25 --> 10:04:26
+Unknown: And then,
+
+10:04:26 --> 10:04:27
+Unknown: let's also…
+
+10:04:27 --> 10:04:31
+Speaker 1: presents more or less the team that is working on it,
+
+10:04:31 --> 10:04:31
+Speaker 1: the expectations,
+
+10:04:31 --> 10:04:34
+Speaker 1: and also what is expected from them.
+
+10:04:34 --> 10:04:34
+Speaker 1: So,
+
+10:04:34 --> 10:04:37
+Speaker 1: how much hours would they need to invest,
+
+10:04:37 --> 10:04:40
+Speaker 1: who would need to work on it,
+
+10:04:40 --> 10:04:41
+Speaker 1: and so on.
+
+10:04:41 --> 10:04:42
+Unknown: Uh,
+
+10:04:42 --> 10:04:42
+Unknown: what?
+
+10:04:42 --> 10:04:42
+Speaker 1: So,
+
+10:04:42 --> 10:04:43
+Speaker 1: so my question is,
+
+10:04:43 --> 10:04:44
+Speaker 1: like,
+
+10:04:44 --> 10:04:45
+Speaker 1: for the marketing side,
+
+10:04:45 --> 10:04:45
+Speaker 1: like,
+
+10:04:45 --> 10:04:46
+Speaker 1: do you know what,
+
+10:04:46 --> 10:04:47
+Speaker 1: what is the plan,
+
+10:04:47 --> 10:04:49
+Speaker 1: how they're planning to use?
+
+10:04:49 --> 10:04:50
+Unknown: It's contentful.
+
+10:04:50 --> 10:04:52
+Unknown: On marketing?
+
+10:04:52 --> 10:04:53
+Speaker 1: Yes.
+
+10:04:53 --> 10:04:58
+Speaker 1: Especially for the whole con… for the content that they're publishing on marketing campaigns,
+
+10:04:58 --> 10:04:59
+Speaker 1: so they want to embed,
+
+10:04:59 --> 10:05:00
+Speaker 1: sort of,
+
+10:05:00 --> 10:05:00
+Speaker 1: forms.
+
+10:05:00 --> 10:05:03
+Speaker 1: I don't know all the specific details,
+
+10:05:03 --> 10:05:04
+Speaker 1: I can write,
+
+10:05:04 --> 10:05:05
+Speaker 1: I can reach out.
+
+10:05:05 --> 10:05:06
+Speaker 1: So,
+
+10:05:06 --> 10:05:10
+Speaker 2: do you know who the point of contact for marketing outside is for this?
+
+10:05:10 --> 10:05:12
+Speaker 2: I can talk to them directly,
+
+10:05:12 --> 10:05:12
+Speaker 2: the engineering side.
+
+10:05:12 --> 10:05:13
+Speaker 2: Because,
+
+10:05:13 --> 10:05:13
+Speaker 2: like,
+
+10:05:13 --> 10:05:15
+Speaker 2: we are the last mile systems,
+
+10:05:15 --> 10:05:15
+Speaker 2: right?
+
+10:05:15 --> 10:05:16
+Speaker 2: We support Marketing Cloud,
+
+10:05:16 --> 10:05:17
+Speaker 2: Service Cloud,
+
+10:05:17 --> 10:05:18
+Speaker 2: and everything,
+
+10:05:18 --> 10:05:18
+Speaker 2: right?
+
+10:05:18 --> 10:05:22
+Speaker 2: So I want to understand what they're doing for the marketing side.
+
+10:05:22 --> 10:05:23
+Speaker 2: Can we just reuse that?
+
+10:05:23 --> 10:05:23
+Speaker 2: Rahul,
+
+10:05:23 --> 10:05:27
+Speaker 2: is your question related to the Contentful Marketing Cloud integration?
+
+10:05:27 --> 10:05:27
+Speaker 2: Exactly.
+
+10:05:27 --> 10:05:28
+Speaker 2: Yep,
+
+10:05:28 --> 10:05:34
+Speaker 2: that's… myself and Zach on the phone are the ones who built the Marketing Cloud initial Contentful integrations.
+
+10:05:34 --> 10:05:37
+Speaker 3: I'm from the Solutions team in Marketing Cloud,
+
+10:05:37 --> 10:05:40
+Speaker 3: Zach is on the Contentful product team.
+
+10:05:40 --> 10:05:41
+Speaker 3: We…
+
+10:05:43 --> 10:05:43
+Speaker 3: You know,
+
+10:05:43 --> 10:05:44
+Speaker 3: offline,
+
+10:05:44 --> 10:05:46
+Speaker 3: fill you in on what we've done there,
+
+10:05:46 --> 10:05:49
+Speaker 3: but some of the sync and data integration between Consentful and Marketing,
+
+10:05:49 --> 10:05:49
+Speaker 3: I think,
+
+10:05:49 --> 10:05:49
+Speaker 3: yes,
+
+10:05:49 --> 10:05:51
+Speaker 3: there are fundamentals that could be used here,
+
+10:05:51 --> 10:05:56
+Speaker 3: and we have a little bit of a prototype for a service use case as well.
+
+10:05:56 --> 10:05:58
+Speaker 2: So is it just for the storage of the content there,
+
+10:05:58 --> 10:05:59
+Speaker 2: or,
+
+10:05:59 --> 10:05:59
+Speaker 2: like,
+
+10:05:59 --> 10:05:59
+Speaker 2: this more?
+
+10:05:59 --> 10:06:01
+Speaker 2: Because marketing has its own content type,
+
+10:06:01 --> 10:06:02
+Speaker 2: right?
+
+10:06:02 --> 10:06:04
+Speaker 2: And currently it is storing content on CMS,
+
+10:06:04 --> 10:06:05
+Speaker 2: Salesforce internal.
+
+10:06:05 --> 10:06:09
+Speaker 2: So are you putting that in Contentful as a storage system or it's more?
+
+10:06:09 --> 10:06:12
+Speaker 3: There's four integrations that we've built between Contentful and Marketing Cloud.
+
+10:06:12 --> 10:06:15
+Speaker 3: The first is like a content data sync.
+
+10:06:15 --> 10:06:16
+Speaker 3: If you update a content type,
+
+10:06:16 --> 10:06:20
+Speaker 3: let's pretend we have a promotion that we're defining the image,
+
+10:06:20 --> 10:06:20
+Speaker 3: the header,
+
+10:06:20 --> 10:06:21
+Speaker 3: the title,
+
+10:06:21 --> 10:06:21
+Speaker 3: whatever,
+
+10:06:21 --> 10:06:22
+Speaker 3: in Contentful.
+
+10:06:22 --> 10:06:23
+Speaker 3: You update it in Contentful,
+
+10:06:23 --> 10:06:27
+Speaker 3: it syncs the data across into what we call a marketing object in Marketing Cloud.
+
+10:06:27 --> 10:06:30
+Speaker 3: That's our way to relate relational marketing data,
+
+10:06:30 --> 10:06:32
+Speaker 3: which then we can use scripting languages to reference.
+
+10:06:32 --> 10:06:36
+Speaker 3: We have that integration for Marketing Cloud Next and Marketing Cloud Engagement.
+
+10:06:36 --> 10:06:37
+Speaker 3: We have a form picker integration,
+
+10:06:37 --> 10:06:39
+Speaker 3: where I'm sitting in Contentful,
+
+10:06:39 --> 10:06:40
+Speaker 3: I'm building a landing page,
+
+10:06:40 --> 10:06:42
+Speaker 3: I want to reference a Marketing Cloud form,
+
+10:06:42 --> 10:06:44
+Speaker 3: it pulls that in live.
+
+10:06:44 --> 10:06:45
+Speaker 3: And then the final integration is,
+
+10:06:45 --> 10:06:46
+Speaker 3: I think,
+
+10:06:46 --> 10:06:47
+Speaker 3: to your point,
+
+10:06:47 --> 10:06:47
+Speaker 3: an asset picker.
+
+10:06:47 --> 10:06:49
+Speaker 3: I'm sitting in the Marketing Cloud CMS,
+
+10:06:49 --> 10:06:52
+Speaker 3: I want to pull an image that's currently living in Contentful,
+
+10:06:52 --> 10:06:55
+Speaker 3: I can pull it in and then use it in,
+
+10:06:55 --> 10:06:55
+Speaker 3: like,
+
+10:06:55 --> 10:06:58
+Speaker 3: my emails that I'm building in Salesforce Marketing Cloud.
+
+10:06:58 --> 10:06:58
+Speaker 3: So,
+
+10:06:58 --> 10:06:59
+Speaker 3: that's four,
+
+10:06:59 --> 10:07:01
+Speaker 3: and then we have prototypes for a Salesforce personalization,
+
+10:07:01 --> 10:07:02
+Speaker 3: and then this kind of,
+
+10:07:02 --> 10:07:03
+Speaker 3: like,
+
+10:07:03 --> 10:07:03
+Speaker 3: Serv.
+
+10:07:04 --> 10:07:05
+Unknown: Thanks,
+
+10:07:05 --> 10:07:05
+Unknown: Teddy.
+
+10:07:05 --> 10:07:08
+Speaker 3: And I see Zach is also on the call,
+
+10:07:08 --> 10:07:09
+Speaker 3: right?
+
+10:07:09 --> 10:07:09
+Speaker 3: Yeah,
+
+10:07:09 --> 10:07:10
+Speaker 3: I'm here.
+
+10:07:10 --> 10:07:10
+Speaker 3: Ideally,
+
+10:07:10 --> 10:07:15
+Unknown: we should have an idea what's our proposition in a similar approach,
+
+10:07:15 --> 10:07:19
+Unknown: how we get content over to these Agentic use cases.
+
+10:07:19 --> 10:07:22
+Speaker 4: before we get into the meeting with Nestle.
+
+10:07:22 --> 10:07:24
+Speaker 4: I think that's a bit of the idea,
+
+10:07:24 --> 10:07:27
+Speaker 4: so that we come in with a working hypothesis,
+
+10:07:27 --> 10:07:29
+Speaker 4: what that may look like.
+
+10:07:29 --> 10:07:29
+Speaker 4: And that's why,
+
+10:07:29 --> 10:07:30
+Speaker 4: Zach,
+
+10:07:30 --> 10:07:33
+Speaker 4: I think one of the next steps you want to have,
+
+10:07:33 --> 10:07:34
+Speaker 4: probably with Teddy.
+
+10:07:34 --> 10:07:35
+Speaker 4: is to have,
+
+10:07:35 --> 10:07:36
+Speaker 4: like,
+
+10:07:36 --> 10:07:36
+Speaker 4: a,
+
+10:07:36 --> 10:07:36
+Speaker 4: um,
+
+10:07:36 --> 10:07:37
+Speaker 4: a combination,
+
+10:07:37 --> 10:07:37
+Speaker 4: like,
+
+10:07:37 --> 10:07:39
+Speaker 4: like an internal meeting with,
+
+10:07:39 --> 10:07:40
+Speaker 4: um,
+
+10:07:40 --> 10:07:41
+Speaker 4: with the Service Cloud,
+
+10:07:41 --> 10:07:41
+Speaker 4: um,
+
+10:07:41 --> 10:07:42
+Speaker 4: side,
+
+10:07:42 --> 10:07:42
+Speaker 4: right?
+
+10:07:42 --> 10:07:43
+Speaker 4: Is,
+
+10:07:43 --> 10:07:43
+Speaker 4: is,
+
+10:07:43 --> 10:07:44
+Speaker 3: is that… We,
+
+10:07:44 --> 10:07:45
+Speaker 3: we have an…
+
+10:07:45 --> 10:07:47
+Speaker 3: Zach can talk about it as well.
+
+10:07:47 --> 10:07:51
+Speaker 3: Zach and I haven't put our heads together quite as much on this yet,
+
+10:07:51 --> 10:07:57
+Speaker 3: but we have a working prototype for Contentful data syncing into a knowledge graph in Salesforce that an agent can reference.
+
+10:07:57 --> 10:07:57
+Speaker 3: That's good.
+
+10:07:57 --> 10:08:00
+Speaker 3: So I don't want to get ahead and jump into that.
+
+10:08:01 --> 10:08:01
+Speaker 3: Zach,
+
+10:08:01 --> 10:08:01
+Speaker 3: share,
+
+10:08:01 --> 10:08:02
+Speaker 3: then Vera,
+
+10:08:02 --> 10:08:03
+Speaker 3: we can hear from you on,
+
+10:08:03 --> 10:08:03
+Speaker 3: like,
+
+10:08:03 --> 10:08:07
+Speaker 3: what are the use cases to make sure that what we have actually satisfies,
+
+10:08:07 --> 10:08:07
+Speaker 3: but,
+
+10:08:07 --> 10:08:07
+Speaker 3: like,
+
+10:08:07 --> 10:08:08
+Speaker 3: I can show on this call,
+
+10:08:08 --> 10:08:09
+Speaker 3: if you guys want,
+
+10:08:09 --> 10:08:10
+Speaker 3: like,
+
+10:08:10 --> 10:08:11
+Speaker 3: the working example prototype that we have,
+
+10:08:11 --> 10:08:13
+Speaker 3: and Zach can talk about how we productize it.
+
+10:08:13 --> 10:08:15
+Speaker 3: Zach?
+
+10:08:15 --> 10:08:15
+Speaker 3: Yeah,
+
+10:08:15 --> 10:08:16
+Speaker 3: no,
+
+10:08:16 --> 10:08:23
+Speaker 3: I… I'll work with Teddy based on his prototype to just get it in,
+
+10:08:23 --> 10:08:23
+Speaker 5: like,
+
+10:08:23 --> 10:08:28
+Speaker 5: good shape when it comes to productionalizing it,
+
+10:08:28 --> 10:08:32
+Speaker 5: making sure it leverages the proper OAuth workflow,
+
+10:08:32 --> 10:08:35
+Speaker 5: making sure that everything is secure,
+
+10:08:35 --> 10:08:35
+Speaker 5: but…
+
+10:08:35 --> 10:08:39
+Speaker 5: I just wanted to make sure that whatever Teddy's.
+
+10:08:39 --> 10:08:45
+Speaker 5: built so far meets at least the key use cases that Nestle's working towards.
+
+10:08:45 --> 10:08:49
+Speaker 5: And then if there's any big gap,
+
+10:08:49 --> 10:08:54
+Speaker 5: then Teddy and I can work on expanding the existing prototype.
+
+10:08:54 --> 10:08:56
+Speaker 5: Okay.
+
+10:08:56 --> 10:08:56
+Speaker 3: So,
+
+10:08:56 --> 10:08:57
+Speaker 3: Vera,
+
+10:08:57 --> 10:08:58
+Speaker 3: would you mind sharing?
+
+10:08:58 --> 10:09:00
+Speaker 4: We don't have to show that in this call,
+
+10:09:00 --> 10:09:02
+Speaker 4: but I think who on the…
+
+10:09:02 --> 10:09:03
+Speaker 4: Uh,
+
+10:09:03 --> 10:09:07
+Speaker 4: who on the Commerce Cloud product and engineering side would be then,
+
+10:09:07 --> 10:09:09
+Speaker 4: uh… who would be the folks to,
+
+10:09:09 --> 10:09:10
+Speaker 4: uh,
+
+10:09:10 --> 10:09:11
+Speaker 4: interact with Teddy and,
+
+10:09:11 --> 10:09:12
+Speaker 4: uh,
+
+10:09:12 --> 10:09:12
+Speaker 4: Zach?
+
+10:09:12 --> 10:09:13
+Speaker 4: You mean Service Cloud?
+
+10:09:13 --> 10:09:14
+Speaker 4: A service also,
+
+10:09:14 --> 10:09:17
+Speaker 4: we have too many clouds here now,
+
+10:09:17 --> 10:09:21
+Speaker 3: and I think… Do we have those folks on the phone?
+
+10:09:21 --> 10:09:21
+Speaker 3: Yeah,
+
+10:09:21 --> 10:09:22
+Speaker 3: is anyone here?
+
+10:09:22 --> 10:09:26
+Speaker 4: I… so I think… I think I was brought in,
+
+10:09:26 --> 10:09:26
+Speaker 4: right,
+
+10:09:26 --> 10:09:31
+Speaker 4: thinking that we're gonna touch a lot more rich content than what this sounds like,
+
+10:09:31 --> 10:09:32
+Speaker 6: that's why I was brought in,
+
+10:09:32 --> 10:09:34
+Speaker 6: but if this is strictly on,
+
+10:09:34 --> 10:09:35
+Speaker 6: like,
+
+10:09:35 --> 10:09:35
+Speaker 6: the knowledge,
+
+10:09:35 --> 10:09:36
+Speaker 6: you know,
+
+10:09:36 --> 10:09:37
+Speaker 6: entity and service cloud.
+
+10:09:37 --> 10:09:39
+Speaker 6: And more on the Marketing Cloud side,
+
+10:09:39 --> 10:09:42
+Speaker 6: I don't think I'm the right PM.
+
+10:09:42 --> 10:09:43
+Speaker 6: We'd need to work with…
+
+10:09:43 --> 10:09:46
+Speaker 6: Trying to think through Rahul and Sudeka,
+
+10:09:46 --> 10:09:50
+Speaker 6: maybe someone more like Khawa and his team on the Service Cloud Core side,
+
+10:09:50 --> 10:09:52
+Speaker 6: because they own the knowledge object.
+
+10:09:52 --> 10:09:54
+Speaker 6: That's nothing that the messaging side,
+
+10:09:54 --> 10:09:58
+Speaker 6: which is where I play it and owns today's cars themselves.
+
+10:09:58 --> 10:09:59
+Speaker 6: Okay,
+
+10:09:59 --> 10:10:00
+Speaker 6: so…
+
+10:10:00 --> 10:10:00
+Speaker 6: Sorry,
+
+10:10:00 --> 10:10:03
+Speaker 6: but this is exactly why we needed this call there,
+
+10:10:03 --> 10:10:03
+Speaker 6: right?
+
+10:10:03 --> 10:10:04
+Speaker 6: To understand,
+
+10:10:04 --> 10:10:04
+Speaker 6: like,
+
+10:10:04 --> 10:10:05
+Speaker 6: hey,
+
+10:10:05 --> 10:10:06
+Speaker 6: let's dive… Or maybe then,
+
+10:10:06 --> 10:10:06
+Speaker 6: honestly,
+
+10:10:06 --> 10:10:08
+Speaker 4: maybe I reverse my view.
+
+10:10:08 --> 10:10:09
+Speaker 4: Maybe it's actually good to show,
+
+10:10:09 --> 10:10:10
+Speaker 4: um,
+
+10:10:10 --> 10:10:12
+Speaker 4: Teddy and Zach what you guys actually think about doing,
+
+10:10:12 --> 10:10:15
+Speaker 4: and that may help Patrick and other folks to,
+
+10:10:15 --> 10:10:15
+Speaker 4: uh,
+
+10:10:15 --> 10:10:15
+Speaker 4: gauge,
+
+10:10:15 --> 10:10:16
+Speaker 4: uh,
+
+10:10:16 --> 10:10:17
+Speaker 4: who do we need to involve.
+
+10:10:17 --> 10:10:18
+Speaker 4: Okay,
+
+10:10:18 --> 10:10:19
+Speaker 4: so then let's… let's work,
+
+10:10:19 --> 10:10:19
+Speaker 4: because…
+
+10:10:19 --> 10:10:22
+Speaker 4: It's a big company problem now for Contentful,
+
+10:10:22 --> 10:10:23
+Speaker 4: so,
+
+10:10:23 --> 10:10:23
+Speaker 4: uh… Sorry,
+
+10:10:23 --> 10:10:26
+Speaker 2: the main use case is the knowledge articles,
+
+10:10:26 --> 10:10:27
+Speaker 2: right?
+
+10:10:27 --> 10:10:30
+Speaker 2: And then you will send them as a link,
+
+10:10:30 --> 10:10:31
+Speaker 2: if I'm assuming,
+
+10:10:31 --> 10:10:31
+Speaker 2: right?
+
+10:10:31 --> 10:10:34
+Speaker 2: then nothing needs to change on messaging site.
+
+10:10:34 --> 10:10:34
+Speaker 2: Like,
+
+10:10:34 --> 10:10:35
+Speaker 2: I… like,
+
+10:10:35 --> 10:10:35
+Speaker 2: for us,
+
+10:10:35 --> 10:10:36
+Speaker 2: it's just a link.
+
+10:10:36 --> 10:10:37
+Speaker 2: Customer clicks it,
+
+10:10:37 --> 10:10:38
+Speaker 2: it will go,
+
+10:10:38 --> 10:10:40
+Speaker 2: it's hosted by Contentful for us.
+
+10:10:42 --> 10:10:43
+Unknown: I guess maybe,
+
+10:10:43 --> 10:10:43
+Speaker 3: Vera,
+
+10:10:43 --> 10:10:46
+Speaker 3: can you confirm for us what the use case is?
+
+10:10:46 --> 10:10:47
+Speaker 3: So it seems like it's agent.
+
+10:10:47 --> 10:10:49
+Speaker 3: So in knowledge living in Contentful,
+
+10:10:49 --> 10:10:51
+Speaker 3: they're defining it as content types.
+
+10:10:51 --> 10:10:56
+Speaker 3: We want an agent in Salesforce both in the internal and external facing use case to be able to reference that data,
+
+10:10:56 --> 10:10:56
+Speaker 3: correct?
+
+10:10:56 --> 10:11:03
+Speaker 3: Maybe you can fill us in a little bit more and then I'll show you what we got and then we can jam out on it.
+
+10:11:04 --> 10:11:04
+Speaker 3: Exactly.
+
+10:11:04 --> 10:11:05
+Speaker 3: So,
+
+10:11:05 --> 10:11:06
+Speaker 3: Max,
+
+10:11:06 --> 10:11:07
+Speaker 3: you want…
+
+10:11:07 --> 10:11:07
+Speaker 3: No,
+
+10:11:07 --> 10:11:09
+Speaker 3: I just want to correct.
+
+10:11:09 --> 10:11:11
+Speaker 3: The knowledge is in Salesforce Service Cloud.
+
+10:11:11 --> 10:11:13
+Speaker 3: So we will not change it.
+
+10:11:13 --> 10:11:15
+Speaker 7: So they have all of their knowledge base,
+
+10:11:15 --> 10:11:17
+Speaker 7: which is in Salesforce Service Cloud.
+
+10:11:17 --> 10:11:23
+Speaker 7: What they want is to embed within those knowledge that they have in Salesforce Service Cloud some content,
+
+10:11:23 --> 10:11:23
+Speaker 7: full content.
+
+10:11:23 --> 10:11:25
+Speaker 7: linked to your point,
+
+10:11:25 --> 10:11:25
+Speaker 7: Teddy,
+
+10:11:25 --> 10:11:29
+Speaker 7: because I know that Contentful has also the knowledge thing,
+
+10:11:29 --> 10:11:29
+Speaker 7: etc.
+
+10:11:29 --> 10:11:30
+Speaker 7: Here,
+
+10:11:30 --> 10:11:35
+Speaker 7: we are really speaking about Nestle keeping their current governance in terms of knowledge,
+
+10:11:35 --> 10:11:35
+Speaker 7: articles,
+
+10:11:35 --> 10:11:36
+Speaker 7: etc.
+
+10:11:36 --> 10:11:37
+Speaker 7: within Salesforce,
+
+10:11:37 --> 10:11:39
+Speaker 7: otherwise it will create a monster project.
+
+10:11:39 --> 10:11:46
+Speaker 7: But having the capability to bring some contentful components inside the knowledge article.
+
+10:11:46 --> 10:11:55
+Speaker 7: Example is you have some of the knowledge article which refer to product packaging or product information,
+
+10:11:55 --> 10:11:57
+Speaker 7: all of this.
+
+10:11:57 --> 10:11:59
+Speaker 7: is inside the CMS,
+
+10:11:59 --> 10:11:59
+Speaker 7: right?
+
+10:11:59 --> 10:11:59
+Speaker 7: So,
+
+10:11:59 --> 10:12:01
+Speaker 7: this is what they want,
+
+10:12:01 --> 10:12:05
+Speaker 7: is to have the possibility to bring some contentful.
+
+10:12:05 --> 10:12:10
+Speaker 7: object or information directly inside Salesforce Service Cloud.
+
+10:12:12 --> 10:12:20
+Speaker 3: So it's almost Salesforce knowledge being able to reference.
+
+10:12:20 --> 10:12:21
+Speaker 3: Contentful.
+
+10:12:21 --> 10:12:22
+Speaker 3: entries,
+
+10:12:22 --> 10:12:23
+Speaker 3: if you will,
+
+10:12:23 --> 10:12:28
+Speaker 3: and then that sinks down into all of our agents referencing knowledge and such.
+
+10:12:28 --> 10:12:29
+Speaker 3: Okay,
+
+10:12:29 --> 10:12:32
+Speaker 3: so it's really a Contentful to Knowledge integration,
+
+10:12:32 --> 10:12:35
+Speaker 3: not like a Contentful to Agentforce integration or something.
+
+10:12:35 --> 10:12:36
+Speaker 3: And Teddy,
+
+10:12:36 --> 10:12:40
+Speaker 4: I think maybe what I'm hearing is entries and potentially assets,
+
+10:12:40 --> 10:12:40
+Speaker 4: right?
+
+10:12:40 --> 10:12:41
+Speaker 4: Because,
+
+10:12:41 --> 10:12:41
+Speaker 4: uh,
+
+10:12:41 --> 10:12:41
+Speaker 4: is,
+
+10:12:41 --> 10:12:42
+Speaker 4: is,
+
+10:12:42 --> 10:12:42
+Speaker 4: um,
+
+10:12:42 --> 10:12:45
+Speaker 4: Maximus is… do I get that right?
+
+10:12:45 --> 10:12:45
+Speaker 4: Okay,
+
+10:12:45 --> 10:12:45
+Speaker 4: yeah,
+
+10:12:45 --> 10:12:46
+Speaker 4: right.
+
+10:12:46 --> 10:12:46
+Speaker 4: Yep.
+
+10:12:46 --> 10:12:46
+Speaker 1: Basically,
+
+10:12:46 --> 10:12:49
+Speaker 1: when they're replying to customers,
+
+10:12:49 --> 10:12:51
+Speaker 1: which could be an employee,
+
+10:12:51 --> 10:12:53
+Speaker 1: employee replying by an email,
+
+10:12:53 --> 10:12:58
+Speaker 1: so they can leverage the knowledge articles and also embed a picture,
+
+10:12:58 --> 10:12:59
+Speaker 1: for example,
+
+10:12:59 --> 10:12:59
+Speaker 1: from.
+
+10:12:59 --> 10:13:00
+Speaker 1: I don't know,
+
+10:13:00 --> 10:13:01
+Speaker 1: a KitKat,
+
+10:13:01 --> 10:13:03
+Speaker 1: how you should open a KitKat.
+
+10:13:03 --> 10:13:04
+Speaker 1: Stupid example.
+
+10:13:04 --> 10:13:06
+Speaker 1: The same goes also for the customer-facing agents.
+
+10:13:06 --> 10:13:06
+Speaker 1: So,
+
+10:13:06 --> 10:13:07
+Speaker 1: for example,
+
+10:13:07 --> 10:13:10
+Speaker 1: they have their agents already live on several websites.
+
+10:13:10 --> 10:13:13
+Speaker 1: I can also share with you some chatbots.
+
+10:13:13 --> 10:13:13
+Speaker 1: And in there,
+
+10:13:13 --> 10:13:14
+Speaker 1: for example,
+
+10:13:14 --> 10:13:17
+Speaker 1: if I ask about what are some gluten-free products.
+
+10:13:17 --> 10:13:21
+Speaker 1: That they can have a list of.
+
+10:13:21 --> 10:13:21
+Speaker 1: like,
+
+10:13:21 --> 10:13:22
+Speaker 1: the content itself.
+
+10:13:22 --> 10:13:22
+Speaker 1: So,
+
+10:13:22 --> 10:13:23
+Speaker 1: for example,
+
+10:13:23 --> 10:13:25
+Speaker 1: a picture of this is KitKat,
+
+10:13:25 --> 10:13:26
+Speaker 1: this is Smarties,
+
+10:13:26 --> 10:13:29
+Speaker 1: this is… but with the product description below,
+
+10:13:29 --> 10:13:31
+Speaker 1: coming from a knowledge article,
+
+10:13:31 --> 10:13:32
+Speaker 1: as well with some pictures.
+
+10:13:33 --> 10:13:34
+Unknown: Helpful.
+
+10:13:34 --> 10:13:35
+Speaker 1: And yeah,
+
+10:13:35 --> 10:13:36
+Speaker 1: and what,
+
+10:13:36 --> 10:13:38
+Speaker 1: what we hear today,
+
+10:13:38 --> 10:13:39
+Speaker 1: it's also,
+
+10:13:39 --> 10:13:40
+Speaker 1: um.
+
+10:13:40 --> 10:13:43
+Speaker 1: To discuss what is feasible on your point of view,
+
+10:13:43 --> 10:13:43
+Speaker 1: like,
+
+10:13:43 --> 10:13:45
+Speaker 1: in your point of view,
+
+10:13:45 --> 10:13:46
+Speaker 1: and what we should propose.
+
+10:13:46 --> 10:13:48
+Speaker 1: So you can also tell us,
+
+10:13:48 --> 10:13:49
+Speaker 1: okay,
+
+10:13:49 --> 10:13:50
+Speaker 1: instead of this,
+
+10:13:50 --> 10:13:52
+Speaker 1: we rather recommend this approach,
+
+10:13:52 --> 10:13:53
+Speaker 1: and so on.
+
+10:13:53 --> 10:13:54
+Speaker 7: Okay.
+
+10:13:54 --> 10:13:59
+Speaker 7: Maybe if I may just… for you to know a bit the context,
+
+10:13:59 --> 10:13:59
+Speaker 7: um…
+
+10:13:59 --> 10:14:02
+Speaker 7: all the service cases that Nestle is handling currently,
+
+10:14:02 --> 10:14:03
+Speaker 7: it's really plain message.
+
+10:14:03 --> 10:14:04
+Speaker 7: It's really,
+
+10:14:04 --> 10:14:04
+Speaker 7: like,
+
+10:14:04 --> 10:14:05
+Speaker 7: basic standard other things.
+
+10:14:05 --> 10:14:10
+Speaker 7: They just do some branding on the top of the email when it's an email case,
+
+10:14:10 --> 10:14:11
+Speaker 7: or this kind of thing,
+
+10:14:11 --> 10:14:14
+Speaker 7: but there is no advanced content which is shared.
+
+10:14:14 --> 10:14:16
+Speaker 7: Which is really a shame.
+
+10:14:16 --> 10:14:24
+Speaker 7: You can imagine you have someone who is contacting you about a Purina problem with their pets,
+
+10:14:24 --> 10:14:27
+Speaker 7: and basically the people are just replying,
+
+10:14:27 --> 10:14:29
+Speaker 7: just writing it without bringing some.
+
+10:14:29 --> 10:14:31
+Speaker 7: pictures of a product,
+
+10:14:31 --> 10:14:32
+Speaker 7: or this kind of thing.
+
+10:14:32 --> 10:14:35
+Speaker 7: This is exactly what Nestle wants to change.
+
+10:14:35 --> 10:14:36
+Speaker 7: They want that,
+
+10:14:36 --> 10:14:38
+Speaker 7: be it with AI agents,
+
+10:14:38 --> 10:14:39
+Speaker 7: because they're holding out Agentforce,
+
+10:14:39 --> 10:14:40
+Speaker 7: or on WhatsApp,
+
+10:14:40 --> 10:14:41
+Speaker 7: email,
+
+10:14:41 --> 10:14:41
+Speaker 7: live chat,
+
+10:14:41 --> 10:14:42
+Speaker 7: etc,
+
+10:14:42 --> 10:14:43
+Speaker 7: with AI agents.
+
+10:14:43 --> 10:14:45
+Speaker 7: The AI agent is able to bring some.
+
+10:14:45 --> 10:14:48
+Speaker 7: enhance content from the CMS,
+
+10:14:48 --> 10:14:50
+Speaker 7: or even with a human agent,
+
+10:14:50 --> 10:14:51
+Speaker 7: uh,
+
+10:14:51 --> 10:14:53
+Speaker 7: ensuring that the human agents,
+
+10:14:53 --> 10:14:55
+Speaker 7: depending on the case,
+
+10:14:55 --> 10:14:57
+Speaker 7: they have something saying,
+
+10:14:57 --> 10:14:57
+Speaker 7: oh,
+
+10:14:57 --> 10:15:00
+Speaker 7: you can attach this picture,
+
+10:15:00 --> 10:15:00
+Speaker 7: uh,
+
+10:15:00 --> 10:15:01
+Speaker 7: or this,
+
+10:15:01 --> 10:15:01
+Speaker 7: uh,
+
+10:15:01 --> 10:15:02
+Speaker 7: information,
+
+10:15:02 --> 10:15:03
+Speaker 7: or this.
+
+10:15:03 --> 10:15:04
+Speaker 7: I don't know,
+
+10:15:04 --> 10:15:07
+Speaker 7: documentation to your answer to the customer.
+
+10:15:07 --> 10:15:14
+Speaker 7: And this is exactly what they are aiming for by having Contentful directly connected to the service.
+
+10:15:14 --> 10:15:15
+Speaker 7: Okay.
+
+10:15:15 --> 10:15:20
+Speaker 3: Let me show you guys just really quick what I got.
+
+10:15:20 --> 10:15:21
+Speaker 2: One question for Maxime,
+
+10:15:21 --> 10:15:23
+Speaker 2: and you can start.
+
+10:15:23 --> 10:15:26
+Speaker 2: Are you expect… are you embedding the whole content here,
+
+10:15:26 --> 10:15:27
+Speaker 2: or providing a reference?
+
+10:15:27 --> 10:15:28
+Speaker 2: Because they are two different things.
+
+10:15:28 --> 10:15:29
+Speaker 2: In the end,
+
+10:15:29 --> 10:15:29
+Speaker 2: right,
+
+10:15:29 --> 10:15:32
+Speaker 2: you have to render if you are just providing a link,
+
+10:15:32 --> 10:15:33
+Speaker 2: right?
+
+10:15:33 --> 10:15:34
+Speaker 2: And you're expecting it to render,
+
+10:15:34 --> 10:15:35
+Speaker 2: automatically it will not,
+
+10:15:35 --> 10:15:36
+Speaker 2: right?
+
+10:15:36 --> 10:15:37
+Speaker 2: If you are embedding the whole content,
+
+10:15:37 --> 10:15:38
+Speaker 2: then it will.
+
+10:15:39 --> 10:15:40
+Speaker 2: So what I'm trying to say,
+
+10:15:40 --> 10:15:41
+Speaker 2: you cannot reference it.
+
+10:15:41 --> 10:15:44
+Speaker 2: Just reference it and put it there and assume it will work,
+
+10:15:44 --> 10:15:44
+Speaker 2: right?
+
+10:15:44 --> 10:15:46
+Speaker 2: Because the content has to flow through.
+
+10:15:50 --> 10:15:51
+Speaker 2: Helpful feedback.
+
+10:15:51 --> 10:15:53
+Unknown: But I think,
+
+10:15:53 --> 10:15:54
+Unknown: also.
+
+10:15:54 --> 10:15:57
+Speaker 2: Nestle is really asking us to help them to understand,
+
+10:15:57 --> 10:16:00
+Unknown: because they just start with content.
+
+10:16:00 --> 10:16:01
+Unknown: There is no…
+
+10:16:01 --> 10:16:02
+Speaker 8: There is no content,
+
+10:16:02 --> 10:16:05
+Speaker 8: there is nothing that exists,
+
+10:16:05 --> 10:16:06
+Speaker 8: so it's difficult.
+
+10:16:06 --> 10:16:07
+Speaker 8: They bought Contentful,
+
+10:16:07 --> 10:16:10
+Speaker 8: they have Service Cloud on the other side,
+
+10:16:10 --> 10:16:13
+Speaker 8: they heard us selling… telling them that,
+
+10:16:13 --> 10:16:13
+Speaker 8: hey,
+
+10:16:13 --> 10:16:16
+Speaker 8: there is a great integration in between,
+
+10:16:16 --> 10:16:19
+Speaker 8: you could leverage what we will do on Contentful,
+
+10:16:19 --> 10:16:21
+Speaker 8: and you could use it in service,
+
+10:16:21 --> 10:16:23
+Speaker 8: and that would be great,
+
+10:16:23 --> 10:16:25
+Speaker 8: and now they are like.
+
+10:16:25 --> 10:16:25
+Speaker 8: Okay,
+
+10:16:25 --> 10:16:26
+Speaker 8: guys,
+
+10:16:26 --> 10:16:26
+Speaker 8: great.
+
+10:16:26 --> 10:16:29
+Speaker 8: Then show us how we could go to the next level.
+
+10:16:29 --> 10:16:31
+Speaker 8: But they have no content that exists today.
+
+10:16:31 --> 10:16:32
+Speaker 8: I mean,
+
+10:16:32 --> 10:16:32
+Speaker 8: it's contentful,
+
+10:16:32 --> 10:16:34
+Speaker 8: they just signed a contract,
+
+10:16:34 --> 10:16:34
+Speaker 8: that's all.
+
+10:16:34 --> 10:16:35
+Speaker 8: They don't even know,
+
+10:16:35 --> 10:16:37
+Speaker 8: from my point of view,
+
+10:16:37 --> 10:16:38
+Speaker 8: on the service side,
+
+10:16:38 --> 10:16:39
+Speaker 8: on the CMS side,
+
+10:16:39 --> 10:16:41
+Speaker 8: what they will put exactly on it,
+
+10:16:41 --> 10:16:42
+Speaker 8: and how they will do it.
+
+10:16:42 --> 10:16:43
+Speaker 8: We are really at.
+
+10:16:43 --> 10:16:48
+Speaker 8: a very early stage where we try to keep them interested,
+
+10:16:48 --> 10:16:49
+Speaker 8: and they understand,
+
+10:16:49 --> 10:16:49
+Speaker 8: yeah,
+
+10:16:49 --> 10:16:53
+Speaker 8: they make the good choice between Contentful and Salesforce,
+
+10:16:53 --> 10:16:56
+Speaker 8: and there is integration that will help them,
+
+10:16:56 --> 10:16:56
+Speaker 8: you know.
+
+10:16:56 --> 10:16:57
+Speaker 8: So,
+
+10:16:57 --> 10:16:58
+Speaker 8: use cases… in fact,
+
+10:16:58 --> 10:17:01
+Speaker 8: we're creating the use case now.
+
+10:17:01 --> 10:17:02
+Speaker 8: to try to comfort them that,
+
+10:17:02 --> 10:17:03
+Speaker 8: yeah,
+
+10:17:03 --> 10:17:03
+Speaker 8: guys,
+
+10:17:03 --> 10:17:07
+Speaker 8: consume and use it because it will be better for you and your customer.
+
+10:17:07 --> 10:17:09
+Speaker 3: It makes sense that we don't need a fully,
+
+10:17:09 --> 10:17:10
+Speaker 3: like,
+
+10:17:10 --> 10:17:18
+Speaker 4: fully baked 100% working… Happy to break the news that we are actually at the beginning of the journey to a full integration and being the content layer.
+
+10:17:18 --> 10:17:18
+Speaker 4: I think that.
+
+10:17:18 --> 10:17:23
+Speaker 4: That is something they probably should be aware of at some point.
+
+10:17:23 --> 10:17:26
+Speaker 4: But maybe let's have a look at Teddy's demo,
+
+10:17:26 --> 10:17:27
+Speaker 4: and then Patrick,
+
+10:17:27 --> 10:17:29
+Speaker 4: and folks from the messaging side,
+
+10:17:29 --> 10:17:31
+Speaker 4: because maybe we need to go both ways,
+
+10:17:31 --> 10:17:34
+Speaker 4: the knowledge path and then the message path.
+
+10:17:34 --> 10:17:35
+Speaker 4: But yeah,
+
+10:17:35 --> 10:17:35
+Speaker 4: let's see.
+
+10:17:35 --> 10:17:37
+Speaker 3: So this doesn't… just to be clear,
+
+10:17:37 --> 10:17:38
+Speaker 3: what I built here,
+
+10:17:38 --> 10:17:40
+Speaker 3: and just use this as inspiration,
+
+10:17:40 --> 10:17:40
+Speaker 3: what I built,
+
+10:17:40 --> 10:17:41
+Speaker 3: I think,
+
+10:17:41 --> 10:17:41
+Speaker 3: Max,
+
+10:17:41 --> 10:17:43
+Speaker 3: is a little different than what you described.
+
+10:17:43 --> 10:17:45
+Speaker 3: This is not Salesforce knowledge referencing Contentful.
+
+10:17:45 --> 10:17:46
+Speaker 3: I didn't totally understand that.
+
+10:17:46 --> 10:17:51
+Speaker 3: I thought we were going to be using Contentful as knowledge base and syncing it across.
+
+10:17:51 --> 10:17:54
+Speaker 3: So what you're going to see here is not perfect for the use case,
+
+10:17:54 --> 10:17:56
+Speaker 3: but it's at least a start.
+
+10:17:56 --> 10:17:56
+Speaker 3: Um,
+
+10:17:56 --> 10:17:58
+Speaker 3: I'll try to make this,
+
+10:17:58 --> 10:17:58
+Speaker 3: like,
+
+10:17:58 --> 10:17:59
+Speaker 3: really quick,
+
+10:17:59 --> 10:17:59
+Speaker 3: 3 minutes.
+
+10:17:59 --> 10:18:00
+Speaker 3: Uh,
+
+10:18:00 --> 10:18:01
+Speaker 3: just so you guys know,
+
+10:18:01 --> 10:18:01
+Speaker 3: generally,
+
+10:18:01 --> 10:18:03
+Speaker 3: these are the apps.
+
+10:18:03 --> 10:18:03
+Speaker 3: Uh,
+
+10:18:03 --> 10:18:04
+Speaker 3: I'm logged into Consentful now,
+
+10:18:04 --> 10:18:06
+Speaker 3: I've gone to Apps,
+
+10:18:06 --> 10:18:06
+Speaker 3: Marketplace.
+
+10:18:06 --> 10:18:08
+Speaker 3: These are the apps that we've already launched.
+
+10:18:08 --> 10:18:09
+Speaker 3: So,
+
+10:18:09 --> 10:18:09
+Speaker 3: Asset Selector,
+
+10:18:09 --> 10:18:10
+Speaker 3: Content Sync,
+
+10:18:10 --> 10:18:10
+Speaker 3: um,
+
+10:18:10 --> 10:18:11
+Speaker 3: Form Selector.
+
+10:18:12 --> 10:18:14
+Speaker 3: just know that this would generally appear,
+
+10:18:14 --> 10:18:14
+Speaker 3: like,
+
+10:18:14 --> 10:18:17
+Speaker 3: in the marketplace as another one of these.
+
+10:18:17 --> 10:18:17
+Speaker 3: Um,
+
+10:18:17 --> 10:18:20
+Speaker 3: I've gone ahead and populated a variety of,
+
+10:18:20 --> 10:18:20
+Speaker 3: uh,
+
+10:18:20 --> 10:18:21
+Speaker 3: content types.
+
+10:18:21 --> 10:18:21
+Speaker 3: So,
+
+10:18:21 --> 10:18:23
+Speaker 3: just as an example,
+
+10:18:23 --> 10:18:23
+Speaker 3: um,
+
+10:18:23 --> 10:18:25
+Speaker 3: we can go and I'll type in…
+
+10:18:26 --> 10:18:28
+Speaker 3: we have a FAQ item here.
+
+10:18:28 --> 10:18:31
+Speaker 3: What is the Dolce & Gusto machine warranty cover?
+
+10:18:31 --> 10:18:32
+Speaker 3: We have it in translated languages.
+
+10:18:32 --> 10:18:34
+Speaker 3: We've got the answers.
+
+10:18:34 --> 10:18:34
+Speaker 3: Again,
+
+10:18:34 --> 10:18:41
+Speaker 3: this kind of assumes that content is sitting in… and knowledge is sitting in Contentful versus being mastered in Salesforce,
+
+10:18:41 --> 10:18:41
+Speaker 3: but…
+
+10:18:41 --> 10:18:42
+Speaker 3: What we do is,
+
+10:18:42 --> 10:18:43
+Speaker 3: essentially,
+
+10:18:43 --> 10:18:46
+Speaker 3: we create… this is the backend app to make the linkage.
+
+10:18:46 --> 10:18:47
+Speaker 3: Uh,
+
+10:18:47 --> 10:18:50
+Speaker 3: we determine what content types that we want to select,
+
+10:18:50 --> 10:18:52
+Speaker 3: we sync them across to Salesforce,
+
+10:18:52 --> 10:18:53
+Speaker 3: and they appear… uh,
+
+10:18:53 --> 10:18:54
+Speaker 3: essentially,
+
+10:18:54 --> 10:18:55
+Speaker 3: we pass them into Data360,
+
+10:18:55 --> 10:18:57
+Speaker 3: create a DLO for them,
+
+10:18:57 --> 10:18:59
+Speaker 3: create a search index for them.
+
+10:18:59 --> 10:19:00
+Speaker 3: for knowledge,
+
+10:19:00 --> 10:19:05
+Speaker 3: and then it appears in an agent that could be used internally or externally.
+
+10:19:05 --> 10:19:06
+Speaker 3: So if I ask,
+
+10:19:06 --> 10:19:08
+Speaker 3: just as an example.
+
+10:19:08 --> 10:19:10
+Speaker 3: I'll just copy this in.
+
+10:19:10 --> 10:19:10
+Speaker 3: Um,
+
+10:19:10 --> 10:19:11
+Speaker 3: you know,
+
+10:19:11 --> 10:19:14
+Speaker 3: what is the Dolce Gusto machine warranty cover?
+
+10:19:14 --> 10:19:14
+Speaker 3: Basically,
+
+10:19:14 --> 10:19:15
+Speaker 3: what's happening is,
+
+10:19:15 --> 10:19:16
+Speaker 3: uh,
+
+10:19:16 --> 10:19:16
+Speaker 3: it's going,
+
+10:19:16 --> 10:19:18
+Speaker 3: it's pulling from that search index.
+
+10:19:18 --> 10:19:19
+Speaker 3: Uh,
+
+10:19:19 --> 10:19:24
+Speaker 3: and the content in that search index is continually updating as it's changed in Contentful.
+
+10:19:24 --> 10:19:25
+Speaker 3: So,
+
+10:19:25 --> 10:19:27
+Speaker 3: we sync the data across,
+
+10:19:27 --> 10:19:28
+Speaker 3: comes into Salesforce,
+
+10:19:28 --> 10:19:30
+Speaker 3: and then Agentforce references it from there.
+
+10:19:30 --> 10:19:31
+Speaker 3: So,
+
+10:19:31 --> 10:19:32
+Speaker 3: this is not,
+
+10:19:32 --> 10:19:32
+Speaker 3: Max,
+
+10:19:32 --> 10:19:33
+Speaker 3: like you described,
+
+10:19:33 --> 10:19:35
+Speaker 3: Salesforce knowledge referencing Contentful.
+
+10:19:35 --> 10:19:36
+Speaker 3: This is a little bit more,
+
+10:19:36 --> 10:19:37
+Speaker 3: hey,
+
+10:19:37 --> 10:19:37
+Speaker 3: all the warranty,
+
+10:19:37 --> 10:19:38
+Speaker 3: FAQ,
+
+10:19:38 --> 10:19:39
+Speaker 3: whatever data is sitting in Consentful,
+
+10:19:39 --> 10:19:40
+Speaker 3: and we're syncing it across.
+
+10:19:40 --> 10:19:41
+Speaker 3: But fundamentally,
+
+10:19:41 --> 10:19:43
+Speaker 3: what we do is we create the data stream,
+
+10:19:43 --> 10:19:44
+Speaker 3: we create the search index,
+
+10:19:44 --> 10:19:45
+Speaker 3: we update knowledge,
+
+10:19:45 --> 10:19:49
+Speaker 3: and then we query on top of that from some kind of Agentforce agent.
+
+10:19:49 --> 10:19:51
+Speaker 3: So hopefully helpful is like a quick run through.
+
+10:19:51 --> 10:19:51
+Speaker 3: Again,
+
+10:19:51 --> 10:19:55
+Speaker 3: this is not the perfect answer to what you guys were hoping to have.
+
+10:19:55 --> 10:19:59
+Speaker 5: But it seems like it gets us like partially there,
+
+10:19:59 --> 10:19:59
+Speaker 5: right?
+
+10:19:59 --> 10:20:03
+Speaker 5: Because if the data is still stored within Salesforce,
+
+10:20:03 --> 10:20:11
+Speaker 5: this is just adding whatever additional content that exists in Contentful and using that to query whatever agent internally or externally.
+
+10:20:11 --> 10:20:14
+Speaker 5: is being used to answer these questions.
+
+10:20:14 --> 10:20:16
+Speaker 5: So it's still combining the two,
+
+10:20:16 --> 10:20:17
+Speaker 5: I'm assuming.
+
+10:20:17 --> 10:20:18
+Speaker 5: Sorry,
+
+10:20:18 --> 10:20:19
+Speaker 2: but the basic question is,
+
+10:20:19 --> 10:20:19
+Speaker 2: right,
+
+10:20:19 --> 10:20:21
+Speaker 2: why they need content for all of this?
+
+10:20:21 --> 10:20:24
+Speaker 2: You can do exactly all of the same things,
+
+10:20:24 --> 10:20:25
+Speaker 2: what you said,
+
+10:20:25 --> 10:20:25
+Speaker 2: right?
+
+10:20:25 --> 10:20:25
+Speaker 2: DLO,
+
+10:20:25 --> 10:20:25
+Speaker 2: DMO,
+
+10:20:25 --> 10:20:29
+Speaker 2: that's how the knowledge article you want right now works on Salesforce.
+
+10:20:29 --> 10:20:31
+Unknown: So what's the plus of using Contentful here?
+
+10:20:33 --> 10:20:36
+Speaker 3: I think… maybe I'll let the Nestle team speak to that,
+
+10:20:36 --> 10:20:41
+Speaker 3: but I think that they're saying that a lot of the content that's sitting in their knowledge base is dynamic,
+
+10:20:41 --> 10:20:43
+Speaker 3: and they want that to be mastered,
+
+10:20:43 --> 10:20:45
+Speaker 3: or they want it to be referenced.
+
+10:20:45 --> 10:20:46
+Speaker 3: You know,
+
+10:20:46 --> 10:20:48
+Speaker 3: the whole value proposition of Contentful is that.
+
+10:20:48 --> 10:20:55
+Speaker 3: I define my content for whether it's knowledge or like marketing content in one place and then every channel references it.
+
+10:20:55 --> 10:21:01
+Speaker 3: And so you can imagine instead of having to both update things in Contentful and in knowledge,
+
+10:21:01 --> 10:21:05
+Speaker 3: I think the ideal situation would be somehow knowledge references stuff.
+
+10:21:05 --> 10:21:05
+Speaker 3: in Contentful,
+
+10:21:05 --> 10:21:07
+Speaker 3: we change it in one place,
+
+10:21:07 --> 10:21:08
+Speaker 3: knowledge updates,
+
+10:21:08 --> 10:21:10
+Speaker 3: and then our agent knows as well.
+
+10:21:10 --> 10:21:10
+Speaker 3: Correct.
+
+10:21:10 --> 10:21:11
+Speaker 4: I think Contentful,
+
+10:21:11 --> 10:21:12
+Speaker 4: sorry,
+
+10:21:12 --> 10:21:17
+Speaker 4: is the single source of content truth for any channel you use… you wanna… you wanna,
+
+10:21:17 --> 10:21:17
+Speaker 4: um,
+
+10:21:17 --> 10:21:19
+Speaker 4: use in… in your interactions.
+
+10:21:23 --> 10:21:23
+Unknown: So,
+
+10:21:23 --> 10:21:23
+Unknown: essentially,
+
+10:21:23 --> 10:21:25
+Speaker 3: it would be that we are updating only Contentful.
+
+10:21:25 --> 10:21:27
+Speaker 3: We don't have to update knowledge as well.
+
+10:21:27 --> 10:21:30
+Speaker 3: We don't have to update this in four different places.
+
+10:21:30 --> 10:21:33
+Speaker 3: When we change a product name or update a warranty,
+
+10:21:33 --> 10:21:34
+Speaker 3: we just change it in Contentful,
+
+10:21:34 --> 10:21:35
+Speaker 3: update the knowledge,
+
+10:21:35 --> 10:21:36
+Speaker 3: and then boom,
+
+10:21:36 --> 10:21:36
+Speaker 3: we're good.
+
+10:21:36 --> 10:21:39
+Speaker 3: And what are they expecting here,
+
+10:21:39 --> 10:21:40
+Speaker 2: the latency and everything?
+
+10:21:40 --> 10:21:42
+Speaker 2: Because you update content for DLO,
+
+10:21:42 --> 10:21:45
+Speaker 2: DMO takes time to sync up,
+
+10:21:45 --> 10:21:45
+Speaker 2: right?
+
+10:21:45 --> 10:21:46
+Speaker 2: Is it instantaneous,
+
+10:21:46 --> 10:21:46
+Speaker 2: like,
+
+10:21:46 --> 10:21:48
+Speaker 2: as soon as they upload,
+
+10:21:48 --> 10:21:48
+Speaker 2: right,
+
+10:21:48 --> 10:21:50
+Speaker 2: and then it just starts working,
+
+10:21:50 --> 10:21:50
+Speaker 2: or,
+
+10:21:50 --> 10:21:52
+Speaker 2: like… because we… as you know,
+
+10:21:52 --> 10:21:52
+Speaker 2: right,
+
+10:21:52 --> 10:21:53
+Speaker 2: it's not real time.
+
+10:21:53 --> 10:21:53
+Speaker 3: Yeah,
+
+10:21:53 --> 10:21:53
+Speaker 3: certainly.
+
+10:21:53 --> 10:21:57
+Speaker 3: Just so the Contentful team on the team… the Contentful team on the phone knows,
+
+10:21:57 --> 10:21:58
+Speaker 3: like,
+
+10:21:58 --> 10:21:59
+Speaker 3: generally for data,
+
+10:21:59 --> 10:22:03
+Speaker 3: and this changes a little bit in February with something new that we're launching in Data360,
+
+10:22:03 --> 10:22:03
+Speaker 3: but…
+
+10:22:03 --> 10:22:04
+Speaker 3: Generally,
+
+10:22:04 --> 10:22:05
+Speaker 3: for content to go,
+
+10:22:05 --> 10:22:05
+Speaker 3: um,
+
+10:22:05 --> 10:22:05
+Speaker 3: from,
+
+10:22:05 --> 10:22:06
+Speaker 3: I'll say,
+
+10:22:06 --> 10:22:06
+Speaker 3: the,
+
+10:22:06 --> 10:22:07
+Speaker 3: like,
+
+10:22:07 --> 10:22:10
+Speaker 3: silver layer all the way through to the gold layer,
+
+10:22:10 --> 10:22:10
+Speaker 3: it's,
+
+10:22:10 --> 10:22:11
+Speaker 3: like,
+
+10:22:11 --> 10:22:12
+Speaker 3: 3 to 5 minutes,
+
+10:22:12 --> 10:22:15
+Speaker 3: and then our search index has to rebuild as well,
+
+10:22:15 --> 10:22:17
+Speaker 3: so latency here is probably…
+
+10:22:17 --> 10:22:21
+Speaker 3: 30 minutes or something from content changing to being updated here,
+
+10:22:21 --> 10:22:23
+Speaker 3: but it does… you know,
+
+10:22:23 --> 10:22:24
+Speaker 3: it's a managed,
+
+10:22:24 --> 10:22:26
+Speaker 3: automated sync versus being manual.
+
+10:22:29 --> 10:22:35
+Speaker 8: I think what we still have to define and to understand is really.
+
+10:22:36 --> 10:22:40
+Speaker 8: between what they have today and where they want to go,
+
+10:22:40 --> 10:22:40
+Speaker 8: because,
+
+10:22:40 --> 10:22:40
+Speaker 8: again,
+
+10:22:40 --> 10:22:41
+Speaker 8: uh,
+
+10:22:41 --> 10:22:42
+Speaker 8: making the changes only on contentful,
+
+10:22:42 --> 10:22:46
+Speaker 8: so you don't have to do it on the knowledge article.
+
+10:22:46 --> 10:22:48
+Speaker 8: If we talk about the knowledge article use case,
+
+10:22:48 --> 10:22:49
+Speaker 8: knowledge article.
+
+10:22:49 --> 10:22:50
+Speaker 8: you have two versions.
+
+10:22:50 --> 10:22:54
+Speaker 8: You have the one that you need to keep it as it is,
+
+10:22:54 --> 10:22:56
+Speaker 8: because it's like a record.
+
+10:22:56 --> 10:22:56
+Speaker 8: It's,
+
+10:22:56 --> 10:22:57
+Speaker 8: like,
+
+10:22:57 --> 10:22:59
+Speaker 8: dedicated for a version of a product,
+
+10:22:59 --> 10:23:00
+Speaker 8: a thing like that.
+
+10:23:00 --> 10:23:01
+Speaker 8: Some other articles,
+
+10:23:01 --> 10:23:02
+Speaker 8: they need to evolve,
+
+10:23:02 --> 10:23:04
+Speaker 8: and that's where we could perhaps leverage Contentful,
+
+10:23:04 --> 10:23:07
+Speaker 8: because you change it in one place,
+
+10:23:07 --> 10:23:08
+Speaker 8: and then it updates.
+
+10:23:08 --> 10:23:16
+Speaker 8: But I think we still have some job to understand before presenting something in front of Nestle.
+
+10:23:17 --> 10:23:27
+Speaker 8: Because otherwise I see some overlap between creating things in Contentful on the knowledge side and creating things in knowledge article.
+
+10:23:27 --> 10:23:27
+Speaker 8: Uh,
+
+10:23:27 --> 10:23:28
+Speaker 8: Max,
+
+10:23:28 --> 10:23:28
+Speaker 8: you,
+
+10:23:28 --> 10:23:29
+Speaker 8: you mentioned,
+
+10:23:29 --> 10:23:29
+Speaker 8: oh,
+
+10:23:29 --> 10:23:31
+Speaker 8: we don't want to make a huge,
+
+10:23:31 --> 10:23:31
+Speaker 8: uh,
+
+10:23:31 --> 10:23:32
+Speaker 8: project,
+
+10:23:32 --> 10:23:32
+Speaker 8: uh,
+
+10:23:32 --> 10:23:34
+Speaker 8: and having everything on rotten field and change it,
+
+10:23:34 --> 10:23:38
+Speaker 8: but that question that will arrive when we will start to talk with us,
+
+10:23:38 --> 10:23:40
+Speaker 8: in front of us.
+
+10:23:40 --> 10:23:40
+Speaker 8: Maybe,
+
+10:23:40 --> 10:23:40
+Speaker 8: maybe,
+
+10:23:40 --> 10:23:43
+Speaker 7: and I know Zachary or Joanne may be just.
+
+10:23:44 --> 10:23:48
+Speaker 7: All of this conversation started with one thing.
+
+10:23:48 --> 10:23:51
+Speaker 7: Nestle wanted their AI agents.
+
+10:23:51 --> 10:24:01
+Speaker 7: would show some carousel of products when there is a request of which product do you recommend for my kid who is having his birthday party?
+
+10:24:01 --> 10:24:04
+Speaker 7: Which food do you recommend for my dog,
+
+10:24:04 --> 10:24:06
+Speaker 7: which is 3 months old dog?
+
+10:24:06 --> 10:24:08
+Speaker 7: And until now,
+
+10:24:08 --> 10:24:12
+Speaker 7: they are not able — all of these contents of products,
+
+10:24:12 --> 10:24:14
+Speaker 7: they want to put it into Contentful.
+
+10:24:14 --> 10:24:18
+Speaker 7: They are not able to build this kind of carousel.
+
+10:24:18 --> 10:24:21
+Speaker 7: So their vision was following their AI agents.
+
+10:24:21 --> 10:24:23
+Speaker 7: When it's like product recommendation,
+
+10:24:23 --> 10:24:27
+Speaker 7: it would go into the knowledge article about product recommendation,
+
+10:24:27 --> 10:24:28
+Speaker 7: about product request.
+
+10:24:28 --> 10:24:30
+Speaker 7: And within this knowledge article,
+
+10:24:30 --> 10:24:34
+Speaker 7: you would have something saying that when there is a product request.
+
+10:24:34 --> 10:24:38
+Speaker 7: Here is the content you need to fetch inside Contentful.
+
+10:24:38 --> 10:24:40
+Speaker 7: And exactly what you see here,
+
+10:24:40 --> 10:24:42
+Speaker 7: this is exactly their vision.
+
+10:24:42 --> 10:24:43
+Speaker 7: And of course,
+
+10:24:43 --> 10:24:49
+Speaker 7: all of the content that you see here in this carousel will not be managed into Service Cloud.
+
+10:24:49 --> 10:24:52
+Speaker 7: Service Cloud is not made for this.
+
+10:24:52 --> 10:24:55
+Unknown: It's gonna be managed into…
+
+10:24:55 --> 10:24:55
+Speaker 7: Hopefully,
+
+10:24:55 --> 10:24:56
+Speaker 7: moving forward,
+
+10:24:56 --> 10:24:58
+Speaker 7: it's going to be managed into Contentful.
+
+10:24:58 --> 10:25:01
+Speaker 7: And the local is super important for them,
+
+10:25:01 --> 10:25:01
+Speaker 7: the points.
+
+10:25:01 --> 10:25:03
+Speaker 7: For the pictures,
+
+10:25:03 --> 10:25:06
+Speaker 7: because based on the country or the language,
+
+10:25:06 --> 10:25:08
+Speaker 9: the picture is going to change.
+
+10:25:11 --> 10:25:12
+Unknown: Harsin,
+
+10:25:12 --> 10:25:14
+Speaker 9: you're on mute.
+
+10:25:16 --> 10:25:17
+Unknown: Sorry,
+
+10:25:17 --> 10:25:23
+Speaker 4: would that be the hero use case we should lead with and then figure out a potential answer on our side?
+
+10:25:23 --> 10:25:25
+Speaker 4: I think this one would be,
+
+10:25:25 --> 10:25:26
+Speaker 7: in my view,
+
+10:25:26 --> 10:25:38
+Speaker 7: would be the great one to start to work on because it means that you need to have content full inside the knowledge article because you would need the AI agent to go into the knowledge article in Series Cloud.
+
+10:25:38 --> 10:25:40
+Speaker 7: to understand that within this knowledge article,
+
+10:25:40 --> 10:25:42
+Speaker 7: there is a link to Contentful,
+
+10:25:42 --> 10:25:46
+Speaker 7: and to be able to fetch the right information in Contentful.
+
+10:25:46 --> 10:25:47
+Speaker 7: So in my view,
+
+10:25:47 --> 10:25:50
+Speaker 7: this one would be a really great use case,
+
+10:25:50 --> 10:25:51
+Speaker 7: uh,
+
+10:25:51 --> 10:25:52
+Speaker 7: to start with,
+
+10:25:52 --> 10:25:55
+Speaker 7: which actually can be super relevant for any other customers.
+
+10:25:58 --> 10:26:00
+Speaker 7: So if you… Okay.
+
+10:26:02 --> 10:26:02
+Unknown: Yeah,
+
+10:26:02 --> 10:26:04
+Speaker 7: just on what Max said here,
+
+10:26:04 --> 10:26:06
+Speaker 7: a link into the knowledge article,
+
+10:26:06 --> 10:26:09
+Speaker 10: but we don't want to force you doing that.
+
+10:26:09 --> 10:26:13
+Speaker 10: It's just we need to reach that what we see here,
+
+10:26:13 --> 10:26:15
+Speaker 10: this hero use case,
+
+10:26:15 --> 10:26:16
+Speaker 10: as you were saying,
+
+10:26:16 --> 10:26:17
+Speaker 10: Karsten.
+
+10:26:17 --> 10:26:18
+Speaker 10: What we see here,
+
+10:26:18 --> 10:26:18
+Speaker 10: uh,
+
+10:26:18 --> 10:26:20
+Speaker 10: on the image,
+
+10:26:20 --> 10:26:20
+Speaker 10: on the,
+
+10:26:20 --> 10:26:21
+Speaker 10: uh,
+
+10:26:21 --> 10:26:22
+Speaker 10: on the screen,
+
+10:26:22 --> 10:26:22
+Speaker 10: this carousel.
+
+10:26:22 --> 10:26:23
+Speaker 10: Then…
+
+10:26:23 --> 10:26:28
+Speaker 10: You have more knowledge than us in knowing how to achieve that.
+
+10:26:28 --> 10:26:33
+Speaker 10: We don't want restriction in telling you that it has to go through.
+
+10:26:33 --> 10:26:35
+Speaker 10: something to the article.
+
+10:26:35 --> 10:26:37
+Speaker 10: This is the use case.
+
+10:26:37 --> 10:26:41
+Speaker 10: And I think when we're starting the discussion,
+
+10:26:41 --> 10:26:44
+Speaker 10: we're too much centered into the knowledge article.
+
+10:26:44 --> 10:26:47
+Speaker 10: And also the very important thing is.
+
+10:26:47 --> 10:26:49
+Speaker 10: I think if I'm wrong,
+
+10:26:49 --> 10:26:55
+Speaker 10: but if we go to them and tell them that now your knowledge base is going to be in contentful,
+
+10:26:55 --> 10:26:56
+Speaker 10: they will not like it.
+
+10:26:56 --> 10:26:58
+Speaker 10: We have not prepared them for that.
+
+10:26:58 --> 10:27:01
+Speaker 10: They absolutely don't have that in their radar.
+
+10:27:01 --> 10:27:04
+Speaker 10: So if we have to go in this kind of conversation,
+
+10:27:04 --> 10:27:06
+Speaker 10: we have to prepare that conversation.
+
+10:27:06 --> 10:27:07
+Speaker 10: with them smoothly,
+
+10:27:07 --> 10:27:09
+Speaker 10: so we should not go into that direction.
+
+10:27:09 --> 10:27:14
+Speaker 10: They have a lot of things built around the knowledge base of Salesforce,
+
+10:27:14 --> 10:27:17
+Speaker 10: so we should keep it like that at the moment,
+
+10:27:17 --> 10:27:19
+Speaker 10: but find a way to,
+
+10:27:19 --> 10:27:19
+Speaker 10: um,
+
+10:27:19 --> 10:27:20
+Speaker 10: display this carousel.
+
+10:27:20 --> 10:27:29
+Speaker 10: When an agent answers a question with whichever features or options that you have to do that.
+
+10:27:29 --> 10:27:31
+Speaker 10: And last point on my side,
+
+10:27:31 --> 10:27:34
+Speaker 10: what Vera added here in the chat,
+
+10:27:34 --> 10:27:39
+Speaker 10: it's important to keep in mind that they have Sitecore as of them.
+
+10:27:39 --> 10:27:41
+Speaker 10: And to make them understand.
+
+10:27:41 --> 10:27:43
+Speaker 10: Who plays a role for what?
+
+10:27:43 --> 10:27:45
+Speaker 10: What Sitecore is for,
+
+10:27:45 --> 10:27:46
+Speaker 10: what Contentful is for,
+
+10:27:46 --> 10:27:50
+Speaker 10: and what the value is for each of them.
+
+10:27:50 --> 10:27:54
+Speaker 10: Because in the last call we had together with Max and Valentin,
+
+10:27:54 --> 10:27:55
+Speaker 10: they had confusion.
+
+10:27:55 --> 10:27:55
+Speaker 10: Well,
+
+10:27:55 --> 10:27:58
+Speaker 10: we did not introduce that concept.
+
+10:27:58 --> 10:28:01
+Speaker 10: and this brought a lot of confusion for them.
+
+10:28:01 --> 10:28:02
+Speaker 10: You know,
+
+10:28:02 --> 10:28:03
+Speaker 10: they said clearly,
+
+10:28:03 --> 10:28:08
+Speaker 10: what you're showing there is that you're bringing images into the Salesforce realm with API,
+
+10:28:08 --> 10:28:15
+Speaker 10: but we could do that with any other solution on the other side of Salesforce could be.
+
+10:28:15 --> 10:28:17
+Speaker 10: Contentful or any other solution,
+
+10:28:17 --> 10:28:21
+Speaker 10: and we have not been very good at answering that point,
+
+10:28:21 --> 10:28:24
+Speaker 10: and at explaining the value of Contentful,
+
+10:28:24 --> 10:28:27
+Speaker 10: and that it is complementary with also a DAM.
+
+10:28:27 --> 10:28:28
+Speaker 10: That's it.
+
+10:28:28 --> 10:28:30
+Speaker 10: Just keep that in mind.
+
+10:28:33 --> 10:28:33
+Unknown: Max,
+
+10:28:33 --> 10:28:36
+Unknown: you agree with what I said on…
+
+10:28:36 --> 10:28:36
+Speaker 10: Yeah,
+
+10:28:36 --> 10:28:37
+Speaker 4: I think,
+
+10:28:37 --> 10:28:37
+Speaker 4: Max,
+
+10:28:37 --> 10:28:39
+Speaker 4: we have two minutes in this call.
+
+10:28:39 --> 10:28:39
+Speaker 4: Patrick,
+
+10:28:39 --> 10:28:43
+Speaker 4: what's your take on who will we need to involve to move that forward?
+
+10:28:43 --> 10:28:46
+Speaker 4: Is there a play for the messaging side of Service Cloud?
+
+10:28:46 --> 10:28:46
+Speaker 4: Yeah,
+
+10:28:46 --> 10:28:46
+Speaker 4: I mean,
+
+10:28:46 --> 10:28:47
+Speaker 4: what we're looking at,
+
+10:28:47 --> 10:28:48
+Speaker 6: right,
+
+10:28:48 --> 10:28:48
+Speaker 6: like,
+
+10:28:48 --> 10:28:50
+Speaker 6: if we want to try and lead with chat,
+
+10:28:50 --> 10:28:51
+Speaker 6: then,
+
+10:28:51 --> 10:28:51
+Speaker 6: Dyson,
+
+10:28:51 --> 10:28:53
+Speaker 6: we have folks that we can bring in.
+
+10:28:53 --> 10:28:54
+Speaker 6: My question to the team,
+
+10:28:54 --> 10:28:55
+Speaker 6: right,
+
+10:28:55 --> 10:28:55
+Speaker 6: like,
+
+10:28:55 --> 10:28:56
+Speaker 6: it depends on,
+
+10:28:56 --> 10:28:56
+Speaker 6: in a chat,
+
+10:28:56 --> 10:28:57
+Speaker 6: V1 or V2,
+
+10:28:57 --> 10:28:58
+Speaker 6: how we'd solution it.
+
+10:28:58 --> 10:29:02
+Speaker 6: But Peter Chung is the chat PM who owns both clients today,
+
+10:29:02 --> 10:29:04
+Speaker 6: that we should tap,
+
+10:29:04 --> 10:29:05
+Speaker 6: or that you should tap,
+
+10:29:05 --> 10:29:06
+Speaker 6: Carson,
+
+10:29:06 --> 10:29:07
+Speaker 6: to get involved,
+
+10:29:07 --> 10:29:08
+Speaker 6: just in this conversation,
+
+10:29:08 --> 10:29:11
+Speaker 6: because that'd be a great opportunity for us to…
+
+10:29:12 --> 10:29:14
+Speaker 6: To have the right folks involved.
+
+10:29:14 --> 10:29:15
+Speaker 6: If it's still rich content,
+
+10:29:15 --> 10:29:16
+Speaker 6: again,
+
+10:29:16 --> 10:29:17
+Speaker 6: depending on which version,
+
+10:29:17 --> 10:29:18
+Speaker 6: I might stay involved,
+
+10:29:18 --> 10:29:20
+Speaker 6: otherwise it's all Peter.
+
+10:29:20 --> 10:29:21
+Unknown: And then,
+
+10:29:21 --> 10:29:23
+Speaker 6: however we are matrixed,
+
+10:29:23 --> 10:29:26
+Speaker 6: it might also require some Agentforce PMs to be involved,
+
+10:29:26 --> 10:29:32
+Speaker 6: just because of… Agentforce has their own rich content roadmap versus what our messaging stack already supports,
+
+10:29:32 --> 10:29:33
+Speaker 6: so…
+
+10:29:33 --> 10:29:33
+Speaker 6: Depends,
+
+10:29:33 --> 10:29:34
+Speaker 6: but can… Rich,
+
+10:29:34 --> 10:29:37
+Speaker 6: I know I pinged you on the side in Slack too,
+
+10:29:37 --> 10:29:37
+Speaker 6: Rich,
+
+10:29:37 --> 10:29:38
+Speaker 6: but it's like,
+
+10:29:38 --> 10:29:40
+Speaker 6: do we know what client they're on?
+
+10:29:40 --> 10:29:41
+Speaker 6: Is it V1,
+
+10:29:41 --> 10:29:41
+Speaker 6: V.
+
+10:29:43 --> 10:29:44
+Unknown: I need to check,
+
+10:29:44 --> 10:29:47
+Speaker 8: but I think it's V1 they had.
+
+10:29:47 --> 10:29:47
+Speaker 8: Yeah.
+
+10:29:48 --> 10:29:50
+Speaker 2: I shared a doc on the channel also,
+
+10:29:50 --> 10:29:50
+Speaker 2: right?
+
+10:29:50 --> 10:29:55
+Speaker 2: We thought about all of this that we presented in our recent Tech Summit.
+
+10:29:55 --> 10:29:56
+Speaker 2: Different content type,
+
+10:29:56 --> 10:29:57
+Speaker 2: how it works,
+
+10:29:57 --> 10:29:57
+Speaker 2: right?
+
+10:29:57 --> 10:30:00
+Speaker 2: At least it will give you an overview.
+
+10:30:01 --> 10:30:03
+Speaker 2: And we thought about content code also,
+
+10:30:03 --> 10:30:03
+Speaker 2: right?
+
+10:30:03 --> 10:30:06
+Speaker 2: And we were thinking it as a content storage system,
+
+10:30:06 --> 10:30:06
+Speaker 2: right?
+
+10:30:06 --> 10:30:08
+Speaker 2: And we will somehow unify this.
+
+10:30:08 --> 10:30:09
+Speaker 2: Go through that doc,
+
+10:30:09 --> 10:30:10
+Speaker 2: it's on the channel also.
+
+10:30:10 --> 10:30:14
+Speaker 2: And then it will give you an overview of different content types for all of this.
+
+10:30:17 --> 10:30:18
+Unknown: Okay,
+
+10:30:18 --> 10:30:20
+Speaker 1: then let's do the following.
+
+10:30:20 --> 10:30:21
+Speaker 1: We are over now.
+
+10:30:21 --> 10:30:22
+Speaker 1: Patrick,
+
+10:30:22 --> 10:30:27
+Speaker 1: if you just let us know on the channel who we should contact,
+
+10:30:27 --> 10:30:32
+Speaker 1: then I recommend that we do with those people an additional quick sync.
+
+10:30:32 --> 10:30:32
+Speaker 1: Um,
+
+10:30:32 --> 10:30:36
+Speaker 1: especially on the use cases that you would like to present.
+
+10:30:36 --> 10:30:38
+Speaker 1: And then Teddy and Zachary,
+
+10:30:38 --> 10:30:40
+Speaker 1: together with the two of you,
+
+10:30:40 --> 10:30:41
+Speaker 1: maybe we can also just,
+
+10:30:41 --> 10:30:41
+Speaker 1: like,
+
+10:30:41 --> 10:30:45
+Speaker 1: do a little bit of brainstorming together with the team.
+
+10:30:45 --> 10:30:46
+Speaker 1: And then,
+
+10:30:46 --> 10:30:48
+Speaker 1: if we have a final proposal,
+
+10:30:48 --> 10:30:49
+Speaker 1: and if it's,
+
+10:30:49 --> 10:30:49
+Speaker 1: like,
+
+10:30:49 --> 10:30:51
+Speaker 1: something that also makes sense,
+
+10:30:51 --> 10:30:51
+Speaker 1: and it's,
+
+10:30:51 --> 10:30:52
+Speaker 1: like,
+
+10:30:52 --> 10:30:53
+Speaker 1: a good use case,
+
+10:30:53 --> 10:30:56
+Speaker 1: I recommend that we then plan the meeting before.
+
+10:30:56 --> 10:30:57
+Speaker 1: So let's align first internally,
+
+10:30:57 --> 10:31:00
+Speaker 1: and then we can reach out to them.
+
+10:31:01 --> 10:31:02
+Speaker 6: And Mira,
+
+10:31:02 --> 10:31:03
+Speaker 6: whether that's you or Maxime,
+
+10:31:03 --> 10:31:04
+Speaker 6: I think just,
+
+10:31:04 --> 10:31:05
+Speaker 6: you know,
+
+10:31:05 --> 10:31:06
+Speaker 6: Salesforce practice,
+
+10:31:06 --> 10:31:08
+Speaker 6: just get a product engagement DSR filed already.
+
+10:31:08 --> 10:31:10
+Speaker 6: We can tap Peter into the conversation,
+
+10:31:10 --> 10:31:13
+Speaker 6: but that's the first thing he usually asks for,
+
+10:31:13 --> 10:31:17
+Speaker 6: is to make sure that we've just got a track record of.
+
+10:31:17 --> 10:31:19
+Speaker 6: a PM request for this update,
+
+10:31:19 --> 10:31:19
+Speaker 6: and then,
+
+10:31:19 --> 10:31:20
+Speaker 6: um,
+
+10:31:20 --> 10:31:23
+Speaker 6: we can take the rest of it into Slack.
+
+10:31:23 --> 10:31:23
+Speaker 6: Sorry,
+
+10:31:23 --> 10:31:24
+Speaker 6: Subjin,
+
+10:31:24 --> 10:31:24
+Speaker 6: go ahead.
+
+10:31:28 --> 10:31:30
+Speaker 1: I think he just forgot to lower his hand.
+
+10:31:30 --> 10:31:31
+Speaker 1: Or Sophia,
+
+10:31:31 --> 10:31:32
+Speaker 1: do you want to add something else?
+
+10:31:35 --> 10:31:36
+Unknown: Hmm.
+
+10:31:36 --> 10:31:37
+Unknown: You're muted.
+
+10:31:37 --> 10:31:39
+Speaker 1: Thank you.
+
+10:31:42 --> 10:31:42
+Unknown: Okay,
+
+10:31:42 --> 10:31:43
+Unknown: good.
+
+10:31:43 --> 10:31:43
+Speaker 1: Max,
+
+10:31:43 --> 10:31:46
+Speaker 1: do you want to add anything else?
+
+10:31:46 --> 10:31:46
+Speaker 1: No,
+
+10:31:46 --> 10:31:47
+Speaker 1: I think,
+
+10:31:47 --> 10:31:48
+Speaker 7: I mean,
+
+10:31:48 --> 10:31:53
+Speaker 7: let's frame properly the use case and after we really prepare something strong for January,
+
+10:31:53 --> 10:31:56
+Speaker 7: I think it's going to be a great,
+
+10:31:56 --> 10:31:57
+Speaker 7: great sprint.
+
+10:31:57 --> 10:32:00
+Speaker 7: a door opener for any Service Cloud customer,
+
+10:32:00 --> 10:32:03
+Speaker 7: so I think if we manage to really have something really strong,
+
+10:32:03 --> 10:32:07
+Speaker 7: where we can really create a seamless connection Service Cloud to Contentful,
+
+10:32:07 --> 10:32:07
+Speaker 7: honestly,
+
+10:32:07 --> 10:32:09
+Speaker 7: we'll be really happy,
+
+10:32:09 --> 10:32:09
+Speaker 7: but also,
+
+10:32:09 --> 10:32:13
+Speaker 7: I think it will be a great use case to reach a lot of.
+
+10:32:13 --> 10:32:14
+Speaker 7: Salesforce customers.
+
+10:32:14 --> 10:32:16
+Speaker 7: So let's work on it.
+
+10:32:16 --> 10:32:19
+Speaker 7: Are you driving us moving forward?
+
+10:32:19 --> 10:32:20
+Speaker 4: Is that you?
+
+10:32:20 --> 10:32:20
+Speaker 4: Yeah,
+
+10:32:20 --> 10:32:24
+Speaker 1: I can take it together with Sofian and Max.
+
+10:32:24 --> 10:32:29
+Speaker 1: We are all on the account team and then we can align with.
+
+10:32:29 --> 10:32:31
+Speaker 1: We first opened the DSR for Patrick,
+
+10:32:31 --> 10:32:33
+Speaker 1: and then we can see who… As in,
+
+10:32:33 --> 10:32:34
+Speaker 6: for us,
+
+10:32:34 --> 10:32:34
+Speaker 6: service stuff,
+
+10:32:34 --> 10:32:37
+Speaker 6: because it sounds what you guys are proposing.
+
+10:32:37 --> 10:32:39
+Speaker 6: I doubt I'm going to be as closely aligned,
+
+10:32:39 --> 10:32:42
+Speaker 6: but I'm happy to support as a stakeholder,
+
+10:32:42 --> 10:32:44
+Speaker 6: but it's more on the chat side,
+
+10:32:44 --> 10:32:45
+Speaker 6: what it looks like.
+
+10:32:45 --> 10:32:46
+Speaker 6: Just knowing how busy everyone is,
+
+10:32:46 --> 10:32:47
+Speaker 6: right,
+
+10:32:47 --> 10:32:49
+Speaker 6: we've gone around in circles until we landed on,
+
+10:32:49 --> 10:32:50
+Speaker 6: like,
+
+10:32:50 --> 10:32:51
+Speaker 6: should we go with chat first?
+
+10:32:51 --> 10:32:53
+Speaker 6: Let's align on what is the use case.
+
+10:32:53 --> 10:32:54
+Speaker 6: Exactly,
+
+10:32:54 --> 10:32:54
+Speaker 6: yeah.
+
+10:32:54 --> 10:32:55
+Speaker 6: If that's chat,
+
+10:32:55 --> 10:32:57
+Speaker 6: then we can get the right folks involved,
+
+10:32:57 --> 10:32:59
+Speaker 6: because as soon as we start talking marketing,
+
+10:32:59 --> 10:33:00
+Speaker 6: again,
+
+10:33:00 --> 10:33:01
+Speaker 6: that PM's out of the equation,
+
+10:33:01 --> 10:33:03
+Speaker 6: because he's going to be like,
+
+10:33:03 --> 10:33:03
+Speaker 6: no,
+
+10:33:03 --> 10:33:04
+Speaker 6: that's not me,
+
+10:33:04 --> 10:33:06
+Speaker 6: so let's just align on that first,
+
+10:33:06 --> 10:33:08
+Speaker 6: so we can get him tapped in.
+
+10:33:08 --> 10:33:10
+Speaker 6: and engaged on that.
+
+10:33:10 --> 10:33:11
+Speaker 6: That's just my suggestion,
+
+10:33:11 --> 10:33:11
+Speaker 6: guys.
+
+10:33:12 --> 10:33:13
+Unknown: All right,
+
+10:33:13 --> 10:33:17
+Speaker 4: so then let's… let's do a… in the… as soon as possible,
+
+10:33:17 --> 10:33:17
+Speaker 4: like,
+
+10:33:17 --> 10:33:19
+Speaker 4: this use case alignment call.
+
+10:33:19 --> 10:33:21
+Speaker 4: I think that's… that's good,
+
+10:33:21 --> 10:33:21
+Speaker 4: yeah.
+
+10:33:21 --> 10:33:23
+Speaker 4: Add me in as optional,
+
+10:33:23 --> 10:33:25
+Speaker 4: my calendar is usually a bit weird.
+
+10:33:25 --> 10:33:27
+Speaker 4: I'm happy to join if I can,
+
+10:33:27 --> 10:33:28
+Speaker 4: but then,
+
+10:33:28 --> 10:33:28
+Speaker 4: Zach.
+
+10:33:28 --> 10:33:31
+Speaker 4: That is the right PM on our side.
+
+10:33:31 --> 10:33:32
+Speaker 4: Okay.
+
+10:33:32 --> 10:33:33
+Unknown: Thank you.
+
+10:33:33 --> 10:33:34
+Unknown: Then we know.
+
+10:33:34 --> 10:33:35
+Speaker 6: Well,
+
+10:33:35 --> 10:33:36
+Speaker 6: bye.
+
+10:33:36 --> 10:33:38
+Speaker 6: Happy holidays,
+
+10:33:38 --> 10:33:39
+Speaker 6: everyone.

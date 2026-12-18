@@ -268,3 +268,7 @@
 ## AI PM Team Meeting — Opportunity Pitches - 2026-11-13 (estimated)
 
 - [AI PM Team Opportunity Pitches](summaries/meetings/2026-11-13-ai-pm-team-opportunity-pitches.md) - SKU go-live Feb 23 (sell a month later), AI ToS overhaul, proposal that this group owns "the Contentful agent" (3 domains: our agents, BYO agent, customer agents); pitches: ContentForce context layer (Wake), governed knowledge for customer-service agents (Zach), human+agentic reviews platform (Bethany), process context (Stephen); async 1–5 voting; "only what helps sell" + focus mandate.
+
+## Weekly Figma Check-in - 2026-12-16 (estimated)
+
+- [Weekly Figma Check-in ~Dec 16](summaries/meetings/2026-12-16-weekly-figma-checkin.md) - Broaden Figma Integration to the agentic designer workflow (MCP skills mesh, MCP apps, Claude Code + design system, Storybook); Zach pushes customer discovery first and splits net-new components vs. assembling from existing components; Denise to contact Slalom/UCB/Orkin/MYOB; Andrew to meet Scott before he leaves; Design Sets on hold pending beta signals.

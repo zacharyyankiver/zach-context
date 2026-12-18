@@ -1,0 +1,2198 @@
+09:09:41 --> 09:09:41
+Unknown: Hey,
+
+09:09:41 --> 09:09:42
+Unknown: Zach,
+
+09:09:42 --> 09:09:43
+Unknown: I just…
+
+09:09:45 --> 09:09:47
+Unknown: Figure out why it was…
+
+09:09:48 --> 09:09:48
+Unknown: Like,
+
+09:09:48 --> 09:09:51
+Unknown: I wanted to add you to it.
+
+09:09:51 --> 09:09:51
+Unknown: Like,
+
+09:09:51 --> 09:09:51
+Unknown: the meeting,
+
+09:09:51 --> 09:09:52
+Unknown: like,
+
+09:09:52 --> 09:09:52
+Unknown: push…
+
+09:09:53 --> 09:09:56
+Unknown: There's a button that said you were waiting.
+
+09:09:56 --> 09:09:56
+Unknown: Yeah,
+
+09:09:56 --> 09:09:59
+Unknown: maybe because I'm still using my Contentful computer.
+
+09:09:59 --> 09:10:03
+Unknown: I haven't hopped over to the Salesforce account yet.
+
+09:10:03 --> 09:10:04
+Unknown: So it's,
+
+09:10:04 --> 09:10:05
+Unknown: like,
+
+09:10:05 --> 09:10:05
+Unknown: external.
+
+09:10:06 --> 09:10:06
+Unknown: Yeah,
+
+09:10:06 --> 09:10:07
+Unknown: what's interesting is,
+
+09:10:07 --> 09:10:08
+Unknown: too,
+
+09:10:08 --> 09:10:08
+Unknown: is like,
+
+09:10:08 --> 09:10:10
+Speaker 1: I see you're a Salesforce employee,
+
+09:10:10 --> 09:10:14
+Speaker 1: and I sent it… I set up this… Oh,
+
+09:10:14 --> 09:10:15
+Speaker 1: that's the difference,
+
+09:10:15 --> 09:10:15
+Speaker 1: so I…
+
+09:10:16 --> 09:10:17
+Speaker 1: Can you?
+
+09:10:17 --> 09:10:24
+Speaker 1: I set up a meeting in the calendar and I used your Salesforce email address to send that to you.
+
+09:10:24 --> 09:10:26
+Speaker 1: But I wonder if I can even,
+
+09:10:26 --> 09:10:28
+Speaker 1: if you even get those emails.
+
+09:10:28 --> 09:10:29
+Speaker 1: I do,
+
+09:10:29 --> 09:10:29
+Speaker 1: yeah.
+
+09:10:30 --> 09:10:31
+Speaker 1: Just,
+
+09:10:31 --> 09:10:32
+Speaker 1: uh,
+
+09:10:32 --> 09:10:33
+Speaker 1: I have my…
+
+09:10:33 --> 09:10:35
+Speaker 1: I'm in the conference room,
+
+09:10:35 --> 09:10:38
+Speaker 1: and then my Salesforce computer's at my desk,
+
+09:10:38 --> 09:10:41
+Speaker 2: but I could have done it through there.
+
+09:10:41 --> 09:10:41
+Speaker 2: I'm just,
+
+09:10:41 --> 09:10:42
+Speaker 2: uh,
+
+09:10:42 --> 09:10:43
+Speaker 2: gonna take the holidays.
+
+09:10:43 --> 09:10:44
+Speaker 2: I've got,
+
+09:10:44 --> 09:10:44
+Speaker 2: like,
+
+09:10:44 --> 09:10:46
+Speaker 2: all the preliminary setup done,
+
+09:10:46 --> 09:10:47
+Speaker 2: but I wanna,
+
+09:10:47 --> 09:10:47
+Speaker 2: like,
+
+09:10:47 --> 09:10:50
+Speaker 2: be fully working on my Salesforce computer,
+
+09:10:50 --> 09:10:50
+Speaker 2: but…
+
+09:10:50 --> 09:10:51
+Speaker 2: But January 1st,
+
+09:10:51 --> 09:10:53
+Speaker 2: so while everybody's out on vacation,
+
+09:10:53 --> 09:10:56
+Speaker 2: I'll be working on some of these integrations,
+
+09:10:56 --> 09:10:57
+Speaker 2: and also,
+
+09:10:57 --> 09:10:57
+Speaker 2: um,
+
+09:10:57 --> 09:10:59
+Speaker 2: setting up my laptop to,
+
+09:10:59 --> 09:11:00
+Speaker 2: like.
+
+09:11:02 --> 09:11:05
+Speaker 2: get it the most operationally ready for… Yeah,
+
+09:11:05 --> 09:11:06
+Speaker 2: I forgot,
+
+09:11:06 --> 09:11:06
+Speaker 1: like,
+
+09:11:06 --> 09:11:08
+Speaker 1: it's just not automatic.
+
+09:11:08 --> 09:11:10
+Speaker 1: There's things you have to do.
+
+09:11:11 --> 09:11:12
+Unknown: Yeah.
+
+09:11:12 --> 09:11:13
+Unknown: So how's it going?
+
+09:11:13 --> 09:11:14
+Speaker 1: Other than that?
+
+09:11:14 --> 09:11:17
+Speaker 1: Just scrambling to get back up to speed.
+
+09:11:17 --> 09:11:19
+Speaker 2: Like I always do this.
+
+09:11:19 --> 09:11:27
+Speaker 2: I usually take like a few weeks PTO before the holidays and then I work through the holidays so that I'm working whenever I can.
+
+09:11:27 --> 09:11:29
+Speaker 2: everybody else is off,
+
+09:11:29 --> 09:11:31
+Speaker 2: and I could get things done.
+
+09:11:31 --> 09:11:31
+Speaker 2: Um,
+
+09:11:31 --> 09:11:32
+Speaker 2: so now I'm just,
+
+09:11:32 --> 09:11:33
+Speaker 2: like,
+
+09:11:33 --> 09:11:35
+Speaker 2: in that in-between phase where I'm catching up,
+
+09:11:35 --> 09:11:37
+Speaker 2: and then everybody is trickling down.
+
+09:11:37 --> 09:11:43
+Speaker 2: But the good news is not too much happened while I was out.
+
+09:11:43 --> 09:11:46
+Speaker 2: So I'm close to being caught up already.
+
+09:11:46 --> 09:11:47
+Speaker 2: How about yourself?
+
+09:11:47 --> 09:11:48
+Speaker 2: Yeah,
+
+09:11:48 --> 09:11:49
+Speaker 1: December's kind of slow.
+
+09:11:49 --> 09:11:51
+Speaker 1: December's kind of slow.
+
+09:11:51 --> 09:11:52
+Speaker 1: historically,
+
+09:11:52 --> 09:11:52
+Speaker 1: I think,
+
+09:11:52 --> 09:11:53
+Speaker 1: like,
+
+09:11:53 --> 09:11:54
+Speaker 1: once December hits,
+
+09:11:54 --> 09:11:55
+Speaker 1: literally people just go,
+
+09:11:55 --> 09:11:56
+Speaker 1: uh,
+
+09:11:56 --> 09:11:58
+Speaker 1: and they start winding down,
+
+09:11:58 --> 09:11:59
+Speaker 1: even though technically,
+
+09:11:59 --> 09:11:59
+Speaker 1: like,
+
+09:11:59 --> 09:12:02
+Speaker 1: a lot of people don't take time off until.
+
+09:12:03 --> 09:12:05
+Speaker 1: the two weeks around the holidays,
+
+09:12:05 --> 09:12:05
+Speaker 1: like,
+
+09:12:05 --> 09:12:07
+Speaker 1: or December… when December 15th hits,
+
+09:12:07 --> 09:12:09
+Speaker 1: it seems like people just kind of,
+
+09:12:09 --> 09:12:10
+Speaker 1: like,
+
+09:12:10 --> 09:12:10
+Speaker 1: mentally disappear,
+
+09:12:10 --> 09:12:11
+Speaker 1: but there's,
+
+09:12:11 --> 09:12:11
+Speaker 1: like,
+
+09:12:11 --> 09:12:13
+Speaker 1: this big sigh of relief,
+
+09:12:13 --> 09:12:13
+Speaker 1: like,
+
+09:12:13 --> 09:12:14
+Speaker 1: at December 1,
+
+09:12:14 --> 09:12:17
+Speaker 1: so a lot of people are relaxed,
+
+09:12:17 --> 09:12:18
+Speaker 1: things slow down,
+
+09:12:18 --> 09:12:18
+Speaker 1: typically.
+
+09:12:19 --> 09:12:19
+Speaker 1: Yeah.
+
+09:12:19 --> 09:12:20
+Speaker 1: There's no,
+
+09:12:20 --> 09:12:23
+Speaker 1: uh… it's not… the quarter's not ending.
+
+09:12:23 --> 09:12:24
+Speaker 1: For us this month,
+
+09:12:24 --> 09:12:25
+Speaker 1: so there's just,
+
+09:12:25 --> 09:12:25
+Speaker 1: like,
+
+09:12:25 --> 09:12:28
+Speaker 1: a lot of people that are just…
+
+09:12:28 --> 09:12:28
+Speaker 1: Yeah,
+
+09:12:28 --> 09:12:30
+Speaker 1: it's the big sigh.
+
+09:12:30 --> 09:12:30
+Speaker 1: Yeah,
+
+09:12:30 --> 09:12:31
+Speaker 1: yeah,
+
+09:12:31 --> 09:12:34
+Unknown: are you gonna take some time off?
+
+09:12:35 --> 09:12:35
+Speaker 2: I am.
+
+09:12:35 --> 09:12:38
+Speaker 1: I'm working Monday and Tuesday of next week.
+
+09:12:38 --> 09:12:39
+Speaker 1: partially Tuesday,
+
+09:12:39 --> 09:12:41
+Speaker 1: and then I'll be back.
+
+09:12:41 --> 09:12:42
+Speaker 1: I'm taking off after that.
+
+09:12:42 --> 09:12:43
+Speaker 1: I'll be back,
+
+09:12:43 --> 09:12:44
+Speaker 1: uh,
+
+09:12:44 --> 09:12:46
+Speaker 1: the Monday after the first year,
+
+09:12:46 --> 09:12:47
+Speaker 1: so it'll be December 4th.
+
+09:12:47 --> 09:12:48
+Speaker 1: Sorry,
+
+09:12:48 --> 09:12:49
+Speaker 1: January 4th.
+
+09:12:49 --> 09:12:49
+Speaker 1: Okay.
+
+09:12:49 --> 09:12:49
+Speaker 1: Nice,
+
+09:12:49 --> 09:12:51
+Unknown: you going anywhere?
+
+09:12:52 --> 09:12:56
+Speaker 1: I'll go visit family that lives in Chicago.
+
+09:12:56 --> 09:12:58
+Speaker 1: It's about 4 hours from Indianapolis.
+
+09:12:58 --> 09:12:59
+Speaker 1: Um,
+
+09:12:59 --> 09:13:02
+Speaker 1: and then… we'll just be doing things…
+
+09:13:02 --> 09:13:04
+Speaker 1: around the area where we live.
+
+09:13:04 --> 09:13:06
+Speaker 1: Gonna see a couple movies,
+
+09:13:06 --> 09:13:06
+Speaker 1: probably.
+
+09:13:06 --> 09:13:08
+Speaker 1: You could probably envision,
+
+09:13:08 --> 09:13:08
+Speaker 1: like,
+
+09:13:08 --> 09:13:11
+Speaker 1: what those… or guess what those movies are.
+
+09:13:11 --> 09:13:14
+Speaker 1: Doomsday and Dune.
+
+09:13:14 --> 09:13:15
+Speaker 2: Yep.
+
+09:13:15 --> 09:13:16
+Speaker 2: Yep.
+
+09:13:16 --> 09:13:17
+Speaker 2: Imagine that.
+
+09:13:17 --> 09:13:18
+Speaker 1: Yeah.
+
+09:13:18 --> 09:13:19
+Speaker 1: Yeah,
+
+09:13:19 --> 09:13:21
+Speaker 1: I'll probably.
+
+09:13:21 --> 09:13:25
+Speaker 2: Scramble to see… Doomsday just seems like a big overtaking to,
+
+09:13:25 --> 09:13:26
+Speaker 2: like,
+
+09:13:26 --> 09:13:27
+Speaker 2: get ramped up,
+
+09:13:27 --> 09:13:30
+Speaker 2: because I haven't watched much Marvel stuff since,
+
+09:13:30 --> 09:13:30
+Speaker 2: like,
+
+09:13:30 --> 09:13:31
+Speaker 2: the last Avengers movie,
+
+09:13:31 --> 09:13:32
+Speaker 2: so… Yeah.
+
+09:13:32 --> 09:13:33
+Speaker 2: I don't know,
+
+09:13:33 --> 09:13:37
+Speaker 2: maybe I go with zero expectations and just enjoy the ride,
+
+09:13:37 --> 09:13:38
+Speaker 2: um…
+
+09:13:38 --> 09:13:41
+Speaker 2: But I definitely want to see Dune.
+
+09:13:42 --> 09:13:43
+Unknown: Yeah,
+
+09:13:43 --> 09:13:43
+Unknown: I mean,
+
+09:13:43 --> 09:13:48
+Speaker 1: the only Avengers or Marvel movies that I've seen after Avengers was the Spider-Man movies.
+
+09:13:48 --> 09:13:51
+Speaker 1: I don't recall that I've seen anything else.
+
+09:13:51 --> 09:13:52
+Speaker 1: No,
+
+09:13:52 --> 09:13:53
+Speaker 1: I did see the…
+
+09:13:54 --> 09:13:54
+Speaker 1: Uh,
+
+09:13:54 --> 09:13:57
+Speaker 1: that… I can't remember the name.
+
+09:13:57 --> 09:13:57
+Speaker 1: Um,
+
+09:13:57 --> 09:13:58
+Speaker 1: if…
+
+09:13:58 --> 09:14:01
+Speaker 1: But it's kind of like the new… they were the new Avengers.
+
+09:14:01 --> 09:14:03
+Speaker 1: They're actually called the new Avengers.
+
+09:14:03 --> 09:14:03
+Speaker 2: Yeah.
+
+09:14:03 --> 09:14:03
+Speaker 2: Yeah,
+
+09:14:03 --> 09:14:05
+Speaker 2: I didn't see that one,
+
+09:14:05 --> 09:14:06
+Speaker 2: and then there was all,
+
+09:14:06 --> 09:14:06
+Speaker 2: like,
+
+09:14:06 --> 09:14:09
+Speaker 2: the TV shows you were supposed to watch between.
+
+09:14:09 --> 09:14:11
+Speaker 2: It just seemed like too much… it seemed like homework.
+
+09:14:11 --> 09:14:14
+Speaker 2: I don't want homework to watch my movies.
+
+09:14:14 --> 09:14:14
+Speaker 2: I know.
+
+09:14:14 --> 09:14:15
+Speaker 2: I know,
+
+09:14:15 --> 09:14:15
+Speaker 1: no,
+
+09:14:15 --> 09:14:18
+Speaker 1: I didn't watch any of the TV series,
+
+09:14:18 --> 09:14:19
+Speaker 1: so yeah,
+
+09:14:19 --> 09:14:19
+Speaker 1: I…
+
+09:14:19 --> 09:14:24
+Speaker 1: I'm just gonna go and hopefully get entertained for two and a half hours.
+
+09:14:24 --> 09:14:25
+Speaker 2: Exactly.
+
+09:14:25 --> 09:14:28
+Speaker 2: That's all you can really ask for at this point.
+
+09:14:29 --> 09:14:30
+Unknown: And then Dune,
+
+09:14:30 --> 09:14:32
+Speaker 1: I kind of have low expectations,
+
+09:14:32 --> 09:14:32
+Speaker 1: just because,
+
+09:14:32 --> 09:14:32
+Speaker 1: like,
+
+09:14:32 --> 09:14:34
+Speaker 1: I found… I watched 1 and 2,
+
+09:14:34 --> 09:14:36
+Speaker 1: but they were so slow.
+
+09:14:37 --> 09:14:37
+Unknown: Yeah,
+
+09:14:37 --> 09:14:38
+Unknown: I mean,
+
+09:14:38 --> 09:14:39
+Speaker 2: I was entertained.
+
+09:14:39 --> 09:14:42
+Speaker 2: I think 2 is a little bit more entertaining than the first one,
+
+09:14:42 --> 09:14:46
+Speaker 2: because you start to get into it a little bit more,
+
+09:14:46 --> 09:14:47
+Speaker 2: and hopefully this one is,
+
+09:14:47 --> 09:14:47
+Speaker 2: like,
+
+09:14:47 --> 09:14:48
+Speaker 2: way… in fact,
+
+09:14:48 --> 09:14:50
+Speaker 2: all the character-building stuff is done,
+
+09:14:50 --> 09:14:51
+Speaker 2: and now we can,
+
+09:14:51 --> 09:14:51
+Speaker 2: like,
+
+09:14:51 --> 09:14:53
+Speaker 2: get into the thick of it,
+
+09:14:53 --> 09:14:53
+Speaker 2: hopefully.
+
+09:14:54 --> 09:14:54
+Speaker 2: Yeah,
+
+09:14:54 --> 09:14:55
+Unknown: yeah,
+
+09:14:55 --> 09:14:57
+Speaker 1: that's a good point.
+
+09:14:58 --> 09:14:58
+Speaker 1: Alright.
+
+09:14:58 --> 09:15:00
+Speaker 2: Should we jump in?
+
+09:15:00 --> 09:15:00
+Speaker 2: Okay.
+
+09:15:00 --> 09:15:01
+Speaker 2: Yeah.
+
+09:15:01 --> 09:15:07
+Speaker 2: So so what's going on with this demo that that AEs are are what are they missing?
+
+09:15:07 --> 09:15:08
+Speaker 2: That,
+
+09:15:08 --> 09:15:08
+Speaker 2: like,
+
+09:15:08 --> 09:15:10
+Speaker 2: some sort of By the way,
+
+09:15:10 --> 09:15:14
+Speaker 1: people in general are really excited about what you did.
+
+09:15:15 --> 09:15:15
+Speaker 1: Um,
+
+09:15:15 --> 09:15:17
+Speaker 1: and I've encouraged… What we did,
+
+09:15:17 --> 09:15:18
+Speaker 1: what we did,
+
+09:15:18 --> 09:15:18
+Speaker 1: uh,
+
+09:15:18 --> 09:15:19
+Speaker 1: I mean,
+
+09:15:19 --> 09:15:21
+Speaker 1: you and Teddy did a lot of the work.
+
+09:15:21 --> 09:15:27
+Speaker 1: I felt like I was just blocking and tackling for you guys in a lot of cases.
+
+09:15:27 --> 09:15:27
+Speaker 1: Um…
+
+09:15:27 --> 09:15:27
+Speaker 1: The,
+
+09:15:27 --> 09:15:28
+Speaker 1: uh… yeah,
+
+09:15:28 --> 09:15:31
+Speaker 1: so it's been… it's been received really well.
+
+09:15:31 --> 09:15:32
+Speaker 1: I've really encouraged,
+
+09:15:32 --> 09:15:32
+Speaker 1: like,
+
+09:15:32 --> 09:15:34
+Speaker 1: solution engineers to set up.
+
+09:15:34 --> 09:15:35
+Speaker 1: like,
+
+09:15:35 --> 09:15:37
+Speaker 1: both the Contentful… are they called orgs?
+
+09:15:37 --> 09:15:40
+Speaker 1: Do you guys call them orgs in Contentful,
+
+09:15:40 --> 09:15:41
+Speaker 1: or what are they?
+
+09:15:41 --> 09:15:42
+Speaker 1: Orgs in spaces,
+
+09:15:42 --> 09:15:42
+Speaker 2: so,
+
+09:15:42 --> 09:15:42
+Speaker 2: like,
+
+09:15:42 --> 09:15:43
+Speaker 2: the org is,
+
+09:15:43 --> 09:15:44
+Speaker 2: like…
+
+09:15:44 --> 09:15:45
+Speaker 2: Um,
+
+09:15:45 --> 09:15:45
+Unknown: there's,
+
+09:15:45 --> 09:15:46
+Speaker 2: like,
+
+09:15:46 --> 09:15:47
+Speaker 2: the company-wide environment,
+
+09:15:47 --> 09:15:49
+Speaker 2: and then usually then,
+
+09:15:49 --> 09:15:49
+Speaker 2: like,
+
+09:15:49 --> 09:15:53
+Speaker 2: teams have different spaces within the org.
+
+09:15:53 --> 09:15:54
+Speaker 2: Okay,
+
+09:15:54 --> 09:15:55
+Unknown: so org is a terminology.
+
+09:15:55 --> 09:15:57
+Speaker 1: I've been meaning to ask you that.
+
+09:15:57 --> 09:15:57
+Speaker 1: Okay,
+
+09:15:57 --> 09:15:58
+Speaker 1: so yeah,
+
+09:15:58 --> 09:16:00
+Speaker 1: so I've encouraged them to get,
+
+09:16:00 --> 09:16:00
+Speaker 1: you know,
+
+09:16:00 --> 09:16:02
+Speaker 1: get access to an org.
+
+09:16:02 --> 09:16:04
+Speaker 1: connected to their demo in this,
+
+09:16:04 --> 09:16:04
+Speaker 1: like,
+
+09:16:04 --> 09:16:05
+Speaker 1: Marketing Cloud SEs,
+
+09:16:05 --> 09:16:05
+Speaker 1: and,
+
+09:16:05 --> 09:16:06
+Speaker 1: like,
+
+09:16:06 --> 09:16:08
+Speaker 1: get in there and just do it.
+
+09:16:08 --> 09:16:09
+Speaker 1: Don't rely on,
+
+09:16:09 --> 09:16:09
+Speaker 1: like,
+
+09:16:09 --> 09:16:11
+Speaker 1: a demo that was recorded,
+
+09:16:11 --> 09:16:13
+Speaker 1: because make them very specific.
+
+09:16:13 --> 09:16:14
+Speaker 1: the customers,
+
+09:16:14 --> 09:16:16
+Speaker 1: and so they've been doing that.
+
+09:16:16 --> 09:16:17
+Speaker 1: Uh,
+
+09:16:17 --> 09:16:18
+Speaker 1: there's a couple,
+
+09:16:18 --> 09:16:18
+Speaker 1: uh,
+
+09:16:18 --> 09:16:19
+Speaker 1: account executives.
+
+09:16:19 --> 09:16:21
+Speaker 1: recently that were asking,
+
+09:16:21 --> 09:16:21
+Speaker 1: they're like,
+
+09:16:21 --> 09:16:22
+Speaker 1: okay,
+
+09:16:22 --> 09:16:22
+Speaker 1: yeah,
+
+09:16:22 --> 09:16:23
+Speaker 1: the demo,
+
+09:16:23 --> 09:16:23
+Speaker 1: like,
+
+09:16:23 --> 09:16:27
+Speaker 1: your demos that you did in both MCE and MC Next look good,
+
+09:16:27 --> 09:16:29
+Speaker 1: but it didn't show,
+
+09:16:29 --> 09:16:29
+Speaker 1: like,
+
+09:16:29 --> 09:16:31
+Speaker 1: now this is how you use it.
+
+09:16:31 --> 09:16:32
+Speaker 1: Well,
+
+09:16:32 --> 09:16:33
+Speaker 1: it showed all the setup,
+
+09:16:33 --> 09:16:34
+Speaker 1: but it didn't show,
+
+09:16:34 --> 09:16:35
+Speaker 1: like,
+
+09:16:35 --> 09:16:37
+Speaker 1: now this is how you create an email,
+
+09:16:37 --> 09:16:41
+Speaker 1: and this is the… this is how the script relates to the lookup calls,
+
+09:16:41 --> 09:16:42
+Speaker 1: right,
+
+09:16:42 --> 09:16:44
+Speaker 1: into the date extension or marketing object.
+
+09:16:44 --> 09:16:46
+Speaker 1: So I get some questions about that,
+
+09:16:46 --> 09:16:46
+Speaker 1: and honestly,
+
+09:16:46 --> 09:16:48
+Speaker 1: what I've been doing there.
+
+09:16:48 --> 09:16:50
+Speaker 1: is I have a…
+
+09:16:50 --> 09:16:51
+Speaker 1: I have,
+
+09:16:51 --> 09:16:52
+Unknown: like,
+
+09:16:52 --> 09:16:52
+Unknown: this,
+
+09:16:52 --> 09:16:53
+Unknown: um…
+
+09:16:53 --> 09:16:55
+Speaker 1: kind of fictional data extension.
+
+09:16:55 --> 09:16:56
+Speaker 1: It's in theory.
+
+09:16:56 --> 09:16:57
+Speaker 1: So basically,
+
+09:16:57 --> 09:16:58
+Speaker 1: I have a document,
+
+09:16:58 --> 09:16:59
+Speaker 1: not a document,
+
+09:16:59 --> 09:17:02
+Speaker 1: it's a Slack that I just keep copying and pasting.
+
+09:17:02 --> 09:17:04
+Speaker 1: I've done it three times now.
+
+09:17:04 --> 09:17:05
+Speaker 1: I set up an extension,
+
+09:17:05 --> 09:17:07
+Speaker 1: assume that data's come over from Intentful.
+
+09:17:07 --> 09:17:08
+Speaker 1: Just assume that's…
+
+09:17:08 --> 09:17:10
+Speaker 1: That's done.
+
+09:17:10 --> 09:17:13
+Speaker 1: This is how you then add the script.
+
+09:17:13 --> 09:17:17
+Speaker 1: This is how you create the script and add that script to the email.
+
+09:17:17 --> 09:17:19
+Speaker 1: And this is how the email renders.
+
+09:17:19 --> 09:17:21
+Speaker 1: And this is what the customer would receive.
+
+09:17:21 --> 09:17:22
+Speaker 1: So I have,
+
+09:17:22 --> 09:17:22
+Speaker 1: like,
+
+09:17:22 --> 09:17:23
+Speaker 1: this flow,
+
+09:17:23 --> 09:17:24
+Speaker 1: and most of the time,
+
+09:17:24 --> 09:17:25
+Speaker 1: they're like,
+
+09:17:25 --> 09:17:25
+Speaker 1: oh,
+
+09:17:25 --> 09:17:25
+Speaker 1: yeah,
+
+09:17:25 --> 09:17:26
+Speaker 1: okay,
+
+09:17:26 --> 09:17:27
+Speaker 1: this all… this all makes sense.
+
+09:17:27 --> 09:17:28
+Speaker 1: The,
+
+09:17:28 --> 09:17:28
+Speaker 1: uh…
+
+09:17:28 --> 09:17:29
+Speaker 1: So then I thought,
+
+09:17:29 --> 09:17:30
+Speaker 1: like,
+
+09:17:30 --> 09:17:32
+Speaker 1: maybe I should just go into,
+
+09:17:32 --> 09:17:33
+Speaker 1: like,
+
+09:17:33 --> 09:17:33
+Speaker 1: the…
+
+09:17:33 --> 09:17:36
+Speaker 1: or where you did the one for MCE.
+
+09:17:36 --> 09:17:37
+Speaker 1: And,
+
+09:17:37 --> 09:17:38
+Unknown: essentially,
+
+09:17:38 --> 09:17:39
+Unknown: just…
+
+09:17:39 --> 09:17:40
+Unknown: Create an email.
+
+09:17:40 --> 09:17:42
+Speaker 1: Off of,
+
+09:17:42 --> 09:17:42
+Speaker 1: like,
+
+09:17:42 --> 09:17:45
+Speaker 1: the data extension that you created,
+
+09:17:45 --> 09:17:49
+Speaker 1: and just tie the data to an email.
+
+09:17:50 --> 09:17:52
+Speaker 1: That's what I was gonna do,
+
+09:17:52 --> 09:17:52
+Speaker 1: is,
+
+09:17:52 --> 09:17:52
+Speaker 1: like,
+
+09:17:52 --> 09:17:54
+Speaker 1: just take that to the next… to the next step.
+
+09:17:54 --> 09:17:56
+Speaker 2: So you want to be able to,
+
+09:17:56 --> 09:17:56
+Speaker 2: like…
+
+09:17:56 --> 09:17:57
+Speaker 2: You're saying,
+
+09:17:57 --> 09:17:57
+Speaker 2: like,
+
+09:17:57 --> 09:18:00
+Speaker 2: based on… in the Contentful org,
+
+09:18:00 --> 09:18:01
+Speaker 2: set up,
+
+09:18:01 --> 09:18:01
+Speaker 2: like,
+
+09:18:01 --> 09:18:04
+Speaker 2: a field with an email or something…
+
+09:18:04 --> 09:18:07
+Speaker 2: and then have it… Not in the… you've already done that.
+
+09:18:07 --> 09:18:09
+Speaker 1: So we have the Contentful org,
+
+09:18:09 --> 09:18:11
+Speaker 1: you have the content types,
+
+09:18:11 --> 09:18:12
+Speaker 1: you have the entries…
+
+09:18:12 --> 09:18:15
+Speaker 1: That all… And then you have the…
+
+09:18:15 --> 09:18:16
+Speaker 1: Marketing Cloud Engagement,
+
+09:18:16 --> 09:18:16
+Speaker 1: org,
+
+09:18:16 --> 09:18:19
+Speaker 1: you have the data extension set,
+
+09:18:19 --> 09:18:19
+Speaker 1: like,
+
+09:18:19 --> 09:18:20
+Speaker 1: you've done all,
+
+09:18:20 --> 09:18:20
+Speaker 1: like,
+
+09:18:20 --> 09:18:21
+Speaker 1: the syncing.
+
+09:18:21 --> 09:18:25
+Unknown: the next thing would be is now I'm in Content Builder.
+
+09:18:25 --> 09:18:27
+Speaker 1: I have this email that I created,
+
+09:18:27 --> 09:18:29
+Speaker 1: and I want to show,
+
+09:18:29 --> 09:18:29
+Speaker 1: like,
+
+09:18:29 --> 09:18:32
+Speaker 1: how does that data in that data extension.
+
+09:18:32 --> 09:18:34
+Speaker 1: get referenced in the email.
+
+09:18:34 --> 09:18:38
+Speaker 1: That's… that's what I wanna… that's what I wanna show them.
+
+09:18:38 --> 09:18:40
+Speaker 1: It's like the… remember in Teddy's demo,
+
+09:18:40 --> 09:18:41
+Speaker 1: where he showed,
+
+09:18:41 --> 09:18:41
+Speaker 1: like,
+
+09:18:41 --> 09:18:42
+Speaker 1: the complete end-to-end,
+
+09:18:42 --> 09:18:43
+Speaker 1: and he would…
+
+09:18:43 --> 09:18:45
+Speaker 1: I'm not saying I would show,
+
+09:18:45 --> 09:18:45
+Speaker 1: like,
+
+09:18:45 --> 09:18:46
+Speaker 1: a price change.
+
+09:18:46 --> 09:18:47
+Speaker 1: They really… they get,
+
+09:18:47 --> 09:18:47
+Speaker 1: like,
+
+09:18:47 --> 09:18:49
+Speaker 1: the idea of… of syncing.
+
+09:18:49 --> 09:18:50
+Speaker 1: I think you even showed,
+
+09:18:50 --> 09:18:51
+Speaker 1: like,
+
+09:18:51 --> 09:18:51
+Speaker 1: when this syncs,
+
+09:18:51 --> 09:18:53
+Speaker 1: and I change it over here,
+
+09:18:53 --> 09:18:54
+Speaker 1: and it syncs,
+
+09:18:54 --> 09:18:54
+Speaker 1: like,
+
+09:18:54 --> 09:18:54
+Speaker 1: oh,
+
+09:18:54 --> 09:18:56
+Speaker 1: the data extension's updated.
+
+09:18:56 --> 09:19:02
+Speaker 1: What they want to see is just an email with script in it that references the data in the data extension.
+
+09:19:02 --> 09:19:04
+Speaker 1: Some of these folks like their iterative script.
+
+09:19:04 --> 09:19:05
+Speaker 1: Got it.
+
+09:19:05 --> 09:19:05
+Speaker 1: So,
+
+09:19:05 --> 09:19:07
+Speaker 2: let me share my screen,
+
+09:19:07 --> 09:19:09
+Speaker 2: and we could jump into the… that org,
+
+09:19:09 --> 09:19:14
+Speaker 2: and then maybe you can walk me through if we need to do any setup,
+
+09:19:14 --> 09:19:16
+Speaker 2: or just get you access to this org,
+
+09:19:16 --> 09:19:17
+Speaker 2: or whatever that might be.
+
+09:19:18 --> 09:19:19
+Speaker 2: Okay.
+
+09:19:20 --> 09:19:21
+Unknown: All right,
+
+09:19:21 --> 09:19:25
+Speaker 2: so this is the org.
+
+09:19:26 --> 09:19:27
+Speaker 2: Um…
+
+09:19:27 --> 09:19:31
+Speaker 2: That I was building in this.
+
+09:19:31 --> 09:19:32
+Speaker 2: It's really annoying,
+
+09:19:32 --> 09:19:34
+Speaker 2: I'm just gonna close that.
+
+09:19:34 --> 09:19:34
+Speaker 2: Um,
+
+09:19:34 --> 09:19:36
+Speaker 2: so in the parent account,
+
+09:19:36 --> 09:19:38
+Speaker 2: we had the content builder.
+
+09:19:38 --> 09:19:40
+Speaker 2: You see?
+
+09:19:43 --> 09:19:46
+Unknown: And then shared.
+
+09:19:55 --> 09:19:56
+Unknown: Hmm.
+
+09:19:58 --> 09:19:59
+Unknown: Uh,
+
+09:19:59 --> 09:20:01
+Speaker 2: maybe I had to do it in…
+
+09:20:01 --> 09:20:03
+Speaker 2: I thought it was in the parent account.
+
+09:20:07 --> 09:20:10
+Unknown: This is odd.
+
+09:20:10 --> 09:20:11
+Speaker 2: Okay,
+
+09:20:11 --> 09:20:13
+Unknown: let me see if it's…
+
+09:20:14 --> 09:20:15
+Speaker 2: here.
+
+09:20:17 --> 09:20:20
+Unknown: It's just a business unit change.
+
+09:20:20 --> 09:20:21
+Speaker 2: Yeah,
+
+09:20:21 --> 09:20:22
+Speaker 2: I'm like…
+
+09:20:22 --> 09:20:23
+Speaker 2: Ah,
+
+09:20:23 --> 09:20:24
+Speaker 2: here we go.
+
+09:20:25 --> 09:20:27
+Speaker 2: It should be here,
+
+09:20:27 --> 09:20:27
+Speaker 2: right?
+
+09:20:28 --> 09:20:30
+Unknown: That's odd.
+
+09:20:30 --> 09:20:31
+Speaker 1: Not… oh,
+
+09:20:31 --> 09:20:32
+Speaker 1: not local?
+
+09:20:33 --> 09:20:33
+Speaker 1: No,
+
+09:20:33 --> 09:20:36
+Speaker 1: I don't think so.
+
+09:20:36 --> 09:20:38
+Speaker 1: I thought it was unshared.
+
+09:20:38 --> 09:20:40
+Speaker 2: Let me go back and…
+
+09:20:40 --> 09:20:43
+Speaker 2: Go look at the local on the other side,
+
+09:20:43 --> 09:20:44
+Speaker 2: maybe it was there.
+
+09:20:44 --> 09:20:44
+Speaker 2: Man,
+
+09:20:44 --> 09:20:48
+Speaker 2: it's been a while since I've jumped back into this,
+
+09:20:48 --> 09:20:49
+Speaker 2: so…
+
+09:20:54 --> 09:20:54
+Unknown: Okay,
+
+09:20:54 --> 09:20:57
+Speaker 2: let me go back to…
+
+09:20:57 --> 09:20:59
+Speaker 1: I don't know if you created a… like,
+
+09:20:59 --> 09:21:01
+Speaker 1: in the demo that you did,
+
+09:21:01 --> 09:21:01
+Speaker 1: that we,
+
+09:21:01 --> 09:21:01
+Speaker 1: like,
+
+09:21:01 --> 09:21:03
+Speaker 1: put in that deck.
+
+09:21:03 --> 09:21:04
+Speaker 1: You didn't show any content,
+
+09:21:04 --> 09:21:08
+Speaker 1: and basically the demo ended with you just showing,
+
+09:21:08 --> 09:21:08
+Speaker 1: like,
+
+09:21:08 --> 09:21:09
+Speaker 1: the data.
+
+09:21:09 --> 09:21:09
+Speaker 1: Uh,
+
+09:21:09 --> 09:21:13
+Speaker 2: it was under the audience builder and the content builder,
+
+09:21:13 --> 09:21:14
+Speaker 2: that's what it was.
+
+09:21:14 --> 09:21:16
+Speaker 2: That's why.
+
+09:21:17 --> 09:21:20
+Unknown: I just went to the wrong place.
+
+09:21:20 --> 09:21:20
+Speaker 2: Oh,
+
+09:21:20 --> 09:21:21
+Speaker 2: yeah,
+
+09:21:21 --> 09:21:23
+Speaker 1: our names that we use.
+
+09:21:23 --> 09:21:26
+Speaker 1: Contact Builder is so similar to Content Builder,
+
+09:21:26 --> 09:21:28
+Speaker 1: and there's data extensions.
+
+09:21:29 --> 09:21:30
+Speaker 1: So it's here.
+
+09:21:30 --> 09:21:31
+Speaker 2: Yeah,
+
+09:21:31 --> 09:21:31
+Speaker 2: data extension.
+
+09:21:31 --> 09:21:32
+Speaker 2: Yep,
+
+09:21:32 --> 09:21:33
+Speaker 2: there you go.
+
+09:21:34 --> 09:21:36
+Speaker 2: And then…
+
+09:21:40 --> 09:21:42
+Unknown: Here in Contentful.
+
+09:21:42 --> 09:21:46
+Speaker 2: And now here are all the data extensions that came across.
+
+09:21:46 --> 09:21:50
+Speaker 1: This is exactly what was in the demo that you did.
+
+09:21:50 --> 09:21:50
+Speaker 2: Okay,
+
+09:21:50 --> 09:21:55
+Speaker 2: so now it's how do you use these data extensions in like an email,
+
+09:21:55 --> 09:21:56
+Speaker 2: for example,
+
+09:21:56 --> 09:21:56
+Speaker 2: right?
+
+09:21:56 --> 09:21:58
+Speaker 2: Like taking this next step further,
+
+09:21:58 --> 09:21:58
+Speaker 2: right?
+
+09:21:59 --> 09:21:59
+Speaker 2: That's right,
+
+09:21:59 --> 09:22:00
+Speaker 2: that's right.
+
+09:22:00 --> 09:22:00
+Speaker 2: Um,
+
+09:22:00 --> 09:22:02
+Speaker 2: so how do you want to do it?
+
+09:22:02 --> 09:22:05
+Speaker 2: Do you want me to build something out,
+
+09:22:05 --> 09:22:08
+Speaker 2: or do you want me to just give you access to… I mean,
+
+09:22:08 --> 09:22:11
+Speaker 2: you gave me access to this environment,
+
+09:22:11 --> 09:22:11
+Speaker 2: so you should…
+
+09:22:11 --> 09:22:12
+Speaker 2: have access.
+
+09:22:12 --> 09:22:13
+Speaker 1: What's interesting is,
+
+09:22:13 --> 09:22:15
+Speaker 1: I don't think I gave you access to this environment,
+
+09:22:15 --> 09:22:16
+Speaker 1: because I looked,
+
+09:22:16 --> 09:22:18
+Speaker 1: the environment I gave you access to,
+
+09:22:18 --> 09:22:19
+Speaker 1: it shows,
+
+09:22:19 --> 09:22:19
+Speaker 1: like,
+
+09:22:19 --> 09:22:20
+Speaker 1: you logged in one time,
+
+09:22:20 --> 09:22:24
+Speaker 1: but you didn't then… I think maybe Teddy gave this to you.
+
+09:22:24 --> 09:22:24
+Speaker 1: Okay.
+
+09:22:24 --> 09:22:26
+Speaker 1: He probably gave you more than one.
+
+09:22:26 --> 09:22:28
+Speaker 1: Let me see… yeah,
+
+09:22:28 --> 09:22:29
+Speaker 2: go to users…
+
+09:22:30 --> 09:22:33
+Speaker 2: And this is the one I've been giving access to,
+
+09:22:33 --> 09:22:33
+Speaker 2: our,
+
+09:22:33 --> 09:22:34
+Speaker 2: like,
+
+09:22:34 --> 09:22:36
+Speaker 2: solutions architects that have been… Oh yeah,
+
+09:22:36 --> 09:22:37
+Speaker 2: that's so funny,
+
+09:22:37 --> 09:22:37
+Speaker 2: others.
+
+09:22:37 --> 09:22:37
+Speaker 2: Okay,
+
+09:22:37 --> 09:22:38
+Speaker 2: yeah,
+
+09:22:38 --> 09:22:40
+Speaker 2: so this must… Oh my gosh,
+
+09:22:40 --> 09:22:40
+Speaker 2: yeah.
+
+09:22:40 --> 09:22:44
+Speaker 2: So you remember when I was saying we ran out of space,
+
+09:22:44 --> 09:22:46
+Speaker 2: and I can't create any more users?
+
+09:22:46 --> 09:22:47
+Speaker 2: It was this one.
+
+09:22:47 --> 09:22:49
+Speaker 2: It was this one.
+
+09:22:49 --> 09:22:50
+Speaker 2: that's why.
+
+09:22:50 --> 09:22:53
+Speaker 2: Um… And then I responded back and said,
+
+09:22:53 --> 09:22:53
+Speaker 1: well,
+
+09:22:53 --> 09:22:54
+Speaker 1: there's only,
+
+09:22:54 --> 09:22:54
+Speaker 1: like,
+
+09:22:54 --> 09:22:56
+Speaker 1: 10 people in this order.
+
+09:22:56 --> 09:22:56
+Speaker 1: Yeah,
+
+09:22:56 --> 09:22:57
+Speaker 1: exactly,
+
+09:22:57 --> 09:22:59
+Speaker 2: so I was really confused by that.
+
+09:22:59 --> 09:23:00
+Speaker 2: Um…
+
+09:23:00 --> 09:23:01
+Speaker 2: I don't know,
+
+09:23:01 --> 09:23:04
+Speaker 2: so maybe Teddy just gave me this one.
+
+09:23:04 --> 09:23:06
+Speaker 2: I don't know.
+
+09:23:06 --> 09:23:08
+Speaker 2: I feel like I can remove.
+
+09:23:08 --> 09:23:10
+Speaker 2: Maybe I can remove somebody.
+
+09:23:10 --> 09:23:12
+Speaker 2: There's like some duplicate.
+
+09:23:12 --> 09:23:13
+Speaker 2: Yeah,
+
+09:23:13 --> 09:23:14
+Unknown: I think,
+
+09:23:14 --> 09:23:15
+Unknown: uh…
+
+09:23:15 --> 09:23:17
+Speaker 2: you can't remove people,
+
+09:23:17 --> 09:23:19
+Speaker 1: but you can disable.
+
+09:23:19 --> 09:23:21
+Speaker 1: And then when you disable.
+
+09:23:22 --> 09:23:25
+Unknown: It basically opens up an entitlement.
+
+09:23:25 --> 09:23:26
+Speaker 1: Or,
+
+09:23:26 --> 09:23:28
+Speaker 2: we could do this differently,
+
+09:23:28 --> 09:23:29
+Speaker 2: I can…
+
+09:23:29 --> 09:23:32
+Speaker 2: The environment you did give me,
+
+09:23:32 --> 09:23:34
+Speaker 2: I can log into that one.
+
+09:23:35 --> 09:23:38
+Speaker 2: And then… do…
+
+09:23:38 --> 09:23:38
+Speaker 2: Um,
+
+09:23:38 --> 09:23:40
+Speaker 2: a few of the,
+
+09:23:40 --> 09:23:40
+Speaker 2: like,
+
+09:23:40 --> 09:23:42
+Speaker 2: sync a few of these,
+
+09:23:42 --> 09:23:42
+Speaker 2: uh,
+
+09:23:42 --> 09:23:43
+Speaker 2: data extensions,
+
+09:23:43 --> 09:23:45
+Speaker 2: and then you can build from there.
+
+09:23:45 --> 09:23:48
+Speaker 2: Do you think that would be easier?
+
+09:23:49 --> 09:23:50
+Unknown: I think,
+
+09:23:50 --> 09:23:51
+Unknown: like,
+
+09:23:51 --> 09:23:52
+Speaker 1: that's totally… yeah,
+
+09:23:52 --> 09:23:57
+Speaker 1: this would just be another org I have access to.
+
+09:23:58 --> 09:23:59
+Speaker 1: I prefer to have,
+
+09:23:59 --> 09:24:00
+Speaker 1: like,
+
+09:24:00 --> 09:24:02
+Speaker 1: a limited number of… Okay,
+
+09:24:02 --> 09:24:07
+Speaker 2: why don't you… give me the URL to log into the other one,
+
+09:24:07 --> 09:24:08
+Speaker 2: let me see…
+
+09:24:08 --> 09:24:10
+Speaker 1: It's going to be the same URL.
+
+09:24:10 --> 09:24:11
+Speaker 1: Here,
+
+09:24:11 --> 09:24:11
+Speaker 1: let me,
+
+09:24:11 --> 09:24:14
+Speaker 1: I'm gonna take over the screen just for a second.
+
+09:24:18 --> 09:24:19
+Unknown: You know,
+
+09:24:19 --> 09:24:20
+Speaker 1: all these look the same,
+
+09:24:20 --> 09:24:21
+Speaker 1: by the way,
+
+09:24:21 --> 09:24:22
+Speaker 1: so it's like…
+
+09:24:22 --> 09:24:23
+Speaker 1: Okay.
+
+09:24:24 --> 09:24:25
+Speaker 1: So it's this one.
+
+09:24:26 --> 09:24:29
+Speaker 1: Let's see if that's different to that.
+
+09:24:29 --> 09:24:30
+Speaker 1: That's a different mid.
+
+09:24:30 --> 09:24:31
+Speaker 1: Yeah,
+
+09:24:31 --> 09:24:31
+Speaker 1: yeah.
+
+09:24:31 --> 09:24:32
+Speaker 1: So let me…
+
+09:24:35 --> 09:24:36
+Unknown: Matter of fact,
+
+09:24:36 --> 09:24:37
+Speaker 1: I gave Eric,
+
+09:24:37 --> 09:24:38
+Speaker 1: Eric Weiss… Mm-hmm.
+
+09:24:38 --> 09:24:39
+Speaker 1: …access to this,
+
+09:24:39 --> 09:24:43
+Speaker 1: like… This is the one… I'm trying to think who the…
+
+09:24:44 --> 09:24:48
+Speaker 1: Who's the young lady who reached out?
+
+09:24:48 --> 09:24:50
+Speaker 1: So I'm switching screens.
+
+09:24:50 --> 09:24:53
+Speaker 1: So it's you've never seen this.
+
+09:24:53 --> 09:24:56
+Speaker 1: It's this right here.
+
+09:24:56 --> 09:24:56
+Speaker 2: Okay.
+
+09:24:57 --> 09:24:59
+Speaker 2: So it's the same URL,
+
+09:24:59 --> 09:25:01
+Speaker 2: but I'll log out.
+
+09:25:02 --> 09:25:02
+Speaker 2: Yeah,
+
+09:25:02 --> 09:25:04
+Unknown: and so…
+
+09:25:04 --> 09:25:06
+Speaker 1: I'll go in.
+
+09:25:06 --> 09:25:08
+Speaker 1: Back to…
+
+09:25:09 --> 09:25:10
+Unknown: Share this tab.
+
+09:25:10 --> 09:25:13
+Speaker 1: These are actually the folks.
+
+09:25:13 --> 09:25:13
+Speaker 1: So,
+
+09:25:13 --> 09:25:15
+Speaker 1: Teddy gave me access to…
+
+09:25:16 --> 09:25:17
+Speaker 1: to this org,
+
+09:25:17 --> 09:25:19
+Speaker 1: I've since added Alexandra,
+
+09:25:19 --> 09:25:20
+Speaker 1: she's a marketing cloud SE,
+
+09:25:20 --> 09:25:22
+Speaker 1: but she was helping,
+
+09:25:22 --> 09:25:22
+Speaker 1: like,
+
+09:25:22 --> 09:25:23
+Speaker 1: the…
+
+09:25:23 --> 09:25:25
+Speaker 1: A contentful SE.
+
+09:25:25 --> 09:25:25
+Speaker 1: Oh,
+
+09:25:25 --> 09:25:26
+Speaker 1: Gavin.
+
+09:25:27 --> 09:25:28
+Unknown: I'm assuming,
+
+09:25:28 --> 09:25:28
+Unknown: like,
+
+09:25:28 --> 09:25:32
+Speaker 1: eventually I'll hit a limit on this org as well,
+
+09:25:32 --> 09:25:33
+Speaker 1: I think.
+
+09:25:33 --> 09:25:33
+Speaker 2: So,
+
+09:25:33 --> 09:25:38
+Speaker 2: can you just copy that username and send it over to me?
+
+09:25:38 --> 09:25:39
+Speaker 2: Yep.
+
+09:25:39 --> 09:25:41
+Unknown: It looks like…
+
+09:25:41 --> 09:25:42
+Speaker 2: I'm not enrolled… or,
+
+09:25:42 --> 09:25:43
+Speaker 2: I am enabled,
+
+09:25:43 --> 09:25:43
+Speaker 2: okay.
+
+09:25:43 --> 09:25:43
+Speaker 2: So,
+
+09:25:43 --> 09:25:44
+Speaker 2: yeah,
+
+09:25:44 --> 09:25:45
+Speaker 2: do you want to… Yeah,
+
+09:25:45 --> 09:25:47
+Speaker 2: so you had logged in… Slack.
+
+09:25:47 --> 09:25:49
+Speaker 2: You had logged in one time,
+
+09:25:49 --> 09:25:51
+Speaker 1: but you didn't set up the…
+
+09:25:51 --> 09:25:51
+Speaker 1: Yeah,
+
+09:25:51 --> 09:25:53
+Speaker 1: there you go.
+
+09:25:53 --> 09:25:55
+Speaker 1: Slack that to you.
+
+09:25:56 --> 09:26:00
+Speaker 2: Let me try logging into this now.
+
+09:26:00 --> 09:26:01
+Speaker 2: And if needed,
+
+09:26:01 --> 09:26:03
+Speaker 1: I can reset the password,
+
+09:26:03 --> 09:26:06
+Speaker 1: but I won't do that at the moment.
+
+09:26:09 --> 09:26:09
+Unknown: Yeah,
+
+09:26:09 --> 09:26:11
+Unknown: I might need to,
+
+09:26:11 --> 09:26:14
+Speaker 2: because I didn't… I don't think I saved this password.
+
+09:26:14 --> 09:26:15
+Speaker 2: Okay,
+
+09:26:15 --> 09:26:17
+Speaker 2: want me to reset it?
+
+09:26:17 --> 09:26:17
+Speaker 2: Yeah,
+
+09:26:17 --> 09:26:18
+Speaker 2: reset it,
+
+09:26:18 --> 09:26:22
+Speaker 2: and then… what would it… will you just send me another password,
+
+09:26:22 --> 09:26:26
+Speaker 2: or do I just… or will it just ask me to reset my password?
+
+09:26:26 --> 09:26:29
+Speaker 2: It should send you an email.
+
+09:26:30 --> 09:26:31
+Speaker 1: Okay.
+
+09:26:32 --> 09:26:35
+Unknown: And ask you to go through the login flow to…
+
+09:26:35 --> 09:26:37
+Speaker 1: Create new password.
+
+09:26:37 --> 09:26:37
+Speaker 1: Alright.
+
+09:26:37 --> 09:26:39
+Unknown: I see it.
+
+09:26:41 --> 09:26:42
+Unknown: Nope.
+
+09:26:42 --> 09:26:44
+Speaker 2: Your account security question changed.
+
+09:26:44 --> 09:26:46
+Speaker 2: I think that's…
+
+09:26:48 --> 09:26:50
+Unknown: Just a minute.
+
+09:26:52 --> 09:26:54
+Unknown: You already reset it?
+
+09:26:54 --> 09:26:56
+Speaker 2: I did.
+
+09:26:56 --> 09:26:57
+Speaker 1: Did you get the email?
+
+09:26:57 --> 09:26:58
+Speaker 2: I got an email,
+
+09:26:58 --> 09:27:00
+Speaker 2: but it doesn't give me an action.
+
+09:27:01 --> 09:27:02
+Unknown: What does it say?
+
+09:27:02 --> 09:27:04
+Speaker 1: Just the last word change?
+
+09:27:04 --> 09:27:06
+Speaker 1: It says security information.
+
+09:27:06 --> 09:27:07
+Speaker 2: Here,
+
+09:27:07 --> 09:27:09
+Speaker 2: let me share my screen.
+
+09:27:15 --> 09:27:17
+Unknown: This is what it is.
+
+09:27:24 --> 09:27:26
+Unknown: So I think what happens is,
+
+09:27:26 --> 09:27:26
+Speaker 1: like,
+
+09:27:26 --> 09:27:28
+Speaker 1: when you go to log in,
+
+09:27:28 --> 09:27:29
+Speaker 1: underneath that user ID,
+
+09:27:29 --> 09:27:31
+Speaker 1: it'll have you reset the password.
+
+09:27:32 --> 09:27:34
+Unknown: Okay.
+
+09:27:34 --> 09:27:38
+Speaker 2: Let me see now.
+
+09:27:41 --> 09:27:43
+Unknown: No.
+
+09:27:43 --> 09:27:45
+Speaker 2: Jewels.
+
+09:27:45 --> 09:27:47
+Speaker 2: Hard refresh is weird.
+
+09:27:47 --> 09:27:47
+Speaker 1: No,
+
+09:27:47 --> 09:27:50
+Speaker 1: just do a forgot password.
+
+09:27:50 --> 09:27:51
+Speaker 1: On it.
+
+09:27:53 --> 09:27:56
+Speaker 1: It seems like it's your regular,
+
+09:27:56 --> 09:27:59
+Speaker 1: this is your Contentful email address.
+
+09:28:00 --> 09:28:01
+Speaker 1: Yeah.
+
+09:28:04 --> 09:28:05
+Unknown: Let's see.
+
+09:28:11 --> 09:28:13
+Unknown: Isn't that crazy it says that?
+
+09:28:14 --> 09:28:16
+Unknown: I can't really hold on a sec.
+
+09:28:16 --> 09:28:18
+Speaker 1: I'm gonna try it again.
+
+09:28:25 --> 09:28:26
+Unknown: Good.
+
+09:28:26 --> 09:28:27
+Speaker 1: Shouldn't.
+
+09:28:27 --> 09:28:27
+Speaker 1: Oh,
+
+09:28:27 --> 09:28:28
+Speaker 1: change password.
+
+09:28:28 --> 09:28:29
+Speaker 1: I can't change here,
+
+09:28:29 --> 09:28:32
+Speaker 1: that'd be weird if I can give you a password.
+
+09:28:32 --> 09:28:33
+Speaker 1: Hmm?
+
+09:28:45 --> 09:28:46
+Unknown: Yeah,
+
+09:28:46 --> 09:28:49
+Speaker 1: something's just really slow on this end.
+
+09:28:55 --> 09:28:56
+Unknown: Oh,
+
+09:28:56 --> 09:28:56
+Unknown: wow.
+
+09:28:56 --> 09:28:58
+Speaker 1: Instead of password.
+
+09:28:58 --> 09:28:59
+Speaker 1: That's crazy.
+
+09:28:59 --> 09:29:00
+Speaker 1: All right.
+
+09:29:01 --> 09:29:03
+Speaker 1: What do you want to give us?
+
+09:29:04 --> 09:29:05
+Speaker 1: Let's see,
+
+09:29:05 --> 09:29:07
+Speaker 1: how about password,
+
+09:29:07 --> 09:29:09
+Speaker 1: all lowercase,
+
+09:29:09 --> 09:29:12
+Speaker 1: and the at symbol?
+
+09:29:12 --> 09:29:14
+Speaker 1: Let's see if that works.
+
+09:29:14 --> 09:29:16
+Speaker 1: I gotta save first.
+
+09:29:16 --> 09:29:18
+Speaker 2: Just password with the app.
+
+09:29:18 --> 09:29:19
+Speaker 2: Oh,
+
+09:29:19 --> 09:29:19
+Unknown: wait,
+
+09:29:19 --> 09:29:22
+Speaker 2: it says I at least need one.
+
+09:29:22 --> 09:29:23
+Speaker 1: Okay.
+
+09:29:23 --> 09:29:24
+Speaker 1: Let's do this.
+
+09:29:27 --> 09:29:29
+Unknown: Saved.
+
+09:29:29 --> 09:29:30
+Speaker 1: It works.
+
+09:29:30 --> 09:29:30
+Speaker 1: Okay,
+
+09:29:30 --> 09:29:32
+Speaker 1: so it'd be password,
+
+09:29:32 --> 09:29:33
+Speaker 1: all lowercase.
+
+09:29:33 --> 09:29:34
+Speaker 1: The at symbol,
+
+09:29:34 --> 09:29:37
+Speaker 1: and then the number 2.
+
+09:29:41 --> 09:29:43
+Unknown: All right.
+
+09:29:45 --> 09:29:45
+Unknown: Yes,
+
+09:29:45 --> 09:29:47
+Speaker 1: that'll be emailed to you,
+
+09:29:47 --> 09:29:48
+Speaker 1: your order digit.
+
+09:29:49 --> 09:29:51
+Speaker 1: Verification code.
+
+09:29:51 --> 09:29:53
+Speaker 1: Got it.
+
+09:29:57 --> 09:29:59
+Unknown: All right.
+
+09:29:59 --> 09:29:59
+Speaker 3: So,
+
+09:29:59 --> 09:30:03
+Speaker 1: I will ask you to set up multi-factor,
+
+09:30:03 --> 09:30:03
+Speaker 1: yeah.
+
+09:30:11 --> 09:30:13
+Speaker 1: I have to jump to another call.
+
+09:30:13 --> 09:30:16
+Speaker 1: I think you're probably coming up on one,
+
+09:30:16 --> 09:30:17
+Speaker 1: too.
+
+09:30:17 --> 09:30:17
+Speaker 1: Yeah.
+
+09:30:19 --> 09:30:20
+Unknown: All right.
+
+09:30:21 --> 09:30:22
+Unknown: Let me know,
+
+09:30:22 --> 09:30:23
+Unknown: like,
+
+09:30:23 --> 09:30:24
+Unknown: once you've…
+
+09:30:24 --> 09:30:26
+Speaker 1: Got the…
+
+09:30:26 --> 09:30:28
+Speaker 1: data set up or synced over,
+
+09:30:28 --> 09:30:29
+Speaker 1: and… Yeah,
+
+09:30:29 --> 09:30:31
+Speaker 2: I'll work on that today.
+
+09:30:31 --> 09:30:32
+Speaker 2: Okay.
+
+09:30:32 --> 09:30:32
+Speaker 2: All right.
+
+09:30:32 --> 09:30:33
+Speaker 2: Thanks,
+
+09:30:33 --> 09:30:33
+Speaker 2: Zach.
+
+09:30:33 --> 09:30:33
+Speaker 2: Thanks,
+
+09:30:33 --> 09:30:34
+Speaker 2: Steve.
+
+09:30:34 --> 09:30:35
+Speaker 2: We'll stay in touch.
+
+09:30:35 --> 09:30:36
+Speaker 2: Have a good day.

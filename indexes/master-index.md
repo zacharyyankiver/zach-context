@@ -10,6 +10,12 @@
 
 ## Key Sources
 
+- [Nestle Service Cloud Integration Prep — ~Dec 17 2026](../projects/salesforce-integrations/summaries/meetings/2026-12-17-nestle-service-cloud-integration.md) - New customer: Nestle wants Contentful content in Service Cloud agents (product carousel hero use case); Zach is Contentful PM.
+
+- [ExO ↔ Commerce Cloud Alignment — ~Dec 17 2026](../projects/salesforce-integrations/summaries/meetings/2026-12-17-exo-commerce-cloud-alignment.md) - Dynamic experiences, native external references, customer groups vs. audiences, Experience Optimization rebrand.
+
+- [SF Personalization in Contentful App — ~Dec 15 2026](../projects/salesforce-integrations/summaries/meetings/2026-12-15-sf-personalization-contentful-app.md) - Three-persona design for a Salesforce Personalization Contentful app.
+
 - [Vercel Integration](../projects/applied-ai-solutions/summaries/meetings/2026-06-16-vercel-integration.md) - XO preview parity, Vercel launch-partner support, Vercel Marketplace procurement, caching, and Vercel Flex Commit context.
 
 - [Stage/Merge and Assets Strategy](../projects/applied-ai-solutions/summaries/meetings/2026-06-16-stage-merge-assets.md) - XO staging primitives, design system import change safety, release-based staging, new assets/DAM strategy, and brand audit / AI context overlap.

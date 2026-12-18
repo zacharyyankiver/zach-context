@@ -6,6 +6,11 @@ Tracking the internal "Better Together" integration exploration between Contentf
 
 ## Key Sources
 
+- [SF Personalization in Contentful App — ~Dec 15 2026](summaries/meetings/2026-12-15-sf-personalization-contentful-app.md) — Zach/Teddy/Aubrey: authors want to live in Contentful; Contentful Personalization vs. Salesforce Personalization concept mapping; 3 personas; focus on authoring SP rules/decisions in Contentful pushed via API; one app with config toggle. (Date estimated.)
+- [ExO ↔ Commerce Cloud Alignment — ~Dec 17 2026](summaries/meetings/2026-12-17-exo-commerce-cloud-alignment.md) — Dynamic PDP/PLP experiences, native external references (SFCC app doesn't use them yet), ExO personalization demo, SFCC customer groups ≠ Contentful audiences (key CSM signal), MRT/SCAPI, Experience Optimization rebrand (MAP pricing); workstreams: page building, backend data (Zach/Alice), personalization (Andy). (Date estimated.)
+- [Nestle Service Cloud Integration Prep — ~Dec 17 2026](summaries/meetings/2026-12-17-nestle-service-cloud-integration.md) — Hero use case: AI agent product carousel from Contentful (localized); knowledge stays in Service Cloud; Teddy's Data360/Agentforce prototype; Zach named Contentful PM; DSR + Peter Chung (chat) next. (Date estimated.)
+- [MCE Email Demo Setup with Steve — ~Dec 17 2026](summaries/meetings/2026-12-17-mce-email-demo-setup.md) — AEs want the email/AMPscript step after sync; Zach to sync data extensions into Steve's MCE org. (Date estimated.)
+
 - [Contentful Demo for Salesforce — Better Together Integration Exploration — August 28 2026](summaries/meetings/2026-08-28-contentful-demo-for-sf.md) — Internal Contentful (JP, Lauren Burroughs, Zach) + Salesforce (Vikram Chellappa) working session: live Contentful platform demo, pre-acquisition three-pillar "Better Together" pitch framework (Content Infrastructure Layer / AI-Native-Agentic / Enterprise-grade scale), integration surface areas beyond Marketing Cloud (Commerce Cloud, Web2Lead, Slack/MCP natural-language content creation), one-directional Braze/Klaviyo personalization limitation flagged as a "CMS education" gap for Salesforce's SE/AE org, blocked on Salesforce sandbox/demo-environment green light (~10 days out per Vikram), and Dreamforce as a forcing function for finalizing positioning.
 - [SFCC Connector Improvements — ~October 27 2026](summaries/meetings/2026-10-27-sfcc-connector-improvements.md) (date estimated) — Sync with James O'Brien, Deborah Herzberg, and Karsten on early SE/CSM commerce discovery; recent Zach/Luke connector enhancements likely cover most findings; reactive JPD-signal approach ahead of a PMM/GTM relaunch; Contentful app (Business Manager) and Luke's app (Storefront Next) complementary; Zach + Luke demo video, ISV-org data dig, and Amplience connector research as next steps.
 - [Contentful Virtual CAB — November 5 2026](../applied-ai-solutions/summaries/meetings/2026-11-05-contentful-virtual-cab.md) — Eric Zenz's Marketing Cloud → Commerce → Service → Sales Cloud better-together vision; Zach's MCN integration demo (MCN + MCE to Marketplace mid-late Nov; manual sync due to OAuth); Todd Watts on CX org and Salesforce-paper renewals (~May 27).
@@ -15,6 +20,10 @@ Tracking the internal "Better Together" integration exploration between Contentf
 - [Zachary / Tom Burgess — Studio Science Product Roadmap Prep — ~Nov 12 2026](summaries/meetings/2026-11-12-tom-burgess-studio-science.md) - Studio Science (top Storefront Next migration partner) positioning Contentful as content layer; ~5–6 joint opps in 4 weeks (Sonos, Zepp, Hallmark, Conair, SharkNinja); Dec 7 Denver product breakout owned by Zach (ExO, 4 upcoming Marketing Cloud integrations, translations, Luke Johnson for Commerce Cloud/Storefront Next). (Date estimated.)
 
 ## Decisions
+
+- Lead the Nestle Service Cloud story with an AI-agent product carousel; keep knowledge governance in Salesforce (~2026-12-17).
+- Build one Salesforce Personalization app; prioritize authoring SP rules/decisions in Contentful (~2026-12-15).
+- Split ExO ↔ Commerce follow-ups into page building, backend data/referencing, and personalization workstreams (~2026-12-17).
 
 - Take a reactive, signal-driven approach to further SFCC connector investment; SE/CSM feedback goes through JPD signals with a ping to Zach (2026-10-27).
 
@@ -39,6 +48,10 @@ Tracking the internal "Better Together" integration exploration between Contentf
 - What does a seamless "all under one Salesforce" integration look like?
 - What lessons does the Amplience connector offer?
 
+- Should the SFCC app adopt native external references, and how do SFCC customer groups map to Contentful audiences?
+- Knowledge-references-Contentful vs. agent-fetches-Contentful for Nestle; which messaging client (V1/V2)?
+- What SP APIs support programmatic decision/rule creation?
+
 ## People
 
 - **Jonathan Phillips (JP)** — Contentful; shared the pre-acquisition three-pillar "Better Together" pitch framework used with Salesforce leadership.
@@ -52,3 +65,11 @@ Tracking the internal "Better Together" integration exploration between Contentf
 - **Tom Burgess** — Contentful partnerships; owns the Studio Science relationship.
 - **Luke Johnson** — Salesforce Commerce Cloud Director of Product; recommended contact for Storefront Next + Contentful partner conversations.
 - **Aaron / Jim** — Studio Science CTO / DXP practice lead.
+
+- **Teddy** — Salesforce Marketing Cloud solutions; built MC integrations with Zach, SP app and Data360 knowledge prototypes.
+- **Steve** — Salesforce Marketing Cloud SE enablement; MCE email demo.
+- **Aubrey** — Contentful demo team; Contentful Personalization expert.
+- **Ishani (Shani)** — Salesforce Commerce, Page Designer.
+- **Leonard (Lennart)** — Salesforce Commerce storefront/MRT lead, Drew's manager. **Drew** — MRT PM.
+- **Peter Chung** — Salesforce chat PM (V1/V2 clients). **Patrick** — Salesforce messaging PM.
+- **Max (Maxime), Vera/Mira, Sofian** — Salesforce Nestle account team.

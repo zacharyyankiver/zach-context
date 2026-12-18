@@ -1,0 +1,4913 @@
+11:01:06 --> 11:01:07
+Unknown: Hi.
+
+11:01:07 --> 11:01:08
+Unknown: Hi.
+
+11:01:08 --> 11:01:10
+Unknown: Zach is back.
+
+11:01:10 --> 11:01:11
+Unknown: I am back.
+
+11:01:11 --> 11:01:12
+Unknown: Just scrambling.
+
+11:01:12 --> 11:01:14
+Unknown: Is it Pulp Fiction?
+
+11:01:14 --> 11:01:15
+Unknown: I don't know.
+
+11:01:15 --> 11:01:19
+Unknown: I think Zach is a Pulp Fiction character,
+
+11:01:19 --> 11:01:20
+Unknown: I think.
+
+11:01:20 --> 11:01:21
+Unknown: Why is that?
+
+11:01:22 --> 11:01:24
+Unknown: Ugh.
+
+11:01:27 --> 11:01:28
+Unknown: So,
+
+11:01:28 --> 11:01:28
+Unknown: um,
+
+11:01:28 --> 11:01:28
+Unknown: Zach,
+
+11:01:28 --> 11:01:30
+Unknown: would you actually be able to,
+
+11:01:30 --> 11:01:32
+Unknown: now for another person under the bus,
+
+11:01:32 --> 11:01:34
+Unknown: would you be able to demo,
+
+11:01:34 --> 11:01:34
+Unknown: um,
+
+11:01:34 --> 11:01:35
+Unknown: if that's needed,
+
+11:01:35 --> 11:01:36
+Unknown: the,
+
+11:01:36 --> 11:01:36
+Unknown: um,
+
+11:01:36 --> 11:01:37
+Unknown: the app integration?
+
+11:01:37 --> 11:01:39
+Unknown: On the content.
+
+11:01:39 --> 11:01:40
+Unknown: Let's see.
+
+11:01:40 --> 11:01:40
+Unknown: Hi!
+
+11:01:40 --> 11:01:41
+Unknown: Hi,
+
+11:01:41 --> 11:01:41
+Unknown: Shawnee!
+
+11:01:41 --> 11:01:42
+Unknown: Hi!
+
+11:01:42 --> 11:01:44
+Unknown: How are you all?
+
+11:01:49 --> 11:01:50
+Unknown: Um…
+
+11:01:52 --> 11:01:53
+Unknown: All right,
+
+11:01:53 --> 11:01:53
+Speaker 1: Shani,
+
+11:01:53 --> 11:01:54
+Speaker 1: or anyone else,
+
+11:01:54 --> 11:01:57
+Speaker 1: I'm a newbie to Go and Meet.
+
+11:01:57 --> 11:01:58
+Speaker 1: Do we know,
+
+11:01:58 --> 11:02:02
+Speaker 1: is that actually a recording or I think it's transcribing,
+
+11:02:02 --> 11:02:02
+Speaker 1: right?
+
+11:02:02 --> 11:02:04
+Speaker 1: That's what I saw.
+
+11:02:04 --> 11:02:06
+Speaker 1: But then is it also recording?
+
+11:02:06 --> 11:02:08
+Speaker 1: Is that or not?
+
+11:02:08 --> 11:02:10
+Speaker 1: Oh,
+
+11:02:10 --> 11:02:11
+Speaker 1: interesting.
+
+11:02:11 --> 11:02:12
+Speaker 1: On my end,
+
+11:02:12 --> 11:02:14
+Speaker 1: I cannot record this call.
+
+11:02:15 --> 11:02:19
+Speaker 1: I guess it depends on who set up the Google Meet.
+
+11:02:19 --> 11:02:20
+Speaker 1: Hold on,
+
+11:02:20 --> 11:02:21
+Speaker 1: that's me.
+
+11:02:21 --> 11:02:22
+Speaker 1: That is actually me.
+
+11:02:22 --> 11:02:23
+Speaker 1: Yeah.
+
+11:02:23 --> 11:02:24
+Speaker 1: Let me stop recording.
+
+11:02:25 --> 11:02:25
+Unknown: Hi,
+
+11:02:25 --> 11:02:26
+Speaker 1: Leonard.
+
+11:02:26 --> 11:02:27
+Speaker 1: Hi,
+
+11:02:27 --> 11:02:27
+Speaker 1: Joel.
+
+11:02:29 --> 11:02:30
+Unknown: Hello.
+
+11:02:30 --> 11:02:32
+Unknown: Hello.
+
+11:02:32 --> 11:02:32
+Speaker 1: Oh,
+
+11:02:32 --> 11:02:33
+Speaker 1: look at that.
+
+11:02:33 --> 11:02:36
+Speaker 1: Denise is in the Salesforce tower.
+
+11:02:36 --> 11:02:38
+Speaker 1: I'm in the tower.
+
+11:02:38 --> 11:02:38
+Speaker 1: Yeah.
+
+11:02:38 --> 11:02:41
+Speaker 1: I heard you got the cold,
+
+11:02:41 --> 11:02:41
+Unknown: Ashani,
+
+11:02:41 --> 11:02:43
+Unknown: but… I know.
+
+11:02:43 --> 11:02:45
+Unknown: We'll figure out another time,
+
+11:02:45 --> 11:02:46
+Unknown: for sure.
+
+11:02:47 --> 11:02:47
+Unknown: Yeah,
+
+11:02:47 --> 11:02:49
+Speaker 2: I feel bummed about it being there.
+
+11:02:49 --> 11:02:50
+Speaker 2: I'm like…
+
+11:02:51 --> 11:02:53
+Speaker 2: Still pretty much stuffed up,
+
+11:02:53 --> 11:02:57
+Speaker 2: and I don't want to give it back to you.
+
+11:02:57 --> 11:02:57
+Speaker 2: Yeah,
+
+11:02:57 --> 11:02:57
+Unknown: exactly.
+
+11:02:57 --> 11:02:58
+Unknown: Yep.
+
+11:03:00 --> 11:03:01
+Unknown: Um,
+
+11:03:01 --> 11:03:04
+Speaker 1: so Deborah is on PTO already,
+
+11:03:04 --> 11:03:10
+Speaker 1: and I guess half of Europe goes on PTO the next two weeks,
+
+11:03:10 --> 11:03:14
+Speaker 1: so that's the usual slowdown on our end.
+
+11:03:14 --> 11:03:15
+Speaker 1: Um…
+
+11:03:15 --> 11:03:17
+Speaker 1: What do we want to do?
+
+11:03:17 --> 11:03:18
+Speaker 1: I think there was,
+
+11:03:18 --> 11:03:18
+Speaker 1: Ishan,
+
+11:03:18 --> 11:03:21
+Speaker 1: you shared a few follow-up questions.
+
+11:03:21 --> 11:03:21
+Speaker 1: Um,
+
+11:03:21 --> 11:03:21
+Speaker 1: on,
+
+11:03:21 --> 11:03:22
+Speaker 1: on the XO,
+
+11:03:22 --> 11:03:23
+Speaker 1: um,
+
+11:03:23 --> 11:03:24
+Speaker 1: on the XO side,
+
+11:03:24 --> 11:03:25
+Speaker 1: Denise,
+
+11:03:25 --> 11:03:27
+Speaker 1: did you have a chance to,
+
+11:03:27 --> 11:03:27
+Speaker 1: to,
+
+11:03:27 --> 11:03:29
+Speaker 1: did you see them,
+
+11:03:29 --> 11:03:29
+Speaker 1: actually?
+
+11:03:29 --> 11:03:29
+Speaker 1: Uh,
+
+11:03:29 --> 11:03:32
+Speaker 1: I don't know if I saw those.
+
+11:03:32 --> 11:03:33
+Unknown: Um,
+
+11:03:33 --> 11:03:36
+Speaker 2: but let's go ahead and go into,
+
+11:03:36 --> 11:03:36
+Speaker 2: um,
+
+11:03:36 --> 11:03:40
+Speaker 2: I think… It could be related to EXO,
+
+11:03:40 --> 11:03:41
+Speaker 2: or it could be,
+
+11:03:41 --> 11:03:42
+Speaker 2: like,
+
+11:03:42 --> 11:03:45
+Speaker 2: EXO in the context of Contentful overall,
+
+11:03:45 --> 11:03:47
+Speaker 2: how you see those workflows,
+
+11:03:47 --> 11:03:47
+Speaker 2: um…
+
+11:03:47 --> 11:03:52
+Speaker 3: And then I think we have a specific follow-up,
+
+11:03:52 --> 11:03:52
+Speaker 2: um,
+
+11:03:52 --> 11:03:56
+Speaker 2: maybe we can tackle after the immediate questions.
+
+11:03:56 --> 11:04:00
+Speaker 2: I think you wanted to get some idea of,
+
+11:04:00 --> 11:04:01
+Speaker 4: like,
+
+11:04:01 --> 11:04:02
+Speaker 4: how personalization,
+
+11:04:02 --> 11:04:03
+Speaker 4: experimentation would…
+
+11:04:03 --> 11:04:05
+Speaker 4: wrapped in that.
+
+11:04:05 --> 11:04:06
+Speaker 4: So sorry,
+
+11:04:06 --> 11:04:07
+Speaker 4: Kevin.
+
+11:04:07 --> 11:04:08
+Speaker 4: give a quick,
+
+11:04:08 --> 11:04:08
+Speaker 4: uh,
+
+11:04:08 --> 11:04:09
+Speaker 4: demo of that.
+
+11:04:09 --> 11:04:11
+Speaker 4: My demo environment's pretty basic,
+
+11:04:11 --> 11:04:16
+Speaker 4: but it should give you an idea of what that… what that looks like.
+
+11:04:16 --> 11:04:19
+Speaker 4: So maybe we start with your questions.
+
+11:04:19 --> 11:04:20
+Speaker 2: Let's do that,
+
+11:04:20 --> 11:04:21
+Speaker 1: but then,
+
+11:04:21 --> 11:04:21
+Speaker 1: um,
+
+11:04:21 --> 11:04:21
+Speaker 1: Zach,
+
+11:04:21 --> 11:04:23
+Speaker 1: I'm not sure whether Leonard,
+
+11:04:23 --> 11:04:23
+Speaker 1: Drew,
+
+11:04:23 --> 11:04:24
+Speaker 1: Shani,
+
+11:04:24 --> 11:04:28
+Speaker 1: whether it may be interesting for you to see how the…
+
+11:04:28 --> 11:04:34
+Speaker 1: how the Marketplace app that we have for integrating with your backend actually looks and feels in Contentful.
+
+11:04:34 --> 11:04:36
+Speaker 1: I think that could be,
+
+11:04:36 --> 11:04:37
+Speaker 1: if that's interesting,
+
+11:04:37 --> 11:04:38
+Speaker 1: um…
+
+11:04:38 --> 11:04:38
+Speaker 1: Zach,
+
+11:04:38 --> 11:04:38
+Speaker 1: uh,
+
+11:04:38 --> 11:04:40
+Speaker 1: could help with that.
+
+11:04:40 --> 11:04:43
+Speaker 1: And then Alice is actually contributing capabilities behind all of that,
+
+11:04:43 --> 11:04:45
+Speaker 1: so that's a core platform,
+
+11:04:45 --> 11:04:45
+Speaker 1: uh,
+
+11:04:45 --> 11:04:46
+Speaker 1: place,
+
+11:04:46 --> 11:04:48
+Speaker 1: so there's not a lot of demo on,
+
+11:04:48 --> 11:04:49
+Speaker 1: on Alice's end.
+
+11:04:49 --> 11:04:52
+Speaker 1: So this is where we essentially build what we call,
+
+11:04:52 --> 11:04:53
+Speaker 1: uh,
+
+11:04:53 --> 11:04:53
+Speaker 1: external ref…
+
+11:04:53 --> 11:04:54
+Speaker 1: references,
+
+11:04:54 --> 11:04:55
+Speaker 1: native external references.
+
+11:04:55 --> 11:04:57
+Speaker 1: So that is something where,
+
+11:04:57 --> 11:04:57
+Speaker 1: uh,
+
+11:04:57 --> 11:04:59
+Speaker 1: as we move forward,
+
+11:04:59 --> 11:05:01
+Speaker 1: I also want to improve this,
+
+11:05:01 --> 11:05:01
+Speaker 1: um,
+
+11:05:01 --> 11:05:02
+Speaker 1: this reference capability,
+
+11:05:02 --> 11:05:05
+Speaker 1: but there's not a lot to demo,
+
+11:05:05 --> 11:05:05
+Speaker 1: um…
+
+11:05:05 --> 11:05:05
+Speaker 1: Yeah,
+
+11:05:05 --> 11:05:09
+Speaker 1: I do… I do want to chime in and let you know,
+
+11:05:09 --> 11:05:13
+Unknown: I don't know if I'll be able to demo that integration,
+
+11:05:13 --> 11:05:16
+Unknown: just I haven't had access to a Commerce Cloud.
+
+11:05:16 --> 11:05:17
+Speaker 5: Um…
+
+11:05:17 --> 11:05:18
+Speaker 5: In order to,
+
+11:05:18 --> 11:05:19
+Speaker 5: like,
+
+11:05:19 --> 11:05:21
+Speaker 5: set up my own environment to validate,
+
+11:05:21 --> 11:05:24
+Speaker 5: I've been… I worked closely with Luke,
+
+11:05:24 --> 11:05:24
+Speaker 5: uh,
+
+11:05:24 --> 11:05:27
+Speaker 5: on the Commerce Cloud side to get it working,
+
+11:05:27 --> 11:05:29
+Speaker 5: so we collaborated on anything.
+
+11:05:29 --> 11:05:31
+Speaker 5: that I needed to validate there,
+
+11:05:31 --> 11:05:35
+Speaker 5: but I never actually got the full end-to-end up and running on my end.
+
+11:05:36 --> 11:05:40
+Speaker 5: So I could speak to it and answer any questions,
+
+11:05:40 --> 11:05:43
+Speaker 5: but I won't be able to actually demo it,
+
+11:05:43 --> 11:05:43
+Speaker 5: unfortunately.
+
+11:05:43 --> 11:05:44
+Speaker 5: Not yet.
+
+11:05:44 --> 11:05:46
+Speaker 1: Maybe that's a follow-up for us,
+
+11:05:46 --> 11:05:51
+Speaker 1: maybe to get this… maybe there's a demo instance that we now can use as…
+
+11:05:52 --> 11:05:54
+Speaker 1: freshly harmonized Salesforce team members.
+
+11:05:54 --> 11:05:54
+Speaker 1: Zach,
+
+11:05:54 --> 11:05:56
+Speaker 1: we have the recording from Luke,
+
+11:05:56 --> 11:05:57
+Speaker 1: right?
+
+11:05:57 --> 11:05:57
+Speaker 1: Yes,
+
+11:05:57 --> 11:05:59
+Speaker 1: we do have that.
+
+11:05:59 --> 11:06:00
+Speaker 1: Of the SSFC connector,
+
+11:06:00 --> 11:06:05
+Speaker 5: so maybe we could share that in the Slack channel that we have going.
+
+11:06:05 --> 11:06:06
+Unknown: Yep.
+
+11:06:09 --> 11:06:09
+Unknown: James,
+
+11:06:09 --> 11:06:11
+Speaker 5: if you have it ready,
+
+11:06:11 --> 11:06:11
+Speaker 5: feel free.
+
+11:06:11 --> 11:06:12
+Speaker 5: If not,
+
+11:06:12 --> 11:06:13
+Speaker 5: I'll try and dig it up.
+
+11:06:14 --> 11:06:14
+Unknown: Yeah,
+
+11:06:14 --> 11:06:16
+Speaker 5: I'll go find it,
+
+11:06:16 --> 11:06:16
+Speaker 5: yeah.
+
+11:06:18 --> 11:06:19
+Unknown: All right,
+
+11:06:19 --> 11:06:21
+Unknown: should we,
+
+11:06:21 --> 11:06:21
+Unknown: um…
+
+11:06:21 --> 11:06:24
+Speaker 4: Should we start with Ashani,
+
+11:06:24 --> 11:06:25
+Speaker 4: your questions?
+
+11:06:25 --> 11:06:27
+Speaker 4: Because I think the…
+
+11:06:27 --> 11:06:37
+Speaker 4: maybe the second question might be the appropriate space to kind of go into personalization a little bit.
+
+11:06:37 --> 11:06:38
+Speaker 4: Um,
+
+11:06:38 --> 11:06:39
+Speaker 4: and certainly,
+
+11:06:39 --> 11:06:40
+Speaker 4: uh…
+
+11:06:40 --> 11:06:46
+Speaker 4: We can also maybe touch on localization.
+
+11:06:46 --> 11:06:48
+Speaker 4: As well,
+
+11:06:48 --> 11:06:49
+Speaker 4: um…
+
+11:06:49 --> 11:06:51
+Speaker 4: So seeing your question,
+
+11:06:51 --> 11:07:00
+Speaker 4: the first one was just managing product category pages that have a dynamic content coming in.
+
+11:07:00 --> 11:07:02
+Speaker 4: So I think there's…
+
+11:07:02 --> 11:07:13
+Speaker 4: There's… and then the recommendation for where images and editorial content that are tied to product.
+
+11:07:13 --> 11:07:14
+Speaker 4: And maybe…
+
+11:07:14 --> 11:07:15
+Speaker 4: you know,
+
+11:07:15 --> 11:07:21
+Speaker 4: some of the other folks on this call could maybe touch on,
+
+11:07:21 --> 11:07:23
+Speaker 4: touch on this as well.
+
+11:07:23 --> 11:07:27
+Speaker 4: But one element is specific to XO.
+
+11:07:27 --> 11:07:38
+Speaker 4: We do see a use case where we expect customers will want to manage either product landing pages and product detail pages through XO.
+
+11:07:38 --> 11:07:43
+Speaker 4: And the way you would do that is by building.
+
+11:07:43 --> 11:07:44
+Speaker 4: um,
+
+11:07:44 --> 11:07:49
+Speaker 4: a template and an experience that is effectively dynamic or parameterized.
+
+11:07:49 --> 11:07:49
+Speaker 4: So,
+
+11:07:49 --> 11:07:49
+Speaker 4: um,
+
+11:07:49 --> 11:07:53
+Speaker 4: based on where they navigate on the site,
+
+11:07:53 --> 11:07:53
+Speaker 4: like,
+
+11:07:53 --> 11:07:59
+Speaker 4: some kind of product ID or SKU is passed as part of that request,
+
+11:07:59 --> 11:08:00
+Speaker 4: and.
+
+11:08:00 --> 11:08:01
+Speaker 4: based on that,
+
+11:08:01 --> 11:08:02
+Speaker 4: we fetch,
+
+11:08:02 --> 11:08:03
+Speaker 4: like,
+
+11:08:03 --> 11:08:06
+Speaker 4: the relevant images and editorial content.
+
+11:08:06 --> 11:08:10
+Speaker 4: I think the second piece of your question,
+
+11:08:10 --> 11:08:15
+Speaker 4: which maybe Alice can speak to a little bit as well,
+
+11:08:15 --> 11:08:17
+Speaker 4: which is not all of.
+
+11:08:17 --> 11:08:24
+Speaker 4: the content or data that you would want to present on a Pdp.
+
+11:08:24 --> 11:08:27
+Speaker 4: Would necessarily be stored in Contentful directly.
+
+11:08:27 --> 11:08:30
+Speaker 4: So things like pricing pricing,
+
+11:08:30 --> 11:08:37
+Speaker 4: and maybe certain like spec details may not be housed in Contentful at all.
+
+11:08:37 --> 11:08:45
+Speaker 4: It's typically like the kind of editorial sort of things where you want to give.
+
+11:08:45 --> 11:08:47
+Speaker 4: maybe it's product or commerce managers,
+
+11:08:47 --> 11:08:48
+Speaker 4: like,
+
+11:08:48 --> 11:08:51
+Speaker 4: access to really manage and manipulate,
+
+11:08:51 --> 11:08:52
+Speaker 4: sort of,
+
+11:08:52 --> 11:08:54
+Speaker 4: that messaging and content directly.
+
+11:08:54 --> 11:08:58
+Speaker 4: So we do have the ability to have.
+
+11:08:58 --> 11:08:58
+Speaker 4: uh,
+
+11:08:58 --> 11:09:00
+Speaker 4: references to external content,
+
+11:09:00 --> 11:09:03
+Speaker 4: and that's maybe some of the stuff.
+
+11:09:03 --> 11:09:06
+Speaker 4: Maybe you can go into more,
+
+11:09:06 --> 11:09:06
+Speaker 4: probably,
+
+11:09:06 --> 11:09:08
+Speaker 4: technical detail than I can,
+
+11:09:08 --> 11:09:09
+Speaker 4: Alice,
+
+11:09:09 --> 11:09:10
+Speaker 4: so maybe just,
+
+11:09:10 --> 11:09:10
+Speaker 4: uh,
+
+11:09:10 --> 11:09:13
+Speaker 4: touch on how that piece works,
+
+11:09:13 --> 11:09:14
+Speaker 4: and I think,
+
+11:09:14 --> 11:09:14
+Speaker 4: Zach,
+
+11:09:14 --> 11:09:15
+Speaker 4: maybe to.
+
+11:09:15 --> 11:09:17
+Speaker 4: Add to that,
+
+11:09:17 --> 11:09:26
+Speaker 4: what did we do in the specifics of the Commerce Cloud app integration in terms of referencing data from Commerce Cloud?
+
+11:09:26 --> 11:09:29
+Speaker 4: So maybe I'll hand it to you first,
+
+11:09:29 --> 11:09:29
+Speaker 4: Elvis.
+
+11:09:29 --> 11:09:30
+Speaker 4: Sure.
+
+11:09:30 --> 11:09:34
+Speaker 4: So I can talk a little bit about the reference portion of dynamic experiences.
+
+11:09:34 --> 11:09:37
+Unknown: So for dynamic experiences fairly early on,
+
+11:09:37 --> 11:09:45
+Speaker 6: there was a decision made that not all of the information that necessarily was used in a product detail page needed to be stored within Contentful.
+
+11:09:45 --> 11:09:51
+Speaker 6: So we are essentially going to be doing discovery in early 2027 around how do we reference,
+
+11:09:51 --> 11:09:51
+Speaker 6: say,
+
+11:09:51 --> 11:09:55
+Speaker 6: things like product information from an external PIM in a way that.
+
+11:09:55 --> 11:09:57
+Speaker 6: you can use that information within Contentful,
+
+11:09:57 --> 11:09:59
+Speaker 6: but it's not necessarily stored there,
+
+11:09:59 --> 11:09:59
+Speaker 6: right?
+
+11:09:59 --> 11:09:59
+Speaker 6: Um,
+
+11:09:59 --> 11:10:02
+Speaker 6: so trying to make those references essentially as accessible as possible,
+
+11:10:02 --> 11:10:03
+Speaker 6: um,
+
+11:10:03 --> 11:10:05
+Speaker 6: that is a discovery item for us.
+
+11:10:05 --> 11:10:05
+Speaker 6: Um,
+
+11:10:05 --> 11:10:09
+Speaker 6: a caveat on that side is that's also on the upcoming roadmap for dynamic experiences,
+
+11:10:09 --> 11:10:10
+Speaker 6: um,
+
+11:10:10 --> 11:10:14
+Speaker 6: so they are kind of working through the technical discovery on that side as well.
+
+11:10:14 --> 11:10:14
+Speaker 6: Um,
+
+11:10:14 --> 11:10:15
+Speaker 6: so…
+
+11:10:15 --> 11:10:16
+Speaker 6: To be determined,
+
+11:10:16 --> 11:10:16
+Speaker 6: um,
+
+11:10:16 --> 11:10:18
+Speaker 6: is probably the short answer there,
+
+11:10:18 --> 11:10:18
+Speaker 6: uh,
+
+11:10:18 --> 11:10:20
+Speaker 6: but if you have any feedback on how,
+
+11:10:20 --> 11:10:20
+Speaker 6: like,
+
+11:10:20 --> 11:10:22
+Speaker 6: that would ideally work with Salesforce in mind,
+
+11:10:22 --> 11:10:23
+Speaker 6: um,
+
+11:10:23 --> 11:10:24
+Speaker 6: we would be all ears.
+
+11:10:25 --> 11:10:25
+Unknown: Alice,
+
+11:10:25 --> 11:10:28
+Speaker 4: is it worth pointing out,
+
+11:10:28 --> 11:10:29
+Speaker 4: like,
+
+11:10:29 --> 11:10:33
+Speaker 4: the current capabilities we have on external references,
+
+11:10:33 --> 11:10:34
+Speaker 4: like,
+
+11:10:34 --> 11:10:36
+Speaker 4: the native external references?
+
+11:10:36 --> 11:10:38
+Speaker 4: Um…
+
+11:10:38 --> 11:10:42
+Speaker 4: that I would imagine some customers are using today.
+
+11:10:42 --> 11:10:42
+Speaker 4: Yes.
+
+11:10:42 --> 11:10:48
+Speaker 6: So there are some caveats around native external references and custom external reference support in Excel.
+
+11:10:48 --> 11:10:48
+Speaker 6: Truthfully,
+
+11:10:48 --> 11:10:51
+Speaker 6: that would probably be best addressed with documentation.
+
+11:10:51 --> 11:10:53
+Speaker 6: So I will pass that over as well.
+
+11:10:53 --> 11:10:57
+Speaker 6: Kind of the short answer is we encourage using native external references.
+
+11:10:57 --> 11:11:00
+Speaker 6: There is parity support for that in Excel.
+
+11:11:00 --> 11:11:04
+Speaker 6: We do have support for what we call custom external references,
+
+11:11:04 --> 11:11:08
+Speaker 6: which is another way that you can use our external reference infrastructure.
+
+11:11:08 --> 11:11:10
+Speaker 6: That's a little bit more flexible,
+
+11:11:10 --> 11:11:10
+Speaker 6: but not.
+
+11:11:10 --> 11:11:13
+Speaker 6: quite as powerful as native external references,
+
+11:11:13 --> 11:11:13
+Speaker 6: um,
+
+11:11:13 --> 11:11:16
+Speaker 6: and that will have parity within XO as well,
+
+11:11:16 --> 11:11:17
+Speaker 6: um,
+
+11:11:17 --> 11:11:18
+Speaker 6: prior to GA.
+
+11:11:18 --> 11:11:18
+Speaker 6: Um,
+
+11:11:18 --> 11:11:21
+Speaker 6: so happy to send you documentation on that.
+
+11:11:21 --> 11:11:21
+Speaker 4: Yeah,
+
+11:11:21 --> 11:11:25
+Speaker 4: maybe to touch on what a native external reference is for.
+
+11:11:25 --> 11:11:28
+Speaker 4: I'm sure Ashani and Drew and Lenard,
+
+11:11:28 --> 11:11:28
+Speaker 4: like,
+
+11:11:28 --> 11:11:31
+Speaker 4: probably have no idea what those,
+
+11:11:31 --> 11:11:31
+Speaker 4: uh,
+
+11:11:31 --> 11:11:32
+Speaker 4: mechanisms are,
+
+11:11:32 --> 11:11:33
+Speaker 4: so maybe just,
+
+11:11:33 --> 11:11:34
+Speaker 4: like,
+
+11:11:34 --> 11:11:36
+Speaker 4: a baseline would be helpful.
+
+11:11:36 --> 11:11:36
+Speaker 6: Okay,
+
+11:11:36 --> 11:11:36
+Speaker 6: yeah,
+
+11:11:36 --> 11:11:38
+Speaker 6: I can send the information around that.
+
+11:11:38 --> 11:11:38
+Speaker 6: Truthfully,
+
+11:11:38 --> 11:11:40
+Speaker 6: if I were to explain it right now,
+
+11:11:40 --> 11:11:44
+Speaker 6: I think it would be kind of hard to understand without Stanford in front of me.
+
+11:11:44 --> 11:11:45
+Speaker 6: And I'm also on my Salesforce laptop,
+
+11:11:45 --> 11:11:48
+Speaker 6: so I couldn't even access it if I wanted to right now,
+
+11:11:48 --> 11:11:49
+Speaker 6: unfortunately.
+
+11:11:49 --> 11:11:51
+Speaker 6: So if I can pull up with the documentation,
+
+11:11:51 --> 11:11:52
+Speaker 6: that would be great.
+
+11:11:52 --> 11:11:52
+Speaker 6: Zach,
+
+11:11:52 --> 11:11:53
+Speaker 6: if you want to jump in,
+
+11:11:53 --> 11:11:57
+Speaker 6: if you have a better explanation than me at the top of your head,
+
+11:11:57 --> 11:11:59
+Speaker 6: more than welcome on that side for any external references.
+
+11:11:59 --> 11:12:02
+Speaker 5: I don't think I could do much better to be on.
+
+11:12:02 --> 11:12:02
+Speaker 5: Oh,
+
+11:12:02 --> 11:12:03
+Speaker 5: you're on mute.
+
+11:12:04 --> 11:12:04
+Speaker 6: Yeah,
+
+11:12:04 --> 11:12:04
+Speaker 6: yeah.
+
+11:12:04 --> 11:12:05
+Speaker 6: Yeah,
+
+11:12:05 --> 11:12:07
+Speaker 5: I might as well be on mute,
+
+11:12:07 --> 11:12:09
+Speaker 5: because I can't do much better than you.
+
+11:12:09 --> 11:12:13
+Speaker 5: I think any documentation will probably be better than whatever I can do.
+
+11:12:13 --> 11:12:16
+Speaker 1: My high-level summary is actually of what I'm in the past.
+
+11:12:16 --> 11:12:18
+Speaker 1: Every customer could,
+
+11:12:18 --> 11:12:19
+Speaker 1: um,
+
+11:12:19 --> 11:12:23
+Speaker 1: have their own very custom way to.
+
+11:12:23 --> 11:12:26
+Speaker 1: fetch content from any external API system.
+
+11:12:26 --> 11:12:32
+Speaker 1: So we use different ways of doing that in almost every marketplace app.
+
+11:12:32 --> 11:12:32
+Speaker 1: So,
+
+11:12:32 --> 11:12:35
+Speaker 1: and I think 3 years ago,
+
+11:12:35 --> 11:12:39
+Speaker 1: we started introducing a new platform primitive that we internally call,
+
+11:12:39 --> 11:12:41
+Speaker 1: also externally call,
+
+11:12:41 --> 11:12:42
+Speaker 1: native external reference.
+
+11:12:42 --> 11:12:50
+Speaker 1: So that essentially allows customer… customers on… on the… on the editorial side.
+
+11:12:50 --> 11:12:52
+Speaker 1: to interact with,
+
+11:12:52 --> 11:12:54
+Speaker 1: for example,
+
+11:12:54 --> 11:12:57
+Speaker 1: a product picker.
+
+11:12:57 --> 11:13:02
+Speaker 1: that looks and feels native to the user in front of our screen,
+
+11:13:02 --> 11:13:04
+Speaker 1: so that… but you,
+
+11:13:04 --> 11:13:04
+Speaker 1: in fact,
+
+11:13:04 --> 11:13:06
+Speaker 1: interact with the system,
+
+11:13:06 --> 11:13:07
+Speaker 1: for example,
+
+11:13:07 --> 11:13:08
+Speaker 1: Commerce Cloud,
+
+11:13:08 --> 11:13:09
+Speaker 1: or Commerce Tools,
+
+11:13:09 --> 11:13:12
+Speaker 1: or any other tool that implements that.
+
+11:13:12 --> 11:13:12
+Speaker 1: Um,
+
+11:13:12 --> 11:13:16
+Speaker 1: that is one aspect of native external references,
+
+11:13:16 --> 11:13:20
+Speaker 1: and the other aspect is tied to the delivery side.
+
+11:13:20 --> 11:13:20
+Speaker 1: So,
+
+11:13:20 --> 11:13:22
+Speaker 1: on the delivery side,
+
+11:13:22 --> 11:13:23
+Speaker 1: we also,
+
+11:13:23 --> 11:13:23
+Speaker 1: um…
+
+11:13:23 --> 11:13:24
+Speaker 1: Uh,
+
+11:13:24 --> 11:13:29
+Speaker 1: take the burden of actually fetching the content in real time,
+
+11:13:29 --> 11:13:30
+Speaker 1: at delivery time,
+
+11:13:30 --> 11:13:35
+Speaker 1: and providing our customers or their developers with a unified payload,
+
+11:13:35 --> 11:13:38
+Speaker 1: so that they don't have to,
+
+11:13:38 --> 11:13:39
+Speaker 1: um.
+
+11:13:39 --> 11:13:45
+Speaker 1: fan out and issue a number of cords to fetch the link to the image,
+
+11:13:45 --> 11:13:49
+Speaker 1: to fetch the current price and availability and things of that nature.
+
+11:13:49 --> 11:13:56
+Speaker 1: So this is something where we make it easy for editors to interact with the external systems.
+
+11:13:56 --> 11:14:00
+Speaker 1: But we also make it easy to integrate on the delivery side,
+
+11:14:00 --> 11:14:01
+Speaker 1: so that you,
+
+11:14:01 --> 11:14:01
+Speaker 1: um,
+
+11:14:01 --> 11:14:04
+Speaker 1: you have a single payload to work with,
+
+11:14:04 --> 11:14:05
+Speaker 1: um,
+
+11:14:05 --> 11:14:05
+Speaker 1: that populates,
+
+11:14:05 --> 11:14:06
+Speaker 1: then,
+
+11:14:06 --> 11:14:06
+Speaker 1: these,
+
+11:14:06 --> 11:14:07
+Speaker 1: these components.
+
+11:14:07 --> 11:14:07
+Speaker 1: And,
+
+11:14:07 --> 11:14:07
+Speaker 1: and,
+
+11:14:07 --> 11:14:08
+Speaker 1: Zach,
+
+11:14:08 --> 11:14:10
+Speaker 1: I don't think we use… Yeah.
+
+11:14:10 --> 11:14:10
+Speaker 1: Uh,
+
+11:14:10 --> 11:14:12
+Speaker 1: I think on the data side,
+
+11:14:12 --> 11:14:15
+Speaker 1: I think that's probably where we have some overlap in investments,
+
+11:14:15 --> 11:14:21
+Unknown: because we're also trying to aggregate a bunch of content and pricing and headline information closer to our storefront size,
+
+11:14:21 --> 11:14:24
+Speaker 7: and that's probably where we're trying to do the same thing twice.
+
+11:14:24 --> 11:14:25
+Speaker 1: That's interesting.
+
+11:14:25 --> 11:14:25
+Speaker 1: For Zach,
+
+11:14:25 --> 11:14:26
+Speaker 1: I think…
+
+11:14:26 --> 11:14:33
+Speaker 1: We are not using native external references as our future proof concept in the current.
+
+11:14:33 --> 11:14:36
+Speaker 1: commerce cloud app that we have,
+
+11:14:36 --> 11:14:36
+Speaker 1: right?
+
+11:14:36 --> 11:14:38
+Speaker 5: I don't believe so,
+
+11:14:38 --> 11:14:38
+Speaker 5: no.
+
+11:14:38 --> 11:14:39
+Speaker 5: Yeah,
+
+11:14:39 --> 11:14:39
+Speaker 5: funny enough,
+
+11:14:39 --> 11:14:48
+Speaker 1: I think we do this probably for commerce tools because we have three marketplace apps where we do use those concepts,
+
+11:14:48 --> 11:14:54
+Speaker 1: which then has benefits on the way this information is more or less handled.
+
+11:14:54 --> 11:14:55
+Speaker 1: And as you said,
+
+11:14:55 --> 11:14:58
+Speaker 1: the goal is to actually introduce.
+
+11:14:58 --> 11:15:02
+Speaker 1: these… these linking concepts also in experience orchestration,
+
+11:15:02 --> 11:15:04
+Speaker 1: what we always call EXOP.
+
+11:15:04 --> 11:15:04
+Speaker 1: Um,
+
+11:15:04 --> 11:15:08
+Speaker 1: so that's… that is… that is work in progress.
+
+11:15:09 --> 11:15:10
+Unknown: Yeah,
+
+11:15:10 --> 11:15:11
+Speaker 4: and I think,
+
+11:15:11 --> 11:15:11
+Speaker 4: Drew,
+
+11:15:11 --> 11:15:13
+Speaker 4: to your point,
+
+11:15:13 --> 11:15:13
+Speaker 4: like,
+
+11:15:13 --> 11:15:15
+Speaker 4: we will see,
+
+11:15:15 --> 11:15:15
+Speaker 4: like,
+
+11:15:15 --> 11:15:17
+Speaker 4: overlap in some of,
+
+11:15:17 --> 11:15:17
+Speaker 4: like,
+
+11:15:17 --> 11:15:18
+Speaker 4: our,
+
+11:15:18 --> 11:15:26
+Speaker 4: especially with experience orchestration in terms of how we're trying to streamline the building of the experiences themselves,
+
+11:15:26 --> 11:15:32
+Speaker 4: but also what has to happen on the front end side to,
+
+11:15:32 --> 11:15:32
+Speaker 4: like,
+
+11:15:32 --> 11:15:34
+Speaker 4: do more of the.
+
+11:15:34 --> 11:15:35
+Speaker 4: assembly,
+
+11:15:35 --> 11:15:35
+Speaker 4: effectively,
+
+11:15:35 --> 11:15:37
+Speaker 4: on our side.
+
+11:15:37 --> 11:15:38
+Speaker 4: So we're passing,
+
+11:15:38 --> 11:15:39
+Speaker 4: like,
+
+11:15:39 --> 11:15:39
+Speaker 4: um,
+
+11:15:39 --> 11:15:45
+Speaker 4: basically a more finished payload to the front end to actually render.
+
+11:15:45 --> 11:15:47
+Speaker 4: And I think the model,
+
+11:15:47 --> 11:15:53
+Speaker 4: based on what we saw from Commerce Cloud and the storefront.
+
+11:15:53 --> 11:15:53
+Speaker 4: next.
+
+11:15:53 --> 11:15:56
+Speaker 4: Last week was this model of,
+
+11:15:56 --> 11:16:03
+Speaker 4: I have presentational components that have alignment with something in my code.
+
+11:16:03 --> 11:16:04
+Speaker 4: We do support,
+
+11:16:04 --> 11:16:05
+Speaker 4: um,
+
+11:16:05 --> 11:16:06
+Speaker 4: beyond just React,
+
+11:16:06 --> 11:16:07
+Speaker 4: we,
+
+11:16:07 --> 11:16:08
+Speaker 4: like,
+
+11:16:08 --> 11:16:11
+Speaker 4: support a number of different front-end.
+
+11:16:11 --> 11:16:11
+Speaker 4: frameworks,
+
+11:16:11 --> 11:16:14
+Speaker 4: like your own Salesforce marketing team is using,
+
+11:16:14 --> 11:16:14
+Speaker 4: like,
+
+11:16:14 --> 11:16:16
+Speaker 4: Astro as their primary,
+
+11:16:16 --> 11:16:19
+Speaker 4: so that… that does offer a degree of flexibility,
+
+11:16:19 --> 11:16:23
+Speaker 4: but then we also have then the content and the data,
+
+11:16:23 --> 11:16:24
+Speaker 4: and that's where,
+
+11:16:24 --> 11:16:25
+Speaker 4: sort of,
+
+11:16:25 --> 11:16:31
+Speaker 4: the… what we call data assemblies is sort of the approach we use in XO to go.
+
+11:16:31 --> 11:16:35
+Speaker 4: effectively fetch the content and data,
+
+11:16:35 --> 11:16:36
+Speaker 4: um,
+
+11:16:36 --> 11:16:38
+Speaker 4: for that particular experience.
+
+11:16:38 --> 11:16:40
+Speaker 4: And so,
+
+11:16:40 --> 11:16:49
+Speaker 4: what Alice was talking about in terms of EXO supporting native external references and custom,
+
+11:16:49 --> 11:16:50
+Speaker 4: that's basically.
+
+11:16:50 --> 11:16:53
+Speaker 4: the leg of being able to,
+
+11:16:53 --> 11:16:54
+Speaker 4: like,
+
+11:16:54 --> 11:16:58
+Speaker 4: fetch those things as part of the expected payload.
+
+11:16:58 --> 11:17:03
+Speaker 4: I think we already are supporting native external references.
+
+11:17:03 --> 11:17:10
+Speaker 4: The nuance is supporting it directly from that dynamic parameter request parameter level.
+
+11:17:10 --> 11:17:12
+Speaker 4: all the way through the process.
+
+11:17:12 --> 11:17:15
+Speaker 4: That's a part we're still building.
+
+11:17:15 --> 11:17:17
+Speaker 4: And when I say building,
+
+11:17:17 --> 11:17:18
+Speaker 4: it's basically,
+
+11:17:18 --> 11:17:19
+Speaker 4: you know,
+
+11:17:19 --> 11:17:21
+Speaker 4: January through March.
+
+11:17:21 --> 11:17:21
+Speaker 4: Like,
+
+11:17:21 --> 11:17:22
+Speaker 4: it's very,
+
+11:17:22 --> 11:17:23
+Speaker 4: um,
+
+11:17:23 --> 11:17:25
+Speaker 4: kind of current build activity.
+
+11:17:27 --> 11:17:31
+Speaker 4: Does that help kind of get over what you were trying to understand?
+
+11:17:31 --> 11:17:31
+Speaker 4: Yeah,
+
+11:17:31 --> 11:17:32
+Speaker 4: that's super helpful.
+
+11:17:32 --> 11:17:34
+Speaker 4: I think one of the places.
+
+11:17:34 --> 11:17:34
+Speaker 3: Where,
+
+11:17:34 --> 11:17:35
+Speaker 3: um,
+
+11:17:35 --> 11:17:37
+Speaker 3: we'd want to establish a point of view on,
+
+11:17:37 --> 11:17:38
+Speaker 3: like,
+
+11:17:38 --> 11:17:40
+Speaker 3: I know it's a nuanced use case with products,
+
+11:17:40 --> 11:17:41
+Speaker 3: but,
+
+11:17:41 --> 11:17:41
+Speaker 3: like,
+
+11:17:41 --> 11:17:43
+Speaker 3: product images are still challenging on commerce,
+
+11:17:43 --> 11:17:46
+Speaker 3: and a lot of customers have an external DAM,
+
+11:17:46 --> 11:17:47
+Speaker 3: or they store with us,
+
+11:17:47 --> 11:17:49
+Speaker 3: but we have a use case where.
+
+11:17:49 --> 11:17:52
+Speaker 3: they want to go into the actual product page,
+
+11:17:52 --> 11:17:53
+Speaker 3: like,
+
+11:17:53 --> 11:17:54
+Speaker 3: on this specific SKU,
+
+11:17:54 --> 11:17:56
+Speaker 3: and actually re-sequence the images,
+
+11:17:56 --> 11:17:59
+Speaker 3: and that can become pretty gnarly on commerce side,
+
+11:17:59 --> 11:18:00
+Speaker 3: and that's,
+
+11:18:00 --> 11:18:00
+Speaker 3: like,
+
+11:18:00 --> 11:18:02
+Speaker 3: a known gap we have,
+
+11:18:02 --> 11:18:04
+Speaker 3: so I was curious if.
+
+11:18:04 --> 11:18:04
+Speaker 3: With,
+
+11:18:04 --> 11:18:05
+Speaker 3: like,
+
+11:18:05 --> 11:18:05
+Speaker 3: product images,
+
+11:18:05 --> 11:18:09
+Speaker 3: how a use case like that could work.
+
+11:18:09 --> 11:18:09
+Speaker 4: Yeah,
+
+11:18:09 --> 11:18:11
+Speaker 4: and we do also,
+
+11:18:11 --> 11:18:12
+Speaker 4: you know,
+
+11:18:12 --> 11:18:18
+Speaker 4: it's decently common that external DAMs are part of the equation for us as well,
+
+11:18:18 --> 11:18:20
+Speaker 4: like Binder or Cloudinary or others,
+
+11:18:20 --> 11:18:21
+Speaker 4: so that's,
+
+11:18:21 --> 11:18:22
+Speaker 4: like.
+
+11:18:22 --> 11:18:25
+Speaker 4: a pretty standard kind of use case.
+
+11:18:25 --> 11:18:26
+Speaker 4: We also have,
+
+11:18:26 --> 11:18:27
+Speaker 4: like,
+
+11:18:27 --> 11:18:32
+Speaker 4: an image library and media that you can store within Contentful,
+
+11:18:32 --> 11:18:34
+Speaker 4: but at a certain scale,
+
+11:18:34 --> 11:18:37
+Speaker 4: they're probably using today an external.
+
+11:18:37 --> 11:18:38
+Speaker 4: Damn.
+
+11:18:39 --> 11:18:39
+Speaker 4: In fact,
+
+11:18:39 --> 11:18:42
+Speaker 1: those customers who have needs around license management,
+
+11:18:42 --> 11:18:44
+Speaker 1: things of that nature,
+
+11:18:44 --> 11:18:45
+Speaker 1: so I think that's… Yeah.
+
+11:18:47 --> 11:18:47
+Unknown: Cool.
+
+11:18:47 --> 11:18:47
+Unknown: Um,
+
+11:18:47 --> 11:18:55
+Speaker 4: so should it… would it be helpful to move to maybe giving a little bit of understanding of,
+
+11:18:55 --> 11:18:55
+Speaker 4: uh,
+
+11:18:55 --> 11:18:56
+Speaker 4: personalization and experimentation?
+
+11:18:56 --> 11:19:00
+Speaker 4: I will disclose that I'm not the expert at it,
+
+11:19:00 --> 11:19:04
+Speaker 4: but hopefully I will be able to answer and.
+
+11:19:04 --> 11:19:07
+Speaker 4: and show at least a little bit,
+
+11:19:07 --> 11:19:10
+Speaker 4: and I just realized I've gotta join… hold on,
+
+11:19:10 --> 11:19:14
+Speaker 4: let me just join from my laptop as well.
+
+11:19:14 --> 11:19:16
+Speaker 4: Still not sure how to…
+
+11:19:16 --> 11:19:16
+Speaker 4: like,
+
+11:19:16 --> 11:19:20
+Speaker 4: hook… hook everything up through the office thing,
+
+11:19:20 --> 11:19:24
+Speaker 4: so I'm just gonna join from my laptop.
+
+11:19:32 --> 11:19:33
+Unknown: Awesome.
+
+11:19:45 --> 11:19:49
+Speaker 2: There you go.
+
+11:19:50 --> 11:19:52
+Unknown: I'm told that we might be leaving.
+
+11:20:19 --> 11:20:19
+Unknown: Okay,
+
+11:20:19 --> 11:20:21
+Speaker 4: can you hear me?
+
+11:20:21 --> 11:20:22
+Speaker 4: Perfect.
+
+11:20:22 --> 11:20:22
+Speaker 4: Great.
+
+11:20:22 --> 11:20:24
+Speaker 4: For whatever reason,
+
+11:20:24 --> 11:20:30
+Speaker 4: I told it not to use the microphone or the video,
+
+11:20:30 --> 11:20:32
+Speaker 4: and it insisted on…
+
+11:20:32 --> 11:20:34
+Speaker 4: Me using it,
+
+11:20:34 --> 11:20:34
+Speaker 4: so…
+
+11:20:34 --> 11:20:39
+Speaker 4: Apologies for that Okay So let me share.
+
+11:20:45 --> 11:20:47
+Speaker 4: Share the screen.
+
+11:20:52 --> 11:20:53
+Unknown: All right.
+
+11:20:53 --> 11:20:54
+Speaker 4: So,
+
+11:20:54 --> 11:20:58
+Speaker 4: what I am in here is just like a,
+
+11:20:58 --> 11:21:01
+Speaker 4: um… I'll just go back here.
+
+11:21:04 --> 11:21:07
+Speaker 4: I'm in… I'm in EXO,
+
+11:21:07 --> 11:21:14
+Speaker 4: so I'm in an environment where we've got the personalization and optimization enabled.
+
+11:21:14 --> 11:21:17
+Speaker 4: And what we've been doing,
+
+11:21:17 --> 11:21:17
+Speaker 4: because,
+
+11:21:17 --> 11:21:18
+Speaker 4: um,
+
+11:21:18 --> 11:21:20
+Speaker 4: sort of in the…
+
+11:21:20 --> 11:21:21
+Speaker 4: Pre-XO,
+
+11:21:21 --> 11:21:24
+Speaker 4: when you had or were using personalization,
+
+11:21:24 --> 11:21:34
+Speaker 4: one of the things that was a challenge is you had to sort of run from the delivery side,
+
+11:21:34 --> 11:21:42
+Speaker 4: you had to ask for like the personalization and then ask for the regular content.
+
+11:21:42 --> 11:21:47
+Speaker 4: and kind of assemble or stitch together those things yourself.
+
+11:21:47 --> 11:21:48
+Speaker 4: So,
+
+11:21:48 --> 11:21:48
+Speaker 4: like,
+
+11:21:48 --> 11:21:50
+Speaker 4: a major improvement,
+
+11:21:50 --> 11:21:52
+Speaker 4: and hopefully we'll see,
+
+11:21:52 --> 11:21:53
+Speaker 4: like,
+
+11:21:53 --> 11:21:58
+Speaker 4: a much better uptick of experimentation and personalization with XO,
+
+11:21:58 --> 11:22:01
+Speaker 4: is now in this experience canvas,
+
+11:22:01 --> 11:22:02
+Speaker 4: I can.
+
+11:22:02 --> 11:22:03
+Speaker 4: define my experience,
+
+11:22:03 --> 11:22:04
+Speaker 4: um,
+
+11:22:04 --> 11:22:05
+Speaker 4: my experiments,
+
+11:22:05 --> 11:22:06
+Speaker 4: and manage them.
+
+11:22:06 --> 11:22:07
+Speaker 4: But importantly,
+
+11:22:07 --> 11:22:10
+Speaker 4: also at the delivery layer,
+
+11:22:10 --> 11:22:13
+Speaker 4: when I ask for this experience,
+
+11:22:13 --> 11:22:15
+Speaker 4: and I pass in,
+
+11:22:15 --> 11:22:15
+Speaker 4: um,
+
+11:22:15 --> 11:22:18
+Speaker 4: some of the audience parameters,
+
+11:22:18 --> 11:22:19
+Speaker 4: like XO,
+
+11:22:19 --> 11:22:20
+Speaker 4: we'll assemble that.
+
+11:22:20 --> 11:22:25
+Speaker 4: complete payload for that visitor.
+
+11:22:25 --> 11:22:27
+Speaker 4: in the… on the,
+
+11:22:27 --> 11:22:27
+Speaker 4: uh,
+
+11:22:27 --> 11:22:28
+Speaker 4: delivery itself.
+
+11:22:28 --> 11:22:33
+Speaker 4: So we're giving you a fully assembled payload when,
+
+11:22:33 --> 11:22:33
+Speaker 4: um,
+
+11:22:33 --> 11:22:35
+Speaker 4: back to the front end.
+
+11:22:35 --> 11:22:36
+Speaker 4: So…
+
+11:22:36 --> 11:22:39
+Speaker 4: So what I'm looking… and if you guys raise your hand,
+
+11:22:39 --> 11:22:42
+Speaker 4: I just want to let you know I'm not seeing the video,
+
+11:22:42 --> 11:22:44
+Speaker 4: so please just… Just raise your voice,
+
+11:22:44 --> 11:22:46
+Speaker 1: I think we are a small group,
+
+11:22:46 --> 11:22:47
+Speaker 1: I think let's do that.
+
+11:22:47 --> 11:22:48
+Speaker 1: Okay,
+
+11:22:48 --> 11:22:49
+Speaker 1: sounds good.
+
+11:22:49 --> 11:22:49
+Speaker 3: Great.
+
+11:22:49 --> 11:22:50
+Speaker 4: Um,
+
+11:22:50 --> 11:22:54
+Speaker 4: so what we're looking at here is the,
+
+11:22:54 --> 11:22:54
+Speaker 4: um,
+
+11:22:54 --> 11:22:56
+Speaker 4: the experience orchestration canvas,
+
+11:22:56 --> 11:22:58
+Speaker 4: or the editor experience.
+
+11:22:58 --> 11:23:01
+Speaker 4: So think of this as,
+
+11:23:01 --> 11:23:01
+Speaker 4: like,
+
+11:23:01 --> 11:23:02
+Speaker 4: the marketers,
+
+11:23:02 --> 11:23:07
+Speaker 4: the product managers out of control over what content.
+
+11:23:07 --> 11:23:10
+Speaker 4: and what it looks like on the page.
+
+11:23:10 --> 11:23:14
+Speaker 4: One of the things that we've integrated in here,
+
+11:23:14 --> 11:23:18
+Speaker 4: and the ability to create a personalization or an experiment.
+
+11:23:18 --> 11:23:23
+Speaker 4: So the way to think about it is that personalization is.
+
+11:23:23 --> 11:23:28
+Speaker 4: I just want to take certain traits about this audience,
+
+11:23:28 --> 11:23:30
+Speaker 4: it could be,
+
+11:23:30 --> 11:23:30
+Speaker 4: like,
+
+11:23:30 --> 11:23:31
+Speaker 4: where they're located,
+
+11:23:31 --> 11:23:37
+Speaker 4: and use that to drive a specific part of this experience.
+
+11:23:37 --> 11:23:47
+Speaker 4: optimization or experimentation is really being able to do a B or different testing to see which one converts on a specific metric better.
+
+11:23:47 --> 11:23:53
+Speaker 4: So that's how I would classify those 2 differences and what we enable.
+
+11:23:53 --> 11:23:55
+Speaker 4: So in this example,
+
+11:23:55 --> 11:23:56
+Speaker 4: it's pretty basic.
+
+11:23:56 --> 11:23:58
+Speaker 4: I just have.
+
+11:23:58 --> 11:23:58
+Speaker 4: Um,
+
+11:23:58 --> 11:24:00
+Speaker 4: this hero…
+
+11:24:00 --> 11:24:01
+Speaker 4: and promotion,
+
+11:24:01 --> 11:24:15
+Speaker 4: and I can have like I do have this weird thing where this demo environment will ask me to reload but I can basically just define by switching this toggle.
+
+11:24:15 --> 11:24:16
+Speaker 4: Um,
+
+11:24:16 --> 11:24:17
+Speaker 4: by,
+
+11:24:17 --> 11:24:17
+Speaker 4: like,
+
+11:24:17 --> 11:24:19
+Speaker 4: defining the,
+
+11:24:19 --> 11:24:20
+Speaker 4: um,
+
+11:24:20 --> 11:24:20
+Speaker 4: content.
+
+11:24:20 --> 11:24:21
+Speaker 4: um,
+
+11:24:21 --> 11:24:23
+Speaker 4: is I can define,
+
+11:24:23 --> 11:24:23
+Speaker 4: like,
+
+11:24:23 --> 11:24:29
+Speaker 4: what is the presentation and content that I want for this experiment.
+
+11:24:29 --> 11:24:36
+Speaker 4: So that's like one aspect is just defining just like what are those different experiences look like,
+
+11:24:36 --> 11:24:39
+Speaker 4: and I can do it at 2 levels.
+
+11:24:39 --> 11:24:42
+Speaker 4: One is what we call a fragment,
+
+11:24:42 --> 11:24:42
+Speaker 4: right?
+
+11:24:42 --> 11:24:46
+Speaker 4: I think the best way to think of that is where.
+
+11:24:46 --> 11:24:47
+Speaker 4: it's… you have,
+
+11:24:47 --> 11:24:48
+Speaker 4: like,
+
+11:24:48 --> 11:24:48
+Speaker 4: a component,
+
+11:24:48 --> 11:24:50
+Speaker 4: and you have some content,
+
+11:24:50 --> 11:24:53
+Speaker 4: and you're meshing those things together,
+
+11:24:53 --> 11:24:54
+Speaker 4: and so,
+
+11:24:54 --> 11:24:54
+Speaker 4: like,
+
+11:24:54 --> 11:24:56
+Speaker 4: a good example might be,
+
+11:24:56 --> 11:25:00
+Speaker 4: all I want to modify in this experiment is my,
+
+11:25:00 --> 11:25:00
+Speaker 4: like,
+
+11:25:00 --> 11:25:01
+Speaker 4: hero fragments.
+
+11:25:01 --> 11:25:03
+Speaker 4: I'm just going to create.
+
+11:25:03 --> 11:25:12
+Speaker 4: a set of experiences or fragments that I will allow to be either personalized or to be used in an experiment.
+
+11:25:12 --> 11:25:18
+Speaker 4: The second level you can do it is at the whole experience.
+
+11:25:18 --> 11:25:18
+Speaker 4: Like,
+
+11:25:18 --> 11:25:20
+Speaker 4: I want this whole page.
+
+11:25:20 --> 11:25:23
+Speaker 4: to look a little bit different,
+
+11:25:23 --> 11:25:25
+Speaker 4: because I want to test it out,
+
+11:25:25 --> 11:25:33
+Speaker 4: or I want in when they're coming from Europe this page to look different than when they're coming from the Us.
+
+11:25:33 --> 11:25:42
+Speaker 4: So that's just like the building experience is quite similar to what you would do to build any kind of experience in Excel.
+
+11:25:42 --> 11:25:58
+Speaker 4: The big part is when you actually start looking at sort of what are sort of the parameters that you want to use to define these different personalizations or experimentations.
+
+11:25:58 --> 11:26:03
+Speaker 4: So a simple one is like maybe I just want.
+
+11:26:03 --> 11:26:04
+Speaker 4: this,
+
+11:26:04 --> 11:26:05
+Speaker 4: um…
+
+11:26:05 --> 11:26:14
+Speaker 4: this personalization to be based on basically an audience that I've defined of European visitors.
+
+11:26:14 --> 11:26:17
+Speaker 4: So if someone comes in from Europe,
+
+11:26:17 --> 11:26:21
+Speaker 4: they will get sort of this.
+
+11:26:21 --> 11:26:23
+Speaker 4: view of things.
+
+11:26:23 --> 11:26:24
+Speaker 4: the the experiments.
+
+11:26:24 --> 11:26:31
+Speaker 4: I can also control things like how much of traffic should go to one.
+
+11:26:31 --> 11:26:44
+Speaker 4: How should I split the traffic and actually see as we're going like I can go to any experience and see how things are going with that.
+
+11:26:44 --> 11:26:46
+Speaker 4: So that ties into,
+
+11:26:46 --> 11:26:47
+Speaker 4: um,
+
+11:26:47 --> 11:26:51
+Speaker 4: without… are you guys familiar generally with how…
+
+11:26:51 --> 11:26:52
+Speaker 4: um,
+
+11:26:52 --> 11:26:54
+Speaker 4: kind of personalization or experimentation,
+
+11:26:54 --> 11:26:56
+Speaker 4: like the tracking that's done,
+
+11:26:56 --> 11:26:56
+Speaker 4: like,
+
+11:26:56 --> 11:26:58
+Speaker 4: on the visitors?
+
+11:26:58 --> 11:27:01
+Speaker 4: Do I have to go through any of that?
+
+11:27:01 --> 11:27:04
+Speaker 4: I think we can keep it higher level.
+
+11:27:04 --> 11:27:05
+Speaker 4: I mean,
+
+11:27:05 --> 11:27:09
+Speaker 4: all of us come from a deep commerce and content background.
+
+11:27:09 --> 11:27:14
+Speaker 1: So I'd rather get through most of the items and then we can deep dive in.
+
+11:27:14 --> 11:27:20
+Speaker 1: One question maybe for the Commerce Cloud team is personalization has the ability to actually what Denise,
+
+11:27:20 --> 11:27:21
+Speaker 1: you mentioned.
+
+11:27:21 --> 11:27:22
+Speaker 1: as trades.
+
+11:27:22 --> 11:27:26
+Speaker 1: So we can… we can fetch personal information about the visitors,
+
+11:27:26 --> 11:27:26
+Speaker 1: um,
+
+11:27:26 --> 11:27:28
+Speaker 1: where they come from,
+
+11:27:28 --> 11:27:29
+Speaker 1: what they purchase,
+
+11:27:29 --> 11:27:31
+Speaker 1: things of that nature.
+
+11:27:31 --> 11:27:31
+Speaker 1: Uh,
+
+11:27:31 --> 11:27:32
+Speaker 1: from different,
+
+11:27:32 --> 11:27:33
+Speaker 1: uh,
+
+11:27:33 --> 11:27:34
+Speaker 1: out-of-the-box connectors,
+
+11:27:34 --> 11:27:36
+Speaker 1: and also customers.
+
+11:27:36 --> 11:27:38
+Speaker 1: augment their… their user profiles,
+
+11:27:38 --> 11:27:39
+Speaker 1: um,
+
+11:27:39 --> 11:27:40
+Speaker 1: via APIs.
+
+11:27:40 --> 11:27:44
+Speaker 1: Where… where do you get your user data from?
+
+11:27:44 --> 11:27:46
+Speaker 1: Is that Data360,
+
+11:27:46 --> 11:27:48
+Speaker 1: or is that your own…
+
+11:27:48 --> 11:27:49
+Speaker 1: visitor database,
+
+11:27:49 --> 11:27:54
+Speaker 1: so how do you create audiences on the Commerce Cloud side?
+
+11:27:54 --> 11:27:57
+Speaker 1: Most of it is done around customer groups,
+
+11:27:57 --> 11:28:04
+Speaker 8: which I know the connector that we've enhanced recently now includes customer groups from Commerce Cloud.
+
+11:28:04 --> 11:28:08
+Speaker 8: But most of it revolves around a concept of a customer group.
+
+11:28:08 --> 11:28:09
+Speaker 8: Within a customer group,
+
+11:28:09 --> 11:28:11
+Speaker 8: you can control a lot of things,
+
+11:28:11 --> 11:28:14
+Speaker 8: including content that's currently within the page designer,
+
+11:28:14 --> 11:28:16
+Speaker 8: or even the legacy content,
+
+11:28:16 --> 11:28:16
+Speaker 8: campaigns,
+
+11:28:16 --> 11:28:16
+Speaker 8: promotions,
+
+11:28:16 --> 11:28:17
+Speaker 8: price books,
+
+11:28:17 --> 11:28:17
+Speaker 8: um,
+
+11:28:17 --> 11:28:19
+Speaker 8: all sorts of things,
+
+11:28:19 --> 11:28:20
+Speaker 8: and most of that's based on.
+
+11:28:21 --> 11:28:25
+Speaker 8: the data that comes from the active data that's gathered by the customer shopping.
+
+11:28:25 --> 11:28:25
+Speaker 8: So,
+
+11:28:25 --> 11:28:26
+Speaker 8: for example,
+
+11:28:26 --> 11:28:28
+Speaker 8: if they haven't returned in 30 days,
+
+11:28:28 --> 11:28:33
+Speaker 8: you can put them back in and not return in 30 days and give them a promo.
+
+11:28:33 --> 11:28:36
+Speaker 8: The other way to create segments is through Data360,
+
+11:28:36 --> 11:28:36
+Speaker 8: which Data360,
+
+11:28:36 --> 11:28:39
+Speaker 8: all it's doing is then pushing in customer groups,
+
+11:28:39 --> 11:28:39
+Speaker 8: essentially,
+
+11:28:39 --> 11:28:39
+Speaker 8: into.
+
+11:28:39 --> 11:28:40
+Speaker 8: Commerce Cloud.
+
+11:28:40 --> 11:28:43
+Speaker 8: So it's building those customer groups for us and pushing it in,
+
+11:28:43 --> 11:28:45
+Speaker 8: but it all kind of revolves around this idea of customer groups,
+
+11:28:45 --> 11:28:47
+Speaker 8: which you can now sync back.
+
+11:28:47 --> 11:28:47
+Speaker 8: I believe,
+
+11:28:47 --> 11:28:49
+Speaker 8: through the new connector,
+
+11:28:49 --> 11:28:50
+Speaker 8: from what I understand.
+
+11:28:50 --> 11:28:51
+Speaker 8: I think,
+
+11:28:51 --> 11:28:52
+Speaker 8: from my understanding,
+
+11:28:52 --> 11:28:55
+Speaker 8: the connector might work a little bit differently.
+
+11:28:55 --> 11:28:56
+Speaker 8: Like,
+
+11:28:56 --> 11:28:57
+Speaker 8: the connector doesn't have…
+
+11:28:57 --> 11:29:00
+Speaker 9: an integration with Contentful Personalization audiences.
+
+11:29:00 --> 11:29:03
+Speaker 9: The group is set up within a content entry.
+
+11:29:03 --> 11:29:10
+Speaker 9: So what Denise is showing here is that you build audiences separately in Contentful Personalization,
+
+11:29:10 --> 11:29:13
+Speaker 9: and that's how you build out your experiments.
+
+11:29:13 --> 11:29:14
+Speaker 9: From my understanding,
+
+11:29:14 --> 11:29:16
+Speaker 9: the latest connector doesn't have that.
+
+11:29:16 --> 11:29:18
+Speaker 9: You can't be like,
+
+11:29:18 --> 11:29:18
+Speaker 9: oh,
+
+11:29:18 --> 11:29:24
+Speaker 9: the customer groups in SFCC sort of are exactly in line with contextual personalization audiences.
+
+11:29:24 --> 11:29:25
+Speaker 9: They're slightly different.
+
+11:29:25 --> 11:29:26
+Speaker 9: Got it.
+
+11:29:26 --> 11:29:26
+Speaker 9: Yeah,
+
+11:29:26 --> 11:29:28
+Speaker 9: that makes sense.
+
+11:29:28 --> 11:29:28
+Speaker 9: Yeah.
+
+11:29:28 --> 11:29:28
+Speaker 8: Okay,
+
+11:29:28 --> 11:29:30
+Speaker 8: where is that disconnect?
+
+11:29:30 --> 11:29:32
+Speaker 8: I actually saw a presentation someone sent me recently,
+
+11:29:32 --> 11:29:34
+Speaker 8: I'm trying to remember their name,
+
+11:29:34 --> 11:29:38
+Speaker 8: but my first… it was between Contentful and Marketing Cloud,
+
+11:29:38 --> 11:29:39
+Speaker 8: and my first comment was,
+
+11:29:39 --> 11:29:39
+Speaker 8: well,
+
+11:29:39 --> 11:29:42
+Speaker 8: where does commerce kind of lie in here?
+
+11:29:42 --> 11:29:44
+Speaker 8: And I saw kind of the side-by-sides.
+
+11:29:44 --> 11:29:47
+Speaker 8: But I didn't… I didn't make the connection between,
+
+11:29:47 --> 11:29:48
+Speaker 8: yeah,
+
+11:29:48 --> 11:29:49
+Speaker 8: is… like you said,
+
+11:29:49 --> 11:29:53
+Speaker 8: is a… is a customer group the same thing as a segment here?
+
+11:29:53 --> 11:29:54
+Speaker 8: what does the connector pull over?
+
+11:29:54 --> 11:29:57
+Speaker 8: Maybe we can talk a little bit about that and leave the rest,
+
+11:29:57 --> 11:29:58
+Speaker 8: I think,
+
+11:29:58 --> 11:29:59
+Speaker 8: for the rest to just really understand.
+
+11:30:00 --> 11:30:00
+Unknown: Uh,
+
+11:30:00 --> 11:30:01
+Unknown: I mean,
+
+11:30:01 --> 11:30:02
+Unknown: I think…
+
+11:30:02 --> 11:30:02
+Speaker 4: Conceptually,
+
+11:30:02 --> 11:30:03
+Speaker 4: they're similar,
+
+11:30:03 --> 11:30:05
+Speaker 4: but we don't have,
+
+11:30:05 --> 11:30:06
+Speaker 4: um,
+
+11:30:06 --> 11:30:06
+Speaker 4: yet,
+
+11:30:06 --> 11:30:07
+Speaker 4: I think.
+
+11:30:07 --> 11:30:11
+Speaker 4: This is something that is being worked on.
+
+11:30:11 --> 11:30:12
+Speaker 4: Also,
+
+11:30:12 --> 11:30:17
+Speaker 4: I don't know… I don't know Salesforce personalization that well.
+
+11:30:17 --> 11:30:17
+Speaker 4: Um,
+
+11:30:17 --> 11:30:21
+Speaker 4: but does it also use customer groups?
+
+11:30:21 --> 11:30:22
+Speaker 4: Do you know?
+
+11:30:22 --> 11:30:23
+Speaker 4: When you,
+
+11:30:23 --> 11:30:23
+Speaker 8: uh,
+
+11:30:23 --> 11:30:26
+Speaker 8: you talk sales for personalization from the marketing cloud side?
+
+11:30:26 --> 11:30:27
+Speaker 8: Marketing cloud,
+
+11:30:27 --> 11:30:27
+Speaker 8: yeah.
+
+11:30:27 --> 11:30:27
+Speaker 8: Well,
+
+11:30:27 --> 11:30:28
+Speaker 8: I… no,
+
+11:30:28 --> 11:30:29
+Speaker 4: it's… it's different,
+
+11:30:29 --> 11:30:29
+Speaker 4: I mean,
+
+11:30:29 --> 11:30:30
+Speaker 4: it's different,
+
+11:30:30 --> 11:30:31
+Speaker 8: it's a different product,
+
+11:30:31 --> 11:30:32
+Speaker 8: let's put it that way.
+
+11:30:32 --> 11:30:34
+Speaker 8: It's not that there isn't ties into it,
+
+11:30:34 --> 11:30:36
+Speaker 8: but it's a different product.
+
+11:30:36 --> 11:30:36
+Speaker 8: So,
+
+11:30:36 --> 11:30:37
+Speaker 8: at its core level,
+
+11:30:37 --> 11:30:39
+Speaker 8: it is thinking about it differently.
+
+11:30:39 --> 11:30:40
+Speaker 8: That's a safe assumption.
+
+11:30:40 --> 11:30:42
+Speaker 1: Maybe that's a follow-up item on our end,
+
+11:30:42 --> 11:30:46
+Speaker 1: where we can then loop in someone on the personalization side,
+
+11:30:46 --> 11:30:51
+Speaker 1: because it looks to me like last time we talked about where there's a commerce.react framework we can import.
+
+11:30:51 --> 11:30:53
+Speaker 1: There may be templates,
+
+11:30:53 --> 11:31:00
+Speaker 1: but then there may be a need to actually have a pre-populated connector to fetch these customer groups or segments.
+
+11:31:00 --> 11:31:00
+Speaker 1: Yeah,
+
+11:31:00 --> 11:31:02
+Speaker 1: I would agree with that.
+
+11:31:02 --> 11:31:10
+Speaker 8: There's a huge topic for me on just personalization that we're probably not going to get all the way through today,
+
+11:31:10 --> 11:31:13
+Speaker 8: and we should have a call on that specifically.
+
+11:31:13 --> 11:31:16
+Speaker 8: And the person that sent me it was —.
+
+11:31:17 --> 11:31:17
+Speaker 8: John,
+
+11:31:17 --> 11:31:18
+Speaker 8: uh,
+
+11:31:18 --> 11:31:19
+Speaker 8: John Megevna?
+
+11:31:20 --> 11:31:25
+Speaker 8: send me a personalization guidance between Contentful and Salesforce personalization,
+
+11:31:25 --> 11:31:30
+Speaker 8: but it misses the commerce and Contentful story in there,
+
+11:31:30 --> 11:31:31
+Speaker 8: so we…
+
+11:31:32 --> 11:31:34
+Speaker 8: We could probably start from there and go from that,
+
+11:31:34 --> 11:31:35
+Speaker 8: but that's a whole other topic.
+
+11:31:35 --> 11:31:36
+Speaker 8: I would love to explore that.
+
+11:31:36 --> 11:31:40
+Speaker 8: I almost put that in its own little bucket of things we need to figure out,
+
+11:31:40 --> 11:31:41
+Speaker 8: and then we've just got,
+
+11:31:41 --> 11:31:41
+Speaker 8: like,
+
+11:31:41 --> 11:31:42
+Speaker 8: a major content story.
+
+11:31:42 --> 11:31:42
+Speaker 8: Yeah,
+
+11:31:42 --> 11:31:43
+Speaker 4: because,
+
+11:31:43 --> 11:31:44
+Speaker 4: I mean,
+
+11:31:44 --> 11:31:52
+Speaker 4: what we focus on right now in terms of integrations with other CDP sources,
+
+11:31:52 --> 11:31:53
+Speaker 4: et cetera,
+
+11:31:53 --> 11:31:57
+Speaker 4: is primarily on the traits themselves coming in.
+
+11:31:57 --> 11:32:01
+Speaker 4: to Contemple Personalization and using them to build audiences,
+
+11:32:01 --> 11:32:03
+Speaker 4: as I understand it,
+
+11:32:03 --> 11:32:03
+Speaker 4: versus,
+
+11:32:03 --> 11:32:03
+Speaker 4: like,
+
+11:32:03 --> 11:32:06
+Speaker 4: a customer group and an audience,
+
+11:32:06 --> 11:32:07
+Speaker 4: or sort of,
+
+11:32:07 --> 11:32:08
+Speaker 4: like,
+
+11:32:08 --> 11:32:11
+Speaker 4: how do you sync those definitions or membership,
+
+11:32:11 --> 11:32:11
+Speaker 4: like,
+
+11:32:11 --> 11:32:13
+Speaker 4: within that audience?
+
+11:32:13 --> 11:32:16
+Speaker 4: And I think that's something a little bit different.
+
+11:32:16 --> 11:32:20
+Speaker 4: than what we typically do today.
+
+11:32:21 --> 11:32:33
+Speaker 9: This sinking of customer groups and audiences and Contentful personalization is consistently coming up in some of the joint CSM conversations we have going on in flight.
+
+11:32:33 --> 11:32:38
+Speaker 9: It's a key need that these customers are identifying.
+
+11:32:38 --> 11:32:40
+Speaker 9: Not only to just have that linkage,
+
+11:32:40 --> 11:32:41
+Speaker 9: but the customer,
+
+11:32:41 --> 11:32:42
+Speaker 9: like,
+
+11:32:42 --> 11:32:43
+Speaker 9: customers in SFC,
+
+11:32:43 --> 11:32:46
+Speaker 9: have things set up where the customer groups are consistently,
+
+11:32:46 --> 11:32:47
+Speaker 9: uh,
+
+11:32:47 --> 11:32:47
+Speaker 9: you know,
+
+11:32:47 --> 11:32:48
+Speaker 9: updating dynamically too,
+
+11:32:48 --> 11:32:53
+Speaker 9: so making sure that that is carrying over to the audiences and.
+
+11:32:53 --> 11:32:55
+Speaker 9: Contentful personalization is pretty critical,
+
+11:32:55 --> 11:32:56
+Speaker 9: um,
+
+11:32:56 --> 11:32:59
+Speaker 9: for them to actually use Contentful personalization,
+
+11:32:59 --> 11:33:00
+Speaker 9: so…
+
+11:33:00 --> 11:33:01
+Speaker 9: Yep.
+
+11:33:01 --> 11:33:01
+Speaker 9: Yep.
+
+11:33:01 --> 11:33:03
+Unknown: And just so,
+
+11:33:03 --> 11:33:04
+Unknown: um…
+
+11:33:04 --> 11:33:04
+Speaker 3: like,
+
+11:33:04 --> 11:33:07
+Speaker 3: my mental model is a little clear,
+
+11:33:07 --> 11:33:08
+Speaker 3: um,
+
+11:33:08 --> 11:33:09
+Speaker 3: over feedback.
+
+11:33:09 --> 11:33:09
+Speaker 3: So,
+
+11:33:09 --> 11:33:10
+Speaker 3: like,
+
+11:33:10 --> 11:33:11
+Speaker 3: segments or audiences,
+
+11:33:11 --> 11:33:14
+Speaker 3: they're connected to the content layer,
+
+11:33:14 --> 11:33:17
+Speaker 3: and then experimentation is at the experience layer,
+
+11:33:17 --> 11:33:17
+Speaker 3: like…
+
+11:33:18 --> 11:33:18
+Speaker 3: Like,
+
+11:33:18 --> 11:33:21
+Speaker 3: it's fairly complex on our side,
+
+11:33:21 --> 11:33:21
+Speaker 3: too,
+
+11:33:21 --> 11:33:24
+Speaker 3: and how things go up and down,
+
+11:33:24 --> 11:33:26
+Speaker 3: but is that really,
+
+11:33:26 --> 11:33:26
+Speaker 3: like,
+
+11:33:26 --> 11:33:27
+Speaker 3: the product setup?
+
+11:33:27 --> 11:33:28
+Speaker 4: Yeah,
+
+11:33:28 --> 11:33:29
+Speaker 4: I mean,
+
+11:33:29 --> 11:33:29
+Speaker 4: theoretically,
+
+11:33:29 --> 11:33:30
+Speaker 4: I mean.
+
+11:33:30 --> 11:33:31
+Speaker 4: Today,
+
+11:33:31 --> 11:33:32
+Speaker 4: without experience orchestration,
+
+11:33:32 --> 11:33:36
+Speaker 4: you are effectively doing content-level personalization,
+
+11:33:36 --> 11:33:37
+Speaker 4: right?
+
+11:33:37 --> 11:33:44
+Speaker 4: Where we're steering towards is the experience or experience fragment level,
+
+11:33:44 --> 11:33:47
+Speaker 4: so it's a combination of.
+
+11:33:47 --> 11:33:53
+Speaker 4: how you're presenting and what you're presenting to be the preferred mode more,
+
+11:33:53 --> 11:33:53
+Speaker 4: because,
+
+11:33:53 --> 11:33:54
+Speaker 4: like,
+
+11:33:54 --> 11:33:57
+Speaker 4: also what I was talking about earlier,
+
+11:33:57 --> 11:33:59
+Speaker 4: the assembly of the payload,
+
+11:33:59 --> 11:34:00
+Speaker 4: um,
+
+11:34:00 --> 11:34:02
+Speaker 4: is much more straightforward in that.
+
+11:34:02 --> 11:34:03
+Speaker 4: mode,
+
+11:34:03 --> 11:34:07
+Speaker 4: but like the content level personalization is still a possibility.
+
+11:34:07 --> 11:34:11
+Speaker 4: So I don't know if I just confuse things more.
+
+11:34:11 --> 11:34:12
+Speaker 4: No,
+
+11:34:12 --> 11:34:12
+Speaker 4: no,
+
+11:34:12 --> 11:34:13
+Speaker 3: no,
+
+11:34:13 --> 11:34:14
+Speaker 3: it makes sense.
+
+11:34:14 --> 11:34:19
+Speaker 3: And if you are like thinking about it at the experience.
+
+11:34:19 --> 11:34:21
+Speaker 1: You actually define audiences within Contentful,
+
+11:34:21 --> 11:34:29
+Speaker 1: but they can't refer to information or traits that come from customer provided data stores or CDPs.
+
+11:34:29 --> 11:34:30
+Speaker 1: And that should then ideally,
+
+11:34:30 --> 11:34:31
+Speaker 1: um,
+
+11:34:31 --> 11:34:34
+Speaker 1: be… come from… from… from Commerce Cloud customer groups,
+
+11:34:34 --> 11:34:35
+Speaker 1: or something like this.
+
+11:34:35 --> 11:34:38
+Speaker 1: So that… that we essentially refer those trades,
+
+11:34:38 --> 11:34:40
+Speaker 1: or the information about visitors and customers,
+
+11:34:40 --> 11:34:44
+Speaker 1: and leverage them in… in the audience definition here.
+
+11:34:45 --> 11:34:45
+Unknown: Sounds good.
+
+11:34:45 --> 11:34:46
+Speaker 3: Um,
+
+11:34:46 --> 11:34:49
+Speaker 3: and as you all explored at the Experience Lair,
+
+11:34:49 --> 11:34:51
+Speaker 3: we have a lot of learnings,
+
+11:34:51 --> 11:34:52
+Speaker 3: um,
+
+11:34:52 --> 11:34:54
+Speaker 3: that we ended up on a path.
+
+11:34:54 --> 11:34:58
+Speaker 3: That it's actually a little too flexible at the experience layer,
+
+11:34:58 --> 11:34:59
+Speaker 3: like,
+
+11:34:59 --> 11:35:05
+Speaker 3: and so we're actually working through some guardrails on how many you should do at the experience layer,
+
+11:35:05 --> 11:35:06
+Speaker 3: and…
+
+11:35:06 --> 11:35:08
+Speaker 3: Ours sort of works that way,
+
+11:35:08 --> 11:35:13
+Speaker 3: because components and content are always tied up in our system.
+
+11:35:13 --> 11:35:14
+Speaker 3: There's some…
+
+11:35:15 --> 11:35:17
+Speaker 3: We're working through some challenges there around,
+
+11:35:17 --> 11:35:18
+Speaker 3: like,
+
+11:35:18 --> 11:35:19
+Speaker 3: having defaults set up,
+
+11:35:19 --> 11:35:21
+Speaker 3: and how do you reconcile,
+
+11:35:21 --> 11:35:21
+Speaker 3: like,
+
+11:35:21 --> 11:35:24
+Speaker 3: the AND and OR situations of…
+
+11:35:24 --> 11:35:25
+Speaker 3: putting on targeting together.
+
+11:35:25 --> 11:35:26
+Speaker 3: So yeah,
+
+11:35:26 --> 11:35:29
+Speaker 3: I would be curious how this.
+
+11:35:29 --> 11:35:29
+Speaker 3: Yeah.
+
+11:35:29 --> 11:35:32
+Speaker 3: And one of the things that's coming.
+
+11:35:32 --> 11:35:36
+Speaker 4: I know that we've referred to a couple of times,
+
+11:35:36 --> 11:35:43
+Speaker 4: which maybe touches on your last point a bit that we're we're still honestly working through ourselves,
+
+11:35:43 --> 11:35:44
+Speaker 4: which is.
+
+11:35:44 --> 11:35:44
+Speaker 4: Um,
+
+11:35:44 --> 11:35:47
+Speaker 4: I'm… we mentioned dynamic experiences,
+
+11:35:47 --> 11:35:50
+Speaker 4: or think of it as,
+
+11:35:50 --> 11:35:50
+Speaker 4: like,
+
+11:35:50 --> 11:35:54
+Speaker 4: other parameter kind of experiences that could…
+
+11:35:54 --> 11:35:55
+Speaker 4: um,
+
+11:35:55 --> 11:35:57
+Speaker 4: feed into what's delivered.
+
+11:35:57 --> 11:35:58
+Speaker 4: So there's,
+
+11:35:58 --> 11:35:59
+Speaker 4: potentially,
+
+11:35:59 --> 11:36:00
+Speaker 4: you have,
+
+11:36:00 --> 11:36:00
+Speaker 4: like,
+
+11:36:00 --> 11:36:01
+Speaker 4: things.
+
+11:36:01 --> 11:36:06
+Speaker 4: the way we envision it is some of the things that you're controlling,
+
+11:36:06 --> 11:36:07
+Speaker 4: like,
+
+11:36:07 --> 11:36:07
+Speaker 4: say,
+
+11:36:07 --> 11:36:09
+Speaker 4: your product ID,
+
+11:36:09 --> 11:36:09
+Speaker 4: right,
+
+11:36:09 --> 11:36:17
+Speaker 4: would be controlled through a parameter that comes in from the front end to sort of fetch the right experience.
+
+11:36:17 --> 11:36:18
+Speaker 4: In addition,
+
+11:36:18 --> 11:36:21
+Speaker 4: there could be parameters about the visitor,
+
+11:36:21 --> 11:36:26
+Speaker 4: and those two things then need to be able to interact.
+
+11:36:26 --> 11:36:28
+Speaker 4: So in a dynamic experience,
+
+11:36:28 --> 11:36:30
+Speaker 4: you have some content.
+
+11:36:30 --> 11:36:32
+Speaker 4: that is sort of,
+
+11:36:32 --> 11:36:32
+Speaker 4: oh,
+
+11:36:32 --> 11:36:34
+Speaker 4: based on this product,
+
+11:36:34 --> 11:36:39
+Speaker 4: and then you can have a layer of content that is based on,
+
+11:36:39 --> 11:36:40
+Speaker 4: it is this person.
+
+11:36:40 --> 11:36:41
+Speaker 4: So therefore,
+
+11:36:41 --> 11:36:41
+Speaker 4: there's,
+
+11:36:41 --> 11:36:42
+Speaker 4: like,
+
+11:36:42 --> 11:36:47
+Speaker 4: there is an interaction between those two things to deliver for this particular visitor,
+
+11:36:47 --> 11:36:49
+Speaker 4: for this particular product.
+
+11:36:49 --> 11:36:51
+Speaker 4: What is the experience?
+
+11:36:51 --> 11:36:55
+Speaker 4: And so we're building that together in experience orchestration.
+
+11:36:55 --> 11:36:56
+Speaker 4: Got it,
+
+11:36:56 --> 11:36:56
+Speaker 4: and okay.
+
+11:36:56 --> 11:36:59
+Speaker 4: That's kind of what you were getting at,
+
+11:36:59 --> 11:36:59
+Speaker 4: Ashani.
+
+11:36:59 --> 11:37:00
+Speaker 4: Yeah,
+
+11:37:00 --> 11:37:00
+Speaker 3: yeah,
+
+11:37:00 --> 11:37:06
+Speaker 3: and we also… we… we consider a third dimension with the locale that the site is supported in.
+
+11:37:06 --> 11:37:06
+Speaker 3: Ah,
+
+11:37:06 --> 11:37:06
+Speaker 3: yeah,
+
+11:37:06 --> 11:37:07
+Speaker 3: yeah,
+
+11:37:07 --> 11:37:07
+Speaker 3: yeah.
+
+11:37:07 --> 11:37:09
+Speaker 3: That also kind of plays a role in…
+
+11:37:09 --> 11:37:20
+Speaker 4: Yeah So let me Yeah And we do we also have in experiences I've just got to go to another demo or really.
+
+11:37:20 --> 11:37:21
+Speaker 4: Quick,
+
+11:37:21 --> 11:37:23
+Speaker 4: we do handle locales,
+
+11:37:23 --> 11:37:23
+Speaker 4: um,
+
+11:37:23 --> 11:37:26
+Speaker 4: as part of the…
+
+11:37:26 --> 11:37:29
+Speaker 4: Um experience process.
+
+11:37:30 --> 11:37:31
+Unknown: And so,
+
+11:37:31 --> 11:37:31
+Speaker 4: similarly,
+
+11:37:31 --> 11:37:33
+Speaker 4: I guess the way,
+
+11:37:33 --> 11:37:35
+Speaker 4: as I show these different things,
+
+11:37:35 --> 11:37:45
+Speaker 4: the way to think about is these different dimensions of how do I get the right data and content for this experience,
+
+11:37:45 --> 11:37:46
+Speaker 4: for this visitor?
+
+11:37:46 --> 11:37:54
+Speaker 4: is kind of like a key value unlock that we're doing through experience orchestration.
+
+11:37:54 --> 11:37:57
+Speaker 4: So that's effectively what the orchestration is.
+
+11:37:57 --> 11:37:58
+Speaker 4: Like,
+
+11:37:58 --> 11:37:59
+Speaker 4: for this,
+
+11:37:59 --> 11:37:59
+Speaker 4: um,
+
+11:37:59 --> 11:38:00
+Speaker 4: parameter,
+
+11:38:00 --> 11:38:01
+Speaker 4: for this person,
+
+11:38:01 --> 11:38:03
+Speaker 4: for this locale.
+
+11:38:03 --> 11:38:06
+Speaker 4: Contentful is now taking more responsibility,
+
+11:38:06 --> 11:38:07
+Speaker 4: honestly,
+
+11:38:07 --> 11:38:09
+Speaker 4: for finding all the content,
+
+11:38:09 --> 11:38:10
+Speaker 4: assembling that,
+
+11:38:10 --> 11:38:12
+Speaker 4: and delivering that.
+
+11:38:12 --> 11:38:12
+Speaker 4: So,
+
+11:38:12 --> 11:38:13
+Speaker 4: um,
+
+11:38:13 --> 11:38:15
+Speaker 4: we also handle locale,
+
+11:38:15 --> 11:38:20
+Speaker 4: so that one just wasn't turned on in the other…
+
+11:38:20 --> 11:38:21
+Speaker 4: Um…
+
+11:38:21 --> 11:38:23
+Speaker 4: the other,
+
+11:38:23 --> 11:38:23
+Speaker 4: uh,
+
+11:38:23 --> 11:38:26
+Speaker 4: demo that I was showing.
+
+11:38:28 --> 11:38:28
+Unknown: Um,
+
+11:38:28 --> 11:38:30
+Speaker 4: so you can see here,
+
+11:38:30 --> 11:38:30
+Speaker 4: like,
+
+11:38:30 --> 11:38:32
+Speaker 4: I can actually,
+
+11:38:32 --> 11:38:34
+Speaker 4: um… and when you fetch an experience,
+
+11:38:34 --> 11:38:39
+Speaker 4: you can specify the locale so that it'll actually find and return,
+
+11:38:39 --> 11:38:39
+Speaker 4: like,
+
+11:38:39 --> 11:38:40
+Speaker 4: the right,
+
+11:38:40 --> 11:38:40
+Speaker 4: uh,
+
+11:38:40 --> 11:38:42
+Speaker 4: content for this.
+
+11:38:42 --> 11:38:46
+Speaker 4: So if I move down so you can actually see that…
+
+11:38:46 --> 11:38:46
+Speaker 4: Like,
+
+11:38:46 --> 11:38:48
+Speaker 4: in this example,
+
+11:38:48 --> 11:38:50
+Speaker 4: this content.
+
+11:38:50 --> 11:38:50
+Speaker 4: um,
+
+11:38:50 --> 11:39:01
+Speaker 4: that's available in German and translated in German is something that our experience delivery will resolve for you.
+
+11:39:01 --> 11:39:01
+Speaker 4: Right?
+
+11:39:01 --> 11:39:06
+Speaker 4: So the locale is expected to be something that is,
+
+11:39:06 --> 11:39:06
+Speaker 4: um,
+
+11:39:06 --> 11:39:08
+Speaker 4: sent in the request.
+
+11:39:08 --> 11:39:12
+Speaker 4: One thing I haven't touched on at all,
+
+11:39:12 --> 11:39:14
+Speaker 4: and I don't want to,
+
+11:39:14 --> 11:39:14
+Speaker 4: like,
+
+11:39:14 --> 11:39:16
+Speaker 4: confuse things too much,
+
+11:39:16 --> 11:39:18
+Speaker 4: but in experience orchestration,
+
+11:39:18 --> 11:39:20
+Speaker 4: we are taking responsibility.
+
+11:39:20 --> 11:39:23
+Speaker 4: for some of what we call the destination nodes,
+
+11:39:23 --> 11:39:24
+Speaker 4: or the URLs.
+
+11:39:24 --> 11:39:25
+Speaker 4: So,
+
+11:39:25 --> 11:39:25
+Speaker 4: like,
+
+11:39:25 --> 11:39:28
+Speaker 4: based on… this is what we call nodes.
+
+11:39:28 --> 11:39:33
+Speaker 4: I don't think I have it all hooked up here right now,
+
+11:39:33 --> 11:39:33
+Speaker 4: but basically,
+
+11:39:33 --> 11:39:36
+Speaker 4: you can map this experience ties to,
+
+11:39:36 --> 11:39:36
+Speaker 4: like,
+
+11:39:36 --> 11:39:37
+Speaker 4: this.
+
+11:39:37 --> 11:39:39
+Speaker 4: effectively slug in your path.
+
+11:39:39 --> 11:39:49
+Speaker 4: And so you can call via the path that will find the experience and do all this stuff that we were just talking about.
+
+11:39:49 --> 11:39:50
+Speaker 4: So traditionally,
+
+11:39:50 --> 11:39:56
+Speaker 4: like the slug was just part of the content that you had to use to fetch.
+
+11:39:56 --> 11:40:01
+Speaker 4: But we're taking on actually more responsibility to allow the front end.
+
+11:40:01 --> 11:40:04
+Speaker 4: to just call based on a path,
+
+11:40:04 --> 11:40:05
+Speaker 4: and we will,
+
+11:40:05 --> 11:40:06
+Speaker 4: um,
+
+11:40:06 --> 11:40:07
+Speaker 4: using this mapping,
+
+11:40:07 --> 11:40:10
+Speaker 4: resolve it to what experience should be fetched.
+
+11:40:10 --> 11:40:14
+Speaker 4: And one of those parameters could be locale,
+
+11:40:14 --> 11:40:14
+Speaker 4: also.
+
+11:40:14 --> 11:40:15
+Unknown: Um,
+
+11:40:15 --> 11:40:17
+Speaker 4: so hopefully that's,
+
+11:40:17 --> 11:40:17
+Speaker 4: like,
+
+11:40:17 --> 11:40:20
+Speaker 4: a very high level,
+
+11:40:20 --> 11:40:22
+Speaker 4: but if I go into,
+
+11:40:22 --> 11:40:23
+Speaker 4: um,
+
+11:40:23 --> 11:40:25
+Speaker 4: the content itself,
+
+11:40:25 --> 11:40:25
+Speaker 4: um.
+
+11:40:25 --> 11:40:28
+Speaker 4: Like you can see,
+
+11:40:28 --> 11:40:29
+Speaker 4: let's see,
+
+11:40:29 --> 11:40:31
+Speaker 4: where'd it go?
+
+11:40:31 --> 11:40:34
+Speaker 4: The active locales for this content.
+
+11:40:34 --> 11:40:46
+Speaker 4: So content can be also managed and available to specific locales or to all locales that you support.
+
+11:40:46 --> 11:40:48
+Speaker 4: We are… we are in beta,
+
+11:40:48 --> 11:40:50
+Speaker 4: we have a,
+
+11:40:50 --> 11:40:50
+Speaker 4: like,
+
+11:40:50 --> 11:40:53
+Speaker 4: a much more robust translation product,
+
+11:40:53 --> 11:40:53
+Speaker 4: um,
+
+11:40:53 --> 11:40:57
+Speaker 4: that is something that's in beta right now,
+
+11:40:57 --> 11:41:01
+Speaker 4: so it'll just manage the translation and review process.
+
+11:41:01 --> 11:41:04
+Speaker 4: even more robustly than we do today.
+
+11:41:04 --> 11:41:05
+Speaker 4: So today,
+
+11:41:05 --> 11:41:05
+Speaker 4: um,
+
+11:41:05 --> 11:41:11
+Speaker 4: translation often could be done through a TMS or other external system,
+
+11:41:11 --> 11:41:14
+Speaker 4: especially when a lot of languages are involved.
+
+11:41:14 --> 11:41:15
+Speaker 4: Um,
+
+11:41:15 --> 11:41:19
+Speaker 4: so this is a product that's actually in beta.
+
+11:41:19 --> 11:41:20
+Speaker 4: Right now,
+
+11:41:20 --> 11:41:20
+Speaker 4: to,
+
+11:41:20 --> 11:41:21
+Speaker 4: like,
+
+11:41:21 --> 11:41:25
+Speaker 4: have a more fully embedded translations workflow in Kentucky.
+
+11:41:26 --> 11:41:27
+Unknown: The locales,
+
+11:41:27 --> 11:41:35
+Speaker 4: the translated content is managed in Contentful and delivery of it managed through Contentful.
+
+11:41:35 --> 11:41:37
+Speaker 1: It's a quick time check.
+
+11:41:37 --> 11:41:41
+Speaker 1: Do we want to talk about potential next steps here?
+
+11:41:41 --> 11:41:42
+Speaker 1: Because I think,
+
+11:41:42 --> 11:41:42
+Speaker 1: Shani,
+
+11:41:42 --> 11:41:43
+Speaker 1: I think,
+
+11:41:43 --> 11:41:45
+Speaker 1: did we cover most of the questions,
+
+11:41:45 --> 11:41:47
+Speaker 1: or do we have…
+
+11:41:47 --> 11:41:48
+Speaker 3: Yeah,
+
+11:41:48 --> 11:41:50
+Speaker 3: I think I have a level of understanding.
+
+11:41:50 --> 11:41:55
+Speaker 1: Because one thing we talked about is maybe we… do we need a smaller group?
+
+11:41:55 --> 11:41:56
+Speaker 1: I don't know,
+
+11:41:56 --> 11:41:57
+Speaker 1: because what I see,
+
+11:41:57 --> 11:41:58
+Speaker 1: there's probably… I think,
+
+11:41:58 --> 11:41:59
+Speaker 1: Ishani,
+
+11:41:59 --> 11:42:02
+Speaker 1: looks like you are on the page builder side.
+
+11:42:02 --> 11:42:02
+Speaker 1: Um,
+
+11:42:02 --> 11:42:06
+Speaker 1: so maybe there's a way to connect you,
+
+11:42:06 --> 11:42:06
+Speaker 1: Denise,
+
+11:42:06 --> 11:42:07
+Speaker 1: with Ishani,
+
+11:42:07 --> 11:42:11
+Speaker 1: maybe another one on our side to look at this.
+
+11:42:11 --> 11:42:16
+Speaker 1: there may be a need to connect the backend folks,
+
+11:42:16 --> 11:42:16
+Speaker 1: like,
+
+11:42:16 --> 11:42:17
+Speaker 1: um,
+
+11:42:17 --> 11:42:17
+Speaker 1: Zach,
+
+11:42:17 --> 11:42:17
+Speaker 1: Alice,
+
+11:42:17 --> 11:42:18
+Speaker 1: um,
+
+11:42:18 --> 11:42:20
+Speaker 1: maybe with some other people on,
+
+11:42:20 --> 11:42:21
+Speaker 1: on,
+
+11:42:21 --> 11:42:23
+Speaker 1: on the Commerce Star side.
+
+11:42:23 --> 11:42:24
+Speaker 1: What's a good way,
+
+11:42:24 --> 11:42:29
+Speaker 1: or do we want to have a joint session as a next step to look at personalization,
+
+11:42:29 --> 11:42:31
+Speaker 1: or what's a good way forward here?
+
+11:42:37 --> 11:42:37
+Unknown: Uh,
+
+11:42:37 --> 11:42:38
+Unknown: I'm curious,
+
+11:42:38 --> 11:42:39
+Speaker 3: Leonard,
+
+11:42:39 --> 11:42:40
+Speaker 3: what are your thoughts?
+
+11:42:40 --> 11:42:46
+Speaker 3: I'm happy to set time with Denise one-on-one and kind of share notes between Page Designer and Excel,
+
+11:42:46 --> 11:42:46
+Speaker 3: and…
+
+11:42:46 --> 11:42:47
+Speaker 3: Because then,
+
+11:42:47 --> 11:42:47
+Speaker 1: essentially,
+
+11:42:47 --> 11:42:49
+Speaker 1: our… to then get to,
+
+11:42:49 --> 11:42:50
+Speaker 1: um,
+
+11:42:50 --> 11:42:52
+Speaker 1: some product hypotheses on… on both ends,
+
+11:42:52 --> 11:42:58
+Speaker 1: and so where… where is… what do we need to do on our end?
+
+11:42:58 --> 11:42:59
+Speaker 1: Where is some prepackaging…
+
+11:42:59 --> 11:43:00
+Speaker 1: uh,
+
+11:43:00 --> 11:43:03
+Speaker 1: ability to make it easier for then-joined customers,
+
+11:43:03 --> 11:43:03
+Speaker 1: um,
+
+11:43:03 --> 11:43:05
+Speaker 1: to actually kickstart from day one,
+
+11:43:05 --> 11:43:06
+Speaker 1: uh,
+
+11:43:06 --> 11:43:07
+Speaker 1: at high speed.
+
+11:43:07 --> 11:43:08
+Speaker 1: And then,
+
+11:43:08 --> 11:43:08
+Speaker 1: Carson,
+
+11:43:08 --> 11:43:11
+Speaker 4: I don't know if there's a third… well,
+
+11:43:11 --> 11:43:12
+Speaker 4: there's probably three,
+
+11:43:12 --> 11:43:12
+Speaker 4: right?
+
+11:43:12 --> 11:43:14
+Speaker 4: We have the page building,
+
+11:43:14 --> 11:43:16
+Speaker 4: we have the backend,
+
+11:43:16 --> 11:43:17
+Speaker 4: sort of,
+
+11:43:17 --> 11:43:18
+Speaker 4: data and referencing,
+
+11:43:18 --> 11:43:19
+Speaker 4: and we have personalization.
+
+11:43:19 --> 11:43:20
+Speaker 4: probably three.
+
+11:43:20 --> 11:43:21
+Speaker 4: I might introduce,
+
+11:43:21 --> 11:43:22
+Speaker 4: like,
+
+11:43:22 --> 11:43:23
+Speaker 4: a fourth.
+
+11:43:23 --> 11:43:29
+Speaker 4: This is more… I just don't know enough to know whether it's something which is,
+
+11:43:29 --> 11:43:30
+Speaker 4: um,
+
+11:43:30 --> 11:43:33
+Speaker 4: kind of what we touched on last time,
+
+11:43:33 --> 11:43:33
+Speaker 4: like,
+
+11:43:33 --> 11:43:35
+Speaker 4: the MRT level.
+
+11:43:35 --> 11:43:38
+Speaker 4: And whether there's anything there… I don't know,
+
+11:43:38 --> 11:43:39
+Speaker 4: Karsten,
+
+11:43:39 --> 11:43:42
+Speaker 4: if that's something that's come up in…
+
+11:43:42 --> 11:43:44
+Speaker 4: in any of the,
+
+11:43:44 --> 11:43:44
+Speaker 4: kind of,
+
+11:43:44 --> 11:43:50
+Speaker 4: platform and the Hyperforce and all that work that's been going on,
+
+11:43:50 --> 11:43:51
+Speaker 4: but it's basically,
+
+11:43:51 --> 11:43:52
+Speaker 4: would that be,
+
+11:43:52 --> 11:43:53
+Speaker 4: like,
+
+11:43:53 --> 11:43:58
+Speaker 4: an option in a Contentful world to have an MRT option?
+
+11:43:58 --> 11:43:58
+Speaker 4: Like,
+
+11:43:58 --> 11:44:01
+Speaker 1: we have… Help me with MRT means… Machine runtime.
+
+11:44:01 --> 11:44:03
+Speaker 4: So it's basically,
+
+11:44:03 --> 11:44:03
+Speaker 4: like,
+
+11:44:03 --> 11:44:05
+Speaker 4: the way I understood it,
+
+11:44:05 --> 11:44:08
+Speaker 4: you guys correct me if I'm wrong,
+
+11:44:08 --> 11:44:09
+Speaker 4: is like a Vercel,
+
+11:44:09 --> 11:44:10
+Speaker 4: kind of.
+
+11:44:10 --> 11:44:11
+Speaker 4: alternative that is fully,
+
+11:44:11 --> 11:44:12
+Speaker 4: like,
+
+11:44:12 --> 11:44:12
+Speaker 4: Salesforce managed.
+
+11:44:12 --> 11:44:14
+Speaker 4: They don't want to use the hosting layer,
+
+11:44:14 --> 11:44:15
+Speaker 4: right?
+
+11:44:15 --> 11:44:17
+Speaker 8: That's the thing that Contentful doesn't have.
+
+11:44:17 --> 11:44:18
+Speaker 8: So when we keep talking Contentful,
+
+11:44:18 --> 11:44:21
+Speaker 8: that's what I want to make sure we remember,
+
+11:44:21 --> 11:44:25
+Speaker 8: is that Contentful doesn't have the surface in which it's displayed to the customer.
+
+11:44:25 --> 11:44:25
+Speaker 8: Correct.
+
+11:44:25 --> 11:44:26
+Speaker 8: Typically,
+
+11:44:26 --> 11:44:27
+Speaker 8: they're using something like Vercel,
+
+11:44:27 --> 11:44:27
+Speaker 8: right?
+
+11:44:27 --> 11:44:28
+Speaker 8: So,
+
+11:44:28 --> 11:44:31
+Speaker 8: what we do with the MRT is we can surface it through that.
+
+11:44:31 --> 11:44:32
+Speaker 8: So,
+
+11:44:32 --> 11:44:33
+Speaker 8: that's kind of a perfect pairing,
+
+11:44:33 --> 11:44:34
+Speaker 8: where,
+
+11:44:34 --> 11:44:34
+Speaker 8: hey,
+
+11:44:34 --> 11:44:35
+Speaker 8: we've got this MRT,
+
+11:44:35 --> 11:44:37
+Speaker 8: we've got Storefront running on it,
+
+11:44:37 --> 11:44:39
+Speaker 8: we can really run anything on it,
+
+11:44:39 --> 11:44:40
+Speaker 8: it's just React,
+
+11:44:40 --> 11:44:40
+Speaker 8: kind of.
+
+11:44:40 --> 11:44:41
+Speaker 8: tech stack,
+
+11:44:41 --> 11:44:44
+Speaker 8: and then we could surface content through it,
+
+11:44:44 --> 11:44:44
+Speaker 8: so,
+
+11:44:44 --> 11:44:44
+Speaker 8: yeah.
+
+11:44:45 --> 11:44:46
+Speaker 4: Okay.
+
+11:44:46 --> 11:44:47
+Speaker 4: Because I will say,
+
+11:44:47 --> 11:44:48
+Speaker 4: Karsten,
+
+11:44:48 --> 11:44:52
+Speaker 4: that at least from notes I've seen that has come up,
+
+11:44:52 --> 11:44:55
+Speaker 4: like in terms of with existing Salesforce or Commerce,
+
+11:44:55 --> 11:44:57
+Speaker 4: I'm not familiar with that.
+
+11:44:57 --> 11:44:58
+Speaker 1: Then my question is,
+
+11:44:58 --> 11:45:00
+Speaker 1: are you co-selling?
+
+11:45:00 --> 11:45:04
+Speaker 1: Do you have your own MRT or are you using Vercel?
+
+11:45:04 --> 11:45:06
+Speaker 8: We don't use Vercel.
+
+11:45:06 --> 11:45:12
+Speaker 8: We have our own hosted MRT with an entire team that supports and runs it.
+
+11:45:12 --> 11:45:15
+Speaker 1: I've seen questions probably the same like you,
+
+11:45:15 --> 11:45:15
+Speaker 1: Denise.
+
+11:45:15 --> 11:45:20
+Speaker 1: Can we — because we stopped reselling Vercel in October.
+
+11:45:20 --> 11:45:21
+Speaker 1: Um,
+
+11:45:21 --> 11:45:23
+Speaker 1: so that is something…
+
+11:45:23 --> 11:45:24
+Speaker 1: Anyway,
+
+11:45:24 --> 11:45:27
+Speaker 4: that's like a… so maybe it's not with you guys,
+
+11:45:27 --> 11:45:29
+Speaker 4: is that right,
+
+11:45:29 --> 11:45:29
+Speaker 4: Lennart?
+
+11:45:29 --> 11:45:29
+Speaker 4: That's,
+
+11:45:29 --> 11:45:30
+Speaker 4: like,
+
+11:45:30 --> 11:45:31
+Speaker 4: a different team.
+
+11:45:31 --> 11:45:31
+Speaker 8: What,
+
+11:45:31 --> 11:45:32
+Speaker 8: the MRT?
+
+11:45:32 --> 11:45:33
+Speaker 8: Yeah.
+
+11:45:33 --> 11:45:33
+Speaker 8: No,
+
+11:45:33 --> 11:45:35
+Speaker 8: it's all me.
+
+11:45:35 --> 11:45:36
+Speaker 8: Oh,
+
+11:45:36 --> 11:45:37
+Speaker 4: it's you.
+
+11:45:37 --> 11:45:37
+Speaker 4: OK.
+
+11:45:38 --> 11:45:38
+Speaker 4: Drew,
+
+11:45:38 --> 11:45:40
+Speaker 3: who was on the call earlier,
+
+11:45:40 --> 11:45:40
+Speaker 3: he… Yeah,
+
+11:45:40 --> 11:45:42
+Speaker 8: Drew is the actual PM,
+
+11:45:42 --> 11:45:42
+Speaker 8: I'm the… Oh,
+
+11:45:42 --> 11:45:43
+Speaker 8: okay.
+
+11:45:43 --> 11:45:44
+Speaker 8: I'm Drew's manager,
+
+11:45:44 --> 11:45:44
+Speaker 8: yeah.
+
+11:45:44 --> 11:45:46
+Speaker 8: I would just add that as,
+
+11:45:46 --> 11:45:46
+Speaker 4: like,
+
+11:45:46 --> 11:45:46
+Speaker 4: a… Yeah,
+
+11:45:46 --> 11:45:48
+Speaker 4: let me add this,
+
+11:45:48 --> 11:45:49
+Speaker 4: and then… Then let's,
+
+11:45:49 --> 11:45:50
+Speaker 1: let's… we need to,
+
+11:45:50 --> 11:45:51
+Speaker 1: because on our end,
+
+11:45:51 --> 11:45:54
+Speaker 1: we need to figure out who's the right person to,
+
+11:45:54 --> 11:45:54
+Speaker 1: um…
+
+11:45:54 --> 11:45:55
+Speaker 1: connect to.
+
+11:45:55 --> 11:45:56
+Speaker 1: It's true.
+
+11:45:56 --> 11:45:57
+Speaker 1: Yeah,
+
+11:45:57 --> 11:46:01
+Speaker 8: it's true if you want to talk MRT integration stuff.
+
+11:46:01 --> 11:46:02
+Speaker 8: Okay.
+
+11:46:02 --> 11:46:02
+Speaker 1: Um,
+
+11:46:02 --> 11:46:07
+Speaker 1: who would… who would be the back-end PM on your end?
+
+11:46:07 --> 11:46:08
+Speaker 1: Is that…
+
+11:46:08 --> 11:46:09
+Speaker 1: Is that Luke,
+
+11:46:09 --> 11:46:10
+Speaker 1: or to,
+
+11:46:10 --> 11:46:10
+Speaker 1: uh,
+
+11:46:10 --> 11:46:12
+Speaker 1: to talk about this whole,
+
+11:46:12 --> 11:46:14
+Speaker 1: how do we access,
+
+11:46:14 --> 11:46:14
+Speaker 1: um,
+
+11:46:14 --> 11:46:17
+Speaker 1: how do we link out to your,
+
+11:46:17 --> 11:46:19
+Speaker 1: your backend to fetch more intelligently,
+
+11:46:19 --> 11:46:20
+Speaker 1: uh,
+
+11:46:20 --> 11:46:21
+Speaker 1: product information?
+
+11:46:22 --> 11:46:26
+Speaker 8: I think that's… I'm trying to think who would be best for that.
+
+11:46:26 --> 11:46:27
+Speaker 8: It's…
+
+11:46:27 --> 11:46:28
+Speaker 8: This is for,
+
+11:46:28 --> 11:46:29
+Speaker 8: like,
+
+11:46:29 --> 11:46:29
+Speaker 8: gathering,
+
+11:46:29 --> 11:46:30
+Speaker 8: like,
+
+11:46:30 --> 11:46:32
+Speaker 8: product information through the API.
+
+11:46:32 --> 11:46:33
+Speaker 8: It's so established,
+
+11:46:33 --> 11:46:34
+Speaker 8: we don't have,
+
+11:46:34 --> 11:46:34
+Speaker 8: like,
+
+11:46:34 --> 11:46:36
+Speaker 8: some person running a track on it,
+
+11:46:36 --> 11:46:38
+Speaker 8: because it's just been there forever.
+
+11:46:38 --> 11:46:38
+Speaker 8: Honestly,
+
+11:46:38 --> 11:46:41
+Speaker 8: almost anybody could help you with this topic.
+
+11:46:41 --> 11:46:41
+Speaker 8: From,
+
+11:46:41 --> 11:46:42
+Speaker 8: I mean,
+
+11:46:42 --> 11:46:44
+Speaker 8: if Sean is on your side,
+
+11:46:44 --> 11:46:46
+Speaker 8: Andrew could probably help.
+
+11:46:46 --> 11:46:46
+Speaker 8: Um,
+
+11:46:46 --> 11:46:49
+Speaker 8: let's just re… let's just set the meeting up with the agenda items,
+
+11:46:49 --> 11:46:51
+Speaker 8: and then we'll get there… we'.
+
+11:46:51 --> 11:46:51
+Speaker 8: Honestly,
+
+11:46:51 --> 11:46:53
+Speaker 8: Drew could have that conversation,
+
+11:46:53 --> 11:46:54
+Speaker 8: too.
+
+11:46:54 --> 11:46:55
+Speaker 8: It's a pretty straightforward path.
+
+11:46:55 --> 11:46:57
+Speaker 8: Okay.
+
+11:46:58 --> 11:47:01
+Speaker 8: we have a whole layer that we call SCAPI,
+
+11:47:01 --> 11:47:03
+Speaker 8: so this is the commerce API layer,
+
+11:47:03 --> 11:47:07
+Speaker 8: and that's everything that our storefront uses is entirely through APIs.
+
+11:47:07 --> 11:47:08
+Speaker 8: Every piece of product information,
+
+11:47:08 --> 11:47:10
+Speaker 8: every piece of content information,
+
+11:47:10 --> 11:47:14
+Speaker 8: everything that's surfaced on the storefront that is running on this MRT.
+
+11:47:14 --> 11:47:16
+Speaker 8: It's all done through APIs,
+
+11:47:16 --> 11:47:18
+Speaker 8: and anybody can use those,
+
+11:47:18 --> 11:47:19
+Speaker 8: including Contentful.
+
+11:47:19 --> 11:47:21
+Unknown: Got it.
+
+11:47:21 --> 11:47:21
+Speaker 4: So,
+
+11:47:21 --> 11:47:25
+Speaker 4: do we want to have a joint session on personalization,
+
+11:47:25 --> 11:47:29
+Speaker 1: or is… what's a good way of… what's a good next step here?
+
+11:47:29 --> 11:47:34
+Speaker 1: Or do we already want to go into these more specific work streams?
+
+11:47:36 --> 11:47:40
+Speaker 8: I would love to have some sort of personalization thing.
+
+11:47:40 --> 11:47:41
+Speaker 8: To be honest,
+
+11:47:41 --> 11:47:43
+Speaker 8: I'm playing a little bit of…
+
+11:47:43 --> 11:47:43
+Speaker 8: matchmaker,
+
+11:47:43 --> 11:47:44
+Speaker 8: right?
+
+11:47:44 --> 11:47:44
+Speaker 8: Where,
+
+11:47:44 --> 11:47:47
+Speaker 8: you know… Everybody's doing something… this is a real… so,
+
+11:47:47 --> 11:47:49
+Speaker 8: at Salesforce right now,
+
+11:47:49 --> 11:47:51
+Speaker 8: we have a big issue with personalization.
+
+11:47:51 --> 11:47:54
+Speaker 8: There's so many engines driving parts of it,
+
+11:47:54 --> 11:47:56
+Speaker 8: that none of it really makes sense,
+
+11:47:56 --> 11:48:00
+Speaker 8: and I even couldn't articulate with you the way.
+
+11:48:00 --> 11:48:01
+Speaker 8: that I think it's best.
+
+11:48:01 --> 11:48:04
+Speaker 8: I would love to see what each tool does,
+
+11:48:04 --> 11:48:06
+Speaker 8: and then make some decisions on it.
+
+11:48:06 --> 11:48:09
+Speaker 8: But we even have things like the older Einstein engine that's doing,
+
+11:48:09 --> 11:48:09
+Speaker 8: uh,
+
+11:48:09 --> 11:48:10
+Speaker 8: recommendations,
+
+11:48:10 --> 11:48:12
+Speaker 8: and that's part of the personalization story.
+
+11:48:12 --> 11:48:12
+Speaker 8: We,
+
+11:48:12 --> 11:48:12
+Speaker 8: of course,
+
+11:48:12 --> 11:48:15
+Speaker 8: have the P13N that's part of Marketing Cloud.
+
+11:48:15 --> 11:48:16
+Speaker 8: You have stuff within Contentful.
+
+11:48:16 --> 11:48:18
+Speaker 8: So everybody's taking a tiny piece of it,
+
+11:48:18 --> 11:48:22
+Speaker 8: and none of it fully comes together in a cohesive picture.
+
+11:48:22 --> 11:48:26
+Speaker 8: So there's going to be a lot of work here for us to have that story,
+
+11:48:26 --> 11:48:29
+Speaker 8: but I think we have all the right pieces.
+
+11:48:29 --> 11:48:30
+Speaker 8: They're just very fragmented.
+
+11:48:30 --> 11:48:31
+Speaker 8: Got it.
+
+11:48:31 --> 11:48:32
+Speaker 1: Let's then bring Andy.
+
+11:48:32 --> 11:48:33
+Speaker 1: He's the co-founder,
+
+11:48:33 --> 11:48:35
+Speaker 1: former CEO of Nineted.
+
+11:48:35 --> 11:48:36
+Speaker 1: That was acquired,
+
+11:48:36 --> 11:48:37
+Speaker 1: I think,
+
+11:48:37 --> 11:48:38
+Speaker 1: two years ago.
+
+11:48:38 --> 11:48:43
+Speaker 1: And I think they built their engine on our own app framework.
+
+11:48:43 --> 11:48:45
+Speaker 1: So it's natively integrated from day one,
+
+11:48:45 --> 11:48:46
+Speaker 1: more or less.
+
+11:48:46 --> 11:48:50
+Speaker 1: We will rebrand our content for personalization as experience optimization.
+
+11:48:50 --> 11:48:57
+Speaker 1: It will be part — it's a capability instead of an add-on moving forward.
+
+11:48:57 --> 11:49:10
+Speaker 1: And that will be monetized with a single value metric that we call monthly active profiles that effectively measures how many profiles do we manage for personalization purposes.
+
+11:49:11 --> 11:49:11
+Speaker 1: Oh,
+
+11:49:11 --> 11:49:12
+Unknown: sorry.
+
+11:49:12 --> 11:49:14
+Unknown: Go ahead and finish your thought.
+
+11:49:14 --> 11:49:15
+Speaker 1: And then,
+
+11:49:15 --> 11:49:15
+Speaker 1: essentially,
+
+11:49:15 --> 11:49:23
+Speaker 1: there is an ongoing discussion with the Salesforce personalization slash marketing cloud personalization slash whatever else is already there,
+
+11:49:23 --> 11:49:26
+Speaker 1: because what we see… we don't,
+
+11:49:26 --> 11:49:27
+Speaker 1: for example,
+
+11:49:27 --> 11:49:29
+Speaker 1: have a product recommendation engine.
+
+11:49:29 --> 11:49:34
+Speaker 1: So this is something where we can talk about in a dedicated session.
+
+11:49:34 --> 11:49:35
+Speaker 1: Yeah.
+
+11:49:35 --> 11:49:37
+Speaker 8: We do have an engine for that.
+
+11:49:37 --> 11:49:38
+Speaker 8: To make it more confusing,
+
+11:49:38 --> 11:49:41
+Speaker 8: there's one other major player in this space,
+
+11:49:41 --> 11:49:43
+Speaker 8: and that is the shopper agent simulate search team.
+
+11:49:43 --> 11:49:43
+Speaker 8: Oh,
+
+11:49:43 --> 11:49:44
+Speaker 8: that's great,
+
+11:49:44 --> 11:49:44
+Speaker 8: yeah.
+
+11:49:44 --> 11:49:45
+Speaker 8: As we speak,
+
+11:49:45 --> 11:49:47
+Speaker 8: we're working on something we call,
+
+11:49:47 --> 11:49:47
+Speaker 8: like,
+
+11:49:47 --> 11:49:48
+Speaker 8: an adaptive experience,
+
+11:49:48 --> 11:49:52
+Speaker 8: whereas the customer's browsing and clicking and looking at content and looking at products,
+
+11:49:52 --> 11:49:54
+Speaker 8: it's building a real-time profile on them,
+
+11:49:54 --> 11:49:57
+Speaker 8: so that it can be either used in a conversation,
+
+11:49:57 --> 11:50:01
+Speaker 8: but it can also potentially be used to shape the browser experience.
+
+11:50:01 --> 11:50:04
+Speaker 8: So that's going to be a big driver of that.
+
+11:50:04 --> 11:50:06
+Speaker 8: So we have a lot of,
+
+11:50:06 --> 11:50:06
+Speaker 8: like,
+
+11:50:06 --> 11:50:07
+Speaker 8: potentially powerful solutions.
+
+11:50:07 --> 11:50:10
+Speaker 8: all I can say right now is through Commerce Cloud,
+
+11:50:10 --> 11:50:14
+Speaker 8: the majority of that is only done through unlocking it in customer groups,
+
+11:50:14 --> 11:50:17
+Speaker 8: which is more powerful than it sounds on that statement,
+
+11:50:17 --> 11:50:20
+Speaker 8: but the engines behind the data and.
+
+11:50:20 --> 11:50:22
+Speaker 8: Better personalization is still being moved on.
+
+11:50:22 --> 11:50:25
+Speaker 8: My vision for it is that we have.
+
+11:50:25 --> 11:50:27
+Speaker 8: My team's also driving this adaptive idea,
+
+11:50:27 --> 11:50:29
+Speaker 8: is we go beyond the segment,
+
+11:50:29 --> 11:50:29
+Speaker 8: right?
+
+11:50:29 --> 11:50:31
+Speaker 8: The idea is that we're moving to hyper-personalization,
+
+11:50:31 --> 11:50:33
+Speaker 8: where we understand what the customer's thinking,
+
+11:50:33 --> 11:50:35
+Speaker 8: and things are actually changing based on who they are,
+
+11:50:35 --> 11:50:36
+Speaker 8: versus just,
+
+11:50:36 --> 11:50:37
+Speaker 8: you're in a group,
+
+11:50:37 --> 11:50:37
+Speaker 8: you've been,
+
+11:50:37 --> 11:50:38
+Speaker 8: you know,
+
+11:50:38 --> 11:50:39
+Speaker 8: you're in the high-spender group,
+
+11:50:39 --> 11:50:41
+Speaker 8: or you're in the new arrival group,
+
+11:50:41 --> 11:50:41
+Speaker 8: like,
+
+11:50:41 --> 11:50:43
+Speaker 8: we want to be more than that.
+
+11:50:45 --> 11:50:45
+Unknown: Okay,
+
+11:50:45 --> 11:50:48
+Speaker 1: so let's then set up one session with Andy,
+
+11:50:48 --> 11:50:50
+Speaker 1: and then on the Contentful team,
+
+11:50:50 --> 11:50:51
+Speaker 1: maybe let's…
+
+11:50:51 --> 11:50:54
+Speaker 1: gather quickly this week to also talk about next steps,
+
+11:50:54 --> 11:50:55
+Speaker 1: how we,
+
+11:50:55 --> 11:50:55
+Speaker 1: how we move,
+
+11:50:55 --> 11:50:57
+Speaker 1: move that forward on,
+
+11:50:57 --> 11:50:57
+Speaker 1: on our side,
+
+11:50:57 --> 11:50:58
+Speaker 1: because we,
+
+11:50:58 --> 11:51:00
+Speaker 1: we also have a lot of people in here.
+
+11:51:00 --> 11:51:01
+Speaker 1: Uh,
+
+11:51:01 --> 11:51:01
+Speaker 1: but it,
+
+11:51:01 --> 11:51:02
+Speaker 1: um,
+
+11:51:02 --> 11:51:02
+Speaker 1: yeah,
+
+11:51:02 --> 11:51:03
+Speaker 1: let's see how that,
+
+11:51:03 --> 11:51:04
+Speaker 1: how that went.
+
+11:51:04 --> 11:51:04
+Speaker 1: Cool.
+
+11:51:05 --> 11:51:06
+Unknown: All right.
+
+11:51:06 --> 11:51:08
+Speaker 1: Thanks a lot.
+
+11:51:08 --> 11:51:10
+Speaker 1: Any final closing thoughts?
+
+11:51:10 --> 11:51:11
+Speaker 9: Anything that's missing?
+
+11:51:11 --> 11:51:12
+Speaker 9: No,
+
+11:51:12 --> 11:51:14
+Speaker 9: thank you for this.
+
+11:51:14 --> 11:51:14
+Speaker 8: Yeah,
+
+11:51:14 --> 11:51:15
+Speaker 8: we're chiseling away at it,
+
+11:51:15 --> 11:51:16
+Speaker 8: you know,
+
+11:51:16 --> 11:51:17
+Speaker 8: I feel like this is a,
+
+11:51:17 --> 11:51:18
+Speaker 8: like a… it's,
+
+11:51:18 --> 11:51:20
+Speaker 8: it's kind of a lot of effort,
+
+11:51:20 --> 11:51:23
+Speaker 8: and it feels like maybe we're not making a ton of progress,
+
+11:51:23 --> 11:51:25
+Speaker 8: but I'm learning a lot,
+
+11:51:25 --> 11:51:26
+Speaker 8: I think I'm profiling.
+
+11:51:26 --> 11:51:26
+Speaker 8: You're getting me.
+
+11:51:26 --> 11:51:27
+Speaker 8: I think that's,
+
+11:51:27 --> 11:51:28
+Speaker 8: that's good.
+
+11:51:28 --> 11:51:28
+Speaker 8: And it's,
+
+11:51:28 --> 11:51:29
+Speaker 8: like.
+
+11:51:32 --> 11:51:32
+Speaker 8: Yeah,
+
+11:51:32 --> 11:51:36
+Speaker 8: we gotta keep a few more with this and get the right… get the right,
+
+11:51:36 --> 11:51:36
+Speaker 8: like,
+
+11:51:36 --> 11:51:38
+Speaker 8: team that follows us along,
+
+11:51:38 --> 11:51:39
+Speaker 8: and we'll get there,
+
+11:51:39 --> 11:51:39
+Speaker 8: but… Yeah.
+
+11:51:39 --> 11:51:40
+Speaker 8: Yeah,
+
+11:51:40 --> 11:51:40
+Speaker 8: other than that,
+
+11:51:40 --> 11:51:42
+Speaker 8: hope everybody has a great holiday.
+
+11:51:42 --> 11:51:42
+Speaker 10: Yeah,
+
+11:51:42 --> 11:51:43
+Speaker 10: you too!
+
+11:51:43 --> 11:51:44
+Speaker 10: See you in the next year!
+
+11:51:44 --> 11:51:45
+Speaker 10: Uh,
+
+11:51:45 --> 11:51:45
+Speaker 10: alright,
+
+11:51:45 --> 11:51:45
+Speaker 10: bye-bye.
+
+11:51:45 --> 11:51:45
+Speaker 10: Alright,
+
+11:51:45 --> 11:51:46
+Speaker 10: thank you!
+
+11:51:46 --> 11:51:46
+Speaker 10: Bye.
+
+11:53:50 --> 11:53:53
+Speaker 10: Fantasy points in four of the last five games.
+
+11:53:53 --> 11:53:55
+Speaker 10: Did you know that since week nine,
+
+11:53:55 --> 11:53:59
+Speaker 11: he's been the 17th best running back in fantasy football since Jacoby Brissett got there?
+
+11:53:59 --> 11:54:00
+Speaker 11: And Jacoby,
+
+11:54:00 --> 11:54:00
+Speaker 11: of course,
+
+11:54:00 --> 11:54:04
+Speaker 11: likes to sort of dump off to the running back as well.
+
+11:54:04 --> 11:54:04
+Speaker 11: He's had…
+
+11:56:32 --> 11:56:33
+Unknown: Bob,
+
+11:56:33 --> 11:56:34
+Speaker 11: they're running.
+
+11:56:34 --> 11:56:37
+Speaker 11: Top five must-start players in fantasy football going into week 14,
+
+11:56:37 --> 11:56:41
+Speaker 11: and number one is your running back who's about to save your season.
+
+11:56:41 --> 11:56:42
+Speaker 12: Let's start with number five,
+
+11:56:42 --> 11:56:43
+Speaker 12: Josh Downs.
+
+11:56:43 --> 11:56:48
+Speaker 12: He's fourth in routes run among the chase receivers since Jordan's team… And you hope that everything's okay right there,
+
+11:56:48 --> 11:56:50
+Speaker 8: because that's a lot of velocity.
+
+11:56:53 --> 11:56:55
+Unknown: And I bailed it out of that.
+
+11:56:56 --> 11:56:58
+Unknown: Cloudy there.
+
+11:57:05 --> 11:57:07
+Speaker 8: Your furnace is simple.
+
+11:57:23 --> 11:57:24
+Unknown: Last chance.
+
+11:57:24 --> 11:57:26
+Unknown: It's like loss.
+
+11:57:28 --> 11:57:31
+Unknown: I'm never going to make her say this again.
+
+11:57:31 --> 11:57:32
+Unknown: I'll change my mind.
+
+11:57:33 --> 11:57:34
+Unknown: Okay.
+
+11:57:34 --> 11:57:35
+Unknown: Thank you,
+
+11:57:35 --> 11:57:35
+Unknown: Bart.
+
+11:57:35 --> 11:57:36
+Unknown: It's Mel Beck.
+
+11:57:40 --> 11:57:41
+Unknown: Okay.
+
+11:57:46 --> 11:57:47
+Unknown: You heard about that?
+
+11:57:47 --> 11:57:48
+Unknown: Oh,
+
+11:57:48 --> 11:57:50
+Unknown: so did they make this make something?
+
+11:57:52 --> 11:57:55
+Unknown: Do you smell what's on your side of the…
+
+11:57:55 --> 11:58:05
+Unknown: Let's start with number five.
+
+11:58:05 --> 11:58:07
+Unknown: from injury when we've died.
+
+11:58:07 --> 11:58:09
+Speaker 12: Gave the father nothing.
+
+11:58:09 --> 11:58:11
+Speaker 12: And he's been even better pushing.
+
+11:58:11 --> 11:58:13
+Unknown: Games this year,
+
+11:58:13 --> 11:58:13
+Speaker 12: anything?
+
+11:58:13 --> 11:58:14
+Speaker 12: Let's just make it tough.
+
+11:58:24 --> 11:58:25
+Unknown: Thank you.
+
+11:58:32 --> 11:58:33
+Unknown: Venezuela.
+
+11:58:53 --> 11:58:54
+Unknown: I don't know.
+
+11:58:54 --> 11:58:56
+Unknown: Did you know?
+
+11:58:56 --> 11:58:57
+Speaker 12: Both.
+
+11:59:01 --> 11:59:04
+Speaker 12: Then you can even put your hand out like this,
+
+11:59:04 --> 11:59:06
+Speaker 12: or you keep it like this.
+
+11:59:06 --> 11:59:07
+Unknown: See how many parks.
+
+11:59:08 --> 11:59:11
+Unknown: Sounds like a great game.
+
+11:59:11 --> 11:59:11
+Unknown: It's okay.
+
+11:59:11 --> 11:59:13
+Unknown: It's very good confidence.
+
+11:59:13 --> 11:59:14
+Unknown: Okay.
+
+11:59:14 --> 11:59:18
+Unknown: And then one of us who's overturned it has to send,
+
+11:59:18 --> 11:59:18
+Unknown: say,
+
+11:59:18 --> 11:59:19
+Unknown: a number.
+
+11:59:19 --> 11:59:23
+Unknown: That is in the multiplication of fives.
+
+11:59:23 --> 11:59:24
+Unknown: Yes,
+
+11:59:24 --> 11:59:25
+Unknown: of course.
+
+11:59:25 --> 11:59:30
+Unknown: Because they're flattened between our four of us.
+
+11:59:30 --> 11:59:32
+Unknown: So beyond,
+
+11:59:32 --> 11:59:32
+Unknown: say,
+
+11:59:32 --> 11:59:35
+Unknown: zero up to 20.
+
+11:59:35 --> 11:59:37
+Unknown: One,
+
+11:59:37 --> 11:59:40
+Unknown: two,
+
+11:59:40 --> 11:59:43
+Unknown: three.
+
+11:59:43 --> 11:59:45
+Unknown: Why are you looking at me like that?
+
+11:59:50 --> 11:59:51
+Speaker 12: I do not understand this game.
+
+11:59:51 --> 11:59:52
+Speaker 12: All right.
+
+11:59:52 --> 11:59:52
+Speaker 12: Sorry.
+
+11:59:53 --> 11:59:54
+Unknown: Can you get out of those?
+
+11:59:54 --> 11:59:55
+Unknown: Can we throw the thing?
+
+11:59:55 --> 11:59:56
+Unknown: No,
+
+11:59:56 --> 11:59:57
+Unknown: at the same time.
+
+11:59:57 --> 11:59:57
+Speaker 12: Oh,
+
+11:59:57 --> 11:59:57
+Speaker 12: okay.
+
+11:59:57 --> 11:59:58
+Unknown: Gotcha,
+
+11:59:58 --> 11:59:58
+Unknown: gotcha,
+
+11:59:58 --> 11:59:59
+Unknown: okay.
+
+12:00:03 --> 12:00:05
+Unknown: Wait till you guys get Nintendo.
+
+12:00:05 --> 12:00:07
+Unknown: You're going to freak out.
+
+12:00:07 --> 12:00:08
+Unknown: Are you ready?
+
+12:00:08 --> 12:00:09
+Unknown: There we go.
+
+12:00:09 --> 12:00:10
+Unknown: One,
+
+12:00:10 --> 12:00:11
+Unknown: two,
+
+12:00:11 --> 12:00:12
+Speaker 12: three,
+
+12:00:12 --> 12:00:12
+Speaker 12: 20.
+
+12:00:24 --> 12:00:29
+Speaker 12: So the three best landing spots for George.
+
+12:00:29 --> 12:00:32
+Unknown: Do I need to buy ?
+
+12:00:39 --> 12:00:40
+Unknown: Let's see.
+
+12:01:53 --> 12:01:54
+Unknown: What else?
+
+12:01:55 --> 12:01:56
+Unknown: All right.
+
+12:01:57 --> 12:01:58
+Unknown: Good night,
+
+12:01:58 --> 12:01:59
+Unknown: good night.
+
+12:01:59 --> 12:02:01
+Unknown: Hi.
+
+12:02:01 --> 12:02:03
+Unknown: I use anything.
+
+12:02:03 --> 12:02:04
+Unknown: I use your tongue.
+
+12:02:11 --> 12:02:13
+Unknown: Oh.
+
+12:02:13 --> 12:02:14
+Unknown: It's my fault.
+
+12:02:24 --> 12:02:24
+Unknown: Hey,
+
+12:02:24 --> 12:02:25
+Unknown: bro.
+
+12:02:25 --> 12:02:27
+Unknown: I just moved to Baltimore for a second.
+
+12:02:27 --> 12:02:29
+Unknown: Today we're going to be making sure it is.
+
+12:02:30 --> 12:02:31
+Unknown: Oh,
+
+12:02:31 --> 12:02:32
+Unknown: hey.
+
+12:02:33 --> 12:02:38
+Unknown: If you're someone that's confused about the Hunt for Gallop movie and where it's placed within the movies in general,
+
+12:02:38 --> 12:02:40
+Unknown: and what story they're trying to convey,
+
+12:02:40 --> 12:02:41
+Unknown: don't worry,
+
+12:02:41 --> 12:02:41
+Unknown: I'm here.
+
+12:02:41 --> 12:02:42
+Unknown: From the Crusoes,
+
+12:02:42 --> 12:02:45
+Speaker 11: if you love Lord of the Rings and everything dirty,
+
+12:02:45 --> 12:02:46
+Speaker 11: you can drop a volunteer.
+
+12:02:46 --> 12:02:48
+Unknown: When it comes to the Hunt for.
+
+12:02:48 --> 12:02:49
+Speaker 11: Some fans,
+
+12:02:49 --> 12:02:49
+Speaker 11: including myself,
+
+12:02:49 --> 12:02:53
+Unknown: were very confused on why they even chose to tell this story.
+
+12:02:53 --> 12:02:55
+Speaker 11: Because if you're someone that read the books,
+
+12:02:55 --> 12:02:59
+Unknown: you would understand the Unforgiven is actually based off of a single page of a journal.
+
+12:02:59 --> 12:03:00
+Unknown: books.
+
+12:03:00 --> 12:03:02
+Speaker 11: And so what's really confusing a lot of people is,
+
+12:03:02 --> 12:03:03
+Speaker 11: well,
+
+12:03:03 --> 12:03:05
+Speaker 11: why did they choose to do this with one entire page,
+
+12:03:05 --> 12:03:06
+Unknown: and of course,
+
+12:03:06 --> 12:03:09
+Unknown: where does it fit within the timeline within the trilogy?
+
+12:03:09 --> 12:03:09
+Speaker 11: Well,
+
+12:03:09 --> 12:03:10
+Speaker 11: for starters,
+
+12:03:10 --> 12:03:14
+Speaker 11: where this story is taking place is in the beginning portions of The Philosopher's Ring,
+
+12:03:14 --> 12:03:16
+Unknown: during the events of the movie of Hilbo Baggins'.
+
+12:03:16 --> 12:03:19
+Speaker 12: party where Frodo finds out that he has this special ring.
+
+12:03:19 --> 12:03:26
+Speaker 13: There is a point in the movie where Gandalf looks at Frodo and senses that this is not a normal ring.
+
+12:03:26 --> 12:03:28
+Speaker 13: Within how the movie was telling it,
+
+12:03:28 --> 12:03:31
+Speaker 13: it really seemed like when Gandalf went off to research within.
+
+12:03:31 --> 12:03:34
+Speaker 13: Ring when he was in the Library of Gondor.
+
+12:03:34 --> 12:03:38
+Speaker 13: This entire sequence within the movie seemed like it was no longer than maybe a week.
+
+12:03:38 --> 12:03:39
+Speaker 13: But in reality,
+
+12:03:39 --> 12:03:47
+Speaker 13: it was actually 17 years that it took Gandalf to eventually come back to the Shire and figure out what the One Ring was.
+
+12:03:47 --> 12:03:51
+Speaker 13: What happens within that 17 years is where the movie The Hunt for Gollum begins.
+
+12:03:51 --> 12:03:51
+Unknown: Now,
+
+12:03:51 --> 12:03:53
+Speaker 11: with this movie in particular,
+
+12:03:53 --> 12:03:55
+Speaker 13: we actually do have the owner error,
+
+12:03:55 --> 12:03:56
+Unknown: which has been explained because,
+
+12:03:56 --> 12:03:57
+Unknown: yes,
+
+12:03:57 --> 12:03:58
+Speaker 13: an error occurred during the movie.
+
+12:03:58 --> 12:04:00
+Unknown: Rings is actually 87 years old.
+
+12:04:00 --> 12:04:01
+Unknown: And obviously,
+
+12:04:01 --> 12:04:03
+Speaker 13: doing a little bit of math,
+
+12:04:03 --> 12:04:06
+Unknown: this being 17 years before the Lord of the Rings,
+
+12:04:06 --> 12:04:09
+Speaker 13: we are dealing with a younger Aragorn,
+
+12:04:09 --> 12:04:14
+Speaker 13: hence why they're doing the recasting of having Jamie Doran as Aragorn instead of Viggo Morgensen.
+
+12:04:14 --> 12:04:14
+Speaker 13: Now,
+
+12:04:14 --> 12:04:15
+Speaker 13: with that being said,
+
+12:04:15 --> 12:04:17
+Speaker 13: within the- It feels so much right.
+
+12:04:17 --> 12:04:20
+Speaker 13: You guys want to know a little?
+
+12:04:20 --> 12:04:21
+Speaker 13: The laziest.
+
+12:04:21 --> 12:04:23
+Speaker 13: You learn Japanese at 40,
+
+12:04:23 --> 12:04:23
+Speaker 13: right?
+
+12:04:23 --> 12:04:25
+Speaker 13: Most people.
+
+12:04:25 --> 12:04:25
+Unknown: Okay.

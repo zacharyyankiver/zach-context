@@ -1,0 +1,3923 @@
+13:03:07 --> 13:03:08
+Unknown: Big off,
+
+13:03:08 --> 13:03:09
+Unknown: or at least having,
+
+13:03:09 --> 13:03:10
+Unknown: like,
+
+13:03:10 --> 13:03:11
+Unknown: a quiet one,
+
+13:03:11 --> 13:03:11
+Unknown: hopefully.
+
+13:03:11 --> 13:03:12
+Unknown: I'm off Thursday,
+
+13:03:12 --> 13:03:12
+Unknown: Friday,
+
+13:03:12 --> 13:03:15
+Unknown: so I'm here for a few days,
+
+13:03:15 --> 13:03:18
+Unknown: but then I'm off the week between New Year.
+
+13:03:19 --> 13:03:19
+Unknown: Huge.
+
+13:03:19 --> 13:03:19
+Unknown: Yeah.
+
+13:03:19 --> 13:03:20
+Unknown: Huge.
+
+13:03:20 --> 13:03:20
+Unknown: Sometimes,
+
+13:03:20 --> 13:03:22
+Unknown: Zach and I were talking about this yesterday,
+
+13:03:22 --> 13:03:24
+Speaker 1: like sometimes I work that week,
+
+13:03:24 --> 13:03:26
+Speaker 1: but it's like so chilled,
+
+13:03:26 --> 13:03:27
+Speaker 1: like nobody's around,
+
+13:03:27 --> 13:03:27
+Speaker 1: right?
+
+13:03:27 --> 13:03:29
+Speaker 1: I can like do all this stuff that,
+
+13:03:29 --> 13:03:30
+Speaker 1: yeah,
+
+13:03:30 --> 13:03:34
+Speaker 1: it's usually like clean up my computer about all the junk that's like.
+
+13:03:34 --> 13:03:36
+Speaker 1: Accumulated.
+
+13:03:36 --> 13:03:37
+Speaker 1: Absolutely.
+
+13:03:37 --> 13:03:38
+Speaker 1: You need that time.
+
+13:03:38 --> 13:03:39
+Speaker 1: Right.
+
+13:03:39 --> 13:03:39
+Speaker 1: Hi,
+
+13:03:39 --> 13:03:40
+Speaker 1: Zach.
+
+13:03:40 --> 13:03:40
+Speaker 1: Hey,
+
+13:03:40 --> 13:03:41
+Speaker 1: yeah,
+
+13:03:41 --> 13:03:46
+Speaker 1: I'll be building apps and clean and getting my Salesforce laptop set up.
+
+13:03:46 --> 13:03:48
+Unknown: So I'm working.
+
+13:03:48 --> 13:03:50
+Speaker 2: That sounds great.
+
+13:03:50 --> 13:03:52
+Speaker 2: Just so delightful.
+
+13:03:53 --> 13:03:57
+Speaker 2: If only we got paid time and a half for working those days,
+
+13:03:57 --> 13:03:59
+Speaker 2: then I'd really be pumped.
+
+13:04:01 --> 13:04:02
+Unknown: the,
+
+13:04:02 --> 13:04:04
+Speaker 2: uh… when I started at Salesforce,
+
+13:04:04 --> 13:04:05
+Speaker 2: I got paid to,
+
+13:04:05 --> 13:04:05
+Speaker 2: like,
+
+13:04:05 --> 13:04:07
+Speaker 2: for companies that are headquartered in California.
+
+13:04:07 --> 13:04:09
+Speaker 3: People below a certain,
+
+13:04:09 --> 13:04:09
+Speaker 3: like,
+
+13:04:09 --> 13:04:12
+Speaker 3: grade level have to get paid hourly in sales organizations,
+
+13:04:12 --> 13:04:14
+Speaker 3: and so I got paid hourly.
+
+13:04:14 --> 13:04:14
+Speaker 3: My first,
+
+13:04:14 --> 13:04:15
+Speaker 3: like.
+
+13:04:15 --> 13:04:17
+Speaker 3: three years maybe in Salesforce.
+
+13:04:17 --> 13:04:19
+Speaker 3: And so we would get overtime,
+
+13:04:19 --> 13:04:20
+Speaker 3: which was sick.
+
+13:04:20 --> 13:04:21
+Speaker 3: So…
+
+13:04:21 --> 13:04:25
+Speaker 3: You work for a company where in some place that happens,
+
+13:04:25 --> 13:04:26
+Speaker 3: Zach,
+
+13:04:26 --> 13:04:28
+Speaker 3: just not at your grade level,
+
+13:04:28 --> 13:04:28
+Speaker 3: unfortunately.
+
+13:04:28 --> 13:04:28
+Speaker 3: Right.
+
+13:04:28 --> 13:04:30
+Speaker 3: But like Zach said,
+
+13:04:30 --> 13:04:33
+Speaker 1: most of our SEs are now on that hourly band.
+
+13:04:33 --> 13:04:35
+Speaker 1: There's only a couple that don't.
+
+13:04:35 --> 13:04:40
+Speaker 2: Do they still get access to the health benefits and all that stuff?
+
+13:04:40 --> 13:04:40
+Speaker 2: Yeah,
+
+13:04:40 --> 13:04:41
+Speaker 2: yeah,
+
+13:04:41 --> 13:04:41
+Speaker 2: yeah,
+
+13:04:41 --> 13:04:41
+Speaker 2: yeah.
+
+13:04:41 --> 13:04:42
+Speaker 2: The main part is,
+
+13:04:42 --> 13:04:44
+Speaker 1: is that they get,
+
+13:04:44 --> 13:04:44
+Speaker 1: well,
+
+13:04:44 --> 13:04:45
+Speaker 1: I guess two things,
+
+13:04:45 --> 13:04:46
+Speaker 1: right?
+
+13:04:46 --> 13:04:48
+Speaker 1: They have to log all their time,
+
+13:04:48 --> 13:04:50
+Speaker 1: and now they have to accrue vacation.
+
+13:04:50 --> 13:04:50
+Speaker 1: Yeah.
+
+13:04:50 --> 13:04:51
+Speaker 1: Oh,
+
+13:04:51 --> 13:04:53
+Speaker 1: and they're getting overtime potentially.
+
+13:04:53 --> 13:04:53
+Speaker 1: Teddy,
+
+13:04:53 --> 13:04:54
+Speaker 1: do you travel?
+
+13:04:54 --> 13:04:56
+Speaker 1: Does that count as overtime?
+
+13:04:56 --> 13:05:00
+Speaker 1: Like you're like literally on a plane or no?
+
+13:05:00 --> 13:05:00
+Speaker 1: Technically,
+
+13:05:00 --> 13:05:02
+Speaker 3: there are,
+
+13:05:02 --> 13:05:02
+Speaker 3: like,
+
+13:05:02 --> 13:05:03
+Speaker 3: legal…
+
+13:05:03 --> 13:05:05
+Speaker 3: things that define that.
+
+13:05:05 --> 13:05:05
+Speaker 3: So,
+
+13:05:05 --> 13:05:05
+Speaker 3: like,
+
+13:05:05 --> 13:05:09
+Speaker 3: the state of Indiana does not count passive travel time as overtime,
+
+13:05:09 --> 13:05:11
+Speaker 3: but the state of California does.
+
+13:05:11 --> 13:05:12
+Speaker 3: I see.
+
+13:05:12 --> 13:05:12
+Speaker 3: Generally,
+
+13:05:12 --> 13:05:14
+Speaker 3: when I got paid hourly,
+
+13:05:14 --> 13:05:14
+Speaker 3: though,
+
+13:05:14 --> 13:05:16
+Speaker 3: my boss was just like.
+
+13:05:16 --> 13:05:17
+Speaker 3: Like,
+
+13:05:17 --> 13:05:19
+Speaker 3: if you work a really busy week,
+
+13:05:19 --> 13:05:19
+Speaker 3: log it.
+
+13:05:19 --> 13:05:20
+Speaker 3: Right.
+
+13:05:20 --> 13:05:22
+Speaker 3: Log off a little early if you have to.
+
+13:05:22 --> 13:05:24
+Speaker 3: There was one week where I,
+
+13:05:24 --> 13:05:24
+Speaker 3: like,
+
+13:05:24 --> 13:05:24
+Speaker 3: died.
+
+13:05:24 --> 13:05:25
+Speaker 3: I worked,
+
+13:05:25 --> 13:05:25
+Speaker 3: like,
+
+13:05:25 --> 13:05:26
+Speaker 3: probably 90 hours,
+
+13:05:26 --> 13:05:27
+Speaker 3: and my boss was,
+
+13:05:27 --> 13:05:27
+Speaker 3: like,
+
+13:05:27 --> 13:05:28
+Speaker 3: log 72,
+
+13:05:28 --> 13:05:28
+Speaker 3: which was great.
+
+13:05:28 --> 13:05:29
+Speaker 3: Um,
+
+13:05:29 --> 13:05:30
+Speaker 3: but that only happened,
+
+13:05:30 --> 13:05:30
+Speaker 3: like,
+
+13:05:30 --> 13:05:30
+Speaker 3: once.
+
+13:05:30 --> 13:05:30
+Speaker 3: So,
+
+13:05:30 --> 13:05:32
+Speaker 3: that's a long answer to your question.
+
+13:05:32 --> 13:05:33
+Speaker 3: I think,
+
+13:05:33 --> 13:05:33
+Speaker 3: uh,
+
+13:05:33 --> 13:05:34
+Speaker 3: in Indiana,
+
+13:05:34 --> 13:05:34
+Speaker 3: yes,
+
+13:05:34 --> 13:05:35
+Speaker 3: in Cal… er,
+
+13:05:35 --> 13:05:35
+Speaker 3: in Indiana,
+
+13:05:35 --> 13:05:35
+Speaker 3: no,
+
+13:05:35 --> 13:05:36
+Speaker 3: in California,
+
+13:05:36 --> 13:05:36
+Speaker 3: yes.
+
+13:05:36 --> 13:05:38
+Speaker 3: for flights and stuff.
+
+13:05:38 --> 13:05:41
+Speaker 1: Makes sense why I have one SE tell me that,
+
+13:05:41 --> 13:05:41
+Speaker 1: like,
+
+13:05:41 --> 13:05:43
+Speaker 1: I'm not going to be able to log that.
+
+13:05:43 --> 13:05:44
+Speaker 1: He was from Indiana,
+
+13:05:44 --> 13:05:45
+Speaker 1: and the other one was like,
+
+13:05:45 --> 13:05:47
+Speaker 1: I thought we could log it,
+
+13:05:47 --> 13:05:48
+Speaker 3: and I was like,
+
+13:05:48 --> 13:05:48
+Speaker 3: I don't know.
+
+13:05:48 --> 13:05:49
+Speaker 3: There you go.
+
+13:05:49 --> 13:05:50
+Speaker 3: There you go.
+
+13:05:50 --> 13:05:50
+Speaker 3: You solved it.
+
+13:05:50 --> 13:05:51
+Speaker 3: Amazing.
+
+13:05:51 --> 13:05:51
+Speaker 3: Um,
+
+13:05:51 --> 13:05:51
+Speaker 3: that.
+
+13:05:52 --> 13:05:52
+Unknown: Okay,
+
+13:05:52 --> 13:05:57
+Speaker 3: so we are gathered here today to talk about personalization.
+
+13:05:57 --> 13:05:58
+Speaker 3: I… so,
+
+13:05:58 --> 13:05:58
+Speaker 3: Aubrey,
+
+13:05:58 --> 13:06:02
+Speaker 3: we had a brief call earlier with the personalization product team,
+
+13:06:02 --> 13:06:02
+Speaker 3: who,
+
+13:06:02 --> 13:06:03
+Speaker 3: like,
+
+13:06:03 --> 13:06:04
+Speaker 3: on our side is,
+
+13:06:04 --> 13:06:04
+Speaker 3: like,
+
+13:06:04 --> 13:06:05
+Speaker 3: building our personalization,
+
+13:06:05 --> 13:06:06
+Speaker 3: and,
+
+13:06:06 --> 13:06:06
+Speaker 3: like,
+
+13:06:06 --> 13:06:09
+Speaker 3: talked a little bit about design and stuff.
+
+13:06:09 --> 13:06:10
+Speaker 3: I would love… Zach,
+
+13:06:10 --> 13:06:11
+Speaker 3: I know there's,
+
+13:06:11 --> 13:06:11
+Speaker 3: like,
+
+13:06:11 --> 13:06:12
+Speaker 3: logistical things with,
+
+13:06:12 --> 13:06:13
+Speaker 3: like,
+
+13:06:13 --> 13:06:15
+Speaker 3: Teddy getting you a GitHub and whatever,
+
+13:06:15 --> 13:06:15
+Speaker 3: but…
+
+13:06:15 --> 13:06:16
+Speaker 3: I'd love,
+
+13:06:16 --> 13:06:17
+Speaker 3: Aubrey.
+
+13:06:17 --> 13:06:18
+Speaker 3: The conversation yesterday was,
+
+13:06:18 --> 13:06:19
+Speaker 3: I think,
+
+13:06:19 --> 13:06:21
+Speaker 3: really prescient with Uriel on…
+
+13:06:21 --> 13:06:23
+Speaker 3: content authors don't want to be sitting in personalization,
+
+13:06:23 --> 13:06:25
+Speaker 3: they want to be sitting in Contentful,
+
+13:06:25 --> 13:06:27
+Speaker 3: so we've got to make this work.
+
+13:06:27 --> 13:06:28
+Speaker 3: And so,
+
+13:06:28 --> 13:06:29
+Speaker 3: maybe we can start,
+
+13:06:29 --> 13:06:29
+Speaker 3: um,
+
+13:06:29 --> 13:06:31
+Speaker 3: unless there's any questions or anything,
+
+13:06:31 --> 13:06:31
+Speaker 3: with,
+
+13:06:31 --> 13:06:31
+Speaker 3: like,
+
+13:06:31 --> 13:06:34
+Speaker 3: what you think the ideal experience could look like there?
+
+13:06:34 --> 13:06:34
+Speaker 3: Like,
+
+13:06:34 --> 13:06:35
+Speaker 3: is it,
+
+13:06:35 --> 13:06:36
+Speaker 3: I can select a personalization point.
+
+13:06:36 --> 13:06:39
+Speaker 3: in Contentful as a section or an object field or something?
+
+13:06:39 --> 13:06:39
+Speaker 3: Like,
+
+13:06:39 --> 13:06:44
+Speaker 3: maybe just fill us in a little bit on if you have thoughts on what the ideal experience would look like.
+
+13:06:44 --> 13:06:45
+Speaker 3: And Zach,
+
+13:06:45 --> 13:06:47
+Speaker 3: you probably took things away from our call earlier,
+
+13:06:47 --> 13:06:47
+Speaker 3: too,
+
+13:06:47 --> 13:06:48
+Speaker 3: so,
+
+13:06:48 --> 13:06:48
+Speaker 3: um,
+
+13:06:48 --> 13:06:49
+Speaker 3: at this point,
+
+13:06:49 --> 13:06:49
+Speaker 3: I'm like,
+
+13:06:49 --> 13:06:53
+Speaker 3: I have a half-baked app that you guys know how to actually make a customer like it.
+
+13:06:53 --> 13:06:54
+Speaker 3: Yeah,
+
+13:06:54 --> 13:06:55
+Speaker 3: I think this is a good combo.
+
+13:06:55 --> 13:06:57
+Speaker 2: I think the takeaway,
+
+13:06:57 --> 13:06:58
+Speaker 2: and sorry,
+
+13:06:58 --> 13:06:59
+Speaker 2: before you jump in,
+
+13:06:59 --> 13:06:59
+Speaker 2: Aubrey,
+
+13:06:59 --> 13:07:01
+Speaker 2: the takeaway was… Yeah.
+
+13:07:01 --> 13:07:05
+Speaker 2: Seems like the personalization team is thinking the same way that…
+
+13:07:05 --> 13:07:05
+Speaker 2: Um,
+
+13:07:05 --> 13:07:07
+Speaker 2: that Aubrey and I are,
+
+13:07:07 --> 13:07:07
+Speaker 2: um,
+
+13:07:07 --> 13:07:08
+Speaker 2: which is,
+
+13:07:08 --> 13:07:08
+Speaker 2: like,
+
+13:07:08 --> 13:07:10
+Speaker 2: let's just get the ability to,
+
+13:07:10 --> 13:07:10
+Speaker 2: like,
+
+13:07:10 --> 13:07:14
+Speaker 2: set up in Contentful and have folks live in Contentful,
+
+13:07:14 --> 13:07:17
+Speaker 2: and we have existing apps that do this stuff already,
+
+13:07:17 --> 13:07:18
+Speaker 2: so maybe,
+
+13:07:18 --> 13:07:18
+Speaker 2: Aubrey,
+
+13:07:18 --> 13:07:19
+Speaker 2: if you've got,
+
+13:07:19 --> 13:07:20
+Speaker 2: like,
+
+13:07:20 --> 13:07:20
+Speaker 2: one of.
+
+13:07:20 --> 13:07:23
+Speaker 2: If you've got any idea of,
+
+13:07:23 --> 13:07:23
+Speaker 2: like,
+
+13:07:23 --> 13:07:25
+Speaker 2: which one of our existing,
+
+13:07:25 --> 13:07:26
+Speaker 2: like,
+
+13:07:26 --> 13:07:26
+Speaker 2: external partner.
+
+13:07:26 --> 13:07:28
+Speaker 2: Personalization apps,
+
+13:07:28 --> 13:07:29
+Unknown: like…
+
+13:07:29 --> 13:07:30
+Speaker 2: performs the best from,
+
+13:07:30 --> 13:07:31
+Speaker 2: like,
+
+13:07:31 --> 13:07:32
+Speaker 2: a user experience perspective.
+
+13:07:32 --> 13:07:34
+Speaker 2: Maybe we could just,
+
+13:07:34 --> 13:07:34
+Speaker 2: like,
+
+13:07:34 --> 13:07:35
+Speaker 2: use that as a…
+
+13:07:36 --> 13:07:37
+Speaker 2: kind of…
+
+13:07:37 --> 13:07:39
+Speaker 2: goal to set towards,
+
+13:07:39 --> 13:07:41
+Speaker 2: and build it out that way.
+
+13:07:41 --> 13:07:41
+Speaker 2: Yeah.
+
+13:07:41 --> 13:07:45
+Speaker 1: So… I wasn't thinking about any of our,
+
+13:07:45 --> 13:07:45
+Speaker 1: like…
+
+13:07:45 --> 13:07:45
+Speaker 1: competitors,
+
+13:07:45 --> 13:07:47
+Speaker 1: I guess I would say now,
+
+13:07:47 --> 13:07:49
+Speaker 1: for both of us.
+
+13:07:49 --> 13:07:52
+Speaker 1: I was thinking more about how contentful personalization works,
+
+13:07:52 --> 13:07:56
+Speaker 1: and wondering if we could mirror that as… That makes sense.
+
+13:07:56 --> 13:07:57
+Speaker 1: …as more of this thing.
+
+13:07:57 --> 13:07:58
+Speaker 1: Um,
+
+13:07:58 --> 13:08:02
+Speaker 1: and so that UI is pretty successful.
+
+13:08:02 --> 13:08:03
+Speaker 1: And so…
+
+13:08:03 --> 13:08:06
+Speaker 1: I'm just… I was gonna try and do this before,
+
+13:08:06 --> 13:08:08
+Speaker 1: and my day has just been…
+
+13:08:08 --> 13:08:09
+Speaker 1: You know?
+
+13:08:09 --> 13:08:10
+Speaker 2: I also told Aubrey,
+
+13:08:10 --> 13:08:12
+Speaker 2: don't bother prepping for this meeting,
+
+13:08:12 --> 13:08:13
+Speaker 2: we'll just talk.
+
+13:08:13 --> 13:08:14
+Speaker 3: That's my fault.
+
+13:08:14 --> 13:08:14
+Speaker 3: Just vibes.
+
+13:08:14 --> 13:08:15
+Speaker 3: So,
+
+13:08:15 --> 13:08:15
+Speaker 1: Teddy,
+
+13:08:15 --> 13:08:18
+Speaker 1: I think the thing that I need from you is,
+
+13:08:18 --> 13:08:19
+Speaker 1: like,
+
+13:08:19 --> 13:08:20
+Speaker 1: can we write to,
+
+13:08:20 --> 13:08:20
+Speaker 1: like,
+
+13:08:20 --> 13:08:22
+Speaker 1: all of these things?
+
+13:08:22 --> 13:08:23
+Speaker 1: And I'm literally,
+
+13:08:23 --> 13:08:23
+Speaker 1: like,
+
+13:08:23 --> 13:08:24
+Speaker 1: putting a diagram together,
+
+13:08:24 --> 13:08:24
+Speaker 1: like,
+
+13:08:24 --> 13:08:26
+Speaker 1: as we speak here.
+
+13:08:26 --> 13:08:27
+Speaker 1: It was great.
+
+13:08:27 --> 13:08:31
+Speaker 1: We can talk about this and really,
+
+13:08:31 --> 13:08:32
+Speaker 1: really rough.
+
+13:08:32 --> 13:08:34
+Speaker 2: And while she's doing that,
+
+13:08:34 --> 13:08:34
+Speaker 2: Teddy,
+
+13:08:34 --> 13:08:37
+Speaker 2: what I'll need from you is,
+
+13:08:37 --> 13:08:37
+Speaker 2: like,
+
+13:08:37 --> 13:08:38
+Speaker 2: I've seen…
+
+13:08:38 --> 13:08:39
+Speaker 2: some of the,
+
+13:08:39 --> 13:08:40
+Speaker 2: like,
+
+13:08:40 --> 13:08:41
+Speaker 2: Salesforce side of it,
+
+13:08:41 --> 13:08:43
+Speaker 2: but not too much,
+
+13:08:43 --> 13:08:47
+Speaker 2: because it was mostly just dropping content into…
+
+13:08:47 --> 13:08:48
+Speaker 2: what is it,
+
+13:08:48 --> 13:08:50
+Speaker 2: Data360 that then gets used for personalization,
+
+13:08:50 --> 13:08:52
+Speaker 2: but I haven't seen,
+
+13:08:52 --> 13:08:52
+Speaker 2: like,
+
+13:08:52 --> 13:08:54
+Speaker 2: actually how personalization in Salesforce works,
+
+13:08:54 --> 13:08:57
+Speaker 2: so that might be helpful as well.
+
+13:08:59 --> 13:08:59
+Unknown: Okay,
+
+13:08:59 --> 13:09:00
+Unknown: so then,
+
+13:09:00 --> 13:09:01
+Speaker 1: Zach,
+
+13:09:01 --> 13:09:02
+Speaker 1: this is a good,
+
+13:09:02 --> 13:09:02
+Speaker 1: like,
+
+13:09:02 --> 13:09:05
+Speaker 1: segue into that a little bit,
+
+13:09:05 --> 13:09:05
+Speaker 1: so,
+
+13:09:05 --> 13:09:05
+Speaker 1: like…
+
+13:09:06 --> 13:09:09
+Speaker 1: these blue boxes to me are content types inside of Contentful,
+
+13:09:09 --> 13:09:11
+Speaker 1: and this variance really could be,
+
+13:09:11 --> 13:09:12
+Speaker 1: you know,
+
+13:09:12 --> 13:09:12
+Speaker 1: like,
+
+13:09:12 --> 13:09:14
+Speaker 1: a number of things,
+
+13:09:14 --> 13:09:16
+Speaker 1: like this might be a banner,
+
+13:09:16 --> 13:09:17
+Speaker 1: or it might be,
+
+13:09:17 --> 13:09:18
+Speaker 1: you know,
+
+13:09:18 --> 13:09:18
+Speaker 1: any…
+
+13:09:18 --> 13:09:19
+Speaker 1: any… a banner,
+
+13:09:19 --> 13:09:20
+Speaker 1: a product,
+
+13:09:20 --> 13:09:21
+Speaker 1: a whatever that's,
+
+13:09:21 --> 13:09:21
+Speaker 1: like,
+
+13:09:21 --> 13:09:22
+Speaker 1: defined in Contentful,
+
+13:09:22 --> 13:09:22
+Speaker 1: and,
+
+13:09:22 --> 13:09:23
+Speaker 1: like,
+
+13:09:23 --> 13:09:23
+Speaker 1: Teddy,
+
+13:09:23 --> 13:09:26
+Speaker 1: this to me is what you were,
+
+13:09:26 --> 13:09:26
+Speaker 1: like,
+
+13:09:26 --> 13:09:27
+Speaker 1: syncing over,
+
+13:09:27 --> 13:09:27
+Speaker 1: right?
+
+13:09:27 --> 13:09:27
+Speaker 1: Like,
+
+13:09:27 --> 13:09:31
+Speaker 1: I need to sync the data over in some sort of structure.
+
+13:09:31 --> 13:09:32
+Speaker 1: And so,
+
+13:09:32 --> 13:09:33
+Speaker 1: to me,
+
+13:09:33 --> 13:09:34
+Speaker 1: the thing is…
+
+13:09:34 --> 13:09:36
+Speaker 1: Can I…
+
+13:09:36 --> 13:09:36
+Speaker 1: have,
+
+13:09:36 --> 13:09:37
+Speaker 1: like,
+
+13:09:37 --> 13:09:37
+Speaker 1: this decision,
+
+13:09:37 --> 13:09:37
+Speaker 1: right?
+
+13:09:37 --> 13:09:41
+Speaker 1: And I think that's what you all call it in Salesforce.
+
+13:09:41 --> 13:09:43
+Speaker 1: Can we build that in Contentful and have it,
+
+13:09:43 --> 13:09:44
+Speaker 1: like,
+
+13:09:44 --> 13:09:45
+Speaker 1: right out to your system,
+
+13:09:45 --> 13:09:46
+Speaker 1: you know,
+
+13:09:46 --> 13:09:48
+Speaker 1: via APIs and that kind of stuff?
+
+13:09:48 --> 13:09:50
+Speaker 1: And then we have…
+
+13:09:50 --> 13:09:52
+Speaker 1: We also have like this rules.
+
+13:09:52 --> 13:09:53
+Speaker 1: And same thing,
+
+13:09:53 --> 13:09:54
+Speaker 1: right?
+
+13:09:54 --> 13:09:57
+Speaker 1: And to have those rules right into…
+
+13:09:57 --> 13:09:58
+Speaker 1: to your system.
+
+13:09:58 --> 13:10:00
+Speaker 1: Does that make sense?
+
+13:10:00 --> 13:10:02
+Speaker 3: Your proposal here is,
+
+13:10:02 --> 13:10:02
+Speaker 3: like,
+
+13:10:02 --> 13:10:02
+Speaker 3: literally,
+
+13:10:02 --> 13:10:03
+Speaker 3: I'm…
+
+13:10:03 --> 13:10:04
+Speaker 3: End to end,
+
+13:10:04 --> 13:10:04
+Speaker 3: building,
+
+13:10:04 --> 13:10:08
+Speaker 3: and then just pushing to us via API.
+
+13:10:08 --> 13:10:08
+Speaker 3: Yes,
+
+13:10:08 --> 13:10:11
+Speaker 1: and then we consume that right on the front end.
+
+13:10:11 --> 13:10:12
+Speaker 1: And to be honest,
+
+13:10:12 --> 13:10:13
+Speaker 1: Teddy,
+
+13:10:13 --> 13:10:15
+Speaker 1: this is basically how Contentful personalization works,
+
+13:10:15 --> 13:10:16
+Speaker 1: more or less,
+
+13:10:16 --> 13:10:18
+Speaker 1: because when Ninetail got started,
+
+13:10:18 --> 13:10:22
+Speaker 1: it was a lot of Contentful people that left and went and started Ninetail,
+
+13:10:22 --> 13:10:24
+Speaker 1: and they built it on top of.
+
+13:10:24 --> 13:10:28
+Speaker 1: The app framework infrastructure kind of idea.
+
+13:10:28 --> 13:10:28
+Speaker 1: Okay,
+
+13:10:28 --> 13:10:28
+Speaker 1: cool.
+
+13:10:28 --> 13:10:29
+Speaker 1: So this,
+
+13:10:29 --> 13:10:31
+Speaker 1: this is more or less,
+
+13:10:31 --> 13:10:31
+Speaker 1: and like,
+
+13:10:31 --> 13:10:33
+Speaker 1: the difference here being in Contentful,
+
+13:10:33 --> 13:10:35
+Speaker 1: we call this an optimization,
+
+13:10:35 --> 13:10:36
+Speaker 1: and in,
+
+13:10:36 --> 13:10:36
+Speaker 1: uh,
+
+13:10:36 --> 13:10:37
+Speaker 1: we call these audiences,
+
+13:10:37 --> 13:10:38
+Speaker 1: but it's,
+
+13:10:38 --> 13:10:39
+Speaker 1: it's the same concept.
+
+13:10:39 --> 13:10:44
+Speaker 1: And that's one of the reasons I would advocate for calling them different things here,
+
+13:10:44 --> 13:10:45
+Speaker 1: just so we can,
+
+13:10:45 --> 13:10:45
+Speaker 1: like,
+
+13:10:45 --> 13:10:46
+Speaker 1: differentiate,
+
+13:10:46 --> 13:10:51
+Speaker 1: and they line up more with the vocab that people are already used to using in your system.
+
+13:10:51 --> 13:10:52
+Speaker 1: That all said,
+
+13:10:52 --> 13:10:52
+Speaker 1: Teddy,
+
+13:10:52 --> 13:10:52
+Speaker 1: like,
+
+13:10:52 --> 13:10:54
+Speaker 1: I still… there might be,
+
+13:10:54 --> 13:10:54
+Speaker 1: like,
+
+13:10:54 --> 13:10:55
+Speaker 1: two paths here.
+
+13:10:55 --> 13:10:57
+Speaker 1: There's… I still want to author inside of.
+
+13:10:57 --> 13:10:58
+Speaker 1: Salesforce,
+
+13:10:58 --> 13:10:58
+Speaker 1: right?
+
+13:10:58 --> 13:10:58
+Speaker 1: Like,
+
+13:10:58 --> 13:11:01
+Speaker 1: that's where I want my editing experience to be,
+
+13:11:01 --> 13:11:02
+Speaker 1: then,
+
+13:11:02 --> 13:11:02
+Speaker 1: like,
+
+13:11:02 --> 13:11:02
+Speaker 1: great.
+
+13:11:02 --> 13:11:07
+Speaker 1: We just have to figure out if that's app A and this is app B,
+
+13:11:07 --> 13:11:07
+Speaker 1: or,
+
+13:11:07 --> 13:11:08
+Speaker 1: you know,
+
+13:11:08 --> 13:11:08
+Speaker 1: like,
+
+13:11:08 --> 13:11:10
+Speaker 1: what does that look like?
+
+13:11:10 --> 13:11:10
+Speaker 1: Yeah,
+
+13:11:10 --> 13:11:12
+Speaker 2: I almost think it's,
+
+13:11:12 --> 13:11:12
+Speaker 2: like,
+
+13:11:12 --> 13:11:14
+Speaker 2: part of configuration where we give,
+
+13:11:14 --> 13:11:14
+Speaker 2: like,
+
+13:11:14 --> 13:11:15
+Speaker 2: a toggle,
+
+13:11:15 --> 13:11:16
+Speaker 2: do you want to…
+
+13:11:16 --> 13:11:21
+Speaker 2: just send Contentful content to Salesforce and work in Salesforce personalization,
+
+13:11:21 --> 13:11:25
+Speaker 2: or do you want to manage Salesforce personalization in Contentful?
+
+13:11:25 --> 13:11:26
+Speaker 2: And then,
+
+13:11:26 --> 13:11:29
+Speaker 2: based on what they select in that configuration,
+
+13:11:29 --> 13:11:31
+Speaker 2: we either drop in that,
+
+13:11:31 --> 13:11:32
+Speaker 2: like,
+
+13:11:32 --> 13:11:32
+Speaker 2: it's.
+
+13:11:32 --> 13:11:33
+Speaker 2: So,
+
+13:11:33 --> 13:11:33
+Speaker 2: Teddy,
+
+13:11:33 --> 13:11:37
+Speaker 2: have you seen Contentful Personalization at all?
+
+13:11:37 --> 13:11:37
+Speaker 2: Like,
+
+13:11:37 --> 13:11:43
+Speaker 2: how it looks or feels or how it works in an entry?
+
+13:11:43 --> 13:11:44
+Speaker 2: So generally,
+
+13:11:44 --> 13:11:47
+Speaker 3: I think I've seen it lightly.
+
+13:11:47 --> 13:11:48
+Speaker 3: It's been a while.
+
+13:11:48 --> 13:11:49
+Speaker 3: It was like,
+
+13:11:49 --> 13:11:52
+Speaker 3: we're at an onsite with Expedia.
+
+13:11:52 --> 13:11:56
+Speaker 3: So if you guys wouldn't mind showing just like one second,
+
+13:11:56 --> 13:11:58
+Speaker 3: so I have context.
+
+13:11:58 --> 13:12:02
+Speaker 1: Let me get navigated to the spot where I've got one.
+
+13:12:03 --> 13:12:05
+Unknown: No.
+
+13:12:06 --> 13:12:08
+Speaker 2: And then if we,
+
+13:12:08 --> 13:12:09
+Speaker 2: while she's doing this,
+
+13:12:09 --> 13:12:12
+Speaker 2: if we build it in this fashion,
+
+13:12:12 --> 13:12:14
+Speaker 2: then we could also,
+
+13:12:14 --> 13:12:16
+Speaker 2: it'll probably scale to EXO.
+
+13:12:16 --> 13:12:19
+Speaker 2: nicely as well.
+
+13:12:21 --> 13:12:22
+Unknown: Okay,
+
+13:12:22 --> 13:12:23
+Speaker 2: so…
+
+13:12:23 --> 13:12:24
+Speaker 2: Go ahead,
+
+13:12:24 --> 13:12:24
+Speaker 2: Teddy.
+
+13:12:24 --> 13:12:24
+Speaker 2: Yeah,
+
+13:12:24 --> 13:12:25
+Speaker 2: so Teddy,
+
+13:12:25 --> 13:12:26
+Speaker 2: this is… I was,
+
+13:12:26 --> 13:12:27
+Speaker 2: you know,
+
+13:12:27 --> 13:12:29
+Speaker 2: I can't remember if we've talked about this,
+
+13:12:29 --> 13:12:31
+Speaker 1: but I work from our demo team,
+
+13:12:31 --> 13:12:35
+Speaker 1: so I was very used to what you had pulled up yesterday.
+
+13:12:35 --> 13:12:36
+Speaker 1: And so,
+
+13:12:36 --> 13:12:36
+Speaker 1: typically,
+
+13:12:36 --> 13:12:37
+Speaker 1: the way that this,
+
+13:12:37 --> 13:12:38
+Speaker 1: like,
+
+13:12:38 --> 13:12:38
+Speaker 1: UI works.
+
+13:12:39 --> 13:12:42
+Speaker 1: and I have mixed feelings about this part,
+
+13:12:42 --> 13:12:44
+Speaker 1: but we can get into that.
+
+13:12:44 --> 13:12:45
+Speaker 1: I've got this hero field,
+
+13:12:45 --> 13:12:48
+Speaker 1: it has a reference to a banner entry.
+
+13:12:48 --> 13:12:48
+Speaker 1: Yep.
+
+13:12:48 --> 13:12:49
+Speaker 1: On that entry,
+
+13:12:49 --> 13:12:51
+Speaker 1: we then have a field.
+
+13:12:51 --> 13:12:52
+Speaker 1: called optimization,
+
+13:12:52 --> 13:12:55
+Speaker 1: and this is where the nine-tailed personalization app runs,
+
+13:12:55 --> 13:12:57
+Speaker 1: so if you've seen that before.
+
+13:12:57 --> 13:12:58
+Speaker 1: But basically,
+
+13:12:58 --> 13:13:00
+Speaker 1: this is a big JSON blob that's,
+
+13:13:00 --> 13:13:01
+Speaker 1: like,
+
+13:13:01 --> 13:13:04
+Speaker 1: storing all that configuration that then we can interpret,
+
+13:13:04 --> 13:13:06
+Speaker 1: but it has a nice.
+
+13:13:06 --> 13:13:07
+Speaker 1: interface on it,
+
+13:13:07 --> 13:13:11
+Speaker 1: and so I can create new experiment or personalization,
+
+13:13:11 --> 13:13:12
+Speaker 1: right?
+
+13:13:12 --> 13:13:12
+Speaker 1: So,
+
+13:13:12 --> 13:13:13
+Speaker 1: like,
+
+13:13:13 --> 13:13:14
+Speaker 1: A-B test or personalization.
+
+13:13:14 --> 13:13:17
+Speaker 1: Personalization is just easier to do.
+
+13:13:17 --> 13:13:19
+Speaker 1: Let's call this testing.
+
+13:13:19 --> 13:13:21
+Speaker 1: And sometimes this wizard fails,
+
+13:13:21 --> 13:13:23
+Speaker 1: which is a whole other thing.
+
+13:13:23 --> 13:13:25
+Speaker 1: Cool.
+
+13:13:25 --> 13:13:28
+Speaker 1: And we can link to an existing audience,
+
+13:13:28 --> 13:13:29
+Speaker 1: we're gonna say highly engaged,
+
+13:13:29 --> 13:13:30
+Speaker 1: that's great.
+
+13:13:30 --> 13:13:33
+Speaker 3: Is audience literally a content type in Contentful there?
+
+13:13:33 --> 13:13:34
+Speaker 3: Yep.
+
+13:13:34 --> 13:13:34
+Speaker 3: Oh!
+
+13:13:34 --> 13:13:36
+Speaker 1: Now I can select my variant,
+
+13:13:36 --> 13:13:40
+Speaker 1: and I can go link to an existing entry,
+
+13:13:40 --> 13:13:41
+Speaker 1: so we'll just pick…
+
+13:13:41 --> 13:13:44
+Speaker 1: Another banner that I already have.
+
+13:13:44 --> 13:13:47
+Unknown: This one should be fine.
+
+13:13:47 --> 13:13:48
+Speaker 1: and create that personalization.
+
+13:13:48 --> 13:13:50
+Speaker 1: If everything worked,
+
+13:13:50 --> 13:13:52
+Speaker 1: it now created this optimization entry.
+
+13:13:52 --> 13:13:53
+Speaker 1: No,
+
+13:13:53 --> 13:13:54
+Speaker 1: and it didn't,
+
+13:13:54 --> 13:13:56
+Speaker 1: so we're gonna do it again.
+
+13:13:56 --> 13:14:00
+Speaker 1: This is a bug that I believe has been told to our product team.
+
+13:14:00 --> 13:14:00
+Speaker 1: Oh,
+
+13:14:00 --> 13:14:00
+Speaker 1: there,
+
+13:14:00 --> 13:14:01
+Speaker 1: it's there.
+
+13:14:01 --> 13:14:02
+Speaker 1: But so here's that audience,
+
+13:14:02 --> 13:14:04
+Speaker 1: and if I click into here,
+
+13:14:04 --> 13:14:08
+Speaker 1: you'll see that this audience entry also has its own app,
+
+13:14:08 --> 13:14:10
+Speaker 1: and it has this rules field.
+
+13:14:10 --> 13:14:11
+Speaker 1: And again,
+
+13:14:11 --> 13:14:14
+Speaker 1: this is just a JSON field that's just being stored here,
+
+13:14:14 --> 13:14:18
+Speaker 1: and then that's getting shipped over to the API in some fashion.
+
+13:14:18 --> 13:14:19
+Speaker 1: quite as familiar with,
+
+13:14:19 --> 13:14:19
+Speaker 1: like,
+
+13:14:19 --> 13:14:20
+Speaker 1: what that's doing,
+
+13:14:20 --> 13:14:21
+Speaker 1: but,
+
+13:14:21 --> 13:14:21
+Speaker 1: like,
+
+13:14:21 --> 13:14:24
+Speaker 1: this is where they can configure all of this,
+
+13:14:24 --> 13:14:25
+Speaker 1: and this is where,
+
+13:14:25 --> 13:14:25
+Speaker 1: like,
+
+13:14:25 --> 13:14:30
+Speaker 1: this rules felt similar-ish to some of the stuff that you all had for rules,
+
+13:14:30 --> 13:14:30
+Speaker 1: right,
+
+13:14:30 --> 13:14:32
+Speaker 1: and what's available there.
+
+13:14:32 --> 13:14:33
+Speaker 1: One thing that I think.
+
+13:14:33 --> 13:14:35
+Speaker 1: our stuff does not do well,
+
+13:14:35 --> 13:14:38
+Speaker 1: that could be really interesting with your stuff,
+
+13:14:38 --> 13:14:43
+Speaker 1: is if I can pull more information from Data360 that I can personalize against,
+
+13:14:43 --> 13:14:43
+Speaker 1: right,
+
+13:14:43 --> 13:14:45
+Speaker 1: and have that exposed here,
+
+13:14:45 --> 13:14:46
+Speaker 1: because right now,
+
+13:14:46 --> 13:14:48
+Speaker 1: I kind of got to know that,
+
+13:14:48 --> 13:14:49
+Speaker 1: or use AI.
+
+13:14:49 --> 13:14:51
+Speaker 1: To suggest to me,
+
+13:14:51 --> 13:14:52
+Speaker 1: based on,
+
+13:14:52 --> 13:14:52
+Speaker 1: like,
+
+13:14:52 --> 13:14:53
+Speaker 1: traffic,
+
+13:14:53 --> 13:14:54
+Speaker 1: on what to target.
+
+13:14:55 --> 13:14:57
+Speaker 3: What are… so those… those audience criteria,
+
+13:14:57 --> 13:14:58
+Speaker 3: how are those captured?
+
+13:14:58 --> 13:15:01
+Speaker 3: Is there this concept of a profile in ConsentFlow,
+
+13:15:01 --> 13:15:05
+Speaker 3: or are we assuming some other system is telling us that Teddy belongs to group A,
+
+13:15:05 --> 13:15:06
+Speaker 3: B,
+
+13:15:06 --> 13:15:06
+Speaker 3: and C?
+
+13:15:06 --> 13:15:09
+Speaker 1: There's… there's exactly the same concept of a profile,
+
+13:15:09 --> 13:15:12
+Speaker 1: and same kind of thing that you were sharing yesterday,
+
+13:15:12 --> 13:15:12
+Speaker 1: Teddy,
+
+13:15:12 --> 13:15:14
+Speaker 1: that that profile gives us.
+
+13:15:14 --> 13:15:17
+Speaker 1: information back about who Teddy is and whatever,
+
+13:15:17 --> 13:15:20
+Speaker 1: and that also has what I would call,
+
+13:15:20 --> 13:15:20
+Speaker 1: like,
+
+13:15:20 --> 13:15:22
+Speaker 1: a decision maker in there,
+
+13:15:22 --> 13:15:23
+Speaker 1: where it tells us,
+
+13:15:23 --> 13:15:24
+Speaker 1: ultimately.
+
+13:15:24 --> 13:15:24
+Speaker 1: Uh,
+
+13:15:24 --> 13:15:27
+Speaker 1: if I get all the way back to… oh,
+
+13:15:27 --> 13:15:27
+Speaker 1: jeez.
+
+13:15:28 --> 13:15:31
+Speaker 1: And I'm not demoing this well by any means,
+
+13:15:31 --> 13:15:32
+Speaker 1: because we're,
+
+13:15:32 --> 13:15:32
+Speaker 1: like,
+
+13:15:32 --> 13:15:33
+Speaker 1: way,
+
+13:15:33 --> 13:15:34
+Speaker 1: way in the weeds here.
+
+13:15:34 --> 13:15:36
+Speaker 1: But…
+
+13:15:36 --> 13:15:38
+Speaker 1: The content basically tells you,
+
+13:15:38 --> 13:15:43
+Speaker 1: do you serve up the control or do you serve the variant,
+
+13:15:43 --> 13:15:43
+Speaker 1: right?
+
+13:15:43 --> 13:15:45
+Speaker 1: There's A or B,
+
+13:15:45 --> 13:15:46
+Speaker 3: and that's what happens.
+
+13:15:46 --> 13:15:47
+Speaker 3: Okay.
+
+13:15:47 --> 13:15:47
+Speaker 1: Interesting.
+
+13:15:47 --> 13:15:48
+Speaker 1: So I'm assuming,
+
+13:15:48 --> 13:15:49
+Speaker 2: I don't know,
+
+13:15:49 --> 13:15:52
+Speaker 2: but I'm assuming like these concepts.
+
+13:15:52 --> 13:15:55
+Speaker 2: are the same as Salesforce personalization?
+
+13:15:55 --> 13:15:58
+Speaker 2: So it would just be,
+
+13:15:58 --> 13:15:58
+Speaker 2: like,
+
+13:15:58 --> 13:16:01
+Speaker 2: pulling that from the Salesforce SDK,
+
+13:16:01 --> 13:16:02
+Speaker 2: or…
+
+13:16:02 --> 13:16:07
+Speaker 3: So just so you guys know the way that our personalization works,
+
+13:16:07 --> 13:16:11
+Speaker 3: it's basically you create a catalog of content.
+
+13:16:11 --> 13:16:12
+Speaker 3: or manual decisions,
+
+13:16:12 --> 13:16:14
+Speaker 3: which is just arbitrary content that's sitting there.
+
+13:16:14 --> 13:16:16
+Speaker 3: So it's either a table of content,
+
+13:16:16 --> 13:16:17
+Speaker 3: or it's just,
+
+13:16:17 --> 13:16:17
+Speaker 3: like,
+
+13:16:17 --> 13:16:18
+Speaker 3: defined in our UI.
+
+13:16:18 --> 13:16:22
+Speaker 3: Then there's either rules-based or AI-based targeting that sits on top of it.
+
+13:16:22 --> 13:16:22
+Speaker 3: If it's rules-based,
+
+13:16:22 --> 13:16:24
+Speaker 3: it can look at either context,
+
+13:16:24 --> 13:16:25
+Speaker 3: which is like,
+
+13:16:25 --> 13:16:26
+Speaker 3: this is the page I'm on,
+
+13:16:26 --> 13:16:28
+Speaker 3: this is the number of…
+
+13:16:28 --> 13:16:30
+Speaker 3: pages I've viewed in this session,
+
+13:16:30 --> 13:16:30
+Speaker 3: uh,
+
+13:16:30 --> 13:16:31
+Speaker 3: the Data360 data,
+
+13:16:31 --> 13:16:32
+Speaker 3: where it's like,
+
+13:16:32 --> 13:16:33
+Speaker 3: this is Teddy,
+
+13:16:33 --> 13:16:35
+Speaker 3: and his LTV is this,
+
+13:16:35 --> 13:16:37
+Speaker 3: and he's done all these things.
+
+13:16:37 --> 13:16:37
+Speaker 3: Um,
+
+13:16:37 --> 13:16:40
+Speaker 3: the AI basically optimizes towards a particular criteria,
+
+13:16:40 --> 13:16:40
+Speaker 3: um,
+
+13:16:40 --> 13:16:42
+Speaker 3: so we take in events on,
+
+13:16:42 --> 13:16:43
+Speaker 3: like,
+
+13:16:43 --> 13:16:44
+Speaker 3: conversions and stuff,
+
+13:16:44 --> 13:16:47
+Speaker 3: and basically correlate how a particular experience relates to conversion.
+
+13:16:47 --> 13:16:49
+Speaker 3: and then optimize toward it.
+
+13:16:49 --> 13:16:50
+Speaker 3: So on the rules-based side,
+
+13:16:50 --> 13:16:51
+Speaker 3: it's this,
+
+13:16:51 --> 13:16:53
+Speaker 3: just like the Profiles Data 360.
+
+13:16:53 --> 13:16:53
+Speaker 3: Um,
+
+13:16:53 --> 13:16:54
+Speaker 3: so it's,
+
+13:16:54 --> 13:16:54
+Speaker 3: like,
+
+13:16:54 --> 13:16:55
+Speaker 3: pretty similar.
+
+13:16:55 --> 13:16:55
+Speaker 3: Okay.
+
+13:16:55 --> 13:16:57
+Speaker 1: And just to show you here,
+
+13:16:57 --> 13:16:57
+Speaker 1: I mean,
+
+13:16:57 --> 13:16:58
+Speaker 1: like,
+
+13:16:58 --> 13:17:00
+Speaker 1: it… this one operates on the client,
+
+13:17:00 --> 13:17:00
+Speaker 1: so,
+
+13:17:00 --> 13:17:00
+Speaker 1: like,
+
+13:17:00 --> 13:17:03
+Speaker 1: this is what I'm getting back for the profile,
+
+13:17:03 --> 13:17:03
+Speaker 1: right?
+
+13:17:03 --> 13:17:06
+Speaker 1: And then we'll see in here our experiences.
+
+13:17:06 --> 13:17:07
+Speaker 1: And then there's these variants.
+
+13:17:07 --> 13:17:09
+Speaker 1: And the variants are using entry IDs.
+
+13:17:09 --> 13:17:15
+Speaker 1: And it just says — the API computes this based on what we know about that profile,
+
+13:17:15 --> 13:17:16
+Speaker 1: which experience they should see.
+
+13:17:16 --> 13:17:17
+Speaker 1: In my case,
+
+13:17:17 --> 13:17:24
+Speaker 1: we're getting the same ID here because it's going to show me the baseline because I haven't done anything worth showing me for.
+
+13:17:24 --> 13:17:26
+Speaker 1: But it could show a different ID here.
+
+13:17:26 --> 13:17:27
+Speaker 1: Right,
+
+13:17:27 --> 13:17:29
+Speaker 1: and that's what it should render instead,
+
+13:17:29 --> 13:17:32
+Speaker 1: and then the SDKs all take over from there.
+
+13:17:32 --> 13:17:34
+Speaker 3: Is it two API calls,
+
+13:17:34 --> 13:17:34
+Speaker 3: then?
+
+13:17:34 --> 13:17:36
+Speaker 3: It's hit personalization for write experience,
+
+13:17:36 --> 13:17:38
+Speaker 3: and then hit Contentful for content?
+
+13:17:38 --> 13:17:39
+Speaker 3: Yes.
+
+13:17:39 --> 13:17:39
+Speaker 3: Okay,
+
+13:17:39 --> 13:17:39
+Speaker 3: understood.
+
+13:17:39 --> 13:17:43
+Speaker 1: Which I think is how that would work the same,
+
+13:17:43 --> 13:17:43
+Speaker 1: right,
+
+13:17:43 --> 13:17:44
+Speaker 1: for… at least…
+
+13:17:44 --> 13:17:45
+Speaker 1: Contentful,
+
+13:17:45 --> 13:17:48
+Speaker 1: or the path that you were showing yesterday,
+
+13:17:48 --> 13:17:48
+Speaker 1: right?
+
+13:17:48 --> 13:17:48
+Speaker 1: Like,
+
+13:17:48 --> 13:17:49
+Speaker 1: you…
+
+13:17:49 --> 13:17:51
+Speaker 1: Not that it matters a ton for us,
+
+13:17:51 --> 13:17:52
+Speaker 3: just so you know,
+
+13:17:52 --> 13:17:53
+Speaker 3: it's like,
+
+13:17:53 --> 13:17:56
+Speaker 3: we're just gonna hit our API with a customer,
+
+13:17:56 --> 13:17:58
+Speaker 3: and it's gonna return the content.
+
+13:17:58 --> 13:17:58
+Speaker 3: So,
+
+13:17:58 --> 13:17:59
+Speaker 3: to your point,
+
+13:17:59 --> 13:17:59
+Speaker 3: Aubrey,
+
+13:17:59 --> 13:18:02
+Speaker 3: it could return a content ID from Contentful,
+
+13:18:02 --> 13:18:03
+Speaker 3: and then I call Contentful,
+
+13:18:03 --> 13:18:06
+Speaker 3: but my app sort of opinionatedly assumes that.
+
+13:18:06 --> 13:18:06
+Speaker 3: oh,
+
+13:18:06 --> 13:18:08
+Speaker 3: all the content from Contentful is also here,
+
+13:18:08 --> 13:18:10
+Speaker 3: thus everything comes back in the JSON call.
+
+13:18:10 --> 13:18:11
+Speaker 3: So,
+
+13:18:11 --> 13:18:11
+Speaker 3: like,
+
+13:18:11 --> 13:18:12
+Speaker 3: it doesn't really matter,
+
+13:18:12 --> 13:18:13
+Speaker 3: but just know that,
+
+13:18:13 --> 13:18:13
+Speaker 3: like,
+
+13:18:13 --> 13:18:15
+Speaker 3: we can return an ID,
+
+13:18:15 --> 13:18:18
+Speaker 3: or we can return all of the content itself as well.
+
+13:18:18 --> 13:18:19
+Speaker 1: And in our case,
+
+13:18:19 --> 13:18:19
+Speaker 1: right,
+
+13:18:19 --> 13:18:19
+Speaker 1: like,
+
+13:18:19 --> 13:18:21
+Speaker 1: because we're rendering everything from Contentful anyway,
+
+13:18:21 --> 13:18:24
+Speaker 1: I've already got to call Contentful to get all of this,
+
+13:18:24 --> 13:18:25
+Speaker 1: and now I'm just calling.
+
+13:18:25 --> 13:18:29
+Speaker 1: for the profile to basically narrow the data set.
+
+13:18:29 --> 13:18:30
+Speaker 1: So,
+
+13:18:30 --> 13:18:33
+Speaker 3: so maybe let's talk UI a little bit.
+
+13:18:33 --> 13:18:35
+Speaker 3: So you're a content author,
+
+13:18:35 --> 13:18:37
+Speaker 3: you're sitting in Contentful,
+
+13:18:37 --> 13:18:41
+Speaker 3: and you want to reference a Salesforce personalization experience.
+
+13:18:42 --> 13:18:46
+Speaker 1: Do you want to reference an existing one or do you want to build one?
+
+13:18:46 --> 13:18:46
+Speaker 3: There.
+
+13:18:46 --> 13:18:49
+Speaker 3: Let's start with I want to reference an existing one.
+
+13:18:49 --> 13:18:52
+Speaker 3: Let's assume use case one is they already exist in Salesforce.
+
+13:18:52 --> 13:18:54
+Speaker 3: I just want to pull it in.
+
+13:18:54 --> 13:18:56
+Speaker 3: So maybe we can talk through this a little bit.
+
+13:18:56 --> 13:18:59
+Speaker 3: The way that this works in a lot of your guys' apps.
+
+13:18:59 --> 13:19:01
+Speaker 3: This is the,
+
+13:19:01 --> 13:19:02
+Speaker 3: uh…
+
+13:19:02 --> 13:19:05
+Speaker 3: I add the field to…
+
+13:19:06 --> 13:19:08
+Speaker 3: sort of like the form selector,
+
+13:19:08 --> 13:19:09
+Speaker 3: like,
+
+13:19:09 --> 13:19:09
+Speaker 3: query Salesforce,
+
+13:19:09 --> 13:19:10
+Speaker 3: and says,
+
+13:19:10 --> 13:19:10
+Speaker 3: like,
+
+13:19:10 --> 13:19:11
+Speaker 3: hey,
+
+13:19:11 --> 13:19:12
+Speaker 3: here's the personalization point.
+
+13:19:12 --> 13:19:16
+Speaker 3: And then your client is going to know to invoke that API,
+
+13:19:16 --> 13:19:17
+Speaker 3: and we're just passing it,
+
+13:19:17 --> 13:19:17
+Speaker 3: like,
+
+13:19:17 --> 13:19:19
+Speaker 3: here's the point to call.
+
+13:19:19 --> 13:19:19
+Speaker 3: Right?
+
+13:19:19 --> 13:19:20
+Speaker 3: Yes.
+
+13:19:20 --> 13:19:20
+Speaker 3: Okay.
+
+13:19:20 --> 13:19:21
+Speaker 3: So,
+
+13:19:21 --> 13:19:22
+Speaker 2: in that scenario,
+
+13:19:22 --> 13:19:25
+Speaker 2: the content still lives in Salesforce,
+
+13:19:25 --> 13:19:25
+Speaker 2: though,
+
+13:19:25 --> 13:19:26
+Speaker 2: right?
+
+13:19:28 --> 13:19:30
+Speaker 1: Let's just say that Salesforce is the source of truth,
+
+13:19:30 --> 13:19:34
+Speaker 1: and we're not worried about where it got the content from to begin with.
+
+13:19:34 --> 13:19:35
+Speaker 1: Can we start there?
+
+13:19:35 --> 13:19:36
+Speaker 1: It could have been a weird,
+
+13:19:36 --> 13:19:36
+Speaker 3: oh,
+
+13:19:36 --> 13:19:37
+Speaker 3: shit,
+
+13:19:37 --> 13:19:38
+Speaker 3: I can sync it off from Contentful,
+
+13:19:38 --> 13:19:40
+Speaker 3: and then we're calling it back,
+
+13:19:40 --> 13:19:40
+Speaker 3: but,
+
+13:19:40 --> 13:19:40
+Speaker 3: like,
+
+13:19:40 --> 13:19:41
+Speaker 3: let's just…
+
+13:19:41 --> 13:19:42
+Speaker 3: without that path,
+
+13:19:42 --> 13:19:42
+Speaker 3: let's assume,
+
+13:19:42 --> 13:19:43
+Speaker 3: Zach,
+
+13:19:43 --> 13:19:46
+Speaker 3: it's a set of products that don't come from Contentful.
+
+13:19:46 --> 13:19:47
+Speaker 3: Okay,
+
+13:19:47 --> 13:19:48
+Speaker 3: because then… It's loyalty promotions,
+
+13:19:48 --> 13:19:49
+Speaker 3: whatever.
+
+13:19:49 --> 13:19:49
+Speaker 3: So then…
+
+13:19:49 --> 13:19:54
+Speaker 2: In the in that scenario is the like entry.
+
+13:19:54 --> 13:19:54
+Speaker 2: in Contentful,
+
+13:19:54 --> 13:19:56
+Speaker 2: where that would live,
+
+13:19:56 --> 13:19:56
+Speaker 2: like,
+
+13:19:56 --> 13:19:58
+Speaker 2: as a field in that entry,
+
+13:19:58 --> 13:19:59
+Speaker 2: would just be,
+
+13:19:59 --> 13:20:00
+Speaker 2: like.
+
+13:20:00 --> 13:20:00
+Speaker 2: Yeah,
+
+13:20:00 --> 13:20:01
+Speaker 2: so like,
+
+13:20:01 --> 13:20:01
+Speaker 2: it's,
+
+13:20:01 --> 13:20:03
+Speaker 2: I haven't finished this part,
+
+13:20:03 --> 13:20:03
+Speaker 2: but this,
+
+13:20:03 --> 13:20:06
+Speaker 1: this is using Teddy's form app here,
+
+13:20:06 --> 13:20:06
+Speaker 1: right?
+
+13:20:06 --> 13:20:09
+Speaker 1: And it would be the same idea.
+
+13:20:09 --> 13:20:13
+Speaker 1: I'm going to have an entry here that is like a placeholder.
+
+13:20:13 --> 13:20:15
+Speaker 1: That is the thing I'm going to select.
+
+13:20:15 --> 13:20:18
+Speaker 1: the personalization that I want to run,
+
+13:20:18 --> 13:20:20
+Speaker 1: and then when we fetch this from Contentful,
+
+13:20:20 --> 13:20:20
+Speaker 1: Zach,
+
+13:20:20 --> 13:20:24
+Speaker 1: we know this content type is going to have this data set,
+
+13:20:24 --> 13:20:26
+Speaker 1: and then we know how to interpret that,
+
+13:20:26 --> 13:20:28
+Speaker 1: and that interpretation is render the data slot,
+
+13:20:28 --> 13:20:30
+Speaker 1: or what were you calling that,
+
+13:20:30 --> 13:20:31
+Speaker 1: the zone,
+
+13:20:31 --> 13:20:31
+Speaker 1: I think,
+
+13:20:31 --> 13:20:32
+Speaker 1: yesterday,
+
+13:20:32 --> 13:20:32
+Speaker 1: Teddy,
+
+13:20:32 --> 13:20:32
+Speaker 1: right?
+
+13:20:32 --> 13:20:33
+Speaker 1: The zone.
+
+13:20:33 --> 13:20:36
+Speaker 1: for this given personalization ID or whatever.
+
+13:20:36 --> 13:20:38
+Speaker 1: So that to me is like,
+
+13:20:38 --> 13:20:42
+Speaker 1: I want to author my personalization stuff in Salesforce,
+
+13:20:42 --> 13:20:48
+Speaker 1: but I need to be able to reference it from Contentful to drop it in into some.
+
+13:20:48 --> 13:20:49
+Speaker 1: some means.
+
+13:20:49 --> 13:20:51
+Speaker 1: That is absolutely a path to go,
+
+13:20:51 --> 13:20:52
+Speaker 1: right?
+
+13:20:52 --> 13:20:53
+Speaker 1: And like you said,
+
+13:20:53 --> 13:20:54
+Speaker 1: Teddy,
+
+13:20:54 --> 13:20:55
+Speaker 1: I think it depends on,
+
+13:20:55 --> 13:20:56
+Speaker 1: like,
+
+13:20:56 --> 13:20:57
+Speaker 1: where all your content's living,
+
+13:20:57 --> 13:20:59
+Speaker 3: and where you're editing experience.
+
+13:20:59 --> 13:21:00
+Speaker 3: That's almost Persona 1.
+
+13:21:00 --> 13:21:06
+Speaker 3: So that's Persona 1 is pre-existing content or assets in Salesforce that don't come from Contentful.
+
+13:21:06 --> 13:21:07
+Speaker 3: Persona 2,
+
+13:21:07 --> 13:21:07
+Speaker 3: then,
+
+13:21:07 --> 13:21:10
+Speaker 3: is a little bit more of the,
+
+13:21:10 --> 13:21:10
+Speaker 3: like.
+
+13:21:10 --> 13:21:15
+Speaker 3: We are building the experience end to end in Consentful using Consentful content.
+
+13:21:15 --> 13:21:19
+Speaker 2: I still think we could serve both personas in one app.
+
+13:21:19 --> 13:21:19
+Speaker 3: For sure.
+
+13:21:19 --> 13:21:20
+Speaker 3: Sure.
+
+13:21:20 --> 13:21:20
+Speaker 3: Yep.
+
+13:21:20 --> 13:21:21
+Speaker 3: I agree.
+
+13:21:21 --> 13:21:24
+Speaker 2: I I I'm just I don't wanna,
+
+13:21:24 --> 13:21:24
+Speaker 2: like,
+
+13:21:24 --> 13:21:25
+Speaker 2: release,
+
+13:21:25 --> 13:21:25
+Speaker 2: like,
+
+13:21:25 --> 13:21:27
+Speaker 2: four different Salesforce personalization apps.
+
+13:21:27 --> 13:21:29
+Speaker 2: We'll figure that out.
+
+13:21:29 --> 13:21:31
+Speaker 3: This is just persona… Yeah.
+
+13:21:31 --> 13:21:31
+Speaker 3: Yeah.
+
+13:21:31 --> 13:21:32
+Speaker 3: Yeah.
+
+13:21:32 --> 13:21:32
+Speaker 3: You know,
+
+13:21:32 --> 13:21:34
+Speaker 3: what is my source of truth?
+
+13:21:34 --> 13:21:35
+Speaker 1: To be honest,
+
+13:21:35 --> 13:21:36
+Speaker 1: like,
+
+13:21:36 --> 13:21:36
+Speaker 1: Zach,
+
+13:21:36 --> 13:21:36
+Speaker 1: like,
+
+13:21:36 --> 13:21:38
+Speaker 1: do… the personalization app today,
+
+13:21:38 --> 13:21:39
+Speaker 1: the Contentful one,
+
+13:21:39 --> 13:21:42
+Speaker 1: it creates the content types for you.
+
+13:21:42 --> 13:21:43
+Speaker 1: We wouldn't have to,
+
+13:21:43 --> 13:21:43
+Speaker 1: like,
+
+13:21:43 --> 13:21:46
+Speaker 1: build a content type for rules,
+
+13:21:46 --> 13:21:46
+Speaker 1: right?
+
+13:21:46 --> 13:21:48
+Speaker 1: That could all be stored in,
+
+13:21:48 --> 13:21:48
+Speaker 1: like,
+
+13:21:48 --> 13:21:49
+Speaker 1: one big blob,
+
+13:21:49 --> 13:21:50
+Speaker 1: right?
+
+13:21:50 --> 13:21:51
+Speaker 1: That way,
+
+13:21:51 --> 13:21:52
+Speaker 1: you just have.
+
+13:21:52 --> 13:21:54
+Speaker 1: Personalization…
+
+13:21:54 --> 13:21:56
+Speaker 1: let's… let's go kind of thing,
+
+13:21:56 --> 13:22:00
+Speaker 1: and depending on that configuration of Persona 1 or Persona 2,
+
+13:22:00 --> 13:22:01
+Speaker 1: right.
+
+13:22:01 --> 13:22:02
+Speaker 1: run with it.
+
+13:22:02 --> 13:22:03
+Speaker 2: Yeah,
+
+13:22:03 --> 13:22:05
+Speaker 2: same way we store the,
+
+13:22:05 --> 13:22:05
+Speaker 2: like,
+
+13:22:05 --> 13:22:07
+Speaker 2: form picker blob.
+
+13:22:07 --> 13:22:07
+Speaker 2: Yep.
+
+13:22:07 --> 13:22:08
+Speaker 3: So here,
+
+13:22:08 --> 13:22:09
+Speaker 3: Aubrey,
+
+13:22:09 --> 13:22:10
+Speaker 3: in this scenario.
+
+13:22:10 --> 13:22:13
+Speaker 3: our UI is going to assemble JSON for us.
+
+13:22:13 --> 13:22:16
+Speaker 3: It's gonna put that into the… whatever Salesforce format.
+
+13:22:16 --> 13:22:18
+Speaker 3: It's gonna push it to Salesforce,
+
+13:22:18 --> 13:22:18
+Speaker 3: get it live.
+
+13:22:18 --> 13:22:20
+Speaker 3: Then it's gonna know,
+
+13:22:20 --> 13:22:20
+Speaker 3: hey,
+
+13:22:20 --> 13:22:21
+Speaker 3: this is the idea,
+
+13:22:21 --> 13:22:23
+Speaker 3: the thing I pushed to Salesforce,
+
+13:22:23 --> 13:22:23
+Speaker 3: thus…
+
+13:22:23 --> 13:22:24
+Speaker 3: Pull it back,
+
+13:22:24 --> 13:22:26
+Speaker 3: and you're hitting our API.
+
+13:22:26 --> 13:22:26
+Speaker 3: Yep.
+
+13:22:26 --> 13:22:27
+Speaker 3: Exactly.
+
+13:22:27 --> 13:22:27
+Speaker 3: Yeah.
+
+13:22:27 --> 13:22:28
+Speaker 3: That makes sense.
+
+13:22:28 --> 13:22:29
+Speaker 3: And then Persona 3 is,
+
+13:22:29 --> 13:22:30
+Speaker 3: like,
+
+13:22:30 --> 13:22:31
+Speaker 3: what I have,
+
+13:22:31 --> 13:22:31
+Speaker 3: which is,
+
+13:22:31 --> 13:22:32
+Speaker 3: like,
+
+13:22:32 --> 13:22:35
+Speaker 3: I'm working in Salesforce as my source of truth,
+
+13:22:35 --> 13:22:36
+Speaker 3: and we just,
+
+13:22:36 --> 13:22:36
+Speaker 3: like,
+
+13:22:36 --> 13:22:38
+Unknown: want Contentful data to flow across.
+
+13:22:38 --> 13:22:38
+Unknown: Um,
+
+13:22:38 --> 13:22:38
+Unknown: so,
+
+13:22:38 --> 13:22:39
+Unknown: okay.
+
+13:22:39 --> 13:22:39
+Unknown: Yes.
+
+13:22:39 --> 13:22:40
+Speaker 1: Set up,
+
+13:22:40 --> 13:22:41
+Speaker 1: Teddy,
+
+13:22:41 --> 13:22:41
+Speaker 1: right?
+
+13:22:41 --> 13:22:41
+Speaker 1: Like,
+
+13:22:41 --> 13:22:44
+Speaker 1: you're not relying on Contentful.
+
+13:22:44 --> 13:22:46
+Speaker 1: You're relying on Contentful for content,
+
+13:22:46 --> 13:22:48
+Speaker 1: but not in terms of,
+
+13:22:48 --> 13:22:48
+Speaker 1: like,
+
+13:22:48 --> 13:22:49
+Speaker 1: I want to render.
+
+13:22:49 --> 13:22:50
+Speaker 1: my output,
+
+13:22:50 --> 13:22:51
+Speaker 1: if that makes sense,
+
+13:22:51 --> 13:22:52
+Speaker 1: right?
+
+13:22:52 --> 13:22:53
+Speaker 1: And so we'll use,
+
+13:22:53 --> 13:22:53
+Speaker 1: like,
+
+13:22:53 --> 13:22:55
+Speaker 1: email or a text message,
+
+13:22:55 --> 13:22:55
+Speaker 1: right,
+
+13:22:55 --> 13:22:58
+Speaker 1: as maybe an example of that,
+
+13:22:58 --> 13:22:58
+Speaker 1: right?
+
+13:22:58 --> 13:23:01
+Speaker 1: Where we wouldn't be as good at those,
+
+13:23:01 --> 13:23:01
+Speaker 1: where…
+
+13:23:01 --> 13:23:03
+Speaker 1: That flow… Persona 3 would be that flow.
+
+13:23:03 --> 13:23:06
+Speaker 3: You're absolutely right in that this is part of the thing,
+
+13:23:06 --> 13:23:06
+Speaker 3: is,
+
+13:23:06 --> 13:23:06
+Speaker 3: like,
+
+13:23:06 --> 13:23:07
+Speaker 3: our personalization's omnichannel.
+
+13:23:07 --> 13:23:07
+Speaker 3: Like,
+
+13:23:07 --> 13:23:10
+Speaker 3: it's literally just an API that anything can hit,
+
+13:23:10 --> 13:23:11
+Speaker 3: and it can flow to emails,
+
+13:23:11 --> 13:23:13
+Speaker 3: it can flow to whatever else,
+
+13:23:13 --> 13:23:13
+Speaker 3: so,
+
+13:23:13 --> 13:23:13
+Speaker 3: like,
+
+13:23:13 --> 13:23:14
+Speaker 3: that's the…
+
+13:23:14 --> 13:23:20
+Speaker 3: the CRM channels in Salesforce are referencing that underlying content,
+
+13:23:20 --> 13:23:24
+Speaker 3: but the delivery layer is Salesforce.
+
+13:23:24 --> 13:23:25
+Speaker 3: Versus getting more omnichannel,
+
+13:23:25 --> 13:23:28
+Speaker 1: I think the main thing that it relies on,
+
+13:23:28 --> 13:23:28
+Speaker 1: though,
+
+13:23:28 --> 13:23:29
+Speaker 1: is,
+
+13:23:29 --> 13:23:29
+Speaker 1: like,
+
+13:23:29 --> 13:23:31
+Speaker 1: some sort of local storage.
+
+13:23:31 --> 13:23:32
+Speaker 1: So mobile apps have that,
+
+13:23:32 --> 13:23:33
+Speaker 1: websites have that.
+
+13:23:33 --> 13:23:34
+Speaker 1: Okay,
+
+13:23:34 --> 13:23:34
+Speaker 1: yep.
+
+13:23:34 --> 13:23:34
+Speaker 1: Right,
+
+13:23:34 --> 13:23:35
+Speaker 1: but,
+
+13:23:35 --> 13:23:35
+Speaker 1: like,
+
+13:23:35 --> 13:23:35
+Speaker 1: uh,
+
+13:23:35 --> 13:23:36
+Speaker 1: email does not,
+
+13:23:36 --> 13:23:37
+Speaker 1: right?
+
+13:23:37 --> 13:23:37
+Speaker 1: Like,
+
+13:23:37 --> 13:23:41
+Speaker 1: we would have to know that this is Teddy before we send it,
+
+13:23:41 --> 13:23:42
+Speaker 1: kind of thing.
+
+13:23:42 --> 13:23:43
+Speaker 1: Um…
+
+13:23:43 --> 13:23:45
+Speaker 1: There's been more stuff there.
+
+13:23:45 --> 13:23:49
+Speaker 1: But that has kind of been the guidance I've heard,
+
+13:23:49 --> 13:23:49
+Speaker 1: at least,
+
+13:23:49 --> 13:23:50
+Speaker 1: Teddy,
+
+13:23:50 --> 13:23:50
+Speaker 1: from,
+
+13:23:50 --> 13:23:51
+Speaker 1: like,
+
+13:23:51 --> 13:23:52
+Speaker 1: our sales leaders,
+
+13:23:52 --> 13:23:52
+Speaker 1: is…
+
+13:23:52 --> 13:23:55
+Speaker 1: The more omnichannel it is,
+
+13:23:55 --> 13:23:55
+Speaker 1: more,
+
+13:23:55 --> 13:23:56
+Speaker 1: you know,
+
+13:23:56 --> 13:23:57
+Speaker 1: personalization for…
+
+13:23:57 --> 13:23:59
+Speaker 1: For you all,
+
+13:23:59 --> 13:23:59
+Speaker 1: versus…
+
+13:23:59 --> 13:23:59
+Speaker 1: Yeah.
+
+13:23:59 --> 13:24:01
+Speaker 3: And let me show you really quick,
+
+13:24:01 --> 13:24:02
+Speaker 3: Zach,
+
+13:24:02 --> 13:24:03
+Speaker 3: this is what you asked earlier,
+
+13:24:03 --> 13:24:03
+Speaker 3: where,
+
+13:24:03 --> 13:24:04
+Speaker 3: like,
+
+13:24:04 --> 13:24:05
+Speaker 3: you haven't seen personalization from Salesforce.
+
+13:24:05 --> 13:24:06
+Speaker 3: Certainly,
+
+13:24:06 --> 13:24:09
+Speaker 3: we don't have time in the next seven minutes to show you everything.
+
+13:24:09 --> 13:24:10
+Speaker 3: But broadly,
+
+13:24:10 --> 13:24:13
+Speaker 3: let's imagine that we create a variety of those decisions in the backend,
+
+13:24:13 --> 13:24:14
+Speaker 3: and we target them.
+
+13:24:14 --> 13:24:16
+Speaker 3: And we say,
+
+13:24:16 --> 13:24:16
+Speaker 3: like,
+
+13:24:16 --> 13:24:16
+Speaker 3: hey,
+
+13:24:16 --> 13:24:19
+Speaker 3: if last destination searched equals this,
+
+13:24:19 --> 13:24:19
+Speaker 3: if…
+
+13:24:20 --> 13:24:21
+Speaker 3: Purchase LTV equals this.
+
+13:24:21 --> 13:24:23
+Speaker 3: This is our front end.
+
+13:24:23 --> 13:24:26
+Speaker 3: This is our offering experience.
+
+13:24:26 --> 13:24:26
+Speaker 3: So,
+
+13:24:26 --> 13:24:29
+Speaker 3: we're looking here at the website that you guys have seen,
+
+13:24:29 --> 13:24:29
+Speaker 3: like,
+
+13:24:29 --> 13:24:31
+Speaker 3: a bajillion times for me,
+
+13:24:31 --> 13:24:32
+Speaker 3: which is boring.
+
+13:24:32 --> 13:24:32
+Speaker 3: Um…
+
+13:24:32 --> 13:24:32
+Speaker 3: Basically,
+
+13:24:32 --> 13:24:35
+Speaker 3: we select… we create a personalization experience.
+
+13:24:35 --> 13:24:39
+Speaker 3: What this means is we select one of those personalization points.
+
+13:24:39 --> 13:24:41
+Speaker 3: I'm just gonna do my destination hero here.
+
+13:24:41 --> 13:24:46
+Speaker 3: we either select an existing page element or use what we call a transformer,
+
+13:24:46 --> 13:24:47
+Speaker 3: which is just,
+
+13:24:47 --> 13:24:47
+Speaker 3: like,
+
+13:24:47 --> 13:24:50
+Speaker 3: a JSON sitemap that kind of references it.
+
+13:24:50 --> 13:24:52
+Speaker 3: And then we select manually the,
+
+13:24:52 --> 13:24:52
+Speaker 3: like,
+
+13:24:52 --> 13:24:55
+Speaker 3: parts of the page that we want to reference.
+
+13:24:55 --> 13:24:56
+Speaker 3: So we're gonna say here…
+
+13:24:56 --> 13:24:58
+Speaker 3: Select Element.
+
+13:24:58 --> 13:24:59
+Speaker 3: Okay,
+
+13:24:59 --> 13:24:59
+Speaker 3: yep.
+
+13:25:00 --> 13:25:01
+Unknown: We're gonna say,
+
+13:25:01 --> 13:25:01
+Unknown: yep,
+
+13:25:01 --> 13:25:02
+Unknown: it's…
+
+13:25:02 --> 13:25:03
+Speaker 3: This guy.
+
+13:25:03 --> 13:25:05
+Speaker 3: And then.
+
+13:25:05 --> 13:25:07
+Unknown: We are going to say…
+
+13:25:08 --> 13:25:08
+Speaker 3: In this guy,
+
+13:25:08 --> 13:25:10
+Speaker 3: we're going to put in the label,
+
+13:25:10 --> 13:25:12
+Speaker 3: and in this guy,
+
+13:25:12 --> 13:25:14
+Speaker 3: we're going to put in the background image.
+
+13:25:14 --> 13:25:14
+Speaker 3: Basically,
+
+13:25:14 --> 13:25:18
+Speaker 3: my point here is this is a lightweight authoring experience for our personalization campaigns.
+
+13:25:18 --> 13:25:22
+Speaker 3: This is not an authoring experience for an entire web page or a site.
+
+13:25:22 --> 13:25:23
+Speaker 3: This is for,
+
+13:25:23 --> 13:25:26
+Speaker 3: I want to deploy one zone VR sitemap.
+
+13:25:26 --> 13:25:27
+Speaker 3: to a particular page.
+
+13:25:27 --> 13:25:30
+Speaker 3: So it by no means replaces anything of what you have and think,
+
+13:25:30 --> 13:25:31
+Speaker 3: I think,
+
+13:25:31 --> 13:25:32
+Speaker 3: in fact,
+
+13:25:32 --> 13:25:33
+Speaker 3: I think this kind of goes away,
+
+13:25:33 --> 13:25:40
+Speaker 3: but this is just a way to like select in the front end a place where I'm gonna then deploy some personalized content.
+
+13:25:40 --> 13:25:42
+Unknown: Does this help or confuse further?
+
+13:25:43 --> 13:25:43
+Speaker 3: It helps.
+
+13:25:43 --> 13:25:44
+Speaker 2: I think,
+
+13:25:44 --> 13:25:45
+Speaker 2: like,
+
+13:25:45 --> 13:25:46
+Speaker 2: I'm trying to,
+
+13:25:46 --> 13:25:46
+Speaker 2: like,
+
+13:25:46 --> 13:25:47
+Speaker 2: see…
+
+13:25:47 --> 13:25:48
+Speaker 2: in Salesforce personalization,
+
+13:25:48 --> 13:25:49
+Speaker 2: where you,
+
+13:25:49 --> 13:25:50
+Speaker 2: like,
+
+13:25:50 --> 13:25:51
+Speaker 2: create those,
+
+13:25:51 --> 13:25:51
+Speaker 2: like.
+
+13:25:51 --> 13:25:53
+Speaker 2: variants and rules,
+
+13:25:53 --> 13:25:55
+Speaker 2: what does that look like?
+
+13:25:55 --> 13:25:56
+Speaker 2: So we can,
+
+13:25:56 --> 13:25:56
+Speaker 2: like,
+
+13:25:56 --> 13:25:59
+Speaker 2: mimic that in the Contentful entry,
+
+13:25:59 --> 13:25:59
+Speaker 2: like,
+
+13:25:59 --> 13:26:01
+Speaker 2: and field-level app in the entry.
+
+13:26:01 --> 13:26:02
+Speaker 2: Yeah,
+
+13:26:02 --> 13:26:02
+Speaker 2: yeah.
+
+13:26:02 --> 13:26:03
+Speaker 2: So,
+
+13:26:03 --> 13:26:03
+Speaker 2: uh,
+
+13:26:03 --> 13:26:04
+Speaker 2: we create,
+
+13:26:04 --> 13:26:04
+Speaker 2: like,
+
+13:26:04 --> 13:26:05
+Speaker 2: fundamentally,
+
+13:26:05 --> 13:26:08
+Speaker 3: everything for us is a personalization point,
+
+13:26:08 --> 13:26:13
+Speaker 3: which is just here's a place where I'm deploying a personalization campaign.
+
+13:26:13 --> 13:26:13
+Speaker 3: Um,
+
+13:26:13 --> 13:26:13
+Speaker 3: so,
+
+13:26:13 --> 13:26:14
+Speaker 3: on our side,
+
+13:26:14 --> 13:26:17
+Speaker 3: this is the Destination Hero Contentful,
+
+13:26:17 --> 13:26:17
+Speaker 3: uh…
+
+13:26:17 --> 13:26:18
+Speaker 3: personalization point,
+
+13:26:18 --> 13:26:19
+Speaker 3: this maps to the destination hero,
+
+13:26:19 --> 13:26:22
+Speaker 3: this is what I just deployed to the front end.
+
+13:26:22 --> 13:26:23
+Speaker 3: You'll see within this,
+
+13:26:23 --> 13:26:24
+Speaker 3: a bunch of decisions.
+
+13:26:24 --> 13:26:25
+Speaker 3: And so,
+
+13:26:25 --> 13:26:27
+Speaker 3: decisions are where the authoring actually occurs.
+
+13:26:27 --> 13:26:29
+Speaker 3: And the decision can either be manual,
+
+13:26:29 --> 13:26:29
+Speaker 3: rules-based content,
+
+13:26:29 --> 13:26:30
+Speaker 3: or AI-based.
+
+13:26:30 --> 13:26:31
+Speaker 3: I'm going to show you this here.
+
+13:26:31 --> 13:26:32
+Speaker 3: We hit.
+
+13:26:35 --> 13:26:35
+Unknown: So,
+
+13:26:35 --> 13:26:36
+Speaker 3: I mean,
+
+13:26:36 --> 13:26:39
+Speaker 3: this is where I was thinking,
+
+13:26:39 --> 13:26:39
+Speaker 1: right?
+
+13:26:39 --> 13:26:39
+Speaker 1: Like,
+
+13:26:39 --> 13:26:41
+Speaker 1: the decision name makes sense,
+
+13:26:41 --> 13:26:42
+Speaker 1: right?
+
+13:26:42 --> 13:26:43
+Speaker 1: Because they,
+
+13:26:43 --> 13:26:43
+Speaker 1: like,
+
+13:26:43 --> 13:26:46
+Speaker 1: mirror each other a little bit here.
+
+13:26:46 --> 13:26:46
+Speaker 1: Yep.
+
+13:26:46 --> 13:26:48
+Speaker 3: This is for manual content,
+
+13:26:48 --> 13:26:48
+Speaker 3: Zach.
+
+13:26:48 --> 13:26:48
+Speaker 3: So here,
+
+13:26:48 --> 13:26:50
+Speaker 3: content is actually defined,
+
+13:26:50 --> 13:26:50
+Speaker 3: like,
+
+13:26:50 --> 13:26:51
+Speaker 3: in this decision.
+
+13:26:51 --> 13:26:52
+Speaker 3: We're saying this is the CTA,
+
+13:26:52 --> 13:26:53
+Speaker 3: this is the image,
+
+13:26:53 --> 13:26:55
+Speaker 3: this is the link.
+
+13:26:55 --> 13:26:57
+Speaker 3: That all stuff is what my app pushes across,
+
+13:26:57 --> 13:26:58
+Speaker 3: and then we target it.
+
+13:26:58 --> 13:27:01
+Speaker 3: And this is probably most relevant for you.
+
+13:27:01 --> 13:27:02
+Speaker 3: So we can access here…
+
+13:27:02 --> 13:27:03
+Speaker 3: Direct attributes,
+
+13:27:03 --> 13:27:06
+Speaker 3: these are one-to-one things on the profile.
+
+13:27:06 --> 13:27:07
+Speaker 3: We can access calculated insights.
+
+13:27:07 --> 13:27:11
+Speaker 3: These are derived metrics that Salesforce has created for this person.
+
+13:27:11 --> 13:27:14
+Speaker 3: We can access the entirety of the Salesforce data model.
+
+13:27:14 --> 13:27:18
+Speaker 3: So pull in any other information up to five object layers deep for that person.
+
+13:27:18 --> 13:27:20
+Speaker 3: We can reference the segments,
+
+13:27:20 --> 13:27:22
+Speaker 3: the other audiences that that person is in.
+
+13:27:22 --> 13:27:27
+Speaker 3: So if you fall into an audience of has viewed three pages during this one visit.
+
+13:27:27 --> 13:27:28
+Speaker 3: boom,
+
+13:27:28 --> 13:27:29
+Speaker 3: you qualify for this.
+
+13:27:29 --> 13:27:30
+Speaker 3: Then we access context,
+
+13:27:30 --> 13:27:31
+Speaker 3: which is,
+
+13:27:31 --> 13:27:31
+Speaker 3: like,
+
+13:27:31 --> 13:27:32
+Speaker 3: scheduling,
+
+13:27:32 --> 13:27:33
+Speaker 3: time of day,
+
+13:27:33 --> 13:27:33
+Speaker 3: it's,
+
+13:27:33 --> 13:27:34
+Speaker 3: you know,
+
+13:27:34 --> 13:27:34
+Speaker 3: course,
+
+13:27:34 --> 13:27:34
+Speaker 3: like,
+
+13:27:34 --> 13:27:36
+Speaker 3: where you're coming to us from,
+
+13:27:36 --> 13:27:37
+Speaker 3: it's UTMs,
+
+13:27:37 --> 13:27:37
+Speaker 3: context,
+
+13:27:37 --> 13:27:39
+Speaker 3: and there's other data.
+
+13:27:39 --> 13:27:40
+Speaker 3: This is our targeting interface,
+
+13:27:40 --> 13:27:42
+Speaker 3: it's very similar to yours.
+
+13:27:42 --> 13:27:42
+Speaker 3: Um,
+
+13:27:42 --> 13:27:44
+Speaker 3: it's just… Nearly identical,
+
+13:27:44 --> 13:27:44
+Speaker 1: it's just,
+
+13:27:44 --> 13:27:45
+Speaker 1: like,
+
+13:27:45 --> 13:27:46
+Speaker 1: where's the data coming from,
+
+13:27:46 --> 13:27:47
+Speaker 1: and how much.
+
+13:27:47 --> 13:27:49
+Speaker 1: stuff do we have?
+
+13:27:49 --> 13:27:49
+Speaker 3: Yep.
+
+13:27:49 --> 13:27:50
+Speaker 3: For us,
+
+13:27:50 --> 13:27:52
+Speaker 3: it's like we have the data mastered,
+
+13:27:52 --> 13:27:53
+Speaker 3: whereas for you,
+
+13:27:53 --> 13:27:53
+Speaker 3: you're,
+
+13:27:53 --> 13:27:54
+Speaker 3: like,
+
+13:27:54 --> 13:27:57
+Speaker 3: getting the data from other places in some context.
+
+13:27:57 --> 13:27:57
+Speaker 3: Here,
+
+13:27:57 --> 13:27:58
+Speaker 3: it's like,
+
+13:27:58 --> 13:27:58
+Speaker 3: cool,
+
+13:27:58 --> 13:27:59
+Speaker 3: you know,
+
+13:27:59 --> 13:28:00
+Speaker 3: home airport.
+
+13:28:00 --> 13:28:01
+Speaker 3: operators is equal to,
+
+13:28:01 --> 13:28:02
+Speaker 3: right,
+
+13:28:02 --> 13:28:02
+Speaker 3: Chicago,
+
+13:28:02 --> 13:28:05
+Speaker 3: then they're going to get this experience.
+
+13:28:05 --> 13:28:06
+Speaker 3: So very simple.
+
+13:28:06 --> 13:28:07
+Speaker 3: Okay.
+
+13:28:07 --> 13:28:07
+Unknown: No,
+
+13:28:07 --> 13:28:09
+Unknown: this is helpful.
+
+13:28:09 --> 13:28:10
+Speaker 3: The targeting for this,
+
+13:28:10 --> 13:28:11
+Speaker 3: too,
+
+13:28:11 --> 13:28:12
+Speaker 3: can be AI-based,
+
+13:28:12 --> 13:28:12
+Speaker 3: um,
+
+13:28:12 --> 13:28:14
+Speaker 3: which… that's called a recommender,
+
+13:28:14 --> 13:28:15
+Speaker 3: the experience is slightly different,
+
+13:28:15 --> 13:28:16
+Speaker 3: but nonetheless,
+
+13:28:16 --> 13:28:17
+Speaker 3: it's like,
+
+13:28:17 --> 13:28:18
+Speaker 3: you're basically saying,
+
+13:28:18 --> 13:28:20
+Speaker 3: we're gonna deploy an AI.
+
+13:28:20 --> 13:28:20
+Speaker 3: um,
+
+13:28:20 --> 13:28:21
+Speaker 3: campaign into this spot.
+
+13:28:21 --> 13:28:22
+Speaker 3: It's a little less rules-based targeting,
+
+13:28:22 --> 13:28:23
+Speaker 3: like you saw there,
+
+13:28:23 --> 13:28:24
+Speaker 3: it's more,
+
+13:28:24 --> 13:28:24
+Speaker 3: um,
+
+13:28:24 --> 13:28:26
+Speaker 3: pulling them from a library of content.
+
+13:28:26 --> 13:28:26
+Speaker 3: So,
+
+13:28:26 --> 13:28:28
+Speaker 3: you were starting to say something,
+
+13:28:28 --> 13:28:29
+Speaker 3: and I interrupted you.
+
+13:28:29 --> 13:28:29
+Speaker 3: Yeah,
+
+13:28:29 --> 13:28:29
+Speaker 3: no,
+
+13:28:29 --> 13:28:30
+Speaker 2: no worries,
+
+13:28:30 --> 13:28:32
+Speaker 2: we just… we only have 2 minutes left,
+
+13:28:32 --> 13:28:33
+Speaker 2: but I'm okay to keep going,
+
+13:28:33 --> 13:28:34
+Speaker 2: I… but Teddy,
+
+13:28:34 --> 13:28:35
+Speaker 2: I'm assuming you gotta run,
+
+13:28:35 --> 13:28:37
+Speaker 2: because you're always in back.
+
+13:28:37 --> 13:28:38
+Speaker 3: I do have to run,
+
+13:28:38 --> 13:28:39
+Speaker 3: I'm so sorry.
+
+13:28:39 --> 13:28:39
+Speaker 3: No,
+
+13:28:39 --> 13:28:40
+Speaker 3: it's no problem.
+
+13:28:40 --> 13:28:41
+Speaker 2: I'd love,
+
+13:28:41 --> 13:28:42
+Speaker 2: if you guys can,
+
+13:28:42 --> 13:28:44
+Speaker 3: so I feel like at this point,
+
+13:28:44 --> 13:28:44
+Speaker 3: if we,
+
+13:28:44 --> 13:28:48
+Speaker 3: a valuable output from this meeting is to call it for now,
+
+13:28:48 --> 13:28:48
+Speaker 3: three personas.
+
+13:28:48 --> 13:28:51
+Speaker 3: You have the person who wants to master content in Salesforce,
+
+13:28:51 --> 13:28:53
+Speaker 3: I kind of got that.
+
+13:28:53 --> 13:28:54
+Speaker 3: We got the,
+
+13:28:54 --> 13:28:57
+Speaker 3: I want to author in Contentful off of Salesforce context,
+
+13:28:57 --> 13:28:58
+Speaker 3: which Aubrey is very,
+
+13:28:58 --> 13:28:59
+Speaker 3: like,
+
+13:28:59 --> 13:28:59
+Speaker 3: form picker.
+
+13:28:59 --> 13:29:00
+Speaker 3: That's like,
+
+13:29:00 --> 13:29:02
+Speaker 3: I'm just selecting the personalization point.
+
+13:29:02 --> 13:29:03
+Speaker 3: And then there's Persona 3,
+
+13:29:03 --> 13:29:04
+Speaker 3: where it's like,
+
+13:29:04 --> 13:29:07
+Speaker 3: the personalization should be delivered by Salesforce,
+
+13:29:07 --> 13:29:09
+Speaker 3: but the content is sitting in Contentful,
+
+13:29:09 --> 13:29:12
+Speaker 3: and we want our authoring experience to be in Contentful.
+
+13:29:12 --> 13:29:12
+Speaker 3: That's.
+
+13:29:12 --> 13:29:14
+Speaker 3: we build a rules interface,
+
+13:29:14 --> 13:29:15
+Speaker 3: or whatever.
+
+13:29:15 --> 13:29:16
+Speaker 3: So,
+
+13:29:16 --> 13:29:16
+Speaker 3: maybe,
+
+13:29:16 --> 13:29:22
+Speaker 3: uh… we can probably make this somewhat recurring or something for us as we evolve this,
+
+13:29:22 --> 13:29:23
+Speaker 3: um…
+
+13:29:23 --> 13:29:24
+Speaker 3: maybe as a follow-up here,
+
+13:29:24 --> 13:29:25
+Speaker 3: I'll share my code,
+
+13:29:25 --> 13:29:25
+Speaker 3: um,
+
+13:29:25 --> 13:29:26
+Speaker 3: with you guys,
+
+13:29:26 --> 13:29:26
+Speaker 3: like,
+
+13:29:26 --> 13:29:27
+Speaker 3: my GitHub repo,
+
+13:29:27 --> 13:29:28
+Speaker 3: and I,
+
+13:29:28 --> 13:29:28
+Speaker 3: like,
+
+13:29:28 --> 13:29:30
+Speaker 3: told Claude to create a similar,
+
+13:29:30 --> 13:29:30
+Speaker 3: like,
+
+13:29:30 --> 13:29:31
+Speaker 3: personalization point selector,
+
+13:29:31 --> 13:29:31
+Speaker 3: Aubrey.
+
+13:29:31 --> 13:29:33
+Speaker 3: I probably did a shitty job of it,
+
+13:29:33 --> 13:29:36
+Speaker 3: because I don't totally understand all the context,
+
+13:29:36 --> 13:29:36
+Speaker 3: but,
+
+13:29:36 --> 13:29:36
+Speaker 3: um,
+
+13:29:36 --> 13:29:38
+Speaker 3: maybe I can share my code,
+
+13:29:38 --> 13:29:39
+Speaker 3: and then in our next meeting,
+
+13:29:39 --> 13:29:40
+Speaker 3: we can,
+
+13:29:40 --> 13:29:40
+Speaker 3: like,
+
+13:29:40 --> 13:29:42
+Speaker 3: evolve those personas a little bit more.
+
+13:29:42 --> 13:29:45
+Speaker 3: Do you think it's valuable to build a.
+
+13:29:45 --> 13:29:50
+Speaker 3: Basically a rules UI on top of our rules UI.
+
+13:29:51 --> 13:29:52
+Speaker 1: I think it comes back to,
+
+13:29:52 --> 13:29:53
+Speaker 1: like,
+
+13:29:53 --> 13:29:54
+Speaker 1: where do people want to author,
+
+13:29:54 --> 13:29:55
+Speaker 1: right?
+
+13:29:55 --> 13:29:57
+Speaker 1: And if they want to author in Contentful,
+
+13:29:57 --> 13:29:57
+Speaker 1: then,
+
+13:29:57 --> 13:29:57
+Speaker 1: like,
+
+13:29:57 --> 13:29:58
+Speaker 1: yes.
+
+13:29:58 --> 13:29:58
+Speaker 1: Yep.
+
+13:29:58 --> 13:30:00
+Speaker 1: that's… that's kind of where I'm at,
+
+13:30:00 --> 13:30:01
+Speaker 1: and the more that,
+
+13:30:01 --> 13:30:01
+Speaker 1: like,
+
+13:30:01 --> 13:30:02
+Speaker 1: we can make frictionless,
+
+13:30:02 --> 13:30:02
+Speaker 1: right,
+
+13:30:02 --> 13:30:04
+Speaker 1: then the easier it is to adopt.
+
+13:30:04 --> 13:30:04
+Speaker 1: Yep.
+
+13:30:04 --> 13:30:05
+Speaker 1: You know,
+
+13:30:05 --> 13:30:07
+Speaker 1: but if I've got to bounce around,
+
+13:30:07 --> 13:30:07
+Speaker 1: and I,
+
+13:30:07 --> 13:30:08
+Speaker 1: like,
+
+13:30:08 --> 13:30:09
+Speaker 1: I… even if it's that Persona 2,
+
+13:30:09 --> 13:30:10
+Speaker 1: I think,
+
+13:30:10 --> 13:30:11
+Speaker 1: that we were talking about,
+
+13:30:11 --> 13:30:11
+Speaker 1: like,
+
+13:30:11 --> 13:30:12
+Speaker 1: oh,
+
+13:30:12 --> 13:30:14
+Speaker 1: let me go create it over here in… in Salesforce,
+
+13:30:14 --> 13:30:16
+Speaker 1: and then let me reference it,
+
+13:30:16 --> 13:30:16
+Speaker 1: right,
+
+13:30:16 --> 13:30:17
+Speaker 1: but now I'm bouncing between.
+
+13:30:17 --> 13:30:19
+Speaker 1: If I can just avoid that,
+
+13:30:19 --> 13:30:20
+Speaker 1: I think that's…
+
+13:30:20 --> 13:30:21
+Speaker 1: that is ideal.
+
+13:30:21 --> 13:30:22
+Speaker 1: And Teddy,
+
+13:30:22 --> 13:30:23
+Speaker 1: I can tell you,
+
+13:30:23 --> 13:30:24
+Speaker 1: from what I've heard,
+
+13:30:24 --> 13:30:25
+Speaker 1: and like,
+
+13:30:25 --> 13:30:26
+Speaker 1: I think the position that,
+
+13:30:26 --> 13:30:27
+Speaker 1: like,
+
+13:30:27 --> 13:30:29
+Speaker 1: Yuri ended up in was… he showed Contentful personalization,
+
+13:30:29 --> 13:30:32
+Speaker 1: and what the customer has is Salesforce personalization,
+
+13:30:32 --> 13:30:33
+Speaker 1: and they were like,
+
+13:30:33 --> 13:30:34
+Speaker 1: I like that flow,
+
+13:30:34 --> 13:30:36
+Speaker 1: how do I do that?
+
+13:30:36 --> 13:30:36
+Speaker 1: You know,
+
+13:30:36 --> 13:30:37
+Speaker 1: and so,
+
+13:30:37 --> 13:30:37
+Speaker 1: like,
+
+13:30:37 --> 13:30:40
+Speaker 1: that's some of the conversation we're trying to solve,
+
+13:30:40 --> 13:30:41
+Speaker 1: in addition to the other stuff.
+
+13:30:41 --> 13:30:42
+Speaker 3: It's like,
+
+13:30:42 --> 13:30:43
+Speaker 3: ours is super powerful,
+
+13:30:43 --> 13:30:43
+Speaker 3: but it's,
+
+13:30:43 --> 13:30:44
+Speaker 3: like,
+
+13:30:44 --> 13:30:45
+Speaker 3: super hard to use.
+
+13:30:45 --> 13:30:47
+Speaker 3: So that's the… that's the fundamental rub.
+
+13:30:47 --> 13:30:47
+Speaker 2: Teddy,
+
+13:30:47 --> 13:30:49
+Speaker 2: the one thing I'm gonna ask is,
+
+13:30:49 --> 13:30:51
+Speaker 2: can you give me access to this environment,
+
+13:30:51 --> 13:30:51
+Speaker 2: or… Totally.
+
+13:30:51 --> 13:30:52
+Speaker 2: Yeah,
+
+13:30:52 --> 13:30:52
+Speaker 2: okay,
+
+13:30:52 --> 13:30:52
+Speaker 2: so…
+
+13:30:52 --> 13:30:55
+Speaker 2: that way I could play around a little bit.
+
+13:30:55 --> 13:30:55
+Speaker 2: I mean,
+
+13:30:55 --> 13:30:58
+Speaker 2: I'm… I think we need to focus on that Persona 3,
+
+13:30:58 --> 13:30:59
+Speaker 2: the… like,
+
+13:30:59 --> 13:31:01
+Speaker 2: the one that Aubrey just mentioned,
+
+13:31:01 --> 13:31:01
+Speaker 2: where it's,
+
+13:31:01 --> 13:31:01
+Speaker 2: like,
+
+13:31:01 --> 13:31:03
+Speaker 2: building out rules in Contentful,
+
+13:31:03 --> 13:31:03
+Speaker 2: like,
+
+13:31:03 --> 13:31:04
+Speaker 2: giving that experience in Contentful,
+
+13:31:04 --> 13:31:07
+Speaker 2: and I think the others just kind of…
+
+13:31:07 --> 13:31:08
+Speaker 2: are gonna be,
+
+13:31:08 --> 13:31:08
+Speaker 2: like,
+
+13:31:08 --> 13:31:10
+Speaker 2: lower-hanging fruit after the fact.
+
+13:31:10 --> 13:31:12
+Speaker 2: I think that's the heavy lift.
+
+13:31:12 --> 13:31:13
+Speaker 2: Yep.
+
+13:31:13 --> 13:31:15
+Speaker 3: The others are easier with less value.
+
+13:31:15 --> 13:31:16
+Speaker 3: Yeah,
+
+13:31:16 --> 13:31:16
+Speaker 3: exactly.
+
+13:31:16 --> 13:31:17
+Speaker 3: I think,
+
+13:31:17 --> 13:31:20
+Speaker 3: and that's kind of the product team's point earlier,
+
+13:31:20 --> 13:31:21
+Speaker 3: Zach,
+
+13:31:21 --> 13:31:21
+Speaker 3: like.
+
+13:31:21 --> 13:31:24
+Speaker 3: we wanna build something that actually mirrors the use case.
+
+13:31:24 --> 13:31:26
+Speaker 3: It's less common that a customer's gonna be,
+
+13:31:26 --> 13:31:26
+Speaker 3: like,
+
+13:31:26 --> 13:31:27
+Speaker 3: already using SP.
+
+13:31:27 --> 13:31:28
+Speaker 3: and adds on Consentful,
+
+13:31:28 --> 13:31:31
+Speaker 3: it's going to be more like your customer base,
+
+13:31:31 --> 13:31:33
+Speaker 3: you want to use our personalization engine,
+
+13:31:33 --> 13:31:35
+Speaker 3: thus there's more value in yours,
+
+13:31:35 --> 13:31:36
+Speaker 3: so… And the stretch goal,
+
+13:31:36 --> 13:31:37
+Speaker 2: in my mind,
+
+13:31:37 --> 13:31:37
+Speaker 2: is,
+
+13:31:37 --> 13:31:38
+Speaker 2: like,
+
+13:31:38 --> 13:31:38
+Speaker 2: whatever…
+
+13:31:38 --> 13:31:40
+Speaker 2: whatever suggestions SP offers for,
+
+13:31:40 --> 13:31:40
+Speaker 2: like,
+
+13:31:40 --> 13:31:42
+Speaker 2: making changes or whatever,
+
+13:31:42 --> 13:31:45
+Speaker 2: pulling that into the experience as well,
+
+13:31:45 --> 13:31:50
+Speaker 2: and then being able to make those adjustments to your content.
+
+13:31:50 --> 13:31:51
+Speaker 2: Okay.
+
+13:31:52 --> 13:31:52
+Speaker 2: Okay,
+
+13:31:52 --> 13:31:54
+Speaker 2: I think we're on the same page.
+
+13:31:54 --> 13:31:58
+Speaker 2: I think it's… I feel like I… if I have some time over the next week,
+
+13:31:58 --> 13:32:00
+Speaker 2: I'll definitely play around with trying to,
+
+13:32:00 --> 13:32:00
+Speaker 2: like,
+
+13:32:00 --> 13:32:01
+Speaker 2: build it.
+
+13:32:01 --> 13:32:03
+Speaker 2: I also have access to our personalization codebase,
+
+13:32:03 --> 13:32:03
+Speaker 2: so,
+
+13:32:03 --> 13:32:04
+Speaker 2: like,
+
+13:32:04 --> 13:32:05
+Speaker 2: I could probably get that,
+
+13:32:05 --> 13:32:05
+Speaker 2: like,
+
+13:32:05 --> 13:32:07
+Speaker 2: app framework code and…
+
+13:32:07 --> 13:32:07
+Speaker 2: try and,
+
+13:32:07 --> 13:32:07
+Speaker 2: like,
+
+13:32:07 --> 13:32:08
+Speaker 2: put it together.
+
+13:32:08 --> 13:32:11
+Speaker 2: We're all… we're all the same company now,
+
+13:32:11 --> 13:32:11
+Speaker 2: this is… Well,
+
+13:32:11 --> 13:32:12
+Speaker 2: yeah,
+
+13:32:12 --> 13:32:12
+Speaker 2: brother.
+
+13:32:12 --> 13:32:12
+Speaker 2: Yeah.
+
+13:32:12 --> 13:32:13
+Speaker 2: These guys… Zach,
+
+13:32:13 --> 13:32:14
+Speaker 2: I'll share,
+
+13:32:14 --> 13:32:14
+Speaker 3: too.
+
+13:32:14 --> 13:32:16
+Speaker 3: I'll share my repo for my site.
+
+13:32:16 --> 13:32:16
+Speaker 3: So,
+
+13:32:16 --> 13:32:20
+Speaker 3: if you want to see a site that has live personalization deployed on it,
+
+13:32:20 --> 13:32:21
+Speaker 3: you can then see,
+
+13:32:21 --> 13:32:22
+Speaker 3: like,
+
+13:32:22 --> 13:32:22
+Speaker 3: oh,
+
+13:32:22 --> 13:32:22
+Speaker 3: shit,
+
+13:32:22 --> 13:32:24
+Speaker 3: this is how the client,
+
+13:32:24 --> 13:32:24
+Speaker 3: like,
+
+13:32:24 --> 13:32:25
+Speaker 3: hits Salesforce,
+
+13:32:25 --> 13:32:25
+Speaker 3: and…
+
+13:32:25 --> 13:32:27
+Speaker 3: I'll just share a bunch of stuff,
+
+13:32:27 --> 13:32:28
+Speaker 3: and then you guys consume,
+
+13:32:28 --> 13:32:30
+Speaker 3: and then we'll come back together after the holidays.
+
+13:32:30 --> 13:32:31
+Speaker 3: How about that?
+
+13:32:31 --> 13:32:31
+Speaker 3: Perfect,
+
+13:32:31 --> 13:32:32
+Speaker 3: yeah.
+
+13:32:32 --> 13:32:32
+Speaker 3: Sounds good.
+
+13:32:32 --> 13:32:32
+Speaker 3: Amazing.
+
+13:32:32 --> 13:32:33
+Speaker 3: Alright,
+
+13:32:33 --> 13:32:34
+Speaker 3: good to see you guys.
+
+13:32:34 --> 13:32:34
+Speaker 3: Bye.
+
+13:32:34 --> 13:32:34
+Speaker 3: Yeah,
+
+13:32:34 --> 13:32:35
+Speaker 3: by.
